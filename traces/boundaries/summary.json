@@ -1,0 +1,10 @@
+{
+  "cases": 378,
+  "cells": 816102,
+  "identical_ptx_files": false,
+  "large": 142695,
+  "matching_instruction_bodies": 126,
+  "programs": 126,
+  "subnormal": 185598,
+  "zero": 216909
+}

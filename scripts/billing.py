@@ -25,6 +25,7 @@ from atlas.policy import arms
 from atlas.simulator import DESIGN, Scenario, load_tasks
 from followup.audit import preparation
 from followup.experiment import BILLING, MODES, SEEDS, SELECTION, stats
+from scripts.recovery import bounds as reserve
 from scripts.report import table
 from scripts.strategies import METHODS
 
@@ -228,6 +229,8 @@ def accounting(all_studies=True):
         common_block_retiming_s=read(ROOT / "results/diagnostics/retime.json")["extra_worker_s"],
     )
     if all_studies:
+        info["interruptions"] = recovery = reserve()
+        info["optimizer_tokens_with_reserve"] = distinct["total"] + recovery["reserve_tokens"]
         info["additional_plan_selection"] = preparation(SELECTION)
         ada = read(ROOT / "results/ada/study.json")
         info["followup_continuation_worker_s"] = math.fsum(

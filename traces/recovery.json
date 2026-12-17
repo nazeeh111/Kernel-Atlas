@@ -1,0 +1,27 @@
+{
+  "event": "Both supplemental search workers lost their process handles during a session interruption. The earlier primary, development and component runs were complete.",
+  "resumed_utc": "2026-12-17T11:27:02Z",
+  "accounting": "The study bills each completed request in full. For each interrupted worker, also reserve the entire prompt plus the sampler's three-output-token cap once. Actual execution in flight is unknown. These additional reserves are separate from the fixed logical comparisons.",
+  "affected": [
+    {
+      "study": "adaptive",
+      "seed": 98573,
+      "policy": "evolution",
+      "operator": "axpby",
+      "checkpoint": 16,
+      "receipts_at_resume": 65,
+      "previous": "5f61ebe48f6a90ddadea47db240a4b6ebacedffb80a881c0a84342c77fce54a4",
+      "resumed": "744a8f89b24e86fb8b44a8e0502322744331f75fc2c28cabf490361ce13c837e"
+    },
+    {
+      "study": "ada",
+      "seed": 1652843696,
+      "policy": "evolution",
+      "operator": "transpose",
+      "checkpoint": 4,
+      "receipts_at_resume": 11,
+      "previous": "1845bad20951b170c6177092fcfa912bd52cedd7e818f9cd4c8bccb475cbf1d3",
+      "resumed": "178b8ea2c40601109aaa108aa34345de1948affd6ff848a4cdacbcb5d87a027d"
+    }
+  ]
+}

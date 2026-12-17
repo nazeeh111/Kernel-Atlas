@@ -1,0 +1,8 @@
+{
+  "freeze_commit": "39a19af6e52c089e117831e1450cb1e82cd1e93a",
+  "physical_test": false,
+  "protocol": "f9cec43473703f35ad589263693997ad56631df6f79df0d8e6c95e177629b8b9",
+  "reservation": "b7e3613b5157c5a5aa22be59120e84b439485c49",
+  "scope": "simulation",
+  "utc": "2026-12-17T10:03:21+00:00"
+}

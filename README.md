@@ -2,9 +2,11 @@
 
 **Transfer-aware GPU kernel search with a fallback.** Kernel Atlas learns which schedules are promising on a new device, chooses a few measurements, and decides whether to reuse a setting, retune or stop. It emits CUDA from a bounded FP32 template. The optional CUDA evaluator returns the original callable if it cannot establish correctness, actual dispatch, memory safety and a speed advantage.
 
-[Try a decision](#try-a-decision) · [Evidence](#what-the-experiment-found) · [Runtime](docs/runtime.md) · [Kernel contract](kernels/README.md) · [Study design](docs/protocol.md)
+[Offline results explorer](docs/explorer.html) · [Try a decision](#try-a-decision) · [Evidence](#what-the-experiment-found) · [Runtime](docs/runtime.md) · [Kernel contract](kernels/README.md) · [Study design](docs/protocol.md)
 
 ![Simulation on the H100 profile. Seven tasks passed, six of them fused. With an existing source archive, transfer used 31.6% of the evolutionary agent's modeled worker time and 8.9% of its tokens.](docs/overview.png)
+
+Download the [standalone explorer](docs/explorer.html) and open it locally to compare the full cost frontier, adjust payback assumptions or replay the skipped convolution. It works offline.
 
 ## What the experiment found
 
@@ -59,7 +61,7 @@ The transfer check binds the selected schedule to its source history and emitted
 | What could the optimizer observe? | [Reservation](protocols/reservation.json), [operator split](protocols/split.json), [frozen inputs](protocols/freeze.json) |
 | How are proposals selected? | [Prior and posterior](atlas/policy.py), [search policies](atlas/search.py), [inference meter](atlas/model.py) |
 | What can replace an incumbent? | [CUDA path](atlas/cuda.py), [guard conditions](docs/runtime.md), [paired tests](atlas/metrics.py) |
-| What was independently compiled? | [Kernel catalog](traces/ptx), [checkpoint evidence](traces/rebuilds), [clean transfer](traces/clean) |
+| What was independently compiled? | [Kernel catalog](traces/ptx), [FP32 boundary checks](traces/boundaries), [checkpoint evidence](traces/rebuilds), [clean transfer](traces/clean) |
 | What did the earlier projects contribute? | [KERNELDARWIN audit](docs/audit.md), [baseline assessment](docs/baselines.md), [data provenance](docs/data.md) |
 | What changed after the first freeze? | [Reader and reporting notes](docs/report-order.md), [adaptive repetitions](supplements/repeats.md), [second simulation](followup/design.md) |
 

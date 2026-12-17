@@ -1,0 +1,25 @@
+{
+  "answer": "F",
+  "elapsed_s": 680.3180953330011,
+  "key": "5f61ebe48f6a90ddadea47db240a4b6ebacedffb80a881c0a84342c77fce54a4",
+  "meter_log": "common_perf_print:  sampling time =   25981.81 ms\ncommon_perf_print:  samplers time =     140.94 ms /   171 tokens\ncommon_perf_print:  load time =  319743.16 ms\ncommon_perf_print:  prompt eval time =  319723.14 ms /   169 tokens ( 1891.85 ms per token,     0.53 tokens per second)\ncommon_perf_print:  eval time =  145622.52 ms /     1 runs   (145622.52 ms per token,     0.01 tokens per second)\ncommon_perf_print:  total time =  491696.63 ms /   170 tokens\ncommon_perf_print:  unaccounted time =     369.16 ms /   0.1 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "H100",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"B\" | \"C\" | \"D\" | \"E\" | \"F\" | \"G\" | \"I\" | \"J\" | \"K\" | \"L\" | \"M\" | \"N\" | \"O\" | \"P\" | \"Q\" | \"R\" | \"S\" | \"T\" | \"U\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "axpby",
+    "policy": "evolution",
+    "prompt": "<|im_start|>user\nFP32 axpby on H100. Select a parent for mutation. Explore a different block or width if gains stall. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. Trials (letter: median speed ratio, 0 failed): I:0.94 B:0.81 A:0.78 H:0.75. Remaining schedules: B C D E F G I J K L M N O P Q R S T U. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 169,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 171
+  }
+}

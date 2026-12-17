@@ -1,0 +1,164 @@
+"""Build a portable, offline HTML reader from checked numeric reports and raw decisions."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from atlas.archive import load_panel
+from atlas.checks import equivalent, validate_accounting
+from atlas.core import ROOT, atomic, read
+from atlas.experiment import flatten
+from atlas.freeze import verify
+from atlas.metrics import suite
+from followup.experiment import stats
+
+DISPLAY = {
+    "atlas": "Kernel Atlas",
+    "allocation": "Pooled search",
+    "evolution": "Evolution",
+    "minimal": "Minimal prompt",
+    "portfolio": "Portfolio",
+    "kt_mls": "Kernel Tuner MLS",
+    "oe_database": "OpenEvolve adapter",
+    "scratch": "Random scratch",
+    "gp": "Scratch GP",
+    "autotune": "Ordered grid",
+    "forced": "Forced reuse",
+    "specs": "Descriptors only",
+    "fixed": "Fixed probes",
+    "atlas_full": "Without stopping",
+    "atlas_no_model": "Without language model",
+    "atlas_sparse": "Without model or layout check",
+}
+FAMILY = {
+    "gemm": "Matrix product",
+    "distance": "Squared distance",
+    "axpby": "Weighted sum",
+    "transpose": "Transpose",
+    "bias_relu": "Bias + ReLU",
+    "silu_gate": "SiLU gate",
+}
+
+
+def series(label, source, profile, folder, primary, ada=False):
+    records = []
+    runs = {}
+    for p in source:
+        key = p["policy"]
+        cap = p["checkpoint"]
+        if key not in runs:
+            data = load_panel(folder / (key + ".json.gz"))
+            run = data["run"] if ada else data
+            validate_accounting(run)
+            if run["policy"] != key or (ada and int(folder.name) != run["seed"]):
+                raise ValueError("wrong evidence")
+            runs[key] = run
+        run = runs[key]
+        rows = flatten(run, cap)
+        check = stats(run, cap)
+        totals = suite(rows, 24)
+        for k in ("speed", "coverage", "accepted"):
+            equivalent(totals[k], p[k])
+        for k in ("gpu_seconds", "tokens", "source_seconds", "attempts", "failed"):
+            equivalent(check[k], p[k])
+        records.append(
+            dict(
+                id=f"{key}-{cap}",
+                policy=key,
+                cap=cap,
+                speed=p["speed"],
+                accepted=p["accepted"],
+                worker=p["gpu_seconds"],
+                tokens=p["tokens"],
+                setup=p["source_seconds"],
+                attempts=p["attempts"],
+                failed=p["failed"],
+                ready=check["marginal_first_seconds"],
+                rows=[
+                    [
+                        r[k]
+                        for k in (
+                            "op",
+                            "task",
+                            "winner",
+                            "speed",
+                            "attempts",
+                            "failures",
+                            "stopped",
+                        )
+                    ]
+                    for r in rows
+                ],
+            )
+        )
+    if len({r["id"] for r in records}) != len(records) or len(records) != 3 * len(runs):
+        raise ValueError("incomplete frontier")
+    return dict(label=label, primary=primary, points=records, app=profile["application"])
+
+
+def pack(core=False):
+    primary = read(ROOT / "results/test/scenario.json")
+    equivalent(primary["freeze"], verify()["root"])
+    panel = read(ROOT / "results/test/archive.json")
+    raw = load_panel(ROOT / "traces/replay/W7800.json.gz")
+    conv = raw["episodes"]["convolution"]
+    short, full = [next(r for r in conv["runs"] if r["mode"] == m) for m in ("atlas", "atlas_full")]
+    apps = read(ROOT / "traces/application/payback.json")
+    records = [
+        series("H100 · primary", primary["all_points"], primary, ROOT / "traces/test", "atlas-8")
+    ]
+    if not core:
+        second = read(ROOT / "results/ada/study.json")
+        if not second["verified_decisions"]:
+            raise ValueError("unreplayed follow-up")
+        for i, episode in enumerate(second["episodes"], 1):
+            records.append(
+                series(
+                    f"RTX 4090 · draw {i}",
+                    episode["points"],
+                    episode,
+                    ROOT / "traces/ada" / str(episode["seed"]),
+                    "allocation-8",
+                    True,
+                )
+            )
+    return dict(
+        policies=DISPLAY,
+        families=FAMILY,
+        studies=records,
+        evidence=dict(
+            cpu=apps["pooled"],
+            forecast={name: src["forecast"] for name, src in (("H100", primary), ("W7800", panel))},
+            replay=dict(
+                policy=short["results"][1],
+                continuation=full["results"][1],
+                trials=full["trials"][:10],
+                reference_ms=conv["incumbent_score_ms"],
+            ),
+            paired=primary["paired"],
+        ),
+    )
+
+
+def build(out, core=False):
+    folder = ROOT / "explorer"
+    raw = json.dumps(pack(core), separators=(",", ":"), allow_nan=False).replace("<", r"\u003c")
+    doc = (folder / "index.html").read_text()
+    for name in ("ui.css", "logic.js", "screen.js", "DATA"):
+        marker = "<!--" + name + "-->"
+        if doc.count(marker) != 1:
+            raise ValueError("invalid input " + name)
+        doc = doc.replace(marker, raw if name == "DATA" else (folder / name).read_text())
+    atomic(out, doc)
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--out", type=Path, required=True)
+    p.add_argument("--core", action="store_true", help="include the primary study only")
+    a = p.parse_args()
+    build(a.out, a.core)

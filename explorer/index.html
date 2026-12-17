@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Kernel Atlas · Results explorer</title>
+<style><!--ui.css--></style>
+</head>
+<body>
+<header>
+<div class="shell bar">
+  <div class="brand"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M0 0h8v8H0zm10 0h8v8h-8zM0 10h8v8H0zM20 0h8v8h-8zM0 20h8v8H0z" fill="#b1ceca"/><path d="M10 10h8v8h-8zm0 10h8v8h-8zM20 10h8v8h-8zm0 10h8v8h-8z" fill="currentColor"/></svg> Kernel Atlas</div>
+  <nav aria-label="Views">
+    <button aria-pressed="true" data-view="frontier">Frontier</button>
+    <button aria-pressed="false" data-view="payback">Payback</button>
+    <button aria-pressed="false" data-view="transfer">Transfer audit</button>
+  </nav>
+  <label class="profile">Simulation <select id="profile" aria-label="Simulation profile"></select></label>
+</div>
+</header>
+<main class="shell">
+<noscript>This offline report needs JavaScript. The same evidence is available in the bundled tables.</noscript>
+<section id="frontier" aria-labelledby="frontier-heading">
+  <div class="lead">
+    <div><h1 id="frontier-heading">Search frontier</h1><p id="cohort"></p></div>
+    <label class="inline">Source archive <select id="uses">
+      <option value="0">Already available</option><option value="1">Build for one suite</option>
+      <option value="10">Shared by 10 suites</option><option value="13">Shared by 13 suites</option>
+      <option value="100">Shared by 100 suites</option>
+    </select></label>
+  </div>
+  <div class="main-grid">
+    <article class="chart panel">
+      <div class="chart-top"><h2 id="plot-title">Suite speed</h2>
+        <label>Horizontal axis <select id="axis"><option value="worker">Worker time</option><option value="tokens">Model tokens</option></select></label>
+      </div>
+      <div id="plot" class="plot" role="group" aria-labelledby="plot-title"></div>
+      <div class="legend">
+        <span><i class="dot picked"></i>Selection</span><span><i class="diamond"></i>Reference</span>
+        <span><i class="dot solid"></i>Frontier</span><span><i class="dot"></i>Dominated</span>
+        <span><i class="dash"></i>Half budget</span>
+      </div>
+      <p id="chart-info" class="note"></p>
+    </article>
+    <aside class="panel inspect">
+      <div class="select-title"><h2>Compare policies</h2><button id="reset">Reset</button></div>
+      <label>Selection <select id="pick"></select></label>
+      <label>Reference <select id="ref"></select></label>
+      <table class="kpis"><thead><tr><th>Metric</th><th>Selection</th><th>Reference</th></tr></thead><tbody id="kpis"></tbody></table>
+      <div class="verdict" aria-live="polite"><strong id="outcome"></strong><p id="interpret"></p></div>
+    </aside>
+  </div>
+  <div class="detail panel">
+    <div><h2>Decisions by task</h2><p id="selected-detail"></p>
+      <div id="matrix" aria-label="Per-task suite speed"></div>
+    </div>
+    <div class="task-info" id="task-info" aria-live="polite"></div>
+  </div>
+  <details class="panel details"><summary id="table-label">All operating points</summary>
+    <div class="scroll"><table><thead><tr><th>Policy</th><th>Cap</th><th>Speed</th><th>Accepted</th><th>Worker s</th><th>Tokens</th><th>Frontier</th></tr></thead><tbody id="all-points"></tbody></table></div>
+  </details>
+  <p class="footnote" id="inference"></p>
+</section>
+<section id="payback" hidden aria-labelledby="payback-heading">
+  <div class="lead"><div><h1 id="payback-heading">When does the graph pay back?</h1><p id="graph-label"></p></div></div>
+  <div class="main-grid">
+    <article class="panel chart">
+      <h2>Net worker time saved</h2>
+      <div class="plot" id="curve" aria-label="Net seconds saved by number of calls"></div>
+      <p class="note">The starting deficit pays for the entire suite search. Each call earns the difference between the two graph times.</p>
+    </article>
+    <aside class="panel inspect">
+      <div class="select-title"><h2>Assumptions</h2><button id="price-reset">Reset</button></div>
+      <label>Source archive<select id="pay-uses"></select></label>
+      <label>Compiler improvement to incumbent <output id="fusion-value" for="fusion"></output>
+        <input id="fusion" type="range" value="0" min="0" max="10" step="0.1">
+      </label>
+      <label>Worker seconds per million tokens
+        <input id="price" type="number" inputmode="decimal" min="0" max="1000000000" step="any" value="0">
+      </label>
+      <div class="verdict" aria-live="polite"><span>Break-even calls</span><strong id="count"></strong><p id="delta"></p></div>
+    </aside>
+  </div>
+  <article class="panel block"><h2>Four serial stages</h2>
+    <p>Nominal simulated times before the optional graph-level compiler improvement.</p>
+    <div class="scroll"><table><thead><tr><th>Stage</th><th>Chosen schedule</th><th>Before (µs)</th><th>After (µs)</th></tr></thead><tbody id="steps"></tbody></table></div>
+  </article>
+  <p class="footnote" id="host"></p>
+</section>
+<section id="transfer" hidden aria-labelledby="transfer-heading">
+  <div class="lead"><div><h1 id="transfer-heading">The skipped convolution</h1><p>W7800 archive replay · A stop decision made entirely from another operator</p></div></div>
+  <div class="main-grid">
+    <article class="panel chart">
+      <h2>Local discovery speed</h2><div id="bars" class="plot" aria-label="Convolution repetitions after the shared probes"></div>
+      <p class="note">The first six lookups were GEMM probes. Extend the search to see the local trials that the transfer policy skipped.</p>
+    </article>
+    <aside class="panel inspect">
+      <h2>Replay the decision</h2>
+      <label>Charged lookups <output id="look-value" for="look"></output>
+        <input id="look" type="range" min="6" max="16" step="1" value="11">
+      </label>
+      <div class="button-pair"><button id="stop">Original stop</button><button id="extend">Full budget</button></div>
+      <div class="verdict" aria-live="polite"><strong id="found"></strong><p id="discovery"></p></div>
+      <p class="note" id="score-suffix"></p>
+    </aside>
+  </div>
+  <article class="panel block">
+    <h2>Did probes improve predictions?</h2>
+    <p>Mean absolute error in log speed on unprobed tasks. Lower values are better.</p>
+    <div class="scroll"><table><thead><tr><th>Endpoint</th><th>Source alone</th><th>With specs</th><th>With probes</th><th>Change vs. specs, 95% interval</th></tr></thead><tbody id="prediction"></tbody></table></div>
+  </article>
+  <p class="footnote">Historical table selections provide evidence about transfer decisions. They cannot establish generated coverage or GPU allocation. Intervals resample operator families.</p>
+</section>
+</main>
+<footer class="shell"><span>Offline research record</span><span>No hardware replacement is authorized by this simulation.</span></footer>
+<script type="application/json" id="record"><!--DATA--></script>
+<script><!--logic.js--></script>
+<script><!--screen.js--></script>
+</body></html>
