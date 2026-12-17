@@ -1,0 +1,26 @@
+{
+  "panels": {
+    "convolution_A100.json.gz": "de5e8b48b58bc6348ec7ca7483e64503470612c2ce72dec6d39e6ba64ef073a1",
+    "convolution_A4000.json.gz": "8d4fe7a320efb0d3dd39b72ee719f1f5a2a53c774e625d1ae8f1c3c33044aae1",
+    "convolution_A6000.json.gz": "5de8a9744696968cbe84f843d6d24ede5b21c73b44cc6e0dbc9e4ce30b10595b",
+    "convolution_MI250X.json.gz": "fa4f3d41db046ddd103b9485ceef492cd5862edb65439ed3af3357bed625b2ea",
+    "convolution_W6600.json.gz": "12b497d4c1b486a7f9cc75a69ed1dd4b120e7bfdbdaa4ed0cdf0933540d7de95",
+    "dedispersion_A100.json.gz": "fd71fbda4e6e07f07390ef2375feae55a655cb92009dec6989eef19adfda3b34",
+    "dedispersion_A4000.json.gz": "98ae13041273deb18dc93c43bf2df75009cf392c92714fddf459015b9c3fe78d",
+    "dedispersion_A6000.json.gz": "13c0dc6c19e13514720d8fdf59e3a7c03ddd20df063e6e7ed19cacf8e6375181",
+    "dedispersion_MI250X.json.gz": "c610c86abb2b277e36c7955cf6d42544f76881982dd2615e5f62d5131dda95d7",
+    "dedispersion_W6600.json.gz": "f2cc3cbe2aa3fba2ae35afb8d224911bfaa61275da7adbaf04b423a61d479009",
+    "gemm_A100.json.gz": "a65d6ac7342984244488ade06b5b3f08e0adf8e776763b72fe8c543dac8234bd",
+    "gemm_A4000.json.gz": "b7119def7586ad9eaeca33c0b6e8248498cda0291c6322a4a8bcb16b87573538",
+    "gemm_A6000.json.gz": "99cfb445be8227118e701456cdf64aba14a9efd2734e351ce1b45d54a6a13bc9",
+    "gemm_MI250X.json.gz": "351d0a87ba0f16edc668b5942d15db3eefdb6a80a3f04d0258ad5d237ba60678",
+    "gemm_W6600.json.gz": "bae13fe2f5e99cad034ad69a6e96d6373867cfdada5e2292ee98b0e6941ee40c",
+    "hotspot_A100.json.gz": "e6a919a4442da58f4a36c1f544ee40417217ed6eec89f73acd93f0872316ec7c",
+    "hotspot_A4000.json.gz": "33dc58fe13b324ea50509ac692504a9c78c2f26f1eecd0cc51934af2e2a52df0",
+    "hotspot_A6000.json.gz": "61a9aab8c2beb8ed19e0174088baad7ccae52482f28d013a77c26f423cefe470",
+    "hotspot_MI250X.json.gz": "cf342d749735452ccce7eb48d056ff5efd6e8a388c96d4999867aa1a93572a3e",
+    "hotspot_W6600.json.gz": "7d3b62d167c5d717541adf8db2302c909288b94bdb948a84eed133fe0e729fbc"
+  },
+  "protocol": "794d8870a562a99959fd63e44c8e590a7b406461f362236b536b3741a6e61fac",
+  "same_as_bundle": true
+}

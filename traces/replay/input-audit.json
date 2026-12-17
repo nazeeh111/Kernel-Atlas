@@ -1,0 +1,118 @@
+{
+  "checked": 24,
+  "panels": {
+    "convolution_A100.json.gz": {
+      "failed": 12,
+      "ok": 132,
+      "raw_repetitions": 4224,
+      "short_vector": 0,
+      "stale_vector": 0
+    },
+    "convolution_A4000.json.gz": {
+      "failed": 12,
+      "ok": 132,
+      "raw_repetitions": 4224,
+      "short_vector": 0,
+      "stale_vector": 0
+    },
+    "convolution_A6000.json.gz": {
+      "failed": 23,
+      "inconsistent_mean": 22,
+      "ok": 121,
+      "raw_repetitions": 4128,
+      "short_vector": 0,
+      "stale_vector": 8
+    },
+    "convolution_MI250X.json.gz": {
+      "ok": 144,
+      "raw_repetitions": 4608
+    },
+    "convolution_W6600.json.gz": {
+      "ok": 144,
+      "raw_repetitions": 4608
+    },
+    "convolution_W7800.json.gz": {
+      "failed": 7,
+      "ok": 137,
+      "raw_repetitions": 4384,
+      "short_vector": 0,
+      "stale_vector": 0
+    },
+    "dedispersion_A100.json.gz": {
+      "ok": 144,
+      "raw_repetitions": 4608
+    },
+    "dedispersion_A4000.json.gz": {
+      "ok": 144,
+      "raw_repetitions": 4608
+    },
+    "dedispersion_A6000.json.gz": {
+      "ok": 144,
+      "raw_repetitions": 4608
+    },
+    "dedispersion_MI250X.json.gz": {
+      "ok": 144,
+      "raw_repetitions": 4608
+    },
+    "dedispersion_W6600.json.gz": {
+      "ok": 144,
+      "raw_repetitions": 4608
+    },
+    "dedispersion_W7800.json.gz": {
+      "ok": 144,
+      "raw_repetitions": 4608
+    },
+    "gemm_A100.json.gz": {
+      "ok": 144,
+      "raw_repetitions": 4608
+    },
+    "gemm_A4000.json.gz": {
+      "ok": 144,
+      "raw_repetitions": 4608
+    },
+    "gemm_A6000.json.gz": {
+      "ok": 144,
+      "raw_repetitions": 4608
+    },
+    "gemm_MI250X.json.gz": {
+      "ok": 144,
+      "raw_repetitions": 4608
+    },
+    "gemm_W6600.json.gz": {
+      "failed": 15,
+      "ok": 129,
+      "raw_repetitions": 4233,
+      "short_vector": 15,
+      "stale_vector": 0
+    },
+    "gemm_W7800.json.gz": {
+      "ok": 144,
+      "raw_repetitions": 4608
+    },
+    "hotspot_A100.json.gz": {
+      "ok": 144,
+      "raw_repetitions": 4608
+    },
+    "hotspot_A4000.json.gz": {
+      "ok": 144,
+      "raw_repetitions": 4608
+    },
+    "hotspot_A6000.json.gz": {
+      "ok": 144,
+      "raw_repetitions": 4608
+    },
+    "hotspot_MI250X.json.gz": {
+      "ok": 144,
+      "raw_repetitions": 4608
+    },
+    "hotspot_W6600.json.gz": {
+      "ok": 144,
+      "raw_repetitions": 4608
+    },
+    "hotspot_W7800.json.gz": {
+      "ok": 144,
+      "raw_repetitions": 4608
+    }
+  },
+  "revision": "ca104e907d22c7a78067c234fb933da731d18a90"
+}

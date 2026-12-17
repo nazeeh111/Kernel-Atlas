@@ -1,0 +1,99 @@
+{
+  "clean_checkout": true,
+  "code": "b256w4s",
+  "git_head": "2dc60f67261f5bc381741190406a1c587cccb5b7",
+  "gpu_action": "keep",
+  "host_payback": {
+    "calls": null,
+    "saving_us_per_call": -33958.126000000004,
+    "upfront_s": 295.34284287500486
+  },
+  "host_timing": {
+    "kernel": {
+      "comparisons": {
+        "accelerate": {
+          "lower": 0.06582507995238711,
+          "median_us": 290.958,
+          "passes": false,
+          "ratio": 0.14035969540144336
+        },
+        "compiled": {
+          "lower": 0.023113468074152165,
+          "median_us": 197.083,
+          "passes": false,
+          "ratio": 0.07923999607202964
+        }
+      },
+      "generated_us": 4236.792,
+      "incumbent": "compiled",
+      "incumbent_us": 197.083,
+      "pairs": 61,
+      "passes": false
+    },
+    "pipeline": {
+      "comparisons": {
+        "accelerate": {
+          "lower": 0.07076147030387363,
+          "median_us": 3828.291,
+          "passes": false,
+          "ratio": 0.2110725616276401
+        },
+        "compiled": {
+          "lower": 0.07382353874453769,
+          "median_us": 6090.959,
+          "passes": false,
+          "ratio": 0.28726056204096506
+        }
+      },
+      "generated_us": 37786.417,
+      "incumbent": "accelerate",
+      "incumbent_us": 3828.291,
+      "pairs": 61,
+      "passes": false
+    }
+  },
+  "modeled_application": {
+    "after_us": 20.66412148979886,
+    "before_us": 21.254964468980617,
+    "cold": {
+      "calls": 2774865786,
+      "saving_us_per_call": 0.5908429791817582,
+      "upfront_s": 1639.5099674519697
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.02779788129234617,
+    "projected_speed": 1.0285926977090913,
+    "steps": [
+      {
+        "after_us": 5.265083219819411,
+        "before_us": 5.265083219819411,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.540851932550114,
+        "before_us": 5.540851932550114,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.33625513861365,
+        "before_us": 4.650571423795631,
+        "selected": "b256w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.5219311988156825,
+        "before_us": 5.7984578928154615,
+        "selected": "b256w8s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 347142299,
+      "saving_us_per_call": 0.5908429791817582,
+      "upfront_s": 205.10658963760613
+    }
+  },
+  "scope": "host transfer and modeled separate-kernel application",
+  "task": "bias_relu-512x1024x1-s1"
+}

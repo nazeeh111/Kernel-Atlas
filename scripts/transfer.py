@@ -6,6 +6,7 @@ import argparse
 import subprocess
 import sys
 import time
+from hashlib import sha256
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -16,8 +17,8 @@ from atlas.core import ROOT, Task, emit, file_hash, read, save
 from atlas.experiment import SOURCE, flatten
 from atlas.freeze import verify
 from atlas.host import hidden, rebuild
-from atlas.ir import confirm
-from atlas.metrics import compare, payback
+from atlas.ir import confirm, unit
+from atlas.metrics import compare, numeric, payback
 from atlas.simulator import DESIGN, Scenario
 
 TASK = Task("bias_relu", 512, 1024)
@@ -90,7 +91,7 @@ def run(out, llc):
     )
 
 
-def summarize(record):
+def summarize(record, *, ptx_path=None):
     if record["backend"] != "host-lane" or record["gpu_action"] != "keep":
         raise ValueError("scope changed")
     spec = transfer()
@@ -102,6 +103,22 @@ def summarize(record):
             (TASK, code, 2351 + i, 0, PAIRS if i == 2 else 0),
         ]
         verify_cases(record[phase]["cases"], jobs, sanitized=phase == "audit")
+    device = record["device_ir"]
+    ir = device["build"]
+    if not (
+        device["seed"] == 73952
+        and device["backend"] == "host-adapted CUDA IR"
+        and ir["engine"] == "clang-cuda-device-ir"
+        and ir["unit"] == sha256(unit([(TASK.op, code)]).encode()).hexdigest()
+        and ir["sdk_shim"] == file_hash(ROOT / "kernels/frontend.h")
+        and ir["kernels"] == 1
+        and {"--cuda-device-only", "-ffp-contract=off"}.issubset(ir["flags"])
+    ):
+        raise ValueError("wrong device compilation")
+    if ptx_path is not None and ir.get("ptx") != file_hash(ptx_path):
+        raise ValueError("wrong PTX")
+    if record["audit"]["build"]["registry"] != record["final"]["build"]["registry"]:
+        raise ValueError("changed dispatch registry")
     for stage in ("audit", "final"):
         build = record[stage]["build"]
         if build["host_source"] != file_hash(ROOT / "kernels/host.cpp") or build[
@@ -115,7 +132,10 @@ def summarize(record):
         record[x]["check_seconds"] + record[x]["build"]["seconds"] for x in ("audit", "final")
     )
     billed += record["device_ir"]["check_s"] + record["device_ir"]["build"]["build_s"]
-    if duration < billed:
+    durations = [duration, ir["build_s"], device["check_s"]]
+    for phase in ("audit", "final"):
+        durations.extend([record[phase]["check_seconds"], record[phase]["build"]["seconds"]])
+    if not all(numeric(v) and v > 0 for v in durations) or duration < billed:
         raise ValueError("missing time")
     timing = record["final"]["cases"][-1]["timing_us"]
     if "Accelerate" in record["final"]["build"]["flags"] and any(
@@ -151,7 +171,9 @@ if __name__ == "__main__":
     else:
         record = run(a.out, a.llc)
         save(a.out / "raw.json", record)
-    summary = summarize(record)
+    ptx = a.recompute.with_name("transfer.ptx") if a.recompute else a.out / "ir/kernels.ptx"
+    required = a.recompute and a.recompute.resolve() == (ROOT / "traces/clean/raw.json").resolve()
+    summary = summarize(record, ptx_path=ptx if required or ptx.exists() else None)
     save(a.out / "payback.json", summary)
     print("CPU", summary["host_payback"])
     print("Simulation", summary["modeled_application"]["target"])

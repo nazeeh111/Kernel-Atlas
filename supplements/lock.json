@@ -1,0 +1,17 @@
+{
+  "device": "H100",
+  "files": {
+    "scripts/controls.py": "2070b349d0a489a0c9079a8d0346799f77c52cdb4a1d98ef0d9a61711fbbe685",
+    "scripts/strategies.py": "d2187c898ec7aaa37f108270fcb6bc8df362c5a8d0a30ed999136a9b0cae6092",
+    "scripts/strategy_sources.py": "049aefe0459e1ecb511dd20668949507627f192c772ab5e092960065639d4185",
+    "supplements/design.md": "69888f171ed96b3b3994adde0680e4e06646e02ebc24a795450937a492e5d449",
+    "supplements/modules.json": "351952fbcfd1d9c86c1a744beb6ee75c3a39e9b15dcffd5cb495b4b949dd7d8f"
+  },
+  "objective": "diagnostic",
+  "policies": [
+    "kt_mls",
+    "oe_database"
+  ],
+  "primary": "794d8870a562a99959fd63e44c8e590a7b406461f362236b536b3741a6e61fac",
+  "seed": 1113056202
+}

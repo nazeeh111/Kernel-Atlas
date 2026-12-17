@@ -1,0 +1,10 @@
+{
+  "panels": {
+    "convolution_W7800.json.gz": "090e239c3cbb05219603e08c9c99e0b68619584d14dae863ee7c410916f40b63",
+    "dedispersion_W7800.json.gz": "bdf9faf79332b278c69fcc9c3fc746e7baf6cad53e993ea577642379d9263a14",
+    "gemm_W7800.json.gz": "47a81da749a6fdf267f7b441584c4d0556d570de0b2771953bac04408eb6aa32",
+    "hotspot_W7800.json.gz": "b6df4dbf25a15ccaa032c4a23b39aca7dfe243fe1e8168b452137aebfcd443ec"
+  },
+  "protocol": "794d8870a562a99959fd63e44c8e590a7b406461f362236b536b3741a6e61fac",
+  "same_as_bundle": false
+}
