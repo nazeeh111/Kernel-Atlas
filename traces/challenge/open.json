@@ -1,0 +1,41 @@
+{
+  "commit_verified_on_remote": "6c97eef1194dbb173719012ee62deac2cfd39815",
+  "draws": [
+    [
+      "B200",
+      125995133
+    ],
+    [
+      "B200",
+      67863548
+    ],
+    [
+      "B200",
+      77930403
+    ],
+    [
+      "B200",
+      243043049
+    ],
+    [
+      "RTXPRO6000SE",
+      247691859
+    ],
+    [
+      "RTXPRO6000SE",
+      214408595
+    ],
+    [
+      "RTXPRO6000SE",
+      104345797
+    ],
+    [
+      "RTXPRO6000SE",
+      141964771
+    ]
+  ],
+  "initial_meter_entries": 0,
+  "root": "d33955ed5e953addd559b408f72f03df39aeb39ed73c2898c9265b1fdc8e9fcc",
+  "scope": "simulation only",
+  "utc": "2026-12-17T13:04:43+00:00"
+}

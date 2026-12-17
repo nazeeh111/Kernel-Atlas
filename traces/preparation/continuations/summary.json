@@ -1,0 +1,58 @@
+{
+  "extra_worker_s": 900.2212881851731,
+  "independent_selection": false,
+  "rows": [
+    {
+      "audit_worker_s": 465.10723024522554,
+      "continued": {
+        "accepted": 12,
+        "count": 24,
+        "coverage": 0.5,
+        "speed": 1.1615114008773038
+      },
+      "extra_attempts": 313,
+      "extra_failures": 17,
+      "first_reuses": 8,
+      "harmful": 0,
+      "invalid": 3,
+      "lost": 0,
+      "newly_accepted": 0,
+      "primary": {
+        "accepted": 12,
+        "count": 24,
+        "coverage": 0.5,
+        "speed": 1.1588502211682785
+      },
+      "relative_speed": 1.0022963966010572,
+      "start": "46117-255-0",
+      "tokens": 0
+    },
+    {
+      "audit_worker_s": 435.1140579399476,
+      "continued": {
+        "accepted": 12,
+        "count": 24,
+        "coverage": 0.5,
+        "speed": 1.1615114008773038
+      },
+      "extra_attempts": 291,
+      "extra_failures": 16,
+      "first_reuses": 8,
+      "harmful": 0,
+      "invalid": 3,
+      "lost": 0,
+      "newly_accepted": 0,
+      "primary": {
+        "accepted": 12,
+        "count": 24,
+        "coverage": 0.5,
+        "speed": 1.1615114008773038
+      },
+      "relative_speed": 1.0,
+      "start": "46117-283-35",
+      "tokens": 0
+    }
+  ],
+  "scope": "two W6600 preflight continuations",
+  "tokens": 0
+}

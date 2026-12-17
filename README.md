@@ -10,7 +10,7 @@ Download the [standalone explorer](docs/explorer.html) and open it locally to co
 
 ## What the experiment found
 
-The main study is a **simulation** with actual local model calls. A second experiment replays archived GPU measurements. Compiler and memory checks run independently on a CPU. The host had no usable GPU runtime, so the GPU decision stays **keep the existing implementation**.
+The main study is a **simulation** with actual local model calls. Two separate experiments use archived GPU measurements. Compiler and memory checks run independently on a CPU. The host had no usable GPU runtime, so the GPU decision stays **keep the existing implementation**.
 
 | One H100-profile scenario | Trial cap | Suite speed | Admitted | Modeled worker time | Tokens |
 |---|---:|---:|---:|---:|---:|
@@ -24,7 +24,7 @@ The transfer policy met all four **point** targets against the frozen evolutiona
 
 Speed is a geometric mean over all 24 tasks relative to the faster simulated vendor or compiler reference. A fallback contributes 1× and no generated coverage. Admission here means passing the simulation gate and the independent program checks. No historical table lookup counts as a generated replacement.
 
-- **Prediction.** Six probes reduced mean absolute log-speed error on the simulated suite, but the paired interval included zero. They did not improve the W7800 archive average.
+- **Prediction.** Six probes reduced mean absolute log-speed error on the simulated suite, but the paired interval included zero. They did not improve the W7800 archive average. In the [RTX 2080 Ti replication](docs/forecasts.md) six probes slightly increased average forecast error on familiar operators.
 - **Early stopping.** In the W7800 replay, six GEMM probes led to a premature rejection of convolution. Five local trials would have uncovered a 1.181× schedule. At 16 lookups per task the transfer policy reached 1.019× overall, compared with 1.066× for scratch GP search.
 - **Break-even.** A four-stage simulation saved 0.591 microseconds per call. Recovering the full suite's target search cost would take about 347 million calls. The [CPU application](examples/README.md) was slower than its best incumbent.
 
@@ -45,20 +45,20 @@ The first command proposes a schedule for a supplied device description. Feed th
 ## Reproduce the decision
 
 ```sh
-python3 -m atlas.freeze
+python3 scripts/verify.py
 python3 scripts/transfer.py --recompute traces/clean/raw.json --out scratch/transfer
 python3 scripts/application.py --recompute traces/application/raw.json --out scratch/graph
 python3 scripts/report.py --out scratch/report
 python3 -m unittest discover -s tests
 ```
 
-The transfer check binds the selected schedule to its source history and emitted program. The next command recomputes break-even from raw randomized timings. The report verifies costs, candidate identities, gates, checkpoint builds and the complete task list. Add `--full` for decision replay and functional PTX execution. To compile a [fresh host transfer](examples/README.md), run `python3 scripts/transfer.py --out scratch/fresh` with a C++17 compiler, Clang's CUDA front end and host sanitizers.
+The first command checks the frozen study, verifies a selected standalone kernel and recalculates both application bills offline. The next two commands reproduce the transfer and graph calculations individually. The report verifies costs, candidate identities, gates, checkpoint builds and the complete task list. Add `--full` for decision replay and functional PTX execution. To compile a [fresh host transfer and graph](examples/README.md), run `python3 scripts/verify.py --fresh --out scratch/fresh` with a C++17 compiler, Clang's CUDA front end and host sanitizers.
 
 ## Evidence map
 
 | Question | Entry point |
 |---|---|
-| What could the optimizer observe? | [Reservation](protocols/reservation.json), [operator split](protocols/split.json), [frozen inputs](protocols/freeze.json) |
+| What could the optimizer observe? | [Holdout history](docs/holdouts.md), [Reservation](protocols/reservation.json), [operator split](protocols/split.json), [frozen inputs](protocols/freeze.json) |
 | How are proposals selected? | [Prior and posterior](atlas/policy.py), [search policies](atlas/search.py), [inference meter](atlas/model.py) |
 | What can replace an incumbent? | [CUDA path](atlas/cuda.py), [guard conditions](docs/runtime.md), [paired tests](atlas/metrics.py) |
 | What was independently compiled? | [Selected CUDA files](examples/selected), [SM89 and SM90 assembly](traces/targets), [Kernel catalog](traces/ptx), [FP32 boundary checks](traces/boundaries), [checkpoint evidence](traces/rebuilds), [clean transfer](traces/clean) |

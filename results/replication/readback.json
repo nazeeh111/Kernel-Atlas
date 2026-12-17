@@ -1,0 +1,11 @@
+{
+  "criterion": false,
+  "distinct_schedules": 6144,
+  "forecasts": 73728,
+  "groups": 48,
+  "intervals": 10,
+  "invalid": 624,
+  "panels": 16,
+  "target_objects_checked": 3,
+  "valid": 5520
+}
