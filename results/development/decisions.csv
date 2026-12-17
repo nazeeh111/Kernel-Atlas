@@ -1,0 +1,25 @@
+accepted,attempts,category,checkpoint,discovery_pick,failures,gpu_seconds,offered,op,speed,split,stopped,task,winner
+False,0,compute,8,,0,3.851951462915167,,gemm,1.0,familiar,discard: low upper bound,gemm-127x193x64-s1,incumbent
+False,0,compute,8,,0,4.085479278097477,,gemm,1.0,familiar,discard: low upper bound,gemm-256x256x128-s1,incumbent
+False,0,compute,8,,0,1.123345588799566,,gemm,1.0,familiar,discard: low upper bound,gemm-191x321x65-s2,incumbent
+False,0,compute,8,,0,3.5247535221278667,,gemm,1.0,familiar,discard: low upper bound,gemm-512x512x256-s1,incumbent
+False,0,compute,8,,0,2.399571918649599,,distance,1.0,novel,discard: low upper bound,distance-127x193x64-s1,incumbent
+False,0,compute,8,,0,3.3846568249864504,,distance,1.0,novel,discard: low upper bound,distance-256x256x128-s1,incumbent
+False,0,compute,8,,0,1.4870931779732928,,distance,1.0,novel,discard: low upper bound,distance-191x321x65-s2,incumbent
+False,0,compute,8,,0,1.1088068548124284,,distance,1.0,novel,discard: low upper bound,distance-512x512x256-s1,incumbent
+True,5,memory,8,b128w4s,0,9.195816599999137,b128w4s,axpby,1.7004760177042535,familiar,stop: small expected improvement,axpby-191x513x1-s1,b128w4s
+True,4,memory,8,b256w8s,1,11.178334585488575,b256w8s,axpby,1.2414420742169279,familiar,stop: small expected improvement,axpby-512x1024x1-s1,b256w8s
+True,4,memory,8,b256w4s,0,18.548358017101304,b256w4s,axpby,1.2506941263719804,familiar,stop: small expected improvement,axpby-377x1031x1-s2,b256w4s
+True,5,memory,8,b128w4s,2,14.873556690412656,b128w4s,axpby,1.2384606257931892,familiar,stop: small expected improvement,axpby-1536x2048x1-s1,b128w4s
+False,7,memory,8,b256w4s,2,20.231538734403255,b256w4s,transpose,1.0,novel,stop: small expected improvement,transpose-191x513x1-s1,incumbent
+False,1,memory,8,b256w2s,0,6.006812647952388,,transpose,1.0,novel,discard: low upper bound,transpose-512x1024x1-s1,incumbent
+False,1,memory,8,b256w2s,0,5.505755496523912,,transpose,1.0,novel,discard: low upper bound,transpose-377x1031x1-s2,incumbent
+False,1,memory,8,b256w2s,0,3.9219524589110577,,transpose,1.0,novel,discard: low upper bound,transpose-1536x2048x1-s1,incumbent
+True,8,fused,8,b256w4s,2,23.910878867788824,b256w4s,bias_relu,1.4547238295341307,familiar,,bias_relu-191x513x1-s1,b256w4s
+True,7,fused,8,b128w4s,1,17.219516015390873,b128w4s,bias_relu,1.120873512830274,familiar,stop: small expected improvement,bias_relu-512x1024x1-s1,b128w4s
+True,6,fused,8,b128w4s,1,21.63531592856257,b128w4s,bias_relu,1.1263433268790597,familiar,stop: small expected improvement,bias_relu-377x1031x1-s2,b128w4s
+True,6,fused,8,b256w8s,0,18.611753588836145,b256w8s,bias_relu,1.1573372417870604,familiar,stop: small expected improvement,bias_relu-1536x2048x1-s1,b256w8s
+True,5,fused,8,b256w4s,0,10.500533846935545,b256w4s,silu_gate,1.8119539459704301,novel,stop: small expected improvement,silu_gate-191x513x1-s1,b256w4s
+True,5,fused,8,b128w4s,0,11.437908046773753,b128w4s,silu_gate,1.3831827457350936,novel,stop: small expected improvement,silu_gate-512x1024x1-s1,b128w4s
+True,5,fused,8,b256w4s,0,11.071854871965137,b256w4s,silu_gate,1.4152212159795416,novel,stop: small expected improvement,silu_gate-377x1031x1-s2,b256w4s
+True,5,fused,8,b256w4s,0,18.790991565586754,b256w4s,silu_gate,1.4534128196140663,novel,stop: small expected improvement,silu_gate-1536x2048x1-s1,b256w4s

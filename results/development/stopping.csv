@@ -1,0 +1,25 @@
+task,stopped,paid,extended,missed,lost_speed,seconds_saved
+gemm-127x193x64-s1,discard: low upper bound,0,8,False,1.0,10.6368101002312
+gemm-256x256x128-s1,discard: low upper bound,0,8,False,1.0,15.186071952421166
+gemm-191x321x65-s2,discard: low upper bound,0,8,False,1.0,11.119557547208156
+gemm-512x512x256-s1,discard: low upper bound,0,8,False,1.0,9.127433702501492
+distance-127x193x64-s1,discard: low upper bound,0,8,False,1.0,7.60653818827536
+distance-256x256x128-s1,discard: low upper bound,0,8,False,1.0,10.22033956888602
+distance-191x321x65-s2,discard: low upper bound,0,8,False,1.0,12.08014971211318
+distance-512x512x256-s1,discard: low upper bound,0,8,False,1.0,13.04399956587874
+axpby-191x513x1-s1,stop: small expected improvement,5,8,False,1.0,2.572761900862517
+axpby-512x1024x1-s1,stop: small expected improvement,4,8,False,1.0,2.5953744698579175
+axpby-377x1031x1-s2,stop: small expected improvement,4,8,False,1.0,6.432405294474197
+axpby-1536x2048x1-s1,stop: small expected improvement,5,8,False,1.0,8.061982144173289
+transpose-191x513x1-s1,stop: small expected improvement,7,8,False,1.0,3.000285429210951
+transpose-512x1024x1-s1,discard: low upper bound,1,8,False,1.0,6.3135759721490965
+transpose-377x1031x1-s2,discard: low upper bound,1,8,False,1.0,13.043188428407126
+transpose-1536x2048x1-s1,discard: low upper bound,1,8,False,1.0,8.901572715020396
+bias_relu-191x513x1-s1,,8,8,False,1.0,0.0
+bias_relu-512x1024x1-s1,stop: small expected improvement,7,8,False,1.0,0.9170384818528277
+bias_relu-377x1031x1-s2,stop: small expected improvement,6,8,False,1.0,1.5336826354530615
+bias_relu-1536x2048x1-s1,stop: small expected improvement,6,8,False,1.0,1.8154981590179133
+silu_gate-191x513x1-s1,stop: small expected improvement,5,8,False,1.0,4.10486127341005
+silu_gate-512x1024x1-s1,stop: small expected improvement,5,8,False,1.0,1.7047870576171587
+silu_gate-377x1031x1-s2,stop: small expected improvement,5,8,False,1.0,2.5016407575820736
+silu_gate-1536x2048x1-s1,stop: small expected improvement,5,8,False,1.0,2.784813737907875
