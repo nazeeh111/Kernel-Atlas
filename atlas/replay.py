@@ -104,6 +104,7 @@ def judge(panel, idx):
     if (
         idx is None
         or not complete(panel["rows"][idx])
+        or incumbent(panel) is None
         or not complete(panel["rows"][incumbent(panel)])
     ):
         return dict(kept=True, speed=1.0, offered_ratio=None, lower=None)
@@ -135,7 +136,14 @@ def prediction_rows(arms, source, spec, probes, outcome):
 def losses(rows):
     ok = [r for r in rows if r["observed"] is not None]
     if not ok:
-        raise ValueError("no scorable outcomes")
+        return dict(
+            eligible=0,
+            invalid=len(rows),
+            source=None,
+            specs=None,
+            probes=None,
+            reason="no complete candidate and incumbent score pairs",
+        )
     result = {"eligible": len(ok), "invalid": len(rows) - len(ok)}
     for metric in ("source", "specs", "probes"):
         errors = [abs(r[metric] - r["observed"]) for r in ok]
@@ -364,7 +372,9 @@ def replay(device):
         episodes[f] = dict(
             incumbent=incumbent(panel),
             incumbent_setup_trace_s=incumbent_cost,
-            incumbent_score_ms=time_ms(panel["rows"][incumbent(panel)], "score"),
+            incumbent_score_ms=time_ms(panel["rows"][incumbent(panel)], "score")
+            if incumbent(panel) is not None
+            else None,
             calibration={mode: p[1] for mode, p in probes.items()},
             runs=runs,
             predictions=forecast,

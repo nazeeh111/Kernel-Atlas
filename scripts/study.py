@@ -50,6 +50,8 @@ def main():
             flush=True,
         )
     if set(policies) == set(DESIGN["comparators"]):
+        # Canonicalize the report even when workers were requested in a different order.
+        runs.sort(key=lambda run: DESIGN["comparators"].index(run["policy"]))
         pts = operating_points(runs)
         save(args.out / "points.json", pts)
         if args.phase == "development":

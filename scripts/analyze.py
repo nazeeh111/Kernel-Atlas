@@ -19,8 +19,10 @@ from atlas.core import ROOT, read, save
 from atlas.experiment import SOURCE
 from atlas.freeze import verify
 from atlas.host import summarize
+from atlas.ledger import ledger
 from atlas.replay import replay, replay_summary
-from atlas.simulator import calibration, make_source
+from atlas.simulator import DESIGN, calibration, make_source
+from scripts.ptx import inspect as inspect_ptx
 
 
 def table(path, data):
@@ -40,6 +42,20 @@ def analyze(phase, out, full, work):
     print(checks, "sanitized cases and", count, "input panels checked", flush=True)
     runs = inspect_phase(phase, full=full, work=work)
     proof = verify_rebuilds(runs, ROOT / "traces/rebuilds") if test else []
+    if test:
+        for cap in DESIGN["checkpoints"]:
+            folder = ROOT / "traces/rebuilds"
+            item = load_panel(folder / f"checkpoint-{cap}.json.gz")
+            evidence = item["proof"]
+            if "ptx" in evidence["build"]:
+                text = (folder / f"checkpoint-{cap}.ptx").read_text()
+                if evidence["assembly"]["sha256"] != evidence["build"]["ptx"]:
+                    raise ValueError("assembly binding changed")
+                if full:
+                    equivalent(
+                        inspect_ptx(text, item["pairs"], evidence["seed"] + 9000),
+                        evidence["assembly"],
+                    )
     reference = read(ROOT / "traces/development/reference.json")
     result, forecast = analyze_scenario(runs, reference, stress=test)
     result.update(
@@ -58,13 +74,30 @@ def analyze(phase, out, full, work):
     save(out / "scenario.json", result)
     store_panel(out / "prediction.json.gz", forecast)
     save(out / "archive.json", archival)
+    table(
+        out / "ledger.csv",
+        [e for run in runs for e in ledger(run, ROOT / "traces" / phase / "receipts")],
+    )
     table(out / "points.csv", result["all_points"])
     table(out / "archive.csv", archival["points"])
     table(out / "decisions.csv", result["primary_rows"])
     table(out / "harm.csv", result["harm"]["rows"])
     table(out / "stopping.csv", result["stopping"]["rows"])
     if test:
-        table(out / "sensitivity.csv", result["stress"])
+        table(
+            out / "sensitivity.csv",
+            [
+                dict(
+                    seed=d["seed"],
+                    incumbent_time_factor=d["incumbent_time_factor"],
+                    atlas_speed=d["atlas"]["speed"],
+                    reference_speed=d["reference"]["speed"],
+                    atlas_coverage=d["atlas"]["coverage"],
+                    reference_coverage=d["reference"]["coverage"],
+                )
+                for d in result["stress"]
+            ],
+        )
     save(out / "host-payback.json", summarize(read(ROOT / "traces/host-first.json")))
     print("Reference", reference, flush=True)
     for name in ("primary", "reference"):

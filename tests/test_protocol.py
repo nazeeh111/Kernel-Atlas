@@ -64,6 +64,30 @@ class Review(unittest.TestCase):
         self.assertFalse(prefix_ok(panel["rows"][-1]))
         self.assertTrue(judge(panel, REFERENCES)["kept"])
 
+    def test_noscore_keeps_family(self):
+        from atlas.analysis import summarize_predictions
+        from atlas.archive import gain
+        from atlas.replay import losses
+
+        panel = {"rows": [{"time_ms": 1.0, "times_ms": [1.0] * 32} for i in range(144)]}
+        panel["rows"][0]["times_ms"][-1] = 0.0
+        self.assertEqual(incumbent(panel), 0)
+        self.assertEqual(gain(panel, 25, "choose"), 1.0)
+        forecast = [
+            dict(source=0.12, probes=0.13, specs=0.14, observed=gain(panel, i, "score"))
+            for i in range(16, 144)
+        ]
+        self.assertEqual(losses(forecast)["eligible"], 0)
+        result = summarize_predictions({"gemm": {"predictions": forecast}})
+        self.assertEqual(result["missing"], ["gemm"])
+        self.assertIsNone(result["probes_minus_specs"]["delta"])
+        self.assertTrue(judge(panel, 25)["kept"])
+        for row in panel["rows"][:16]:
+            row["times_ms"] = []
+        self.assertIsNone(incumbent(panel))
+        self.assertIsNone(gain(panel, 25, "choose"))
+        self.assertTrue(judge(panel, 25)["kept"])
+
     def test_profile_incomplete_rows(self):
         directory = ROOT / "traces/panels"
         panels = [

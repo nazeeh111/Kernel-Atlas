@@ -10,7 +10,7 @@ from pathlib import PurePosixPath
 BAD = re.compile(
     rb"(/Users/|/private/(?:var|tmp)/|/home/[^/]+/|[A-Za-z]:\\Users\\|"
     rb"gh[pousr]_[a-zA-Z0-9]{25,}|sk-[a-zA-Z0-9]{24,}|"
-    rb"BEGIN [A-Z ]*PRIVATE KEY|AKIA[0-9A-Z]{16}|[\w.+-]+@(?:gmail|outlook)\.com)"
+    rb"BEGIN [A-Z ]*PRIVATE KEY|AKIA[0-9A-Z]{16}|@(?:gmail|outlook)\.com)"
 )
 EXCLUDE = {".venv", "scratch", "work", "__pycache__", ".stackplus-review", "node_modules"}
 
@@ -24,6 +24,12 @@ def check(args):
     files = [p.decode() for p in subprocess.check_output(listing).split(b"\0") if p]
     issues = []
     seen = set()
+    import io
+
+    request = b"".join(
+        ((("" if args.staged else args.rev) + ":" + name + "\n").encode()) for name in files
+    )
+    batch = io.BytesIO(subprocess.check_output(["git", "cat-file", "--batch"], input=request))
     for name in files:
         p = PurePosixPath(name)
         if (
@@ -35,9 +41,13 @@ def check(args):
         ):
             issues.append("unwanted file " + name)
         seen.add(name)
-        object_name = ("" if args.staged else args.rev) + ":" + name
-        payload = subprocess.check_output(["git", "show", object_name])
-        if name.endswith(".json.gz"):
+        header = batch.readline().split()
+        if len(header) != 3 or header[1] != b"blob":
+            raise ValueError("non-blob Git object")
+        payload = batch.read(int(header[2]))
+        if batch.read(1) != b"\n":
+            raise ValueError("truncated Git object")
+        if name.endswith(".gz"):
             payload = gzip.decompress(payload)
         if name.endswith((".json", ".json.gz")):
             json.loads(payload, parse_constant=lambda n: (_ for _ in ()).throw(ValueError(n)))

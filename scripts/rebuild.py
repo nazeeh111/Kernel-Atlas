@@ -12,6 +12,7 @@ from atlas.core import ROOT, atomic, digest
 from atlas.freeze import verify
 from atlas.ir import confirm
 from atlas.simulator import DESIGN
+from scripts.ptx import inspect as inspect_ptx
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
@@ -44,6 +45,8 @@ if __name__ == "__main__":
             continue
         proof = confirm(pairs, seed, work, extras, args.llc)
         if args.llc:
-            atomic(args.out / f"checkpoint-{cap}.ptx", (work / "kernels.ptx").read_bytes())
+            text = (work / "kernels.ptx").read_text()
+            proof["assembly"] = inspect_ptx(text, pairs, seed + 9000)
+            atomic(args.out / f"checkpoint-{cap}.ptx", text)
         store_panel(path, dict(request=identity, pairs=pairs, proof=proof, digest=digest(proof)))
         print(cap, len(pairs), "distinct programs", len(proof["cases"]), "host checks", flush=True)

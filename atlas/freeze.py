@@ -18,13 +18,17 @@ def inputs():
         "kernels/*.cuh",
         "protocols/*.json",
         "traces/grid/*.json",
+        "traces/ptx/*.json",
+        "traces/ptx/*.gz",
+        "traces/replay/W6600*",
         "traces/development/*.*",
         "traces/development/receipts/*.json",
         "traces/panels/*.json.gz",
     ):
         fixed.extend(p for p in ROOT.glob(glob) if p != LOCK and "_W7800." not in p.name)
     fixed += [
-        ROOT / ("scripts/" + name + ".py") for name in ("extract", "study", "replay", "rebuild")
+        ROOT / ("scripts/" + name + ".py")
+        for name in ("extract", "study", "replay", "rebuild", "analyze", "ptx")
     ]
     fixed += [ROOT / "docs/protocol.md", ROOT / "docs/baselines.md"]
     return sorted(set(fixed))

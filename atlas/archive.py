@@ -223,7 +223,9 @@ def time_ms(row, phase):
 def incumbent(panel):
     refs = panel["rows"][:REFERENCES]
     return min(
-        (i for i, r in enumerate(refs) if prefix_ok(r)), key=lambda i: time_ms(refs[i], "choose")
+        (i for i, r in enumerate(refs) if prefix_ok(r)),
+        key=lambda i: time_ms(refs[i], "choose"),
+        default=None,
     )
 
 
@@ -231,7 +233,10 @@ def gain(panel, idx, phase):
     t = time_ms(panel["rows"][idx], phase)
     if t is None:
         return None
-    ref = time_ms(panel["rows"][incumbent(panel)], phase)
+    index = incumbent(panel)
+    if index is None:
+        return None
+    ref = time_ms(panel["rows"][index], phase)
     return ref / t if ref is not None else None
 
 

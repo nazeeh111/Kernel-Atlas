@@ -1,0 +1,25 @@
+{
+  "answer": "F",
+  "elapsed_s": 92.24425595800858,
+  "key": "041071bb02a0f2bedebdf32202e3b44724a7750cc676fbcd72c6a59545e9e0dc",
+  "meter_log": "common_perf_print:  sampling time =    1522.55 ms\ncommon_perf_print:  samplers time =       0.80 ms /    99 tokens\ncommon_perf_print:  load time =   53493.72 ms\ncommon_perf_print:  prompt eval time =   52772.38 ms /    97 tokens (  544.05 ms per token,     1.84 tokens per second)\ncommon_perf_print:  eval time =   13814.26 ms /     1 runs   (13814.26 ms per token,     0.07 tokens per second)\ncommon_perf_print:  total time =   68832.57 ms /    98 tokens\ncommon_perf_print:  unaccounted time =     723.39 ms /   1.1 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "W6600",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"A\" | \"B\" | \"C\" | \"D\" | \"E\" | \"F\" | \"G\" | \"H\" | \"I\" | \"J\" | \"K\" | \"L\" | \"M\" | \"N\" | \"O\" | \"P\" | \"Q\" | \"R\" | \"S\" | \"T\" | \"U\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "transpose",
+    "policy": "minimal",
+    "prompt": "<|im_start|>user\nFP32 transpose on W6600. Choose a fast schedule. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 97,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 99
+  }
+}

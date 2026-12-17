@@ -1,0 +1,25 @@
+{
+  "answer": "A",
+  "elapsed_s": 98.24719029200787,
+  "key": "22d783c8ab18732f95b3d31379c34aca1aa36a4ba54c6f211b81d0210fc865e2",
+  "meter_log": "common_perf_print:  sampling time =    1643.55 ms\ncommon_perf_print:  samplers time =       0.97 ms /   100 tokens\ncommon_perf_print:  load time =   62618.03 ms\ncommon_perf_print:  prompt eval time =   62601.30 ms /    98 tokens (  638.79 ms per token,     1.57 tokens per second)\ncommon_perf_print:  eval time =   11310.18 ms /     1 runs   (11310.18 ms per token,     0.09 tokens per second)\ncommon_perf_print:  total time =   75572.72 ms /    99 tokens\ncommon_perf_print:  unaccounted time =      17.69 ms /   0.0 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "W6600",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"A\" | \"B\" | \"C\" | \"D\" | \"E\" | \"F\" | \"G\" | \"H\" | \"I\" | \"J\" | \"K\" | \"L\" | \"M\" | \"N\" | \"O\" | \"P\" | \"Q\" | \"R\" | \"S\" | \"T\" | \"U\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "bias_relu",
+    "policy": "minimal",
+    "prompt": "<|im_start|>user\nFP32 bias_relu on W6600. Choose a fast schedule. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 98,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 100
+  }
+}

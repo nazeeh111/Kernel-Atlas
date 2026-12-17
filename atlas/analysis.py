@@ -27,6 +27,16 @@ GATE = DESIGN["minimum_ratio"]
 def summarize_predictions(results):
     stats_ = {key: losses(item["predictions"]) for key, item in results.items()}
     out = {"tasks": stats_}
+    missing = [key for key, v in stats_.items() if not v["eligible"]]
+    if missing:
+        out["missing"] = missing
+        for mode in ("source", "specs", "probes"):
+            out[mode] = dict(
+                mae=None, rmse=None, sign=None, conditional_log_regret=None, top_invalid=None
+            )
+        for mode in ("source", "specs"):
+            out["probes_minus_" + mode] = dict(delta=None, ci=None, n=0, improved_families=None)
+        return out
     for mode in ("source", "specs", "probes"):
         out[mode] = {
             k: st.fmean(s[mode][k] for s in stats_.values())

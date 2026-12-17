@@ -1,0 +1,36 @@
+{
+  "compiler": [
+    "Apple clang version 21.0.0 (clang-2100.4.1.1)"
+  ],
+  "cpu_arch": "arm64",
+  "metal": {
+    "default_device": false,
+    "device_count": 0,
+    "os_gpu": [
+      {
+        "chip": "Apple M4",
+        "cores": "10"
+      }
+    ]
+  },
+  "meters": {
+    "gpu_allocation_meter": "requires external allocation record",
+    "host_wall": "time.monotonic",
+    "model": "llama.cpp prompt and sampler counters when configured"
+  },
+  "nvidia_devices": [],
+  "os": "Darwin",
+  "os_version": "27.2.1",
+  "python": "3.14.7",
+  "tools": {
+    "clang++": true,
+    "compute-sanitizer": false,
+    "hipcc": false,
+    "modal": false,
+    "nvcc": false,
+    "nvidia-smi": false,
+    "rocm-smi": false,
+    "runpodctl": false,
+    "squeue": false
+  }
+}

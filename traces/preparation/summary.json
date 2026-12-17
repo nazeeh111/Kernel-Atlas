@@ -1,0 +1,14 @@
+{
+  "grammar_smoke": {
+    "input": 58,
+    "output_including_eos": 5,
+    "reasoning": 0,
+    "total": 63
+  },
+  "grammar_smoke_meter": "common_perf_print:  sampling time =     922.34 ms\ncommon_perf_print:  samplers time =      25.84 ms /    63 tokens\ncommon_perf_print:  load time =   35882.55 ms\ncommon_perf_print:  prompt eval time =   35877.27 ms /    58 tokens (  618.57 ms per token,     1.62 tokens per second)\ncommon_perf_print:  eval time =   27294.55 ms /     4 runs   ( 6823.64 ms per token,     0.15 tokens per second)\ncommon_perf_print:  total time =   64100.61 ms /    62 tokens\ncommon_perf_print:  unaccounted time =       6.46 ms /   0.0 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          3\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "initialization_failure": "No model context on first attempt. No request evaluated. No token meter emitted.",
+  "pilot_only_calls": 50,
+  "pilot_only_seconds": 5649.180779037037,
+  "pilot_only_tokens": 8413,
+  "reused_development_receipts": 20
+}
