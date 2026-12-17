@@ -1,0 +1,25 @@
+{
+  "answer": "A",
+  "elapsed_s": 84.37691783401533,
+  "key": "aa885fbdd9c8720f6dc568f5f41ced54a7c53bd746b0587aca1ca26e902b947d",
+  "meter_log": "common_perf_print:  sampling time =    2262.91 ms\ncommon_perf_print:  samplers time =       1.23 ms /   110 tokens\ncommon_perf_print:  load time =   47317.76 ms\ncommon_perf_print:  prompt eval time =   47150.09 ms /   108 tokens (  436.57 ms per token,     2.29 tokens per second)\ncommon_perf_print:  eval time =   13673.52 ms /     1 runs   (13673.52 ms per token,     0.07 tokens per second)\ncommon_perf_print:  total time =   63280.35 ms /   109 tokens\ncommon_perf_print:  unaccounted time =     193.83 ms /   0.3 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "B200",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"A\" | \"B\" | \"C\" | \"D\" | \"E\" | \"F\" | \"G\" | \"H\" | \"I\" | \"J\" | \"K\" | \"L\" | \"M\" | \"N\" | \"O\" | \"P\" | \"Q\" | \"R\" | \"S\" | \"T\" | \"U\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "bias_relu",
+    "policy": "evolution",
+    "prompt": "<|im_start|>user\nFP32 bias_relu on B200. Select a parent for mutation. Explore a different block or width if gains stall. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 108,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 110
+  }
+}

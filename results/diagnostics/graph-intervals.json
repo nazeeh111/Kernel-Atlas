@@ -1,0 +1,76 @@
+{
+  "draws": 2000,
+  "gpu_action": "keep",
+  "observed": {
+    "after_us": 67664.8955,
+    "before_us": 23466.104,
+    "incumbent": "accelerate",
+    "ratio": 0.34679879170137784,
+    "saving_us": -44198.7915
+  },
+  "payback_calls": null,
+  "replicate_sizes": [
+    41,
+    41
+  ],
+  "scope": "post-selection circular block resampling of measured host rounds within each build",
+  "sensitivity": [
+    {
+      "block": 1,
+      "intervals": {
+        "ratio": [
+          0.18427483809261677,
+          0.7276058678936739
+        ],
+        "saving_us": [
+          -86386.44567500001,
+          -16117.54700000002
+        ]
+      },
+      "positive_draws": 5,
+      "reference_counts": {
+        "accelerate": 1912,
+        "compiled": 30,
+        "fused": 58
+      }
+    },
+    {
+      "block": 5,
+      "intervals": {
+        "ratio": [
+          0.20236854420449626,
+          0.7010902994329474
+        ],
+        "saving_us": [
+          -82276.817,
+          -18848.161312500004
+        ]
+      },
+      "positive_draws": 0,
+      "reference_counts": {
+        "accelerate": 1904,
+        "compiled": 18,
+        "fused": 78
+      }
+    },
+    {
+      "block": 10,
+      "intervals": {
+        "ratio": [
+          0.21263740236897752,
+          0.6596505820446827
+        ],
+        "saving_us": [
+          -81270.16700000002,
+          -23602.44120000001
+        ]
+      },
+      "positive_draws": 0,
+      "reference_counts": {
+        "accelerate": 1892,
+        "compiled": 26,
+        "fused": 82
+      }
+    }
+  ]
+}

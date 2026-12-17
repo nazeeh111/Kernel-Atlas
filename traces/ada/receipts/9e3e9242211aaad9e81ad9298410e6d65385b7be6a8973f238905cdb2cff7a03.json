@@ -1,0 +1,25 @@
+{
+  "answer": "I",
+  "elapsed_s": 80.61124170798576,
+  "key": "9e3e9242211aaad9e81ad9298410e6d65385b7be6a8973f238905cdb2cff7a03",
+  "meter_log": "common_perf_print:  sampling time =    1120.21 ms\ncommon_perf_print:  samplers time =       0.79 ms /   171 tokens\ncommon_perf_print:  load time =   48954.27 ms\ncommon_perf_print:  prompt eval time =   48945.69 ms /   169 tokens (  289.62 ms per token,     3.45 tokens per second)\ncommon_perf_print:  eval time =   12115.71 ms /     1 runs   (12115.71 ms per token,     0.08 tokens per second)\ncommon_perf_print:  total time =   62289.40 ms /   170 tokens\ncommon_perf_print:  unaccounted time =     107.79 ms /   0.2 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "RTX4090",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"B\" | \"C\" | \"D\" | \"E\" | \"F\" | \"G\" | \"I\" | \"J\" | \"K\" | \"L\" | \"M\" | \"N\" | \"O\" | \"P\" | \"Q\" | \"R\" | \"S\" | \"T\" | \"U\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "distance",
+    "policy": "evolution",
+    "prompt": "<|im_start|>user\nFP32 distance on RTX4090. Select a parent for mutation. Explore a different block or width if gains stall. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. Trials (letter: median speed ratio, 0 failed): O:0.37 C:0.35 H:0.24 A:0.23. Remaining schedules: B C D E F G I J K L M N O P Q R S T U. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 169,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 171
+  }
+}

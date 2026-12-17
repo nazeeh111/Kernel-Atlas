@@ -21,7 +21,19 @@ from scripts.ptx import inspect
 def plan(run, report, record, cap):
     if run["kind"] != "simulation" or run["policy"] != "atlas" or report["checkpoint"] != cap:
         raise ValueError("unexpected release point")
-    equivalent(point(run, cap), {k: report[k] for k in point(run, cap)})
+    return selected(run, report, record, cap)
+
+
+def selected(run, report, record, cap):
+    """Bind selected entries of a registered simulation to a checkpoint proof."""
+    if run["kind"] != "simulation" or (run["policy"], cap) not in (
+        ("atlas", 8),
+        ("allocation", 8),
+        ("budgeted", 16),
+    ):
+        raise ValueError("unregistered transfer policy or cap")
+    calculated = point(run, cap)
+    equivalent(calculated, {k: report[k] for k in calculated})
     proof = record["proof"]
     evidence = {(c["task"], c["code"]): c for c in proof["cases"]}
     files, choices = {}, []

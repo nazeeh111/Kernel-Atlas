@@ -1,0 +1,25 @@
+{
+  "answer": "R",
+  "elapsed_s": 102.73167512501823,
+  "key": "a04a155b7e1c9d6c999c9ef8d1879b9d47f1a2f6eca4ad6d0a2842e2215ed1c0",
+  "meter_log": "common_perf_print:  sampling time =    1652.38 ms\ncommon_perf_print:  samplers time =      85.16 ms /   170 tokens\ncommon_perf_print:  load time =   60291.47 ms\ncommon_perf_print:  prompt eval time =   60105.54 ms /   168 tokens (  357.77 ms per token,     2.80 tokens per second)\ncommon_perf_print:  eval time =   18120.96 ms /     1 runs   (18120.96 ms per token,     0.06 tokens per second)\ncommon_perf_print:  total time =   80069.82 ms /   169 tokens\ncommon_perf_print:  unaccounted time =     190.95 ms /   0.2 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "RTX4090",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"B\" | \"C\" | \"D\" | \"E\" | \"F\" | \"I\" | \"J\" | \"K\" | \"L\" | \"M\" | \"N\" | \"O\" | \"P\" | \"Q\" | \"R\" | \"S\" | \"T\" | \"U\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "silu_gate",
+    "policy": "portfolio",
+    "prompt": "<|im_start|>user\nFP32 silu_gate on RTX4090. Choose a lead for parallel trials. Consider adjacent memory accesses and occupancy. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. Trials (letter: median speed ratio, 0 failed): G:0.90 A:0.90 E:0.85 H:0.80. Remaining schedules: B C D E F I J K L M N O P Q R S T U. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 168,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 170
+  }
+}
