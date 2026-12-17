@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-12-17T04:34:50Z",
+  "development": {
+    "host": "Apple M4 CPU, arm64",
+    "gpu": "Apple M4 if a device becomes accessible, otherwise simulation",
+    "source_replay": ["A100", "A4000", "A6000", "MI250X"],
+    "validation_replay": ["W6600"]
+  },
+  "held_out": {
+    "physical": "NVIDIA Hopper, entire SM90 family including H100",
+    "archive": "AMD RDNA 3, W7800 (also exclude W7700 from development)",
+    "simulation": "SM90 specification only, no device data or fitted performance from this family"
+  },
+  "archive": {
+    "repository": "https://github.com/AutoTuningAssociation/benchmark_hub",
+    "revision": "ca104e907d22c7a78067c234fb933da731d18a90",
+    "source_families": ["gemm", "convolution"],
+    "novel_families": ["dedispersion", "hotspot"]
+  },
+  "rule": "Reserve before tuning. Do not open target measurements until the protocol, source, policies and comparison points have a committed freeze. Archive replay, simulation and physical runs have separate endpoints. No resource booking is implied."
+}

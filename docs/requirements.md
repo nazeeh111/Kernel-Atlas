@@ -1,0 +1,7 @@
+# Study criteria
+
+A hardware release requires independent, synchronized, same-precision measurements against the faster competitive incumbent, including dispatch and safety checks, held-out data and fresh builds. Otherwise keep the existing kernel. Report the geometric mean of per-task speed ratios over the whole suite with identity contributions on fallback. Count only generated replacements passing every gate. Compare speed and coverage with one named search policy at one checkpoint, requiring both GPU hours and model tokens at most half that point. Include workers, failed trials and reasoning, first use and amortization. Do not infer either budget from the other.
+
+The requested simulation is a separate experiment. Report what the simulator selects, its joint cost frontier and sensitivity, and compare against archived measurements where possible. Neither a simulated result nor a historical row can authorize deployment. Include failure cases and negative results. Keep target prediction labels hidden from the optimizer, measure harmful reuse and stopping regret, and compare probes against source-only and hardware-informed estimators on untouched tasks.
+
+Test on real inputs where possible. A clean checkout must reproduce the summaries, compile runnable code, check a transferred schedule, and recalculate application payback when observations permit. Keep private inputs, machine identities and restricted dependencies out of the release.
