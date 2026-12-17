@@ -55,7 +55,8 @@ for(const width of [280, 704]) {
     assert.equal(get("outcome").textContent,"3 of 4 point targets met");
     change("uses","13");
     assert.equal(get("outcome").textContent,"4 of 4 point targets met");
-    change("ref","minimal-16");
+    get("fastest").onclick();
+    assert.equal(get("ref").value,"minimal-16");
     assert.equal(get("outcome").textContent,"3 of 4 point targets met");
     get("reset").onclick();
     assert.equal(get("uses").value,"0");
@@ -99,6 +100,8 @@ test("serial graph, cold archive, loss of advantage and reset",()=>{
 test("no future observation in the truncated archive view",()=>{
   const {get,change,view}=mount(624);
   view("transfer");
+  assert.equal(get("prediction").querySelectorAll("tr").length,4);
+  assert.match(get("prediction").textContent,/2080 Ti · withheld/);
   get("stop").onclick();
   assert.match(get("found").textContent,/Discard/);
   assert.doesNotMatch(get("score-suffix").textContent,/1\.181/);

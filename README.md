@@ -2,7 +2,7 @@
 
 **Transfer-aware GPU kernel search with a fallback.** Kernel Atlas learns which schedules are promising on a new device, chooses a few measurements, and decides whether to reuse a setting, retune or stop. It emits CUDA from a bounded FP32 template. The optional CUDA evaluator returns the original callable if it cannot establish correctness, actual dispatch, memory safety and a speed advantage.
 
-[Offline results explorer](docs/explorer.html) · [Try a decision](#try-a-decision) · [Evidence](#what-the-experiment-found) · [Runtime](docs/runtime.md) · [Kernel contract](kernels/README.md) · [Study design](docs/protocol.md)
+[Offline results explorer](docs/explorer.html) · [Try a decision](#try-a-decision) · [Plan a batch](docs/batch.md) · [Evidence](#what-the-experiment-found) · [Runtime](docs/runtime.md) · [Kernel contract](kernels/README.md) · [Study design](docs/protocol.md)
 
 ![Simulation on the H100 profile. Seven tasks passed, six of them fused. With an existing source archive, transfer used 31.6% of the evolutionary agent's modeled worker time and 8.9% of its tokens.](docs/overview.png)
 
@@ -38,9 +38,10 @@ Run from the repository root with Python 3.11 or newer. The planner and replay p
 python3 -m atlas plan axpby 512 1024 --bandwidth 900 --fp32-tflops 31
 python3 -m atlas simulate bias_relu 377 1031 --stride 2 --out scratch/example.json
 python3 -m atlas emit bias_relu b256w4s > scratch/candidate.cu
+python3 scripts/batch.py --request examples/batch-one.json --out scratch/batch
 ```
 
-The first command proposes a schedule for a supplied device description. Feed the next measurement back with `--measurements`. The second simulates a search. The third writes a standalone CUDA source file. Generating a candidate never installs it.
+The first command proposes a schedule for a supplied device description. Feed the next measurement back with `--measurements`. The second simulates a search. The third writes a standalone CUDA source file. The last command uses a [saved observation](examples/batch-one.json) to choose the next measurement across 24 tasks. Generating a candidate never installs it.
 
 ## Reproduce the decision
 
@@ -61,7 +62,7 @@ The first command checks the frozen study, verifies a selected standalone kernel
 | What could the optimizer observe? | [Holdout history](docs/holdouts.md), [Reservation](protocols/reservation.json), [operator split](protocols/split.json), [frozen inputs](protocols/freeze.json) |
 | How are proposals selected? | [Prior and posterior](atlas/policy.py), [search policies](atlas/search.py), [inference meter](atlas/model.py) |
 | What can replace an incumbent? | [CUDA path](atlas/cuda.py), [guard conditions](docs/runtime.md), [paired tests](atlas/metrics.py) |
-| What was independently compiled? | [Selected CUDA files](examples/selected), [SM89 and SM90 assembly](traces/targets), [Kernel catalog](traces/ptx), [FP32 boundary checks](traces/boundaries), [checkpoint evidence](traces/rebuilds), [clean transfer](traces/clean) |
+| What was independently compiled? | [Selected CUDA files](examples/selected), [Four PTX targets](traces/targets), [Kernel catalog](traces/ptx), [FP32 boundary checks](traces/boundaries), [checkpoint evidence](traces/rebuilds), [clean transfer](traces/clean) |
 | What did the earlier projects contribute? | [KERNELDARWIN audit](docs/audit.md), [baseline assessment](docs/baselines.md), [data provenance](docs/data.md) |
 | What changed after the first freeze? | [Reader and reporting notes](docs/report-order.md), [adaptive repetitions](supplements/repeats.md), [second simulation](followup/design.md) |
 

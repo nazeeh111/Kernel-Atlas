@@ -10,7 +10,7 @@ from atlas.checks import equivalent
 from atlas.core import ROOT, SCHEDULES, emit, file_hash, read
 from scripts.archive_payback import audit, summaries
 from scripts.export import plan
-from scripts.targets import ARCHES, EXPORTED, evaluate, inspect
+from scripts.targets import ARCHES, BLACKWELL, EXPORTED, evaluate, inspect
 
 
 class ExportEvidence(unittest.TestCase):
@@ -68,8 +68,12 @@ class ExportEvidence(unittest.TestCase):
         self.assertEqual({row["target"] for row in result["modules"]}, set(ARCHES))
         self.assertEqual(result["tests"], 1048)
         self.assertEqual(result["gpu_action"], "keep")
+        more = evaluate(folder, ROOT / "scratch/check-example", full=False, arches=BLACKWELL)
+        equivalent(more, read(ROOT / "results/diagnostics/blackwell-compilation.json"))
+        self.assertEqual({row["target"] for row in more["modules"]}, set(BLACKWELL))
+        self.assertEqual(more["tests"], 1048)
         stem = "bias_relu_b256w4s"
-        for arch in ARCHES:
+        for arch in (*ARCHES, *BLACKWELL):
             data = load_panel(folder / arch / (stem + ".json.gz"))
             ptx = gzip.decompress((folder / arch / (stem + ".ptx.gz")).read_bytes()).decode()
             labels = {"atlas_generated": ("bias_relu", "b256w4s")}

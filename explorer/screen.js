@@ -117,12 +117,22 @@ function comparison() {
     "</td><td>"+(front.has(p.id)?"Yes":"—")+"</td></tr>").join("");
   Array.from(get("all-points").querySelectorAll("button")).forEach(el=>{el.onclick=()=>{choose(el.dataset.id);get("pick").focus()}});
   get("selected-detail").textContent = nameOf(a)+" · "+a.attempts+" trials including probes · "+a.failed+" failures · "+fmt(a.ready,2)+" worker s to first result with archive. A dash keeps the incumbent at 1×.";
-  get("cohort").textContent = current.points.length+" operating points across 24 tasks · Costs include failures and all workers";
+  const repeats=record.studies.filter(s=>s.primary===current.primary);
+  const comparisons = repeats.map(s=>{
+    const first=s.points.find(p=>p.id===s.primary);
+    const controls=s.primary==="atlas-8"?["evolution"]:["evolution","minimal","portfolio","oe_database"];
+    return controls.every(m=>Object.values(limits(first,s.points.find(p=>p.id===m+"-16"),uses)).every(Boolean));
+  });
+  const scope = current.primary==="atlas-8"?"vs. evolution":"vs. all four agents";
+  get("cohort").textContent = current.points.length+" points · 24 tasks · "+
+    (repeats.length>1?"Preset passed "+comparisons.filter(Boolean).length+"/"+repeats.length+" draws "+scope+" at this archive setting":"Initial simulation with independent checks");
   const ci=record.evidence.paired.speed_ci;
   get("inference").textContent = current===record.studies[0]
     ? "The locked comparison uses Kernel Atlas at eight attempts and evolution at sixteen. Their paired 95% speed-ratio interval is "+fmt(ci[0],4)+"–"+fmt(ci[1],4)+". The minimal-prompt agent at sixteen scored slightly higher. Six points come from two later strategy adapters. Other comparisons are exploratory."
     : current.primary === "atlas-8"
     ? "Fresh search on the H100 simulation with seed "+current.seed+". All original policies ran again. The primary result remains separate. Counts include logical calls. The billing ledger also records a reserve for interrupted work."
+    : current.primary === "budgeted-16"
+    ? "This final simulation uses a budgeted transfer policy with one local measurement per task before stopping. Compare against each agent at sixteen. Search costs exclude the separate W6600 study used to choose settings."
     : "The follow-up tests pooled search at eight against four agents at sixteen on each draw. This panel shows one comparison. Times cover target search and the selected archive share. The separate development study cost 5,836 modeled worker-seconds.";
   matrix();
   renderFrontier();
@@ -242,8 +252,8 @@ function audit() {
   draw(svg);
   get("prediction").innerHTML=Object.entries(data.forecast).map(([name,row])=>{
     const c=row.probes_minus_specs;
-    return tableRow([name+(name==="W7800"?" replay":" simulation"),fmt(row.source.mae,4),
-      fmt(row.specs.mae,4),fmt(row.probes.mae,4),fmt(c.delta,4)+" ["+c.ci.map(x=>fmt(x,4)).join(", ")+"]"]);
+    return tableRow([name,fmt(row.source.mae,5),
+      fmt(row.specs.mae,5),fmt(row.probes.mae,5),fmt(c.delta,6)+" ["+c.ci.map(x=>fmt(x,6)).join(", ")+"]"]);
   }).join("");
 }
 function show(view){
@@ -261,6 +271,7 @@ get("profile").innerHTML=record.studies.map((s,i)=>'<option value="'+i+'">'+s.la
 get("pay-uses").innerHTML=get("uses").innerHTML;
 Array.from(document.querySelectorAll("nav button")).forEach(el=>el.onclick=()=>show(el.dataset.view));
 get("pick").onchange=()=>choose(get("pick").value);
+get("fastest").onclick=()=>{get("ref").value=current.fastest;comparison()};
 get("ref").onchange=get("axis").onchange=get("uses").onchange=comparison;
 get("reset").onclick=()=>{get("axis").value="worker";profile()};
 get("profile").onchange=profile;

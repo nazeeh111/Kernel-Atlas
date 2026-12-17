@@ -27,6 +27,7 @@ The [manifest](selected/manifest.json) maps all 24 tasks at the frozen eight-tri
 python3 scripts/export.py --out scratch/exported
 diff -r examples/selected scratch/exported
 python3 scripts/targets.py --traces traces/targets --out scratch/assembly.json
+python3 scripts/targets.py --blackwell --traces traces/targets --out scratch/blackwell.json
 ```
 
-The first command regenerates the programs from their schedule IDs, validates the gate records and checks source hashes against independent builds. Add `--full` for decision replay. The third command executes the archived SM89 and SM90 PTX in a bounded interpreter, including the same standalone programs and the full 126-program grid. With a compatible Clang and an NVPTX-enabled LLVM 21 build, pass `--llc /path/to/llc` and a new `--traces` directory to compile independent modules. These post-search checks cover small odd shapes, layouts, tails and an extreme pattern. They do not use a GPU driver.
+The first command regenerates the programs from their schedule IDs, validates the gate records and checks source hashes against independent builds. Add `--full` for decision replay. The third command executes the archived SM89 and SM90 PTX in a bounded interpreter, including the same standalone programs and the full 126-program grid. The last command repeats those checks on the SM100 and SM120 PTX 8.7 builds. With a compatible Clang and an NVPTX-enabled LLVM 21 build, pass `--llc /path/to/llc` and a new `--traces` directory to compile independent modules. These post-search checks cover small odd shapes, layouts, tails and an extreme pattern. They do not use a GPU driver.

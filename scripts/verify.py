@@ -20,7 +20,7 @@ from atlas.freeze import verify
 from atlas.metrics import joint
 from scripts import application, transfer
 from scripts.export import plan
-from scripts.targets import ARCHES, EXPORTED, inspect
+from scripts.targets import ARCHES, BLACKWELL, EXPORTED, inspect
 
 
 def verify_kernel(row):
@@ -30,7 +30,7 @@ def verify_kernel(row):
     if file_hash(path) != row["sha256"] or file_hash(transfer.FILE) != row["sha256"]:
         raise ValueError("the example is not the selected program")
     tested = {}
-    for arch in ARCHES:
+    for arch in (*ARCHES, *BLACKWELL):
         folder = ROOT / "traces/targets" / arch
         case = load_panel(folder / (path.stem + ".json.gz"))
         binary = folder / (path.stem + ".ptx.gz")

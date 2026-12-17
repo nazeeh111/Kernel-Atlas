@@ -47,6 +47,7 @@
       <div class="select-title"><h2>Compare policies</h2><button id="reset">Reset</button></div>
       <label>Selection <select id="pick"></select></label>
       <label>Reference <select id="ref"></select></label>
+      <button id="fastest" type="button" class="shortcut">Use fastest model agent at 16</button>
       <table class="kpis"><thead><tr><th>Metric</th><th>Selection</th><th>Reference</th></tr></thead><tbody id="kpis"></tbody></table>
       <div class="verdict" aria-live="polite"><strong id="outcome"></strong><p id="interpret"></p></div>
     </aside>
@@ -110,7 +111,7 @@
     <p>Mean absolute error in log speed on unprobed tasks. Lower values are better.</p>
     <div class="scroll"><table><thead><tr><th>Endpoint</th><th>Source alone</th><th>With specs</th><th>With probes</th><th>Change vs. specs, 95% interval</th></tr></thead><tbody id="prediction"></tbody></table></div>
   </article>
-  <p class="footnote">Historical table selections provide evidence about transfer decisions. They cannot establish generated coverage or GPU allocation. Intervals resample operator families.</p>
+  <p class="footnote">Historical table selections provide evidence about transfer decisions. They cannot establish generated coverage or GPU allocation. Intervals resample operator families for the first two studies and configuration panels for the RTX 2080 Ti. Each historical 2080 Ti condition has 5,520 scoreable settings in 48 folds. The withheld condition removes the predicted operator’s source measurements.</p>
 </section>
 </main>
 <footer class="shell"><span>Offline research record</span><span>No hardware replacement is authorized by this simulation.</span></footer>

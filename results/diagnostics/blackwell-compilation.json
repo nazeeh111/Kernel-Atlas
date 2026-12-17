@@ -1,0 +1,115 @@
+{
+  "gpu_action": "keep",
+  "modules": [
+    {
+      "entries": 126,
+      "peak_error_fraction": 0.02858286172029708,
+      "ptx_sha256": "1af314a61ed55f6b6c63b4be6145b71bd4929f5e1511b1005823a6c381354e70",
+      "source": "catalog",
+      "stores": 143220,
+      "target": "sm_100",
+      "tests": 504
+    },
+    {
+      "entries": 1,
+      "peak_error_fraction": 0.005915577258888317,
+      "ptx_sha256": "c477ea116d7ea5753e55210135ed44b35ad5063a6288025e3f39dc39017b5cf2",
+      "source": "axpby_b256w8s",
+      "stores": 2566,
+      "target": "sm_100",
+      "tests": 4
+    },
+    {
+      "entries": 1,
+      "peak_error_fraction": 0.0016952641051101718,
+      "ptx_sha256": "db8b0eebd942b192e439a462b1272dd7c39df76dfd95b2e166d17f6cec14f9bf",
+      "source": "bias_relu_b256w4s",
+      "stores": 1542,
+      "target": "sm_100",
+      "tests": 4
+    },
+    {
+      "entries": 1,
+      "peak_error_fraction": 0.0034478985923226276,
+      "ptx_sha256": "bccb06d6ce73a0ba47f42035accec946aef0bc415784ad9521e1b8ea45e5d36e",
+      "source": "silu_gate_b256w2s",
+      "stores": 1030,
+      "target": "sm_100",
+      "tests": 4
+    },
+    {
+      "entries": 1,
+      "peak_error_fraction": 0.003692093825206652,
+      "ptx_sha256": "1a5b299cd15005a6fc2c7df2b1dc88a0c6082e3b362f84e91a0abadece77c391",
+      "source": "silu_gate_b256w4s",
+      "stores": 1542,
+      "target": "sm_100",
+      "tests": 4
+    },
+    {
+      "entries": 1,
+      "peak_error_fraction": 0.003521961831333789,
+      "ptx_sha256": "62fe196d26fde4530616bec024974de4d0c07c15186ff7efef1222749bccde7c",
+      "source": "silu_gate_b256w8s",
+      "stores": 2566,
+      "target": "sm_100",
+      "tests": 4
+    },
+    {
+      "entries": 126,
+      "peak_error_fraction": 0.022966779521721083,
+      "ptx_sha256": "f8736058cc9aa39e69b1a2d9e40397239d886d0997234a96e25584dabf4ba436",
+      "source": "catalog",
+      "stores": 143220,
+      "target": "sm_120",
+      "tests": 504
+    },
+    {
+      "entries": 1,
+      "peak_error_fraction": 0.004436052943818706,
+      "ptx_sha256": "4926548c13c8cf74f674d3cd92991ba576fe9435c04df5c71407730c4714dce4",
+      "source": "axpby_b256w8s",
+      "stores": 2566,
+      "target": "sm_120",
+      "tests": 4
+    },
+    {
+      "entries": 1,
+      "peak_error_fraction": 0.0016853598636840492,
+      "ptx_sha256": "00476b83907c5e5020500a4468343947b174557e2afed8067a5033afd2c3e420",
+      "source": "bias_relu_b256w4s",
+      "stores": 1542,
+      "target": "sm_120",
+      "tests": 4
+    },
+    {
+      "entries": 1,
+      "peak_error_fraction": 0.003826585548377953,
+      "ptx_sha256": "356304e2991241a55bc4c77ef3b498fc2dbbe6e292aafbefacebe3b84f978d29",
+      "source": "silu_gate_b256w2s",
+      "stores": 1030,
+      "target": "sm_120",
+      "tests": 4
+    },
+    {
+      "entries": 1,
+      "peak_error_fraction": 0.003739164142644068,
+      "ptx_sha256": "0173aeb86c2f1c7d97953fe75d4d9156ff1d1ef140134bf872d5ba34bf553c8b",
+      "source": "silu_gate_b256w4s",
+      "stores": 1542,
+      "target": "sm_120",
+      "tests": 4
+    },
+    {
+      "entries": 1,
+      "peak_error_fraction": 0.0038445140204457716,
+      "ptx_sha256": "593ddf46919058d223fff6b6fbf1f84cc9dc2235b4a9beebf964af44ec76cc66",
+      "source": "silu_gate_b256w8s",
+      "stores": 2566,
+      "target": "sm_120",
+      "tests": 4
+    }
+  ],
+  "scope": "post-search functional PTX execution",
+  "tests": 1048
+}

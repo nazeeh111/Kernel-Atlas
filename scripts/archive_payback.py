@@ -10,6 +10,7 @@ import argparse
 import math
 import statistics as st
 import sys
+from functools import lru_cache
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -24,6 +25,17 @@ from scripts.report import table
 def audit():
     source = load_panel(ROOT / "traces/replay/W7800.json.gz")
     panels = {f: load_panel(ROOT / "traces/panels" / f"{f}_W7800.json.gz") for f in FAMILIES}
+
+    @lru_cache(maxsize=None, typed=True)
+    def lookup(f, index):
+        if f not in panels or type(index) is not int or not 0 <= index < len(panels[f]["rows"]):
+            raise ValueError("outside the published panel")
+        return measurement(panels[f], index)
+
+    @lru_cache(maxsize=None, typed=True)
+    def confirmation(f, index):
+        return judge(panels[f], index)
+
     bank = {
         f: math.fsum(price(r)["trace_s"] for r in p["rows"][:REFERENCES]) for f, p in panels.items()
     }
@@ -52,7 +64,7 @@ def audit():
                 if len(bought) != point["charged_lookups"] or len(bought) > point["cap"]:
                     raise ValueError("invalid lookup count")
                 for event in bought:
-                    raw = measurement(panels[event["family"]], event["i"])
+                    raw = lookup(event["family"], event["i"])
                     equivalent(raw, {k: event[k] for k in raw})
                 search = math.fsum(e["trace_s"] for e in bought)
                 if type(point["trace_s"]) not in (int, float):
@@ -65,7 +77,7 @@ def audit():
                     e["i"] for e in run["trials"][: point["trials"]]
                 }:
                     raise ValueError("selection outside discovery prefix")
-                result = judge(p, selected)
+                result = confirmation(family, selected)
                 equivalent(result, {k: point[k] for k in result})
                 winner = ref if result["kept"] else selected
                 score_ms = time_ms(p["rows"][winner], "score")

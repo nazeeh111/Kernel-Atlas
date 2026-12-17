@@ -17,11 +17,12 @@ from atlas.experiment import SOURCE, flatten
 from atlas.freeze import verify
 from atlas.metrics import suite
 from atlas.simulator import DESIGN, Scenario
-from followup.experiment import stats
+from challenge.runs import stats
 
 DISPLAY = {
     "atlas": "Kernel Atlas",
     "allocation": "Pooled search",
+    "budgeted": "Budgeted search",
     "evolution": "Evolution",
     "minimal": "Minimal prompt",
     "portfolio": "Portfolio",
@@ -47,7 +48,7 @@ FAMILY = {
 }
 
 
-def series(label, source, profile, folder, primary, ada=False, *, seed=None):
+def series(label, source, profile, folder, primary, wrapped=False, *, seed=None):
     records = []
     runs = {}
     for p in source:
@@ -60,12 +61,12 @@ def series(label, source, profile, folder, primary, ada=False, *, seed=None):
                 else folder
             )
             data = load_panel(base / (key + ".json.gz"))
-            run = data["run"] if ada else data
+            run = data["run"] if wrapped else data
             validate_accounting(run)
             if (
                 run["policy"] != key
                 or run["seed"] != seed
-                or (ada and int(folder.name) != run["seed"])
+                or (wrapped and int(folder.name) != run["seed"])
             ):
                 raise ValueError("wrong evidence")
             runs[key] = run
@@ -109,7 +110,20 @@ def series(label, source, profile, folder, primary, ada=False, *, seed=None):
         )
     if len({r["id"] for r in records}) != len(records) or len(records) != 3 * len(runs):
         raise ValueError("incomplete frontier")
-    return dict(label=label, primary=primary, points=records, app=profile["application"], seed=seed)
+    choices = [
+        r
+        for r in records
+        if r["cap"] == 16 and r["policy"] in ("evolution", "minimal", "portfolio", "oe_database")
+    ]
+    fastest = max(choices, key=lambda r: (r["speed"], r["accepted"], -r["worker"]))
+    return dict(
+        label=label,
+        primary=primary,
+        points=records,
+        app=profile["application"],
+        seed=seed,
+        fastest=fastest["id"],
+    )
 
 
 def repetitions():
@@ -148,6 +162,52 @@ def repetitions():
         )
 
 
+def study_forecasts(simulation, archive):
+    base = read(ROOT / "results/replication/report.json")
+    audit = read(ROOT / "results/replication/readback.json")
+    equivalent(audit["criterion"], base["criterion_met"])
+    data = {"H100 simulation": simulation["forecast"], "W7800 replay": archive["forecast"]}
+    for condition in ("familiar", "withheld"):
+        sample = {
+            x["method"]: x
+            for x in base["groups"]
+            if x["family"] == "all" and x["condition"] == condition
+        }
+        comp = next(
+            q
+            for q in base["comparisons"]
+            if q["condition"] == condition and q["control"] == "specs"
+        )
+        equivalent(sample["greedy"]["mae"] - sample["specs"]["mae"], comp["estimate"])
+        data["2080 Ti · " + condition] = dict(
+            source=sample["source"],
+            specs=sample["specs"],
+            probes=sample["greedy"],
+            probes_minus_specs=dict(delta=comp["estimate"], ci=comp["interval"]),
+        )
+    return data
+
+
+def terminal():
+    group = read(ROOT / "results/challenge/study.json")
+    if not group["replayed"] or len(group["episodes"]) != 8 or not group["rebuilds"]:
+        raise ValueError("unverified terminal study")
+    counters = {}
+    for episode in group["episodes"]:
+        d = episode["device"]
+        counters[d] = counters.get(d, 0) + 1
+        label = {"B200": "B200", "RTXPRO6000SE": "RTX PRO 6000"}[d]
+        yield series(
+            f"{label} · draw {counters[d]}",
+            episode["points"],
+            episode,
+            ROOT / "traces/challenge" / d / str(episode["seed"]),
+            "budgeted-16",
+            True,
+            seed=episode["seed"],
+        )
+
+
 def pack(core=False):
     primary = read(ROOT / "results/test/scenario.json")
     equivalent(primary["freeze"], verify()["root"])
@@ -182,6 +242,7 @@ def pack(core=False):
                     seed=episode["seed"],
                 )
             )
+        records.extend(terminal())
         records.extend(repetitions())
     return dict(
         policies=DISPLAY,
@@ -189,7 +250,7 @@ def pack(core=False):
         studies=records,
         evidence=dict(
             cpu=apps["pooled"],
-            forecast={name: src["forecast"] for name, src in (("H100", primary), ("W7800", panel))},
+            forecast=study_forecasts(primary, panel),
             replay=dict(
                 policy=short["results"][1],
                 continuation=full["results"][1],

@@ -130,3 +130,5 @@ footer{justify-content:space-between;padding:20px 0 28px;gap:16px;border-top:1px
   .profile select{width:100%;max-width:none}
   nav{gap:12px;font-size:13px}
 }
+
+.inspect .shortcut {grid-column:1/-1; color:var(--accent); padding:6px 10px; line-height:1.35; font-size:14px; min-height:36px;}

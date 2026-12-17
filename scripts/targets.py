@@ -1,4 +1,4 @@
-"""Compile the emitted source for SM89 and SM90 and exercise the named PTX entries.
+"""Compile the emitted source for SM89, SM90, SM100 or SM120 and exercise the named PTX entries.
 
 These are independent, post-search functional tests. No timing is inferred from
 instruction counts. Device math symbols are handled by the bounded interpreter.
@@ -27,6 +27,8 @@ from scripts.ptx import decode, execute
 ALL = [(op, code) for op in OPS for code in SCHEDULES]
 EXPORTED = ROOT / "examples/selected"
 ARCHES = ("sm_89", "sm_90")
+BLACKWELL = ("sm_100", "sm_120")
+VERSIONS = {a: ("8.7" if a in BLACKWELL else "8.0") for a in (*ARCHES, *BLACKWELL)}
 
 
 def modules():
@@ -88,7 +90,12 @@ def compile_text(text, arch, work, llc):
         check=True,
         timeout=1200,
     )
-    options = ["-march=nvptx64", "-mcpu=" + arch, "-mattr=+ptx80", "-O2"]
+    options = [
+        "-march=nvptx64",
+        "-mcpu=" + arch,
+        "-mattr=+ptx" + VERSIONS[arch].replace(".", ""),
+        "-O2",
+    ]
     subprocess.run(
         [str(llc.resolve()), *options, "module.ll", "-o", "module.ptx"],
         cwd=work,
@@ -118,9 +125,9 @@ def inspect(text, arch, expected, seed):
         return values[0].strip()
 
     if (
-        arch not in ARCHES
+        arch not in VERSIONS
         or directive("target") != arch
-        or directive("version") != "8.0"
+        or directive("version") != VERSIONS[arch]
         or directive("address_size") != "64"
     ):
         raise ValueError("incorrect architecture or PTX version")
@@ -153,11 +160,11 @@ def inspect(text, arch, expected, seed):
     return results
 
 
-def evaluate(folder, work, llc=None, *, full=True):
+def evaluate(folder, work, llc=None, *, full=True, arches=ARCHES):
     lock = verify()
     summary = []
-    for arch in ARCHES:
-        seed = 244000 + int(arch[-2:]) * 100
+    for arch in arches:
+        seed = 244000 + int(arch.removeprefix("sm_")) * 100
         catalog = None
         for name, text, expected in modules():
             assembly = folder / arch / (name + ".ptx.gz")
@@ -230,7 +237,12 @@ if __name__ == "__main__":
     parser.add_argument("--work", type=Path, default=ROOT / "scratch/target-ptx")
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--llc", type=Path)
+    parser.add_argument(
+        "--blackwell", action="store_true", help="check SM100 and SM120 modules in PTX 8.7"
+    )
     args = parser.parse_args()
-    result = evaluate(args.traces, args.work, args.llc)
+    result = evaluate(
+        args.traces, args.work, args.llc, arches=BLACKWELL if args.blackwell else ARCHES
+    )
     save(args.out, result)
     print(result["tests"], "total tests")
