@@ -1,0 +1,70 @@
+{
+  "access": "Tree paths, sizes and Git blob identifiers only at reservation. No target times until a separate Git freeze of sources, estimator, prices and diagnostics.",
+  "exclude_from_sources": [
+    "RTX_2080_Ti",
+    "RTX_Titan"
+  ],
+  "files": {
+    "RTX_2080_Ti": {
+      "convolution": {
+        "blob": "2d3fe28ee99f84d1fd43da9c3b3b00e617279e14",
+        "bytes": 784621,
+        "path": "currently_unused/cachefiles/KernelTuner data/convolution/RTX_2080_Ti.json.gz"
+      },
+      "gemm": {
+        "blob": "c55a6f0528ad479196797b48d5fde88d9d35941b",
+        "bytes": 3834534,
+        "path": "currently_unused/cachefiles/KernelTuner data/gemm/RTX_2080_Ti.json.gz"
+      },
+      "pnpoly": {
+        "blob": "b68db9bb39023844b7ae19574c53ba20621c364e",
+        "bytes": 402358,
+        "path": "currently_unused/cachefiles/KernelTuner data/pnpoly/RTX_2080_Ti.json.gz"
+      }
+    },
+    "RTX_3060_laptop": {
+      "convolution": {
+        "blob": "ac47903bb49a916623e13aa52bf1ceb20a672e72",
+        "bytes": 685342,
+        "path": "currently_unused/cachefiles/KernelTuner data/convolution/RTX_3060_laptop.json.gz"
+      },
+      "gemm": {
+        "blob": "4d72252bc9677dac81218e2304f568fd44823c1f",
+        "bytes": 2481099,
+        "path": "currently_unused/cachefiles/KernelTuner data/gemm/RTX_3060_laptop.json.gz"
+      },
+      "pnpoly": {
+        "blob": "0a5b90187617de648f7ee3caf69739b922d08915",
+        "bytes": 480307,
+        "path": "currently_unused/cachefiles/KernelTuner data/pnpoly/RTX_3060_laptop.json.gz"
+      }
+    },
+    "RTX_3090": {
+      "convolution": {
+        "blob": "33a42c6907953be1729a54f1401f85e5a97f4703",
+        "bytes": 650984,
+        "path": "currently_unused/cachefiles/KernelTuner data/convolution/RTX_3090.json.gz"
+      },
+      "gemm": {
+        "blob": "c2f06a5e872eff1a7674bbc9bb87aee82f29bfae",
+        "bytes": 3460375,
+        "path": "currently_unused/cachefiles/KernelTuner data/gemm/RTX_3090.json.gz"
+      },
+      "pnpoly": {
+        "blob": "aba5a50932dcff5999e915c1b615f6f5308613c2",
+        "bytes": 513918,
+        "path": "currently_unused/cachefiles/KernelTuner data/pnpoly/RTX_3090.json.gz"
+      }
+    }
+  },
+  "held_architecture": "Turing",
+  "objective": "Test prediction on unprobed tasks under a change of architecture. Historical tables from the currently_unused directory require an integrity and comparability audit. Report missing or unusable records. No generated coverage or hardware promotion. This is an additional study after the W7800 and simulated outcomes.",
+  "repository": "AutoTuningAssociation/benchmark_hub",
+  "reserved_utc": "2026-12-17T11:54:15+00:00",
+  "revision": "ca104e907d22c7a78067c234fb933da731d18a90",
+  "sources": [
+    "RTX_3060_laptop",
+    "RTX_3090"
+  ],
+  "target": "RTX_2080_Ti"
+}
