@@ -1,14 +1,15 @@
 """A deliberately small kernel language. Proposals are data, never executable model text."""
+
 from __future__ import annotations
 
+import json
+import math
+import statistics
+import tempfile
 from dataclasses import asdict, dataclass
 from hashlib import sha256
 from itertools import product
-import json
-import math
 from pathlib import Path
-import statistics
-import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 OPS = ("gemm", "distance", "axpby", "transpose", "bias_relu", "silu_gate")
@@ -40,6 +41,7 @@ def atomic(path, data):
         stream.write(data if isinstance(data, bytes) else data.encode())
         stream.flush()
         import os
+
         os.fsync(stream.fileno())
     temp.replace(path)
 
@@ -66,8 +68,9 @@ class Schedule:
     striped: int
 
     def __post_init__(self):
-        for value, choices in zip((self.block, self.width, self.striped),
-                                  ((64, 128, 256), (1, 2, 4, 8), (0, 1))):
+        for value, choices in zip(
+            (self.block, self.width, self.striped), ((64, 128, 256), (1, 2, 4, 8), (0, 1))
+        ):
             if type(value) is not int or value not in choices:
                 raise ValueError("out-of-domain schedule")
         if self.width == 1 and self.striped:
@@ -78,8 +81,9 @@ class Schedule:
         return f"b{self.block}w{self.width}{'s' if self.striped else 'p'}"
 
 
-SPACE = tuple(Schedule(b, w, s) for b, w, s in product((64, 128, 256), (1, 2, 4, 8), (0, 1))
-              if w > 1 or not s)
+SPACE = tuple(
+    Schedule(b, w, s) for b, w, s in product((64, 128, 256), (1, 2, 4, 8), (0, 1)) if w > 1 or not s
+)
 SCHEDULES = {s.code: s for s in SPACE}
 
 
@@ -94,8 +98,10 @@ class Task:
     def __post_init__(self):
         if self.op not in OPS:
             raise ValueError("unknown operator")
-        if any(type(d) is not int or d < 1 or d > 65536
-               for d in (self.rows, self.cols, self.inner, self.stride)):
+        if any(
+            type(d) is not int or d < 1 or d > 65536
+            for d in (self.rows, self.cols, self.inner, self.stride)
+        ):
             raise ValueError("invalid shape")
         if self.stride not in (1, 2, 3) or self.inner > 2048:
             raise ValueError("unsupported layout or depth")

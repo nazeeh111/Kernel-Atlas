@@ -1,0 +1,398 @@
+{
+  "probes": [
+    {
+      "category": "compute",
+      "cols": 128,
+      "id": "gemm-64x128x32-s1",
+      "inner": 32,
+      "op": "gemm",
+      "rows": 64,
+      "split": "familiar",
+      "stride": 1
+    },
+    {
+      "category": "memory",
+      "cols": 512,
+      "id": "axpby-129x512x1-s1",
+      "inner": 1,
+      "op": "axpby",
+      "rows": 129,
+      "split": "familiar",
+      "stride": 1
+    },
+    {
+      "category": "fused",
+      "cols": 512,
+      "id": "bias_relu-129x512x1-s1",
+      "inner": 1,
+      "op": "bias_relu",
+      "rows": 129,
+      "split": "familiar",
+      "stride": 1
+    }
+  ],
+  "source": [
+    {
+      "category": "compute",
+      "cols": 160,
+      "id": "gemm-96x160x64-s1",
+      "inner": 64,
+      "op": "gemm",
+      "rows": 96,
+      "split": "familiar",
+      "stride": 1
+    },
+    {
+      "category": "compute",
+      "cols": 192,
+      "id": "gemm-192x192x96-s1",
+      "inner": 96,
+      "op": "gemm",
+      "rows": 192,
+      "split": "familiar",
+      "stride": 1
+    },
+    {
+      "category": "compute",
+      "cols": 383,
+      "id": "gemm-257x383x96-s2",
+      "inner": 96,
+      "op": "gemm",
+      "rows": 257,
+      "split": "familiar",
+      "stride": 2
+    },
+    {
+      "category": "compute",
+      "cols": 512,
+      "id": "gemm-384x512x128-s1",
+      "inner": 128,
+      "op": "gemm",
+      "rows": 384,
+      "split": "familiar",
+      "stride": 1
+    },
+    {
+      "category": "memory",
+      "cols": 513,
+      "id": "axpby-96x513x1-s1",
+      "inner": 1,
+      "op": "axpby",
+      "rows": 96,
+      "split": "familiar",
+      "stride": 1
+    },
+    {
+      "category": "memory",
+      "cols": 769,
+      "id": "axpby-320x769x1-s2",
+      "inner": 1,
+      "op": "axpby",
+      "rows": 320,
+      "split": "familiar",
+      "stride": 2
+    },
+    {
+      "category": "memory",
+      "cols": 1536,
+      "id": "axpby-768x1536x1-s1",
+      "inner": 1,
+      "op": "axpby",
+      "rows": 768,
+      "split": "familiar",
+      "stride": 1
+    },
+    {
+      "category": "memory",
+      "cols": 2048,
+      "id": "axpby-1024x2048x1-s1",
+      "inner": 1,
+      "op": "axpby",
+      "rows": 1024,
+      "split": "familiar",
+      "stride": 1
+    },
+    {
+      "category": "fused",
+      "cols": 513,
+      "id": "bias_relu-96x513x1-s1",
+      "inner": 1,
+      "op": "bias_relu",
+      "rows": 96,
+      "split": "familiar",
+      "stride": 1
+    },
+    {
+      "category": "fused",
+      "cols": 769,
+      "id": "bias_relu-320x769x1-s2",
+      "inner": 1,
+      "op": "bias_relu",
+      "rows": 320,
+      "split": "familiar",
+      "stride": 2
+    },
+    {
+      "category": "fused",
+      "cols": 1536,
+      "id": "bias_relu-768x1536x1-s1",
+      "inner": 1,
+      "op": "bias_relu",
+      "rows": 768,
+      "split": "familiar",
+      "stride": 1
+    },
+    {
+      "category": "fused",
+      "cols": 2048,
+      "id": "bias_relu-1024x2048x1-s1",
+      "inner": 1,
+      "op": "bias_relu",
+      "rows": 1024,
+      "split": "familiar",
+      "stride": 1
+    }
+  ],
+  "test": [
+    {
+      "category": "compute",
+      "cols": 193,
+      "id": "gemm-127x193x64-s1",
+      "inner": 64,
+      "op": "gemm",
+      "rows": 127,
+      "split": "familiar",
+      "stride": 1
+    },
+    {
+      "category": "compute",
+      "cols": 256,
+      "id": "gemm-256x256x128-s1",
+      "inner": 128,
+      "op": "gemm",
+      "rows": 256,
+      "split": "familiar",
+      "stride": 1
+    },
+    {
+      "category": "compute",
+      "cols": 321,
+      "id": "gemm-191x321x65-s2",
+      "inner": 65,
+      "op": "gemm",
+      "rows": 191,
+      "split": "familiar",
+      "stride": 2
+    },
+    {
+      "category": "compute",
+      "cols": 512,
+      "id": "gemm-512x512x256-s1",
+      "inner": 256,
+      "op": "gemm",
+      "rows": 512,
+      "split": "familiar",
+      "stride": 1
+    },
+    {
+      "category": "compute",
+      "cols": 193,
+      "id": "distance-127x193x64-s1",
+      "inner": 64,
+      "op": "distance",
+      "rows": 127,
+      "split": "novel",
+      "stride": 1
+    },
+    {
+      "category": "compute",
+      "cols": 256,
+      "id": "distance-256x256x128-s1",
+      "inner": 128,
+      "op": "distance",
+      "rows": 256,
+      "split": "novel",
+      "stride": 1
+    },
+    {
+      "category": "compute",
+      "cols": 321,
+      "id": "distance-191x321x65-s2",
+      "inner": 65,
+      "op": "distance",
+      "rows": 191,
+      "split": "novel",
+      "stride": 2
+    },
+    {
+      "category": "compute",
+      "cols": 512,
+      "id": "distance-512x512x256-s1",
+      "inner": 256,
+      "op": "distance",
+      "rows": 512,
+      "split": "novel",
+      "stride": 1
+    },
+    {
+      "category": "memory",
+      "cols": 513,
+      "id": "axpby-191x513x1-s1",
+      "inner": 1,
+      "op": "axpby",
+      "rows": 191,
+      "split": "familiar",
+      "stride": 1
+    },
+    {
+      "category": "memory",
+      "cols": 1024,
+      "id": "axpby-512x1024x1-s1",
+      "inner": 1,
+      "op": "axpby",
+      "rows": 512,
+      "split": "familiar",
+      "stride": 1
+    },
+    {
+      "category": "memory",
+      "cols": 1031,
+      "id": "axpby-377x1031x1-s2",
+      "inner": 1,
+      "op": "axpby",
+      "rows": 377,
+      "split": "familiar",
+      "stride": 2
+    },
+    {
+      "category": "memory",
+      "cols": 2048,
+      "id": "axpby-1536x2048x1-s1",
+      "inner": 1,
+      "op": "axpby",
+      "rows": 1536,
+      "split": "familiar",
+      "stride": 1
+    },
+    {
+      "category": "memory",
+      "cols": 513,
+      "id": "transpose-191x513x1-s1",
+      "inner": 1,
+      "op": "transpose",
+      "rows": 191,
+      "split": "novel",
+      "stride": 1
+    },
+    {
+      "category": "memory",
+      "cols": 1024,
+      "id": "transpose-512x1024x1-s1",
+      "inner": 1,
+      "op": "transpose",
+      "rows": 512,
+      "split": "novel",
+      "stride": 1
+    },
+    {
+      "category": "memory",
+      "cols": 1031,
+      "id": "transpose-377x1031x1-s2",
+      "inner": 1,
+      "op": "transpose",
+      "rows": 377,
+      "split": "novel",
+      "stride": 2
+    },
+    {
+      "category": "memory",
+      "cols": 2048,
+      "id": "transpose-1536x2048x1-s1",
+      "inner": 1,
+      "op": "transpose",
+      "rows": 1536,
+      "split": "novel",
+      "stride": 1
+    },
+    {
+      "category": "fused",
+      "cols": 513,
+      "id": "bias_relu-191x513x1-s1",
+      "inner": 1,
+      "op": "bias_relu",
+      "rows": 191,
+      "split": "familiar",
+      "stride": 1
+    },
+    {
+      "category": "fused",
+      "cols": 1024,
+      "id": "bias_relu-512x1024x1-s1",
+      "inner": 1,
+      "op": "bias_relu",
+      "rows": 512,
+      "split": "familiar",
+      "stride": 1
+    },
+    {
+      "category": "fused",
+      "cols": 1031,
+      "id": "bias_relu-377x1031x1-s2",
+      "inner": 1,
+      "op": "bias_relu",
+      "rows": 377,
+      "split": "familiar",
+      "stride": 2
+    },
+    {
+      "category": "fused",
+      "cols": 2048,
+      "id": "bias_relu-1536x2048x1-s1",
+      "inner": 1,
+      "op": "bias_relu",
+      "rows": 1536,
+      "split": "familiar",
+      "stride": 1
+    },
+    {
+      "category": "fused",
+      "cols": 513,
+      "id": "silu_gate-191x513x1-s1",
+      "inner": 1,
+      "op": "silu_gate",
+      "rows": 191,
+      "split": "novel",
+      "stride": 1
+    },
+    {
+      "category": "fused",
+      "cols": 1024,
+      "id": "silu_gate-512x1024x1-s1",
+      "inner": 1,
+      "op": "silu_gate",
+      "rows": 512,
+      "split": "novel",
+      "stride": 1
+    },
+    {
+      "category": "fused",
+      "cols": 1031,
+      "id": "silu_gate-377x1031x1-s2",
+      "inner": 1,
+      "op": "silu_gate",
+      "rows": 377,
+      "split": "novel",
+      "stride": 2
+    },
+    {
+      "category": "fused",
+      "cols": 2048,
+      "id": "silu_gate-1536x2048x1-s1",
+      "inner": 1,
+      "op": "silu_gate",
+      "rows": 1536,
+      "split": "novel",
+      "stride": 1
+    }
+  ]
+}

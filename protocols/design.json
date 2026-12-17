@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "seed": 46117,
+  "checkpoints": [
+    4,
+    8,
+    16
+  ],
+  "primary": {
+    "policy": "atlas",
+    "checkpoint": 8
+  },
+  "reference_candidates": [
+    "minimal",
+    "portfolio",
+    "evolution"
+  ],
+  "reference_rule": "Maximize validation log speed plus accepted fraction at 16. Break ties by speed, then fewer simulated worker seconds, then policy name.",
+  "comparators": [
+    "scratch",
+    "forced",
+    "fixed",
+    "autotune",
+    "gp",
+    "minimal",
+    "portfolio",
+    "evolution",
+    "specs",
+    "atlas",
+    "atlas_no_model",
+    "atlas_full",
+    "atlas_sparse"
+  ],
+  "minimum_ratio": 1.03,
+  "familywise_alpha_per_task_policy": 0.05,
+  "speed_noninferiority_margin": 0,
+  "coverage_noninferiority_margin": 0,
+  "probes": 6,
+  "search_pairs": 7,
+  "gate_pairs_per_build": 31,
+  "score_pairs": 41,
+  "host_test_seed": 44083,
+  "scenario_seeds": [
+    1113056202,
+    50123,
+    90391,
+    81173,
+    28517,
+    98573,
+    18617,
+    99017,
+    20147,
+    90209,
+    10831,
+    40127
+  ],
+  "simulation": {
+    "max_attempts_per_task": 16,
+    "gpu_seconds_per_task_caps": [
+      32,
+      64,
+      128
+    ],
+    "token_caps_per_family": [
+      256,
+      512,
+      1024
+    ],
+    "compilation_proxy_bound_s": [
+      0.05,
+      3.0
+    ],
+    "failure_cost_fraction": 1.0,
+    "probe_cost_multiplier": 1.0,
+    "launch_us": 3.2,
+    "source_reuse_horizons": [
+      1,
+      10,
+      100
+    ],
+    "incumbent_factors": [
+      0.85,
+      1.0,
+      1.15
+    ]
+  },
+  "target_seed": 1113056202
+}

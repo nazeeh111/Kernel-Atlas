@@ -1,0 +1,1163 @@
+[
+  {
+    "checkpoint": 8,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 1.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 0.7097745669307187,
+        "trials": 1.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 1.350049793953076,
+        "trials": 1.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 9.73384622298181,
+        "trials": 1.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 0.5221124310046434,
+        "trials": 1.0
+      }
+    ],
+    "invalid": 1.0,
+    "policy": "forced",
+    "selected": 0.0,
+    "speed": 1.0,
+    "trace_s": 12.315783014870249,
+    "trials": 4.0
+  },
+  {
+    "checkpoint": 16,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 1.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 0.7097745669307187,
+        "trials": 1.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 1.350049793953076,
+        "trials": 1.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 9.73384622298181,
+        "trials": 1.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 0.5221124310046434,
+        "trials": 1.0
+      }
+    ],
+    "invalid": 1.0,
+    "policy": "forced",
+    "selected": 0.0,
+    "speed": 1.0,
+    "trace_s": 12.315783014870249,
+    "trials": 4.0
+  },
+  {
+    "checkpoint": 32,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 1.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 0.7097745669307187,
+        "trials": 1.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 1.350049793953076,
+        "trials": 1.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 9.73384622298181,
+        "trials": 1.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 0.5221124310046434,
+        "trials": 1.0
+      }
+    ],
+    "invalid": 1.0,
+    "policy": "forced",
+    "selected": 0.0,
+    "speed": 1.0,
+    "trace_s": 12.315783014870249,
+    "trials": 4.0
+  },
+  {
+    "checkpoint": 8,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 0.84375,
+        "selected": 0.0625,
+        "speed": 1.0025975595838748,
+        "trace_s": 67.54545263553337,
+        "trials": 8.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 26.58403478643595,
+        "trials": 8.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 0.34375,
+        "speed": 1.0247061528388106,
+        "trace_s": 54.34718059565057,
+        "trials": 8.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.0625,
+        "speed": 1.0044477514593424,
+        "trace_s": 3.0067240721255075,
+        "trials": 8.0
+      }
+    ],
+    "invalid": 0.84375,
+    "policy": "scratch",
+    "selected": 0.1171875,
+    "speed": 1.0078904600244771,
+    "trace_s": 151.4833920897454,
+    "trials": 32.0
+  },
+  {
+    "checkpoint": 16,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 1.59375,
+        "selected": 0.15625,
+        "speed": 1.006506555652068,
+        "trace_s": 134.4560470694405,
+        "trials": 16.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 54.10335345028943,
+        "trials": 16.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 0.53125,
+        "speed": 1.041965176047785,
+        "trace_s": 109.73988083499717,
+        "trials": 16.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.21875,
+        "speed": 1.0143848002112792,
+        "trace_s": 6.035990709147882,
+        "trials": 16.0
+      }
+    ],
+    "invalid": 1.59375,
+    "policy": "scratch",
+    "selected": 0.2265625,
+    "speed": 1.015589346168456,
+    "trace_s": 304.335272063875,
+    "trials": 64.0
+  },
+  {
+    "checkpoint": 32,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 3.6875,
+        "selected": 0.40625,
+        "speed": 1.0170052165651924,
+        "trace_s": 269.41790057542084,
+        "trials": 32.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 109.80536768176535,
+        "trials": 32.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 0.8125,
+        "speed": 1.074700264384331,
+        "trace_s": 219.43897349125473,
+        "trials": 32.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.4375,
+        "speed": 1.0393203407721616,
+        "trace_s": 11.891557451715926,
+        "trials": 32.0
+      }
+    ],
+    "invalid": 3.6875,
+    "policy": "scratch",
+    "selected": 0.4140625,
+    "speed": 1.0323809706872196,
+    "trace_s": 610.5537992001568,
+    "trials": 128.0
+  },
+  {
+    "checkpoint": 8,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 1.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 112.76724743194063,
+        "trials": 8.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 22.84878454322461,
+        "trials": 8.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 1.0,
+        "speed": 1.0783454690779963,
+        "trace_s": 51.05202552024275,
+        "trials": 8.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 3.241585207171738,
+        "trials": 8.0
+      }
+    ],
+    "invalid": 1.0,
+    "policy": "autotune",
+    "selected": 0.25,
+    "speed": 1.0190358889018214,
+    "trace_s": 189.90964270257973,
+    "trials": 32.0
+  },
+  {
+    "checkpoint": 16,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 3.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 153.78489708181587,
+        "trials": 16.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 61.44574832019862,
+        "trials": 16.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 1.0,
+        "speed": 1.0783454690779963,
+        "trace_s": 103.32038624491543,
+        "trials": 16.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 6.57316883187741,
+        "trials": 16.0
+      }
+    ],
+    "invalid": 3.0,
+    "policy": "autotune",
+    "selected": 0.25,
+    "speed": 1.0190358889018214,
+    "trace_s": 325.1242004788073,
+    "trials": 64.0
+  },
+  {
+    "checkpoint": 32,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 7.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 272.86885033678846,
+        "trials": 32.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 111.2300422473345,
+        "trials": 32.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 1.0,
+        "speed": 1.118542328464147,
+        "trace_s": 216.39467639103532,
+        "trials": 32.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 12.299613262526691,
+        "trials": 32.0
+      }
+    ],
+    "invalid": 7.0,
+    "policy": "autotune",
+    "selected": 0.25,
+    "speed": 1.0284024577629904,
+    "trace_s": 612.793182237685,
+    "trials": 128.0
+  },
+  {
+    "checkpoint": 8,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 2.5,
+        "selected": 0.1875,
+        "speed": 1.0078129382255547,
+        "trace_s": 92.86833072567106,
+        "trials": 8.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 20.847983347928675,
+        "trials": 8.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 1.0,
+        "speed": 1.1388200231465486,
+        "trace_s": 53.55452479538508,
+        "trials": 8.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.21875,
+        "speed": 1.0143848002112792,
+        "trace_s": 3.029223459860077,
+        "trials": 8.0
+      }
+    ],
+    "invalid": 2.5,
+    "policy": "gp",
+    "selected": 0.3515625,
+    "speed": 1.0387461789726666,
+    "trace_s": 170.3000623288449,
+    "trials": 32.0
+  },
+  {
+    "checkpoint": 16,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 4.03125,
+        "selected": 0.625,
+        "speed": 1.026281337826337,
+        "trace_s": 127.09752452233715,
+        "trials": 16.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 39.7032690519336,
+        "trials": 16.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 1.0,
+        "speed": 1.141855230775165,
+        "trace_s": 103.46401986273122,
+        "trials": 16.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.8125,
+        "speed": 1.0727178638425208,
+        "trace_s": 5.662816067720996,
+        "trials": 16.0
+      }
+    ],
+    "invalid": 4.03125,
+    "policy": "gp",
+    "selected": 0.609375,
+    "speed": 1.0588653762413558,
+    "trace_s": 275.927629504723,
+    "trials": 64.0
+  },
+  {
+    "checkpoint": 32,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 6.5,
+        "selected": 1.0,
+        "speed": 1.042380529484528,
+        "trace_s": 190.55404654724634,
+        "trials": 32.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 71.53425600287301,
+        "trials": 32.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 1.0,
+        "speed": 1.142615295825581,
+        "trace_s": 203.05503198356018,
+        "trials": 32.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 1.0,
+        "speed": 1.1118379098996216,
+        "trace_s": 10.676210096513387,
+        "trials": 32.0
+      }
+    ],
+    "invalid": 6.5,
+    "policy": "gp",
+    "selected": 0.75,
+    "speed": 1.0727337649510802,
+    "trace_s": 475.8195446301929,
+    "trials": 128.0
+  },
+  {
+    "checkpoint": 8,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 1.0,
+        "selected": 1.0,
+        "speed": 1.042380529484528,
+        "trace_s": 20.59699287894182,
+        "trials": 3.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 0.0,
+        "trials": 0.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 0.0,
+        "trials": 0.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 0.0,
+        "trials": 0.0
+      }
+    ],
+    "invalid": 1.0,
+    "policy": "specs",
+    "selected": 0.25,
+    "speed": 1.0104307923819955,
+    "trace_s": 20.59699287894182,
+    "trials": 3.0
+  },
+  {
+    "checkpoint": 16,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 1.0,
+        "selected": 1.0,
+        "speed": 1.042380529484528,
+        "trace_s": 20.59699287894182,
+        "trials": 3.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 0.0,
+        "trials": 0.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 0.0,
+        "trials": 0.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 0.0,
+        "trials": 0.0
+      }
+    ],
+    "invalid": 1.0,
+    "policy": "specs",
+    "selected": 0.25,
+    "speed": 1.0104307923819955,
+    "trace_s": 20.59699287894182,
+    "trials": 3.0
+  },
+  {
+    "checkpoint": 32,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 1.0,
+        "selected": 1.0,
+        "speed": 1.042380529484528,
+        "trace_s": 20.59699287894182,
+        "trials": 3.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 0.0,
+        "trials": 0.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 0.0,
+        "trials": 0.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 0.0,
+        "trials": 0.0
+      }
+    ],
+    "invalid": 1.0,
+    "policy": "specs",
+    "selected": 0.25,
+    "speed": 1.0104307923819955,
+    "trace_s": 20.59699287894182,
+    "trials": 3.0
+  },
+  {
+    "checkpoint": 8,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 1.0,
+        "selected": 1.0,
+        "speed": 1.042380529484528,
+        "trace_s": 23.68919187411666,
+        "trials": 8.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 1.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 83.16139523188758,
+        "trials": 8.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 71.64601514927926,
+        "trials": 8.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 55.71882154766354,
+        "trials": 8.0
+      }
+    ],
+    "invalid": 2.0,
+    "policy": "fixed",
+    "selected": 0.25,
+    "speed": 1.0104307923819955,
+    "trace_s": 234.21542380294704,
+    "trials": 32.0
+  },
+  {
+    "checkpoint": 16,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 1.0,
+        "selected": 1.0,
+        "speed": 1.042380529484528,
+        "trace_s": 132.76671365689253,
+        "trials": 16.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 1.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 96.19483158706862,
+        "trials": 16.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 134.11702532015624,
+        "trials": 16.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 60.13245307534817,
+        "trials": 16.0
+      }
+    ],
+    "invalid": 2.0,
+    "policy": "fixed",
+    "selected": 0.25,
+    "speed": 1.0104307923819955,
+    "trace_s": 423.21102363946557,
+    "trials": 64.0
+  },
+  {
+    "checkpoint": 32,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 4.0,
+        "selected": 1.0,
+        "speed": 1.042380529484528,
+        "trace_s": 184.67177453261684,
+        "trials": 32.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 1.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 129.5286507393903,
+        "trials": 32.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 258.3471926485363,
+        "trials": 32.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 67.33120322201285,
+        "trials": 32.0
+      }
+    ],
+    "invalid": 5.0,
+    "policy": "fixed",
+    "selected": 0.25,
+    "speed": 1.0104307923819955,
+    "trace_s": 639.8788211425563,
+    "trials": 128.0
+  },
+  {
+    "checkpoint": 8,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 1.0,
+        "selected": 1.0,
+        "speed": 1.042380529484528,
+        "trace_s": 14.131333171972074,
+        "trials": 8.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 1.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 69.63756760090473,
+        "trials": 6.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 1.0,
+        "speed": 1.1321143769762527,
+        "trace_s": 50.88172173904604,
+        "trials": 7.53125
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.21875,
+        "speed": 1.0143848002112792,
+        "trace_s": 3.029223459860077,
+        "trials": 8.0
+      }
+    ],
+    "invalid": 2.0,
+    "policy": "atlas",
+    "selected": 0.5546875,
+    "speed": 1.0459955389544933,
+    "trace_s": 137.67984597178292,
+    "trials": 29.53125
+  },
+  {
+    "checkpoint": 16,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 1.0,
+        "selected": 1.0,
+        "speed": 1.042380529484528,
+        "trace_s": 32.43662727298215,
+        "trials": 9.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 1.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 69.63756760090473,
+        "trials": 6.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 1.0,
+        "speed": 1.1328679581201855,
+        "trace_s": 56.251915352913784,
+        "trials": 8.40625
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.8125,
+        "speed": 1.064700706306409,
+        "trace_s": 5.150636888080044,
+        "trials": 14.40625
+      }
+    ],
+    "invalid": 2.0,
+    "policy": "atlas",
+    "selected": 0.703125,
+    "speed": 1.058908127208268,
+    "trace_s": 163.4767471148807,
+    "trials": 37.8125
+  },
+  {
+    "checkpoint": 32,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 1.0,
+        "selected": 1.0,
+        "speed": 1.042380529484528,
+        "trace_s": 32.43662727298215,
+        "trials": 9.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 1.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 69.63756760090473,
+        "trials": 6.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 1.0,
+        "speed": 1.1328679581201855,
+        "trace_s": 56.251915352913784,
+        "trials": 8.40625
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 1.0,
+        "speed": 1.087095168662548,
+        "trace_s": 5.896350952767534,
+        "trials": 16.8125
+      }
+    ],
+    "invalid": 2.0,
+    "policy": "atlas",
+    "selected": 0.75,
+    "speed": 1.0644328950009785,
+    "trace_s": 164.2224611795682,
+    "trials": 40.21875
+  },
+  {
+    "checkpoint": 8,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 1.0,
+        "selected": 1.0,
+        "speed": 1.042380529484528,
+        "trace_s": 14.131333171972074,
+        "trials": 8.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 1.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 72.15222136987722,
+        "trials": 8.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 1.0,
+        "speed": 1.1388200231465486,
+        "trace_s": 53.55452479538508,
+        "trials": 8.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.21875,
+        "speed": 1.0143848002112792,
+        "trace_s": 3.029223459860077,
+        "trials": 8.0
+      }
+    ],
+    "invalid": 2.0,
+    "policy": "atlas_full",
+    "selected": 0.5546875,
+    "speed": 1.0475409989993298,
+    "trace_s": 142.86730279709445,
+    "trials": 32.0
+  },
+  {
+    "checkpoint": 16,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 3.0,
+        "selected": 1.0,
+        "speed": 1.042380529484528,
+        "trace_s": 58.00233240774833,
+        "trials": 16.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 1.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 78.78264663272421,
+        "trials": 16.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 1.0,
+        "speed": 1.141855230775165,
+        "trace_s": 103.46401986273122,
+        "trials": 16.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.8125,
+        "speed": 1.0727178638425208,
+        "trace_s": 5.662816067720996,
+        "trials": 16.0
+      }
+    ],
+    "invalid": 4.0,
+    "policy": "atlas_full",
+    "selected": 0.703125,
+    "speed": 1.0629937531288791,
+    "trace_s": 245.91181497092475,
+    "trials": 64.0
+  },
+  {
+    "checkpoint": 32,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 4.0,
+        "selected": 1.0,
+        "speed": 1.042380529484528,
+        "trace_s": 108.82985656781239,
+        "trials": 32.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 1.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 96.83834591842606,
+        "trials": 32.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 1.0,
+        "speed": 1.142615295825581,
+        "trace_s": 203.05503198356018,
+        "trials": 32.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 1.0,
+        "speed": 1.1118379098996216,
+        "trace_s": 10.676210096513387,
+        "trials": 32.0
+      }
+    ],
+    "invalid": 5.0,
+    "policy": "atlas_full",
+    "selected": 0.75,
+    "speed": 1.0727337649510802,
+    "trace_s": 419.399444566312,
+    "trials": 128.0
+  },
+  {
+    "checkpoint": 8,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 1.0,
+        "selected": 1.0,
+        "speed": 1.042380529484528,
+        "trace_s": 14.131333171972074,
+        "trials": 8.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 1.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 69.63756760090473,
+        "trials": 6.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 40.125914871139685,
+        "trials": 6.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 40.125914871139685,
+        "trials": 6.0
+      }
+    ],
+    "invalid": 2.0,
+    "policy": "extrapolate",
+    "selected": 0.25,
+    "speed": 1.0104307923819955,
+    "trace_s": 164.02073051515617,
+    "trials": 26.0
+  },
+  {
+    "checkpoint": 16,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 1.0,
+        "selected": 1.0,
+        "speed": 1.042380529484528,
+        "trace_s": 32.43662727298215,
+        "trials": 9.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 1.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 69.63756760090473,
+        "trials": 6.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 40.125914871139685,
+        "trials": 6.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 40.125914871139685,
+        "trials": 6.0
+      }
+    ],
+    "invalid": 2.0,
+    "policy": "extrapolate",
+    "selected": 0.25,
+    "speed": 1.0104307923819955,
+    "trace_s": 182.32602461616625,
+    "trials": 27.0
+  },
+  {
+    "checkpoint": 32,
+    "families": [
+      {
+        "family": "gemm",
+        "invalid": 1.0,
+        "selected": 1.0,
+        "speed": 1.042380529484528,
+        "trace_s": 32.43662727298215,
+        "trials": 9.0
+      },
+      {
+        "family": "convolution",
+        "invalid": 1.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 69.63756760090473,
+        "trials": 6.0
+      },
+      {
+        "family": "dedispersion",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 40.125914871139685,
+        "trials": 6.0
+      },
+      {
+        "family": "hotspot",
+        "invalid": 0.0,
+        "selected": 0.0,
+        "speed": 1.0,
+        "trace_s": 40.125914871139685,
+        "trials": 6.0
+      }
+    ],
+    "invalid": 2.0,
+    "policy": "extrapolate",
+    "selected": 0.25,
+    "speed": 1.0104307923819955,
+    "trace_s": 182.32602461616625,
+    "trials": 27.0
+  }
+]

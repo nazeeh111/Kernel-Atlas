@@ -1,0 +1,41 @@
+{
+  "revision": "ca104e907d22c7a78067c234fb933da731d18a90",
+  "blobs": {
+    "A100": {
+      "convolution": "4ec362d38c772ca3638498b32ecfe26c05b82b8c",
+      "dedispersion": "aeb43252b2d244d714a15a82b19d17269c1a340f",
+      "gemm": "1bf40f6f6b172c2e92bfe6308592c1519948a0fe",
+      "hotspot": "6d1ac9acddae289c448cced1a2dcbb5955c1d497"
+    },
+    "A4000": {
+      "convolution": "1ea14eb4d605c3426b07caa2e56b03d2ba955e9b",
+      "dedispersion": "7206025b81b83f2fd6793cc7be186b81235c97e0",
+      "gemm": "ca80576f189f660151d2b8b01618b1f110905483",
+      "hotspot": "71372a02a4fbdb162ac15646af837ad441315394"
+    },
+    "A6000": {
+      "convolution": "8eee10764f82dc73136644df6b8570ab6b3ab71a",
+      "dedispersion": "f6cd981b36572b3f7bc44f5a81f647c4f4a50c9c",
+      "gemm": "cdce9bfa44ee5521b281047846ab21f66732bc3f",
+      "hotspot": "4c09c85835344d5576d3c0cad69c4451faf41941"
+    },
+    "MI250X": {
+      "convolution": "c7bff2e31ba499bda9ba829a848912b00bb40ac2",
+      "dedispersion": "2ef9a4354e1e2891cbc2a85e750721f2e05dffb9",
+      "gemm": "16530ccbae9f4735e8d93854039e28b059f4849c",
+      "hotspot": "af82a3d4d4458f28be962d08d40aa5a0b000fafa"
+    },
+    "W6600": {
+      "convolution": "6ffee6b44d3315a603be9c695c0f2055c749f3b6",
+      "dedispersion": "d810ef15c58acb427838ebfc78fcdf193733563d",
+      "gemm": "515a04ef56fc19df359e436eed182a4f562f581a",
+      "hotspot": "5cc74afba5298923ecbd1414e8943bf5c382dd0a"
+    },
+    "W7800": {
+      "convolution": "831a77bd4cb692fb21e41d67f5f15fce566d0b77",
+      "dedispersion": "a502d46397d2586a431f2b7e20acb7e02358a5a5",
+      "gemm": "7f468197294443dcbfa832f5b352ea7e3985f71b",
+      "hotspot": "2213bf70242bf4c0d8f2851850937be38f473b6d"
+    }
+  }
+}
