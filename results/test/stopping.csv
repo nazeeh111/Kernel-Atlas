@@ -1,0 +1,25 @@
+task,stopped,paid,extended,missed,lost_speed,seconds_saved
+gemm-127x193x64-s1,discard: low upper bound,0,8,False,1.0,13.668695068862679
+gemm-256x256x128-s1,discard: low upper bound,0,8,False,1.0,14.927633340645478
+gemm-191x321x65-s2,discard: low upper bound,0,8,False,1.0,12.068196227522467
+gemm-512x512x256-s1,discard: low upper bound,0,8,False,1.0,10.69170597316792
+distance-127x193x64-s1,discard: low upper bound,0,8,False,1.0,5.196302363790783
+distance-256x256x128-s1,discard: low upper bound,0,8,False,1.0,9.804847038276687
+distance-191x321x65-s2,discard: low upper bound,0,8,False,1.0,10.993136832555479
+distance-512x512x256-s1,discard: low upper bound,0,8,False,1.0,11.374549498706244
+axpby-191x513x1-s1,discard: unlikely to clear margin,4,8,False,1.0,11.567620330634035
+axpby-512x1024x1-s1,discard: unlikely to clear margin,4,8,False,1.0,9.387335666628546
+axpby-377x1031x1-s2,discard: unlikely to clear margin,4,8,False,1.0,8.83265203169865
+axpby-1536x2048x1-s1,stop: small expected improvement,4,8,False,1.0,6.365615768003735
+transpose-191x513x1-s1,discard: unlikely to clear margin,5,8,False,1.0,2.0173338431855994
+transpose-512x1024x1-s1,discard: low upper bound,1,8,False,1.0,9.37051178497333
+transpose-377x1031x1-s2,discard: low upper bound,1,8,False,1.0,10.570528009689589
+transpose-1536x2048x1-s1,discard: low upper bound,1,8,False,1.0,9.384984476565071
+bias_relu-191x513x1-s1,discard: unlikely to clear margin,7,8,False,1.0,1.8813715027357105
+bias_relu-512x1024x1-s1,stop: small expected improvement,7,8,False,1.0,3.0001286687321347
+bias_relu-377x1031x1-s2,,8,8,False,1.0,0.0
+bias_relu-1536x2048x1-s1,stop: small expected improvement,7,8,False,1.0,3.0003339942992326
+silu_gate-191x513x1-s1,stop: small expected improvement,5,8,False,1.0153573813940604,3.236562363249625
+silu_gate-512x1024x1-s1,,8,8,False,1.0,0.0
+silu_gate-377x1031x1-s2,stop: small expected improvement,5,8,False,1.0,3.9023998027628206
+silu_gate-1536x2048x1-s1,stop: small expected improvement,4,8,False,1.0,1.904014442734491

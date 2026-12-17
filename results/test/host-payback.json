@@ -1,0 +1,55 @@
+{
+  "application_payback": {
+    "calls": null,
+    "saving_us_per_call": -4113.165999999999,
+    "upfront_s": 313.6923525829916
+  },
+  "backend": "host-lane",
+  "comparisons": {
+    "kernel": {
+      "comparisons": {
+        "accelerate": {
+          "lower": 0.02878323007433582,
+          "median_us": 359.417,
+          "passes": false,
+          "ratio": 0.13350620848974878
+        },
+        "compiled": {
+          "lower": 0.011933883127455492,
+          "median_us": 199.417,
+          "passes": false,
+          "ratio": 0.08653518343482762
+        }
+      },
+      "generated_us": 22041.75,
+      "incumbent": "compiled",
+      "incumbent_us": 199.417,
+      "pairs": 41,
+      "passes": false
+    },
+    "pipeline": {
+      "comparisons": {
+        "accelerate": {
+          "lower": 0.2111087362451407,
+          "median_us": 1541.542,
+          "passes": false,
+          "ratio": 0.4185970159282918
+        },
+        "compiled": {
+          "lower": 0.23167820275041098,
+          "median_us": 1846.209,
+          "passes": false,
+          "ratio": 0.36336980251172973
+        }
+      },
+      "generated_us": 5654.708,
+      "incumbent": "accelerate",
+      "incumbent_us": 1541.542,
+      "pairs": 41,
+      "passes": false
+    }
+  },
+  "gpu_action": "keep",
+  "passed_timing": false,
+  "schedule": "b64w1p"
+}

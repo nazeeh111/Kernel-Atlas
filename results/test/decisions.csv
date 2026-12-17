@@ -1,0 +1,25 @@
+accepted,attempts,category,checkpoint,discovery_pick,failures,gpu_seconds,offered,op,speed,split,stopped,task,winner
+False,0,compute,8,,0,4.0664174349512905,,gemm,1.0,familiar,discard: low upper bound,gemm-127x193x64-s1,incumbent
+False,0,compute,8,,0,4.203793715685606,,gemm,1.0,familiar,discard: low upper bound,gemm-256x256x128-s1,incumbent
+False,0,compute,8,,0,2.895990469143726,,gemm,1.0,familiar,discard: low upper bound,gemm-191x321x65-s2,incumbent
+False,0,compute,8,,0,1.1130908908089623,,gemm,1.0,familiar,discard: low upper bound,gemm-512x512x256-s1,incumbent
+False,0,compute,8,,0,1.5822019778424874,,distance,1.0,novel,discard: low upper bound,distance-127x193x64-s1,incumbent
+False,0,compute,8,,0,1.4553819268476218,,distance,1.0,novel,discard: low upper bound,distance-256x256x128-s1,incumbent
+False,0,compute,8,,0,2.039293765788898,,distance,1.0,novel,discard: low upper bound,distance-191x321x65-s2,incumbent
+False,0,compute,8,,0,1.9599402132444084,,distance,1.0,novel,discard: low upper bound,distance-512x512x256-s1,incumbent
+False,4,memory,8,b256w4s,0,6.657269854275362,,axpby,1.0,familiar,discard: unlikely to clear margin,axpby-191x513x1-s1,incumbent
+False,4,memory,8,b128w4s,1,9.81464065412881,,axpby,1.0,familiar,discard: unlikely to clear margin,axpby-512x1024x1-s1,incumbent
+False,4,memory,8,b256w4s,0,8.032923525950324,,axpby,1.0,familiar,discard: unlikely to clear margin,axpby-377x1031x1-s2,incumbent
+True,4,memory,8,b256w8s,0,10.857232866362917,b256w8s,axpby,1.1330766095698754,familiar,stop: small expected improvement,axpby-1536x2048x1-s1,b256w8s
+False,5,memory,8,b64w1p,0,7.533404251335143,,transpose,1.0,novel,discard: unlikely to clear margin,transpose-191x513x1-s1,incumbent
+False,1,memory,8,b128w4s,0,3.7433809017416144,,transpose,1.0,novel,discard: low upper bound,transpose-512x1024x1-s1,incumbent
+False,1,memory,8,b128w4s,0,2.6813697503632747,,transpose,1.0,novel,discard: low upper bound,transpose-377x1031x1-s2,incumbent
+False,1,memory,8,b128w4s,0,7.236769713128739,,transpose,1.0,novel,discard: low upper bound,transpose-1536x2048x1-s1,incumbent
+False,7,fused,8,b256w2s,1,16.050634009014786,,bias_relu,1.0,familiar,discard: unlikely to clear margin,bias_relu-191x513x1-s1,incumbent
+True,7,fused,8,b256w4s,0,17.487692715518435,b256w4s,bias_relu,1.0684523281204759,familiar,stop: small expected improvement,bias_relu-512x1024x1-s1,b256w4s
+False,8,fused,8,b128w4s,2,15.350245440409338,b128w4s,bias_relu,1.0,familiar,,bias_relu-377x1031x1-s2,incumbent
+True,7,fused,8,b256w4s,0,15.39007029781266,b256w4s,bias_relu,1.1517880535140794,familiar,stop: small expected improvement,bias_relu-1536x2048x1-s1,b256w4s
+True,5,fused,8,b256w2s,0,12.00145493122704,b256w2s,silu_gate,1.0538763648361233,novel,stop: small expected improvement,silu_gate-191x513x1-s1,b256w2s
+True,8,fused,8,b256w8s,2,14.056004494359428,b256w8s,silu_gate,1.062610255322453,novel,,silu_gate-512x1024x1-s1,b256w8s
+True,5,fused,8,b256w4s,0,15.837005501136504,b256w4s,silu_gate,1.0846082763884004,novel,stop: small expected improvement,silu_gate-377x1031x1-s2,b256w4s
+True,4,fused,8,b256w4s,0,10.974825330990628,b256w4s,silu_gate,1.2345689170104743,novel,stop: small expected improvement,silu_gate-1536x2048x1-s1,b256w4s
