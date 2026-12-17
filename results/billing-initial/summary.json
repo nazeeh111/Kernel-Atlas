@@ -1,0 +1,77 @@
+{
+  "additional_pilot_tokens": 8413,
+  "common_block_retiming_s": 42.89526208339928,
+  "distinct_optimizer_receipts_including_pilots": {
+    "calls": 151,
+    "input": 22552,
+    "output_including_eos": 305,
+    "reasoning": 0,
+    "total": 22857,
+    "wall_s_excluding_grammar": 17780.585358212003
+  },
+  "extra_fixed_program_stress": {
+    "charge_s": 1820.3837446587568,
+    "invalid": 48,
+    "proposals": 720
+  },
+  "grammar_smoke": {
+    "input": 58,
+    "output_including_eos": 5,
+    "reasoning": 0,
+    "total": 63
+  },
+  "logical_final_bills": {
+    "development": {
+      "calls": 46,
+      "confirm_s": 1350.184685495763,
+      "failure_component_s": 262.0114628148963,
+      "failures": 225,
+      "inference_wall_s": 5056.363019212949,
+      "inputs": 6351,
+      "policies": 13,
+      "probe_setup_s": 34.43664689812243,
+      "reasoning_in_sampled": 0,
+      "reference_setup_s": 879.7973166770271,
+      "sampled": 92,
+      "tokens": 6443,
+      "workers_s": 6842.617001149033
+    },
+    "supplement": {
+      "calls": 18,
+      "confirm_s": 149.87460496457248,
+      "failure_component_s": 62.651333465473726,
+      "failures": 45,
+      "inference_wall_s": 2391.587432751039,
+      "inputs": 2647,
+      "policies": 2,
+      "probe_setup_s": 0,
+      "reasoning_in_sampled": 0,
+      "reference_setup_s": 127.35491723289759,
+      "sampled": 36,
+      "tokens": 2683,
+      "workers_s": 1287.6450902681972
+    },
+    "test": {
+      "calls": 46,
+      "confirm_s": 1100.2736152220693,
+      "failure_component_s": 250.03549864375964,
+      "failures": 193,
+      "inference_wall_s": 5722.076084251981,
+      "inputs": 6305,
+      "policies": 13,
+      "probe_setup_s": 27.865840474842116,
+      "reasoning_in_sampled": 0,
+      "reference_setup_s": 827.8069620138343,
+      "sampled": 92,
+      "tokens": 6397,
+      "workers_s": 6363.006344393909
+    }
+  },
+  "preflight": "No model context on first attempt. No request evaluated. No token meter emitted.",
+  "scope": "development, primary and supplementary adapters",
+  "shared_archive": {
+    "failed": 39,
+    "trials": 1008,
+    "worker_s": 1434.4033778143637
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "root": "f9cec43473703f35ad589263693997ad56631df6f79df0d8e6c95e177629b8b9",
+  "study": {
+    "comparisons": {
+      "evolution": 16,
+      "minimal": 16,
+      "oe_database": 16,
+      "portfolio": 16
+    },
+    "files": {
+      "followup/__init__.py": "c2e491b19b0e1861755ee92571450c1eaf7da97d4e85d2980a796c6b634b9d84",
+      "followup/allocation.py": "661cc7567a29e66374f0862a0e322b61ff35450a46d9caf687ae11a47d2c8620",
+      "followup/audit.py": "0d6add25641d1bcf47ac54b9899ea4b54715f9f81bed25120f1edc106e3ae4f5",
+      "followup/design.md": "8f51fbb208e2cb6c89e3288f41a41dd9d35cdf159aec344f92215c507064d5e5",
+      "followup/development.py": "d34f79a44174c8ecfe68d60a9371ec5f7bf7f881a23518a8acec68b11fce660d",
+      "followup/evaluate.py": "2c21f6f0a11851c1491859dfeaadaa19c10e3afb238144047febc16a51a478a9",
+      "followup/experiment.py": "6b6c93df6ce6f096e306812b705e98da2de30398fba1ebbe807f3e7d5d4588dd",
+      "followup/recheck.py": "0fa88b3693f84575ebdb47bce4a0a0aaacb1ca294b4749c432f6be5ee1a78925",
+      "followup/reservation.json": "c872e6b3b5062616118619adb60ae4fe36560e8141d15d7540e75a3df8b97a1e",
+      "scripts/report.py": "23c218e7c3d8d55efe2455350a7aa328a3cf3822ad764effc15b4924136ec0c7",
+      "traces/selection/46001-104-0.json.gz": "35f4c55a03f8938ccfb1ad78b4ad5ca61139fecfae4714fe548e84589b23e5ba",
+      "traces/selection/46001-104-8.json.gz": "41e060ccf8e2977ed5603bed90f9604c1c12892a9f9a0649a11f83d6299a410e",
+      "traces/selection/46001-116-0.json.gz": "10d8a982f05df802a28a605e8950f02d52c1563e42a9a149f979722fa826dcb9",
+      "traces/selection/46001-116-8.json.gz": "4b91c753565a11c742764f58f7e7184b2ff212cf40e193d7cff494de7130f384",
+      "traces/selection/46001-88-0.json.gz": "4539c719f40289c00437dcca4d4fab784dcdcacb9de7d2812b6893b3cd0a4912",
+      "traces/selection/46001-88-8.json.gz": "e5e6512e9c683d3b31d236bbf3f1f6dd5af41449f695db572aace212d69c62bd",
+      "traces/selection/46011-104-0.json.gz": "cb86a9f4437cfd22b24ac106933ac00c6a7dbc8301db55e1a414521d84e975ad",
+      "traces/selection/46011-104-8.json.gz": "ec46f600e695c047056742234b30c3083dbe93108136a46c4e7c6afe6bf5b9e2",
+      "traces/selection/46011-116-0.json.gz": "51293f31daca6cb899b799990b688c9ca2b4421d9239d137c261ac34fd39dde4",
+      "traces/selection/46011-116-8.json.gz": "5178878f7bfae5c85f0f394971e313a4e41816ea8c665c292fc6d43acff0dcc1",
+      "traces/selection/46011-88-0.json.gz": "ca5425fa3018040543968f0fc3ff8bb682baf434672c5a7cfa362c736f2e4a47",
+      "traces/selection/46011-88-8.json.gz": "74b6929fb693eaa09394c2e47b719a32c1449c93b4edf74667db7bcc0f057fb1",
+      "traces/selection/46117-104-0.json.gz": "0c909edd6bd270b84cc66f543952b401b8b70937140abbfe9293c3681f185c33",
+      "traces/selection/46117-104-8.json.gz": "bc30c30ef15af0ff2b4d811ad0e57f74524b5cc644a311461b2b93022a30ce5f",
+      "traces/selection/46117-116-0.json.gz": "1d6046dc3e8c63f4807e0baef5e598ece1e28e9ea82f8ca89c6b774435dc02e9",
+      "traces/selection/46117-116-8.json.gz": "7eecfc699181327402d6fda722a426fd732d9dd27e75f55f99b5e019256a62d1",
+      "traces/selection/46117-88-0.json.gz": "0cc78272301d63e478662e73c3d07f045d30ebd1bbc30828cc03d947af88cd56",
+      "traces/selection/46117-88-8.json.gz": "eb4f1d627cd48dae2abff4ecd7b513f86e8650ab721313f8eda515f2e65857ff",
+      "traces/selection/selection.json": "292f6d0739a4c99665b52aa0aca0435b5c90074a48c8463713d91a29171ccbfc"
+    },
+    "original": "794d8870a562a99959fd63e44c8e590a7b406461f362236b536b3741a6e61fac",
+    "plan": {
+      "margin": 1.03,
+      "packed_penalty": 0.08,
+      "trials": 116
+    },
+    "policies": [
+      "allocation",
+      "atlas",
+      "evolution",
+      "portfolio",
+      "minimal",
+      "kt_mls",
+      "oe_database",
+      "scratch",
+      "forced",
+      "fixed",
+      "autotune",
+      "gp",
+      "specs",
+      "atlas_no_model",
+      "atlas_full",
+      "atlas_sparse"
+    ],
+    "primary": [
+      "allocation",
+      8
+    ],
+    "seeds": [
+      1652843696,
+      1486247482,
+      1377674375
+    ],
+    "strategies": "131924ba59fe0641b376fffcb9f70eea2774fe2571565b328710b596b63c6d70"
+  }
+}

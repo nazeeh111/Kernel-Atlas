@@ -5,7 +5,13 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from atlas.archive import load_panel
+from atlas.core import ROOT
+from followup.audit import preceding_feedback
 
 NAMES = {
     "atlas": "Transfer policy",
@@ -213,11 +219,12 @@ def frontier(result):
             xticks = yticks = (0.0, 0.5, 1.0)
         else:
             xmin = 0
-            xmax = max(16, max(map(xval, points)) + 1)
-            ymin = min(1.0, min(map(yval, points))) - 0.005
-            ymax = max(1.04, math.ceil(max(map(yval, points)) * 20) * 0.05 + 0.01)
-            xticks = range(0, int(xmax) + 1, 4)
-            yticks = [1 + i * 0.05 for i in range(int((ymax - 1) / 0.05) + 1)]
+            xmax = max(8, 2 * math.ceil((max(map(xval, points)) + 1) / 2))
+            ymin = min(1.0, min(map(yval, points))) - 0.002
+            step = 0.01 if max(map(yval, points)) < 1.06 else 0.05
+            ymax = max(1.04, math.ceil(max(map(yval, points)) / step) * step) + 0.001
+            xticks = range(0, int(xmax) + 1, 2 if xmax <= 10 else 4)
+            yticks = [1 + i * step for i in range(int((ymax - 1) / step) + 1)]
 
         def X(v):
             return x0 + w * (v - xmin) / (xmax - xmin)
@@ -313,15 +320,21 @@ def budget_table(scene):
     yield row("Target worker hours", a["modeled_gpu_hours"], b["modeled_gpu_hours"], 4)
     yield row("Tokens", a["tokens"], b["tokens"], 0)
     yield row("Target seconds per task", a["per_task_s"], b["per_task_s"], 2)
+    phase = "test" if scene["target"] == "H100" else "development"
+
+    def first_ready(row, cold=False):
+        raw = load_panel(ROOT / "traces" / phase / (row["policy"] + ".json.gz"))
+        field = "cold_first_seconds" if cold else "marginal_first_seconds"
+        return row[field] + preceding_feedback(raw, row["checkpoint"])
+
     yield row(
-        "First task, archive available (s)",
+        "First task, assigned share (s)",
         a["marginal_first_seconds"],
         b["marginal_first_seconds"],
         2,
     )
-    yield row(
-        "First task, including archive (s)", a["cold_first_seconds"], b["cold_first_seconds"], 2
-    )
+    yield row("First result, archive available (s)", first_ready(a), first_ready(b), 2)
+    yield row("First result, including archive (s)", first_ready(a, True), first_ready(b, True), 2)
     for n in ("1", "10", "100"):
         yield row(
             f"Hours per suite, archive used {n}" + (" time" if n == "1" else " times"),
