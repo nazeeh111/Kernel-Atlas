@@ -48,8 +48,8 @@ for(const width of [280, 704]) {
     const {get,change}=mount(width);
     assert.equal(get("outcome").textContent,"4 of 4 point targets met");
     assert.equal(get("matrix").querySelectorAll("button").length,24);
-    assert.equal(get("plot").querySelectorAll("[data-point]").length,39);
-    assert.equal(get("all-points").querySelectorAll("tr").length,39);
+    assert.equal(get("plot").querySelectorAll("[data-point]").length,45);
+    assert.equal(get("all-points").querySelectorAll("tr").length,45);
     assert.doesNotMatch(get("plot").innerHTML,/NaN|undefined|Infinity/);
     change("uses","1");
     assert.equal(get("outcome").textContent,"3 of 4 point targets met");

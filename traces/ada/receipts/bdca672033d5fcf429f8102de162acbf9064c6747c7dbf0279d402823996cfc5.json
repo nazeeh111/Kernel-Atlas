@@ -1,0 +1,25 @@
+{
+  "answer": "F",
+  "elapsed_s": 98.06097916699946,
+  "key": "bdca672033d5fcf429f8102de162acbf9064c6747c7dbf0279d402823996cfc5",
+  "meter_log": "common_perf_print:  sampling time =     868.52 ms\ncommon_perf_print:  samplers time =       5.26 ms /   165 tokens\ncommon_perf_print:  load time =   65249.00 ms\ncommon_perf_print:  prompt eval time =   65230.66 ms /   163 tokens (  400.19 ms per token,     2.50 tokens per second)\ncommon_perf_print:  eval time =    9322.23 ms /     1 runs   ( 9322.23 ms per token,     0.11 tokens per second)\ncommon_perf_print:  total time =   75440.53 ms /   164 tokens\ncommon_perf_print:  unaccounted time =      19.12 ms /   0.0 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "RTX4090",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"B\" | \"C\" | \"D\" | \"E\" | \"F\" | \"G\" | \"I\" | \"J\" | \"K\" | \"M\" | \"N\" | \"P\" | \"R\" | \"S\" | \"T\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "distance",
+    "policy": "portfolio",
+    "prompt": "<|im_start|>user\nFP32 distance on RTX4090. Choose a lead for parallel trials. Consider adjacent memory accesses and occupancy. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. Trials (letter: median speed ratio, 0 failed): F:0.42 G:0.38 P:0.34 U:0.28. Remaining schedules: B C D E F G I J K M N P R S T. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 163,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 165
+  }
+}

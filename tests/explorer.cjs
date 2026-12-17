@@ -44,7 +44,7 @@ test("the portable HTML contains every task and no external runtime dependency",
   const json=JSON.parse(page.match(/<script type="application\/json" id="record">(.+)<\/script>/)[1]);
   assert.doesNotMatch(page,/<(?:link|img|iframe|script|object)\b[^>]*(?:src|href|data)=/);
   assert.doesNotMatch(page,/<!--(?:DATA|ui\.css|logic\.js|screen\.js)-->/);
-  assert.equal(json.studies[0].points.length,39);
+  assert.equal(json.studies[0].points.length,45);
   for(const study of json.studies){
     for(const p of study.points){
       const check=math.totals(p.rows);

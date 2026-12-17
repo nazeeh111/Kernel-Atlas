@@ -3,17 +3,20 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from atlas.analysis import application
 from atlas.archive import load_panel
 from atlas.checks import equivalent, validate_accounting
 from atlas.core import ROOT, atomic, read
-from atlas.experiment import flatten
+from atlas.experiment import SOURCE, flatten
 from atlas.freeze import verify
 from atlas.metrics import suite
+from atlas.simulator import DESIGN, Scenario
 from followup.experiment import stats
 
 DISPLAY = {
@@ -44,17 +47,26 @@ FAMILY = {
 }
 
 
-def series(label, source, profile, folder, primary, ada=False):
+def series(label, source, profile, folder, primary, ada=False, *, seed=None):
     records = []
     runs = {}
     for p in source:
         key = p["policy"]
         cap = p["checkpoint"]
         if key not in runs:
-            data = load_panel(folder / (key + ".json.gz"))
+            base = (
+                ROOT / "traces/supplement"
+                if folder == ROOT / "traces/test" and key in ("kt_mls", "oe_database")
+                else folder
+            )
+            data = load_panel(base / (key + ".json.gz"))
             run = data["run"] if ada else data
             validate_accounting(run)
-            if run["policy"] != key or (ada and int(folder.name) != run["seed"]):
+            if (
+                run["policy"] != key
+                or run["seed"] != seed
+                or (ada and int(folder.name) != run["seed"])
+            ):
                 raise ValueError("wrong evidence")
             runs[key] = run
         run = runs[key]
@@ -97,7 +109,43 @@ def series(label, source, profile, folder, primary, ada=False):
         )
     if len({r["id"] for r in records}) != len(records) or len(records) != 3 * len(runs):
         raise ValueError("incomplete frontier")
-    return dict(label=label, primary=primary, points=records, app=profile["application"])
+    return dict(label=label, primary=primary, points=records, app=profile["application"], seed=seed)
+
+
+def repetitions():
+    folder = ROOT / "results/adaptive"
+    seeds = DESIGN["scenario_seeds"]
+    report = read(folder / "adaptive.json")
+    checks = read(folder / "checks.json")
+    equivalent([r["seed"] for r in report["seeds"]], seeds)
+    equivalent(checks["additional_seeds"], seeds[1:])
+    if len(checks["checkpoints"]) != 3:
+        raise ValueError("missing proof for repeated searches")
+    groups = {seed: [] for seed in seeds}
+    with (folder / "points.csv").open(newline="") as stream:
+        for record in csv.DictReader(stream):
+            row = dict(policy=record["policy"])
+            for k in ("checkpoint", "accepted", "tokens", "attempts", "failed"):
+                row[k] = int(record[k])
+            for k in ("speed", "coverage", "gpu_seconds", "source_seconds"):
+                row[k] = float(record[k])
+            groups[int(record["seed"])].append(row)
+    required = {(k, c) for k in DESIGN["comparators"] for c in DESIGN["checkpoints"]}
+    calibration = load_panel(SOURCE)["calibration"]
+    for index, seed in enumerate(seeds[1:], 1):
+        if {(r["policy"], r["checkpoint"]) for r in groups[seed]} != required:
+            raise ValueError("incomplete repeat")
+        folder = ROOT / "traces/adaptive" / str(seed)
+        main = load_panel(folder / "atlas.json.gz")
+        app = application(main, Scenario("H100", seed, calibration), 8)
+        yield series(
+            f"H100 · repeat {index}",
+            groups[seed],
+            dict(application=app),
+            folder,
+            "atlas-8",
+            seed=seed,
+        )
 
 
 def pack(core=False):
@@ -109,7 +157,14 @@ def pack(core=False):
     short, full = [next(r for r in conv["runs"] if r["mode"] == m) for m in ("atlas", "atlas_full")]
     apps = read(ROOT / "traces/application/payback.json")
     records = [
-        series("H100 · primary", primary["all_points"], primary, ROOT / "traces/test", "atlas-8")
+        series(
+            "H100 · primary",
+            [*primary["all_points"], *read(ROOT / "results/supplement/points.json")["points"]],
+            primary,
+            ROOT / "traces/test",
+            "atlas-8",
+            seed=DESIGN["target_seed"],
+        )
     ]
     if not core:
         second = read(ROOT / "results/ada/study.json")
@@ -124,8 +179,10 @@ def pack(core=False):
                     ROOT / "traces/ada" / str(episode["seed"]),
                     "allocation-8",
                     True,
+                    seed=episode["seed"],
                 )
             )
+        records.extend(repetitions())
     return dict(
         policies=DISPLAY,
         families=FAMILY,

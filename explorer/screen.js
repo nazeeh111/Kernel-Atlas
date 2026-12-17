@@ -64,7 +64,7 @@ function renderFrontier() {
   for (const p of ordered) {
     if (p !== a && p !== b) svg += dot(p,4.5,front.has(p.id)?gray:"#fff",gray,1.5);
   }
-  svg += '<rect transform="translate(' + x(value(b)) + " " + y(b.speed) +
+  if (a !== b) svg += '<rect transform="translate(' + x(value(b)) + " " + y(b.speed) +
     ') rotate(45)" x="-8" y="-8" width="16" height="16" stroke="' + rust +
     '" stroke-width="2.5" fill="white" class="mark" role="button" data-point="' + b.id +
     '" aria-label="' + nameOf(b) + '"/>';
@@ -106,7 +106,9 @@ function comparison() {
     metric("Tokens",state.tokens,fmt(a.tokens),fmt(b.tokens));
   const passes=Object.values(state).filter(Boolean).length;
   verdict("outcome",passes===4,passes+" of 4 point targets met");
-  get("interpret").textContent="Match speed and admissions. Use at most half of each resource at this reference point.";
+  get("interpret").textContent = b.tokens === 0
+    ? "Only zero tokens can match a zero-token allowance. A percentage saving is undefined."
+    : "Match speed and admissions. Use at most half of each resource at this reference point.";
   const front=frontier(current.points,uses);
   const rows = [...current.points].sort((a,b)=> b.speed-a.speed || b.accepted-a.accepted || billed(a,uses)-billed(b,uses));
   get("table-label").textContent="All "+rows.length+" operating points · sorted by suite speed";
@@ -114,12 +116,14 @@ function comparison() {
     "</td><td>"+ratio(p.speed)+"</td><td>"+p.accepted+"/24</td><td>"+fmt(billed(p,uses),2)+"</td><td>"+fmt(p.tokens)+
     "</td><td>"+(front.has(p.id)?"Yes":"—")+"</td></tr>").join("");
   Array.from(get("all-points").querySelectorAll("button")).forEach(el=>{el.onclick=()=>{choose(el.dataset.id);get("pick").focus()}});
-  get("selected-detail").textContent = nameOf(a)+" · "+a.attempts+" trials including probes · "+a.failed+" failures. A dash keeps the incumbent at 1×.";
+  get("selected-detail").textContent = nameOf(a)+" · "+a.attempts+" trials including probes · "+a.failed+" failures · "+fmt(a.ready,2)+" worker s to first result with archive. A dash keeps the incumbent at 1×.";
   get("cohort").textContent = current.points.length+" operating points across 24 tasks · Costs include failures and all workers";
   const ci=record.evidence.paired.speed_ci;
   get("inference").textContent = current===record.studies[0]
-    ? "The locked comparison uses Kernel Atlas at eight attempts and evolution at sixteen. Their paired 95% speed-ratio interval is "+fmt(ci[0],4)+"–"+fmt(ci[1],4)+". The minimal-prompt agent at sixteen scored slightly higher than Kernel Atlas. Other menu choices are exploratory."
-    : "This later simulation tests pooled search at eight against four agents at sixteen, each at its own operating point. This panel inspects one comparison at a time. These are simulator draws on a common profile.";
+    ? "The locked comparison uses Kernel Atlas at eight attempts and evolution at sixteen. Their paired 95% speed-ratio interval is "+fmt(ci[0],4)+"–"+fmt(ci[1],4)+". The minimal-prompt agent at sixteen scored slightly higher. Six points come from two later strategy adapters. Other comparisons are exploratory."
+    : current.primary === "atlas-8"
+    ? "Fresh search on the H100 simulation with seed "+current.seed+". All original policies ran again. The primary result remains separate. Counts include logical calls. The billing ledger also records a reserve for interrupted work."
+    : "The follow-up tests pooled search at eight against four agents at sixteen on each draw. This panel shows one comparison. Times cover target search and the selected archive share. The separate development study cost 5,836 modeled worker-seconds.";
   matrix();
   renderFrontier();
 }
