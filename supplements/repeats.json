@@ -1,0 +1,46 @@
+{
+  "device": "H100",
+  "hash": {
+    "scripts/repeats.py": "1871603921259e3d9bbd12999d3efb2a67113c2b1926e3c4cb62dcdab83cf987",
+    "supplements/repeats.md": "fb425d5e4062d8983d759599aa03803d6cf8b181a2e68ec7f574322d4c8ec5a4"
+  },
+  "mode": "exploratory on-policy repetitions",
+  "parent": "794d8870a562a99959fd63e44c8e590a7b406461f362236b536b3741a6e61fac",
+  "policies": [
+    "atlas",
+    "evolution",
+    "scratch",
+    "forced",
+    "fixed",
+    "autotune",
+    "gp",
+    "minimal",
+    "portfolio",
+    "specs",
+    "atlas_no_model",
+    "atlas_full",
+    "atlas_sparse"
+  ],
+  "primary": {
+    "checkpoint": 8,
+    "policy": "atlas"
+  },
+  "reference": {
+    "checkpoint": 16,
+    "policy": "evolution"
+  },
+  "seeds": [
+    1113056202,
+    50123,
+    90391,
+    81173,
+    28517,
+    98573,
+    18617,
+    99017,
+    20147,
+    90209,
+    10831,
+    40127
+  ]
+}
