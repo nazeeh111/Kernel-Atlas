@@ -28,7 +28,7 @@ Speed is a geometric mean over all 24 tasks relative to the faster simulated ven
 - **Early stopping.** In the W7800 replay, six GEMM probes led to a premature rejection of convolution. Five local trials would have uncovered a 1.181× schedule. At 16 lookups per task the transfer policy reached 1.019× overall, compared with 1.066× for scratch GP search.
 - **Break-even.** A four-stage simulation saved 0.591 microseconds per call. Recovering the full suite's target search cost would take about 347 million calls. The [CPU application](examples/README.md) was slower than its best incumbent.
 
-[All 39 operating points](results/test/points.csv) · [Paired comparisons](results/test/scenario.json) · [Measured table replay](results/test/archive.json) · [Upstream strategy adapters](supplements/design.md) · [Raw event ledger](results/test/ledger.csv)
+[All 39 operating points](results/test/points.csv) · [Paired comparisons](results/test/scenario.json) · [Measured table replay](results/test/archive.json) · [Lookup payback](results/diagnostics/archive-payback.csv) · [Upstream strategy adapters](supplements/design.md) · [Raw event ledger](results/test/ledger.csv)
 
 ## Try a decision
 
@@ -61,7 +61,7 @@ The transfer check binds the selected schedule to its source history and emitted
 | What could the optimizer observe? | [Reservation](protocols/reservation.json), [operator split](protocols/split.json), [frozen inputs](protocols/freeze.json) |
 | How are proposals selected? | [Prior and posterior](atlas/policy.py), [search policies](atlas/search.py), [inference meter](atlas/model.py) |
 | What can replace an incumbent? | [CUDA path](atlas/cuda.py), [guard conditions](docs/runtime.md), [paired tests](atlas/metrics.py) |
-| What was independently compiled? | [Kernel catalog](traces/ptx), [FP32 boundary checks](traces/boundaries), [checkpoint evidence](traces/rebuilds), [clean transfer](traces/clean) |
+| What was independently compiled? | [Selected CUDA files](examples/selected), [SM89 and SM90 assembly](traces/targets), [Kernel catalog](traces/ptx), [FP32 boundary checks](traces/boundaries), [checkpoint evidence](traces/rebuilds), [clean transfer](traces/clean) |
 | What did the earlier projects contribute? | [KERNELDARWIN audit](docs/audit.md), [baseline assessment](docs/baselines.md), [data provenance](docs/data.md) |
 | What changed after the first freeze? | [Reader and reporting notes](docs/report-order.md), [adaptive repetitions](supplements/repeats.md), [second simulation](followup/design.md) |
 

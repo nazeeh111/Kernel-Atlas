@@ -1,0 +1,1087 @@
+{
+  "allocation_meter": false,
+  "generated_coverage": false,
+  "groups": [
+    {
+      "cap": 8,
+      "family": "gemm",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "forced",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "gemm",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "forced",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "gemm",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "forced",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "gemm",
+      "finite": 11,
+      "median_if_finite": 30986,
+      "median_with_banks_if_finite": 83819,
+      "no_finite": 21,
+      "policy": "scratch",
+      "runs": 32
+    },
+    {
+      "cap": 16,
+      "family": "gemm",
+      "finite": 17,
+      "median_if_finite": 51523,
+      "median_with_banks_if_finite": 107271,
+      "no_finite": 15,
+      "policy": "scratch",
+      "runs": 32
+    },
+    {
+      "cap": 32,
+      "family": "gemm",
+      "finite": 30,
+      "median_if_finite": 80631.0,
+      "median_with_banks_if_finite": 112122.0,
+      "no_finite": 2,
+      "policy": "scratch",
+      "runs": 32
+    },
+    {
+      "cap": 8,
+      "family": "gemm",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "autotune",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "gemm",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "autotune",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "gemm",
+      "finite": 1,
+      "median_if_finite": 77479,
+      "median_with_banks_if_finite": 109570,
+      "no_finite": 0,
+      "policy": "autotune",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "gemm",
+      "finite": 28,
+      "median_if_finite": 20795.0,
+      "median_with_banks_if_finite": 52886.0,
+      "no_finite": 4,
+      "policy": "gp",
+      "runs": 32
+    },
+    {
+      "cap": 16,
+      "family": "gemm",
+      "finite": 32,
+      "median_if_finite": 28988.0,
+      "median_with_banks_if_finite": 58471.0,
+      "no_finite": 0,
+      "policy": "gp",
+      "runs": 32
+    },
+    {
+      "cap": 32,
+      "family": "gemm",
+      "finite": 32,
+      "median_if_finite": 57839.0,
+      "median_with_banks_if_finite": 86933.0,
+      "no_finite": 0,
+      "policy": "gp",
+      "runs": 32
+    },
+    {
+      "cap": 8,
+      "family": "gemm",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "specs",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "gemm",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "specs",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "gemm",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "specs",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "gemm",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "fixed",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "gemm",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "fixed",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "gemm",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "fixed",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "gemm",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "atlas",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "gemm",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "atlas",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "gemm",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "atlas",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "gemm",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "atlas_full",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "gemm",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "atlas_full",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "gemm",
+      "finite": 1,
+      "median_if_finite": 55834,
+      "median_with_banks_if_finite": 118005,
+      "no_finite": 0,
+      "policy": "atlas_full",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "gemm",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "extrapolate",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "gemm",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "extrapolate",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "gemm",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "extrapolate",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "convolution",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "forced",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "convolution",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "forced",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "convolution",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "forced",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "convolution",
+      "finite": 4,
+      "median_if_finite": 101657.0,
+      "median_with_banks_if_finite": 271174.5,
+      "no_finite": 28,
+      "policy": "scratch",
+      "runs": 32
+    },
+    {
+      "cap": 16,
+      "family": "convolution",
+      "finite": 8,
+      "median_if_finite": 225605.5,
+      "median_with_banks_if_finite": 405170.0,
+      "no_finite": 24,
+      "policy": "scratch",
+      "runs": 32
+    },
+    {
+      "cap": 32,
+      "family": "convolution",
+      "finite": 17,
+      "median_if_finite": 445576,
+      "median_with_banks_if_finite": 616190,
+      "no_finite": 15,
+      "policy": "scratch",
+      "runs": 32
+    },
+    {
+      "cap": 8,
+      "family": "convolution",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "autotune",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "convolution",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "autotune",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "convolution",
+      "finite": 1,
+      "median_if_finite": 331822,
+      "median_with_banks_if_finite": 460159,
+      "no_finite": 0,
+      "policy": "autotune",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "convolution",
+      "finite": 5,
+      "median_if_finite": 83104,
+      "median_with_banks_if_finite": 211441,
+      "no_finite": 27,
+      "policy": "gp",
+      "runs": 32
+    },
+    {
+      "cap": 16,
+      "family": "convolution",
+      "finite": 16,
+      "median_if_finite": 141105.0,
+      "median_with_banks_if_finite": 269442.5,
+      "no_finite": 16,
+      "policy": "gp",
+      "runs": 32
+    },
+    {
+      "cap": 32,
+      "family": "convolution",
+      "finite": 31,
+      "median_if_finite": 259841,
+      "median_with_banks_if_finite": 388178,
+      "no_finite": 1,
+      "policy": "gp",
+      "runs": 32
+    },
+    {
+      "cap": 8,
+      "family": "convolution",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "specs",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "convolution",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "specs",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "convolution",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "specs",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "convolution",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "fixed",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "convolution",
+      "finite": 1,
+      "median_if_finite": 164965,
+      "median_with_banks_if_finite": 430223,
+      "no_finite": 0,
+      "policy": "fixed",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "convolution",
+      "finite": 1,
+      "median_if_finite": 353712,
+      "median_with_banks_if_finite": 618970,
+      "no_finite": 0,
+      "policy": "fixed",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "convolution",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "atlas",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "convolution",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "atlas",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "convolution",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "atlas",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "convolution",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "atlas_full",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "convolution",
+      "finite": 1,
+      "median_if_finite": 153028,
+      "median_with_banks_if_finite": 418287,
+      "no_finite": 0,
+      "policy": "atlas_full",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "convolution",
+      "finite": 1,
+      "median_if_finite": 220883,
+      "median_with_banks_if_finite": 486141,
+      "no_finite": 0,
+      "policy": "atlas_full",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "convolution",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "extrapolate",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "convolution",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "extrapolate",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "convolution",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "extrapolate",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "forced",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "forced",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "forced",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 32,
+      "policy": "scratch",
+      "runs": 32
+    },
+    {
+      "cap": 16,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 32,
+      "policy": "scratch",
+      "runs": 32
+    },
+    {
+      "cap": 32,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 32,
+      "policy": "scratch",
+      "runs": 32
+    },
+    {
+      "cap": 8,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "autotune",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "autotune",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "autotune",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 32,
+      "policy": "gp",
+      "runs": 32
+    },
+    {
+      "cap": 16,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 32,
+      "policy": "gp",
+      "runs": 32
+    },
+    {
+      "cap": 32,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 32,
+      "policy": "gp",
+      "runs": 32
+    },
+    {
+      "cap": 8,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "specs",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "specs",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "specs",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "fixed",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "fixed",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "fixed",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 32,
+      "policy": "atlas",
+      "runs": 32
+    },
+    {
+      "cap": 16,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 32,
+      "policy": "atlas",
+      "runs": 32
+    },
+    {
+      "cap": 32,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 32,
+      "policy": "atlas",
+      "runs": 32
+    },
+    {
+      "cap": 8,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 32,
+      "policy": "atlas_full",
+      "runs": 32
+    },
+    {
+      "cap": 16,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 32,
+      "policy": "atlas_full",
+      "runs": 32
+    },
+    {
+      "cap": 32,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 32,
+      "policy": "atlas_full",
+      "runs": 32
+    },
+    {
+      "cap": 8,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "extrapolate",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "extrapolate",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "dedispersion",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "extrapolate",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "hotspot",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "forced",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "hotspot",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "forced",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "hotspot",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "forced",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "hotspot",
+      "finite": 9,
+      "median_if_finite": 34715,
+      "median_with_banks_if_finite": 108610,
+      "no_finite": 23,
+      "policy": "scratch",
+      "runs": 32
+    },
+    {
+      "cap": 16,
+      "family": "hotspot",
+      "finite": 15,
+      "median_if_finite": 61342,
+      "median_with_banks_if_finite": 120850,
+      "no_finite": 17,
+      "policy": "scratch",
+      "runs": 32
+    },
+    {
+      "cap": 32,
+      "family": "hotspot",
+      "finite": 27,
+      "median_if_finite": 111650,
+      "median_with_banks_if_finite": 165277,
+      "no_finite": 5,
+      "policy": "scratch",
+      "runs": 32
+    },
+    {
+      "cap": 8,
+      "family": "hotspot",
+      "finite": 1,
+      "median_if_finite": 37559,
+      "median_with_banks_if_finite": 111453,
+      "no_finite": 0,
+      "policy": "autotune",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "hotspot",
+      "finite": 1,
+      "median_if_finite": 75109,
+      "median_with_banks_if_finite": 149003,
+      "no_finite": 0,
+      "policy": "autotune",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "hotspot",
+      "finite": 1,
+      "median_if_finite": 148810,
+      "median_with_banks_if_finite": 222704,
+      "no_finite": 0,
+      "policy": "autotune",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "hotspot",
+      "finite": 14,
+      "median_if_finite": 28537.0,
+      "median_with_banks_if_finite": 85009.0,
+      "no_finite": 18,
+      "policy": "gp",
+      "runs": 32
+    },
+    {
+      "cap": 16,
+      "family": "hotspot",
+      "finite": 28,
+      "median_if_finite": 52261.0,
+      "median_with_banks_if_finite": 102890.5,
+      "no_finite": 4,
+      "policy": "gp",
+      "runs": 32
+    },
+    {
+      "cap": 32,
+      "family": "hotspot",
+      "finite": 31,
+      "median_if_finite": 100030,
+      "median_with_banks_if_finite": 150659,
+      "no_finite": 1,
+      "policy": "gp",
+      "runs": 32
+    },
+    {
+      "cap": 8,
+      "family": "hotspot",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "specs",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "hotspot",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "specs",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "hotspot",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "specs",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "hotspot",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "fixed",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "hotspot",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "fixed",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "hotspot",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "fixed",
+      "runs": 1
+    },
+    {
+      "cap": 8,
+      "family": "hotspot",
+      "finite": 14,
+      "median_if_finite": 28537.0,
+      "median_with_banks_if_finite": 85009.0,
+      "no_finite": 18,
+      "policy": "atlas",
+      "runs": 32
+    },
+    {
+      "cap": 16,
+      "family": "hotspot",
+      "finite": 28,
+      "median_if_finite": 49597.0,
+      "median_with_banks_if_finite": 102283.5,
+      "no_finite": 4,
+      "policy": "atlas",
+      "runs": 32
+    },
+    {
+      "cap": 32,
+      "family": "hotspot",
+      "finite": 29,
+      "median_if_finite": 51080,
+      "median_with_banks_if_finite": 104194,
+      "no_finite": 3,
+      "policy": "atlas",
+      "runs": 32
+    },
+    {
+      "cap": 8,
+      "family": "hotspot",
+      "finite": 14,
+      "median_if_finite": 28537.0,
+      "median_with_banks_if_finite": 85009.0,
+      "no_finite": 18,
+      "policy": "atlas_full",
+      "runs": 32
+    },
+    {
+      "cap": 16,
+      "family": "hotspot",
+      "finite": 28,
+      "median_if_finite": 52261.0,
+      "median_with_banks_if_finite": 102890.5,
+      "no_finite": 4,
+      "policy": "atlas_full",
+      "runs": 32
+    },
+    {
+      "cap": 32,
+      "family": "hotspot",
+      "finite": 31,
+      "median_if_finite": 100030,
+      "median_with_banks_if_finite": 150659,
+      "no_finite": 1,
+      "policy": "atlas_full",
+      "runs": 32
+    },
+    {
+      "cap": 8,
+      "family": "hotspot",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "extrapolate",
+      "runs": 1
+    },
+    {
+      "cap": 16,
+      "family": "hotspot",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "extrapolate",
+      "runs": 1
+    },
+    {
+      "cap": 32,
+      "family": "hotspot",
+      "finite": 0,
+      "median_if_finite": null,
+      "median_with_banks_if_finite": null,
+      "no_finite": 1,
+      "policy": "extrapolate",
+      "runs": 1
+    }
+  ],
+  "units": "benchmark invocations to repay recorded lookup components"
+}
