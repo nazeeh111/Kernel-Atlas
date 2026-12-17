@@ -1,0 +1,24 @@
+{
+  "commit": "2a57d81e765ab91ab8282306dcd9ce3084f16754",
+  "files": {
+    "replication/__init__.py": "00540e56a67afe4cfcff8d83aa3de47ade19e4afa0a54df3cf847c13c2956089",
+    "replication/design.md": "c71a01c91abd8edcc3fa4b00ccf17fd399362f2636b4dd51520b3d24562470a4",
+    "replication/forecast.py": "c0fd68db45587f0cf93fe1e1b26c8a536e469c62df8b4d029c1faf29b30c7452",
+    "replication/panels.py": "f78c6be89897fa94bfb4b7cb63707ada6e98b2a0b77195f41790aaee5402a3db",
+    "replication/reservation.json": "9a8ffae716fd11fa1880a358e2c183b9b11b7429c4f2e19792977364c99ab02d",
+    "replication/scoring.py": "69c848ea0a0222a4968683d191d355e27ff5274b3ca672304d3d8463e0d5361d",
+    "replication/seal.py": "ed5e64f6a6b736a1c6c920391d8f0cd8c1043df1ef2dbce9eb54e4918ed28c7b",
+    "replication/study.py": "3dfa8227b7efb201ed43eea12ec6bfd27f502983380e934881a6456f7c985766",
+    "scripts/import_panel.py": "bd596e2d9da1c05fd1b609b93f970ddb1218653cd2196a369cc1cfe67271f296",
+    "scripts/report.py": "23c218e7c3d8d55efe2455350a7aa328a3cf3822ad764effc15b4924136ec0c7",
+    "tests/test_replication.py": "b7b9299bc1adc92eacbbe073f09cf8dfe1f8662022a464d23cc17d554c8c358a",
+    "traces/replication/sources/convolution_RTX_3060_laptop.json.gz": "9674a03137fa44a6907c220e24c52bf37ff2765759d595fb3eef357a1bbc3521",
+    "traces/replication/sources/convolution_RTX_3090.json.gz": "8b8cac400630e8bb65bdc8ab767863133940d7c84826cf52e21f722fea8688fc",
+    "traces/replication/sources/gemm_RTX_3060_laptop.json.gz": "0b9a089a516d74df04a26d1f12535df7249bdba524239bbe83e8c97957bfcbd7",
+    "traces/replication/sources/gemm_RTX_3090.json.gz": "e0d3f63573609d7d735305f0417d6bbef3ee531d42fa32f318e8b9e9fd7213a9",
+    "traces/replication/sources/pnpoly_RTX_3060_laptop.json.gz": "2491e851f95b15b6d3eb628a76727ae409afa96874aca89468820666cf70b0f1",
+    "traces/replication/sources/pnpoly_RTX_3090.json.gz": "9f165145b778392dc4c370746aa725d7f64cef3fb100b3f1101056bebe7b252f"
+  },
+  "parent": "794d8870a562a99959fd63e44c8e590a7b406461f362236b536b3741a6e61fac",
+  "root": "cb5cfbed2a978d1850dac81c589d9f81d133fe7e3aa30b6616d3581732172b1c"
+}
