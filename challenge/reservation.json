@@ -1,0 +1,48 @@
+{
+  "comparison": "Same 24 tasks, schedule space, three checkpoints and 3 percent gate. Compare one selected policy at its 16-trial checkpoint with each of minimal, portfolio, evolutionary and OpenEvolve-adapter search at 16. Include the 13 original policies, both imported strategies and the preceding allocation. Report all four strict joint criteria per agent per draw. Require all four agents in each of all eight draws for a uniform success. Also report warm, cold and pooled outcomes separately. Zero-token comparisons use literal inequalities.",
+  "endpoints": {
+    "B200": {
+      "bandwidth": 8000,
+      "compute_capability": "10.0",
+      "fp32": 75,
+      "note": "One-eighth of the nominal eight-device HGX B200 FP32 total and DGX B200 HBM3e bandwidth. The composite descriptor is an approximation.",
+      "seeds": [
+        125995133,
+        67863548,
+        77930403,
+        243043049
+      ],
+      "sources": [
+        "https://www.nvidia.com/en-us/data-center/hgx/",
+        "https://www.nvidia.com/en-us/data-center/dgx-b200/"
+      ],
+      "vendor": "NVIDIA",
+      "wave": 32
+    },
+    "RTXPRO6000SE": {
+      "bandwidth": 1597,
+      "compute_capability": "12.0",
+      "fp32": 120,
+      "note": "RTX PRO 6000 Blackwell Server Edition",
+      "seeds": [
+        247691859,
+        214408595,
+        104345797,
+        141964771
+      ],
+      "sources": [
+        "https://www.nvidia.com/en-us/data-center/rtx-pro-6000-blackwell-server-edition/"
+      ],
+      "vendor": "NVIDIA",
+      "wave": 32
+    }
+  },
+  "observations": "Prior H100, W7800 and partial follow-up results motivated this study. At reservation nine of eleven additional H100 pairs and one complete Ada draw were available. No Blackwell simulation queries.",
+  "previous": "f9cec43473703f35ad589263693997ad56631df6f79df0d8e6c95e177629b8b9",
+  "primary": "794d8870a562a99959fd63e44c8e590a7b406461f362236b536b3741a6e61fac",
+  "question": "Can a local, pooled policy recover lost quality by directing its probes to the tasks it must serve, with a limit on total purchases? Fix one version on W6600 before any Blackwell evaluation.",
+  "scope": "Final controlled simulation, all Blackwell profiles withheld from optimizer development. No physical measurements.",
+  "seed_rule": "Take the first seven hexadecimal digits of SHA-256 of previous/profile/final/i, replacing previous by the earlier Ada freeze root and i by 0,1,2,3.",
+  "stop": "After this challenge report the outcomes, regardless of success. Do not select additional simulated holdouts to seek a positive result. Preserve the original and previous follow-up criteria.",
+  "utc": "2026-12-17T12:23:09+00:00"
+}
