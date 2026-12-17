@@ -1,0 +1,214 @@
+{
+  "all_runs": [
+    {
+      "accepted": 12,
+      "attempts": 71,
+      "failed": 8,
+      "seconds": 262.0554892666257,
+      "speed": 1.1588502211682785,
+      "trajectory": "46117-255-0.json.gz"
+    },
+    {
+      "accepted": 12,
+      "attempts": 72,
+      "failed": 2,
+      "seconds": 254.26526267751288,
+      "speed": 1.131199950960881,
+      "trajectory": "46001-255-0.json.gz"
+    },
+    {
+      "accepted": 6,
+      "attempts": 96,
+      "failed": 1,
+      "seconds": 244.29108972588435,
+      "speed": 1.0585997556014943,
+      "trajectory": "46011-255-0.json.gz"
+    },
+    {
+      "accepted": 12,
+      "attempts": 70,
+      "failed": 7,
+      "seconds": 262.88302554040024,
+      "speed": 1.1590849028063557,
+      "trajectory": "46117-255-35.json.gz"
+    },
+    {
+      "accepted": 12,
+      "attempts": 77,
+      "failed": 1,
+      "seconds": 259.49829626230905,
+      "speed": 1.1457802803363626,
+      "trajectory": "46001-255-35.json.gz"
+    },
+    {
+      "accepted": 6,
+      "attempts": 90,
+      "failed": 3,
+      "seconds": 238.88184484894992,
+      "speed": 1.0585997556014943,
+      "trajectory": "46011-255-35.json.gz"
+    },
+    {
+      "accepted": 12,
+      "attempts": 66,
+      "failed": 8,
+      "seconds": 262.63797263765287,
+      "speed": 1.1579297264381987,
+      "trajectory": "46117-255-75.json.gz"
+    },
+    {
+      "accepted": 12,
+      "attempts": 76,
+      "failed": 2,
+      "seconds": 257.0339096910643,
+      "speed": 1.1448797772257837,
+      "trajectory": "46001-255-75.json.gz"
+    },
+    {
+      "accepted": 6,
+      "attempts": 82,
+      "failed": 3,
+      "seconds": 240.87033362638144,
+      "speed": 1.0585997556014943,
+      "trajectory": "46011-255-75.json.gz"
+    },
+    {
+      "accepted": 12,
+      "attempts": 88,
+      "failed": 8,
+      "seconds": 293.1604194225411,
+      "speed": 1.1620381630379104,
+      "trajectory": "46117-283-0.json.gz"
+    },
+    {
+      "accepted": 12,
+      "attempts": 95,
+      "failed": 3,
+      "seconds": 279.80984885866104,
+      "speed": 1.1402393101759565,
+      "trajectory": "46001-283-0.json.gz"
+    },
+    {
+      "accepted": 6,
+      "attempts": 101,
+      "failed": 2,
+      "seconds": 252.48547464083336,
+      "speed": 1.0585997556014943,
+      "trajectory": "46011-283-0.json.gz"
+    },
+    {
+      "accepted": 12,
+      "attempts": 93,
+      "failed": 9,
+      "seconds": 286.99241860106935,
+      "speed": 1.1615114008773038,
+      "trajectory": "46117-283-35.json.gz"
+    },
+    {
+      "accepted": 12,
+      "attempts": 94,
+      "failed": 1,
+      "seconds": 289.75359383140545,
+      "speed": 1.1482760345678114,
+      "trajectory": "46001-283-35.json.gz"
+    },
+    {
+      "accepted": 6,
+      "attempts": 90,
+      "failed": 3,
+      "seconds": 238.0062121500605,
+      "speed": 1.0585997556014943,
+      "trajectory": "46011-283-35.json.gz"
+    },
+    {
+      "accepted": 12,
+      "attempts": 83,
+      "failed": 8,
+      "seconds": 289.1000185117319,
+      "speed": 1.1610226654591151,
+      "trajectory": "46117-283-75.json.gz"
+    },
+    {
+      "accepted": 12,
+      "attempts": 85,
+      "failed": 3,
+      "seconds": 273.82150459272,
+      "speed": 1.1448797772257837,
+      "trajectory": "46001-283-75.json.gz"
+    },
+    {
+      "accepted": 6,
+      "attempts": 83,
+      "failed": 4,
+      "seconds": 242.00442213237224,
+      "speed": 1.0585997556014943,
+      "trajectory": "46011-283-75.json.gz"
+    }
+  ],
+  "binding": "ed4b638fbf60c92d97e859a1ec963d9fa1045ea7e352fd8d578428bd4af44c3a",
+  "ceiling_s": 300.0,
+  "criterion": "maximum mean log speed plus coverage subject to peak charge, or minimum peak if infeasible",
+  "eligible": true,
+  "grid": [
+    {
+      "mean_s": 253.53728055667432,
+      "mean_utility": 0.525884782432953,
+      "peak_s": 262.0554892666257,
+      "plan": {
+        "rank_weight": 0.0,
+        "target_s": 255.0
+      }
+    },
+    {
+      "mean_s": 253.75438888388643,
+      "mean_utility": 0.5302212463091882,
+      "peak_s": 262.88302554040024,
+      "plan": {
+        "rank_weight": 0.35,
+        "target_s": 255.0
+      }
+    },
+    {
+      "mean_s": 253.51407198503287,
+      "mean_utility": 0.529626791677486,
+      "peak_s": 262.63797263765287,
+      "plan": {
+        "rank_weight": 0.75,
+        "target_s": 255.0
+      }
+    },
+    {
+      "mean_s": 275.1519143073452,
+      "mean_utility": 0.5294535705303774,
+      "peak_s": 293.1604194225411,
+      "plan": {
+        "rank_weight": 0.0,
+        "target_s": 283.0
+      }
+    },
+    {
+      "mean_s": 271.5840748608451,
+      "mean_utility": 0.5316436185421042,
+      "peak_s": 289.75359383140545,
+      "plan": {
+        "rank_weight": 0.35,
+        "target_s": 283.0
+      }
+    },
+    {
+      "mean_s": 268.3086484122747,
+      "mean_utility": 0.5305159692980261,
+      "peak_s": 289.1000185117319,
+      "plan": {
+        "rank_weight": 0.75,
+        "target_s": 283.0
+      }
+    }
+  ],
+  "selected": {
+    "rank_weight": 0.35,
+    "target_s": 283.0
+  },
+  "tokens": 0,
+  "worker_s": 4727.551137018176
+}
