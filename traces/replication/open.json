@@ -1,0 +1,7 @@
+{
+  "acquisition_started_utc": "2026-12-17T12:18:20+00:00",
+  "freeze_commit": "8e1de98a9bbad6e8acac071b5c60a4b443b65320",
+  "remote_verified_before_request": true,
+  "root": "cb5cfbed2a978d1850dac81c589d9f81d133fe7e3aa30b6616d3581732172b1c",
+  "stage": "calibration prefixes only"
+}
