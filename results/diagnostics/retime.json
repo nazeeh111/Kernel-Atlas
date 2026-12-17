@@ -1,0 +1,179 @@
+{
+  "distinct_selected_task_schedules": 10,
+  "extra_worker_s": 42.89526208339928,
+  "gm_ratio": 1.0000632794929125,
+  "identical": 4,
+  "kind": "post-selection simulation",
+  "latent": {
+    "atlas": 1.0304948825828688,
+    "reference": 1.030355595507159
+  },
+  "latent_ratio": 1.0001351835000627,
+  "nonnegative_blocks": 7,
+  "overlap": 7,
+  "range": [
+    0.9991958214378117,
+    1.000653964869994
+  ],
+  "rows": [
+    {
+      "atlas": "incumbent",
+      "ideal_log_contribution": 0.0,
+      "reference": "incumbent",
+      "task": "gemm-127x193x64-s1"
+    },
+    {
+      "atlas": "incumbent",
+      "ideal_log_contribution": 0.0,
+      "reference": "incumbent",
+      "task": "gemm-256x256x128-s1"
+    },
+    {
+      "atlas": "incumbent",
+      "ideal_log_contribution": 0.0,
+      "reference": "incumbent",
+      "task": "gemm-191x321x65-s2"
+    },
+    {
+      "atlas": "incumbent",
+      "ideal_log_contribution": 0.0,
+      "reference": "incumbent",
+      "task": "gemm-512x512x256-s1"
+    },
+    {
+      "atlas": "incumbent",
+      "ideal_log_contribution": 0.0,
+      "reference": "incumbent",
+      "task": "distance-127x193x64-s1"
+    },
+    {
+      "atlas": "incumbent",
+      "ideal_log_contribution": 0.0,
+      "reference": "incumbent",
+      "task": "distance-256x256x128-s1"
+    },
+    {
+      "atlas": "incumbent",
+      "ideal_log_contribution": 0.0,
+      "reference": "incumbent",
+      "task": "distance-191x321x65-s2"
+    },
+    {
+      "atlas": "incumbent",
+      "ideal_log_contribution": 0.0,
+      "reference": "incumbent",
+      "task": "distance-512x512x256-s1"
+    },
+    {
+      "atlas": "incumbent",
+      "ideal_log_contribution": 0.0,
+      "reference": "incumbent",
+      "task": "axpby-191x513x1-s1"
+    },
+    {
+      "atlas": "incumbent",
+      "ideal_log_contribution": 0.0,
+      "reference": "incumbent",
+      "task": "axpby-512x1024x1-s1"
+    },
+    {
+      "atlas": "incumbent",
+      "ideal_log_contribution": 0.0,
+      "reference": "incumbent",
+      "task": "axpby-377x1031x1-s2"
+    },
+    {
+      "atlas": "b256w8s",
+      "ideal_log_contribution": 0.0,
+      "reference": "b256w8s",
+      "task": "axpby-1536x2048x1-s1"
+    },
+    {
+      "atlas": "incumbent",
+      "ideal_log_contribution": 0.0,
+      "reference": "incumbent",
+      "task": "transpose-191x513x1-s1"
+    },
+    {
+      "atlas": "incumbent",
+      "ideal_log_contribution": 0.0,
+      "reference": "incumbent",
+      "task": "transpose-512x1024x1-s1"
+    },
+    {
+      "atlas": "incumbent",
+      "ideal_log_contribution": 0.0,
+      "reference": "incumbent",
+      "task": "transpose-377x1031x1-s2"
+    },
+    {
+      "atlas": "incumbent",
+      "ideal_log_contribution": 0.0,
+      "reference": "incumbent",
+      "task": "transpose-1536x2048x1-s1"
+    },
+    {
+      "atlas": "incumbent",
+      "ideal_log_contribution": 0.0,
+      "reference": "incumbent",
+      "task": "bias_relu-191x513x1-s1"
+    },
+    {
+      "atlas": "b256w4s",
+      "ideal_log_contribution": 0.0,
+      "reference": "b256w4s",
+      "task": "bias_relu-512x1024x1-s1"
+    },
+    {
+      "atlas": "incumbent",
+      "ideal_log_contribution": 0.0,
+      "reference": "incumbent",
+      "task": "bias_relu-377x1031x1-s2"
+    },
+    {
+      "atlas": "b256w4s",
+      "ideal_log_contribution": 0.002519603529499394,
+      "reference": "b128w4s",
+      "task": "bias_relu-1536x2048x1-s1"
+    },
+    {
+      "atlas": "b256w2s",
+      "ideal_log_contribution": -0.0012781598687482817,
+      "reference": "b256w1p",
+      "task": "silu_gate-191x513x1-s1"
+    },
+    {
+      "atlas": "b256w8s",
+      "ideal_log_contribution": -0.0011062692971544389,
+      "reference": "b256w4p",
+      "task": "silu_gate-512x1024x1-s1"
+    },
+    {
+      "atlas": "b256w4s",
+      "ideal_log_contribution": 0.0,
+      "reference": "b256w4s",
+      "task": "silu_gate-377x1031x1-s2"
+    },
+    {
+      "atlas": "b256w4s",
+      "ideal_log_contribution": 0.0,
+      "reference": "b256w4s",
+      "task": "silu_gate-1536x2048x1-s1"
+    }
+  ],
+  "speed_ratios": [
+    0.9995931509835758,
+    1.0003518635395239,
+    1.000653964869994,
+    0.9992615860965762,
+    1.0002829160424793,
+    0.9999538792871719,
+    1.000453491313777,
+    0.999749988964941,
+    1.0004638192265354,
+    1.0004090597053168,
+    0.9991958214378117,
+    1.0003911859233157
+  ],
+  "tokens": 0
+}
