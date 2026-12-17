@@ -1,0 +1,114 @@
+{
+  "design": {
+    "agents": [
+      "minimal",
+      "evolution",
+      "portfolio",
+      "oe_database"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      16
+    ],
+    "files": {
+      "challenge/__init__.py": "252c665df8585a227ae4837a3602c160478bb52d546510eca7fd79db5276366c",
+      "challenge/__main__.py": "c58a55f099f4f292b8034ad752be291a74d2e5cbabfcd619f0ee028f2b68f5fc",
+      "challenge/chooser.py": "e5b39318afec2f1667efd356cf49fc556833dc89eaa2733d3f338a0e38945955",
+      "challenge/continuation.py": "1186e692f14aa745d281ffbd40a1244bd8f1162553ff160495fa243afe4f11ac",
+      "challenge/design.md": "a3a86b70a04e7048625eb64ae6a0b00bfb76acf38debc5a397eb6770abdb6f09",
+      "challenge/development.py": "5288448223e0073e07feeb3dd5b7f6c72a37a01b18d46f2e074492c98aa7f6bb",
+      "challenge/evaluate.py": "a761ba392d1f5b260bcad1d93bc38b23de8e92bd8c8295c93d094c893cd0de50",
+      "challenge/journal.py": "aa54a2d826501a070840b74992e26494451865fdb9b5073c80db975bd569bf78",
+      "challenge/rebuild.py": "284a06fcc6fffb69a49207f0b086f06f6e0965b74bff352ffc0a28ed6a6d0b39",
+      "challenge/report.py": "2ac5f93979ca73ae077bd35ef9d46e90a6fcafb46f906fccf0b3c333788949ad",
+      "challenge/reservation.json": "da8bdbade21f713c47485f815118babeb0bc8d493d5f3028660138d5897e9967",
+      "challenge/runs.py": "34b132172c5e2d447ce74fa6678222422176840bdc6832915c90e38190a08646",
+      "challenge/seal.py": "841614ae10bd4992b51b6bfd05e3fd72f27033649189d6c61154e444c4d4a682",
+      "tests/test_challenge.py": "21536f0b18a74025b98738231a458de8d125c60167a9fd3577d0aaa6b97bd1d8",
+      "traces/challenge/development/46001-255-0.json.gz": "e79ac900361f02549348242c627a46dd17ef4dfd00e7fa1b21d5b2d276608697",
+      "traces/challenge/development/46001-255-35.json.gz": "160d2680b13c7f2f3e42eeec73453b0f5ac1576787b529932a4b3a89bad30fbe",
+      "traces/challenge/development/46001-255-75.json.gz": "54326ac6013b31c09d97ecfc613f545a70b20cd56ad52e6c6fde62287cb8b9c2",
+      "traces/challenge/development/46001-283-0.json.gz": "b4238030cb0a64a6a6c60181c3a881dc23328657436701f2020752b5d1cd3e36",
+      "traces/challenge/development/46001-283-35.json.gz": "e4fa1987833f88ecc8c7bd1ffbfee6576e7f69281db5990cca58655c07bd29d1",
+      "traces/challenge/development/46001-283-75.json.gz": "219a54b71d4393f483a1bf8e33a635fec4880e57ba3150233e7976b4a2de0aa4",
+      "traces/challenge/development/46011-255-0.json.gz": "ccdb739a9df2256160bebe3b03ae3c6961430b29e9b35cf9c56bc21e42a3bfb3",
+      "traces/challenge/development/46011-255-35.json.gz": "605b3e2e6bca4de4ecb362e6f735f961e39088fa618a09c320e3bbe6c039014b",
+      "traces/challenge/development/46011-255-75.json.gz": "c460d58c90169901b8b03f16cd262d4628f756d8a3b3b72c2ef736a6aaeae9ba",
+      "traces/challenge/development/46011-283-0.json.gz": "2bf4a3913bd36a5e3587076a7ea74d29cfb86cce116c72baae030e064c54b172",
+      "traces/challenge/development/46011-283-35.json.gz": "bf2e72f22edf6a2bc0bda45ce1abc7e781580bffc8f3c41d7e48f9e9c312ca8a",
+      "traces/challenge/development/46011-283-75.json.gz": "d27f3e3c8655ac20b61240db81ae0fda8ba9820c7b37fcd76d798a5883dcbbff",
+      "traces/challenge/development/46117-255-0.json.gz": "dacaf89b06b669654828f32196f0afac1dab575c9ae2ed1d9c846e9cc4a24cbc",
+      "traces/challenge/development/46117-255-35.json.gz": "9f0827b8759a9dede30d048a12eba6bfeeeffbd84f814bb0cc033c34015b0d89",
+      "traces/challenge/development/46117-255-75.json.gz": "a83787c09e784e5bd6cd3ded093dc4a7fcddfd43ff831fed9297f651aff2cdd2",
+      "traces/challenge/development/46117-283-0.json.gz": "49eef298d59b1d8d98d315447284091d4a2ff5ac88696b5347b78e959a9adb16",
+      "traces/challenge/development/46117-283-35.json.gz": "310617cb8e3656f10fe402966c46c94f037e4033ebf21535170e58eb9def7215",
+      "traces/challenge/development/46117-283-75.json.gz": "da12b8a6a2b86200b587a0ade072776403a6918ad5fe9d194740f5c8c5c8ed99",
+      "traces/challenge/development/selected.json": "28ccb38c613f783c74384e51b0e49eb6b0860d06b135df7f06cb85d5ccec0a89"
+    },
+    "methods": [
+      "budgeted",
+      "allocation",
+      "minimal",
+      "evolution",
+      "portfolio",
+      "oe_database",
+      "kt_mls",
+      "scratch",
+      "forced",
+      "fixed",
+      "autotune",
+      "gp",
+      "specs",
+      "atlas",
+      "atlas_no_model",
+      "atlas_full",
+      "atlas_sparse"
+    ],
+    "point": 16,
+    "previous": "f9cec43473703f35ad589263693997ad56631df6f79df0d8e6c95e177629b8b9",
+    "profiles": {
+      "B200": {
+        "bandwidth": 8000,
+        "compute_capability": "10.0",
+        "fp32": 75,
+        "note": "One-eighth of the nominal eight-device HGX B200 FP32 total and DGX B200 HBM3e bandwidth. The composite descriptor is an approximation.",
+        "seeds": [
+          125995133,
+          67863548,
+          77930403,
+          243043049
+        ],
+        "sources": [
+          "https://www.nvidia.com/en-us/data-center/hgx/",
+          "https://www.nvidia.com/en-us/data-center/dgx-b200/"
+        ],
+        "vendor": "NVIDIA",
+        "wave": 32
+      },
+      "RTXPRO6000SE": {
+        "bandwidth": 1597,
+        "compute_capability": "12.0",
+        "fp32": 120,
+        "note": "RTX PRO 6000 Blackwell Server Edition",
+        "seeds": [
+          247691859,
+          214408595,
+          104345797,
+          141964771
+        ],
+        "sources": [
+          "https://www.nvidia.com/en-us/data-center/rtx-pro-6000-blackwell-server-edition/"
+        ],
+        "vendor": "NVIDIA",
+        "wave": 32
+      }
+    },
+    "selected": {
+      "rank_weight": 0.35,
+      "target_s": 283.0
+    }
+  },
+  "root": "d33955ed5e953addd559b408f72f03df39aeb39ed73c2898c9265b1fdc8e9fcc",
+  "source_commit": "6566a044f8ae6504f76d2ccee58f7199de7c832d"
+}
