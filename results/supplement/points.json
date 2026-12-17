@@ -1,0 +1,247 @@
+{
+  "paired": {
+    "kt_mls": {
+      "coverage_ci": [
+        0.0,
+        0.0
+      ],
+      "coverage_diff": 0.0,
+      "speed_ci": [
+        0.992681070333845,
+        1.0003839309328406
+      ],
+      "speed_ratio": 0.9976313247660745
+    },
+    "oe_database": {
+      "coverage_ci": [
+        0.0,
+        0.125
+      ],
+      "coverage_diff": 0.041666666666666664,
+      "speed_ci": [
+        0.9928401559442211,
+        1.015896446668348
+      ],
+      "speed_ratio": 1.0029176378765248
+    }
+  },
+  "points": [
+    {
+      "accepted": 4,
+      "attempts": 96,
+      "checkpoint": 4,
+      "cold_first_seconds": 8.214469952210685,
+      "cold_modeled_gpu_hours": 0.05806125218565992,
+      "count": 24,
+      "coverage": 0.16666666666666666,
+      "failed": 5,
+      "first_tokens": 0,
+      "gpu_seconds": 209.02050786837572,
+      "hundred_uses_modeled_gpu_hours": 0.05806125218565992,
+      "inference_wall_s": 0,
+      "marginal_first_seconds": 8.214469952210685,
+      "model_calls": 0,
+      "modeled_gpu_hours": 0.05806125218565992,
+      "per_task_s": 8.709187827848988,
+      "per_task_tokens": 0.0,
+      "policy": "kt_mls",
+      "probe_seconds": 0,
+      "source_seconds": 0.0,
+      "speed": 1.0108399877462664,
+      "ten_uses_modeled_gpu_hours": 0.05806125218565992,
+      "tokens": 0,
+      "total_gpu_limit_s": 768,
+      "total_token_limit": 1536,
+      "with_archive_s": {
+        "1": 209.02050786837572,
+        "10": 209.02050786837572,
+        "100": 209.02050786837572
+      }
+    },
+    {
+      "accepted": 6,
+      "attempts": 192,
+      "checkpoint": 8,
+      "cold_first_seconds": 15.380986427048164,
+      "cold_modeled_gpu_hours": 0.10451377126664597,
+      "count": 24,
+      "coverage": 0.25,
+      "failed": 7,
+      "first_tokens": 0,
+      "gpu_seconds": 376.2495765599255,
+      "hundred_uses_modeled_gpu_hours": 0.10451377126664597,
+      "inference_wall_s": 0,
+      "marginal_first_seconds": 15.380986427048164,
+      "model_calls": 0,
+      "modeled_gpu_hours": 0.10451377126664597,
+      "per_task_s": 15.677065689996896,
+      "per_task_tokens": 0.0,
+      "policy": "kt_mls",
+      "probe_seconds": 0,
+      "source_seconds": 0.0,
+      "speed": 1.0199126293850895,
+      "ten_uses_modeled_gpu_hours": 0.10451377126664597,
+      "tokens": 0,
+      "total_gpu_limit_s": 1536,
+      "total_token_limit": 3072,
+      "with_archive_s": {
+        "1": 376.2495765599255,
+        "10": 376.2495765599255,
+        "100": 376.2495765599255
+      }
+    },
+    {
+      "accepted": 7,
+      "attempts": 384,
+      "checkpoint": 16,
+      "cold_first_seconds": 20.003402203930825,
+      "cold_modeled_gpu_hours": 0.1847489094854491,
+      "count": 24,
+      "coverage": 0.2916666666666667,
+      "failed": 21,
+      "first_tokens": 0,
+      "gpu_seconds": 665.0960741476167,
+      "hundred_uses_modeled_gpu_hours": 0.1847489094854491,
+      "inference_wall_s": 0,
+      "marginal_first_seconds": 20.003402203930825,
+      "model_calls": 0,
+      "modeled_gpu_hours": 0.1847489094854491,
+      "per_task_s": 27.712336422817362,
+      "per_task_tokens": 0.0,
+      "policy": "kt_mls",
+      "probe_seconds": 0,
+      "source_seconds": 0.0,
+      "speed": 1.0336592076254734,
+      "ten_uses_modeled_gpu_hours": 0.1847489094854491,
+      "tokens": 0,
+      "total_gpu_limit_s": 3072,
+      "total_token_limit": 6144,
+      "with_archive_s": {
+        "1": 665.0960741476167,
+        "10": 665.0960741476167,
+        "100": 665.0960741476167
+      }
+    },
+    {
+      "accepted": 1,
+      "attempts": 96,
+      "checkpoint": 4,
+      "cold_first_seconds": 8.321958408328431,
+      "cold_modeled_gpu_hours": 0.05786710388134087,
+      "count": 24,
+      "coverage": 0.041666666666666664,
+      "failed": 9,
+      "first_tokens": 110,
+      "gpu_seconds": 208.32157397282714,
+      "hundred_uses_modeled_gpu_hours": 0.05786710388134087,
+      "inference_wall_s": 589.6592691250116,
+      "marginal_first_seconds": 8.321958408328431,
+      "model_calls": 6,
+      "modeled_gpu_hours": 0.05786710388134087,
+      "per_task_s": 8.68006558220113,
+      "per_task_tokens": 27.5,
+      "policy": "oe_database",
+      "probe_seconds": 0,
+      "source_seconds": 0.0,
+      "speed": 1.0025214261340936,
+      "ten_uses_modeled_gpu_hours": 0.05786710388134087,
+      "tokens": 660,
+      "total_gpu_limit_s": 768,
+      "total_token_limit": 1536,
+      "with_archive_s": {
+        "1": 208.32157397282714,
+        "10": 208.32157397282714,
+        "100": 208.32157397282714
+      }
+    },
+    {
+      "accepted": 2,
+      "attempts": 192,
+      "checkpoint": 8,
+      "cold_first_seconds": 12.29490455290259,
+      "cold_modeled_gpu_hours": 0.09651889027078538,
+      "count": 24,
+      "coverage": 0.08333333333333333,
+      "failed": 14,
+      "first_tokens": 279,
+      "gpu_seconds": 347.46800497482735,
+      "hundred_uses_modeled_gpu_hours": 0.09651889027078538,
+      "inference_wall_s": 1465.6540333340236,
+      "marginal_first_seconds": 12.29490455290259,
+      "model_calls": 12,
+      "modeled_gpu_hours": 0.09651889027078538,
+      "per_task_s": 14.477833540617807,
+      "per_task_tokens": 69.83333333333333,
+      "policy": "oe_database",
+      "probe_seconds": 0,
+      "source_seconds": 0.0,
+      "speed": 1.0052176854456174,
+      "ten_uses_modeled_gpu_hours": 0.09651889027078538,
+      "tokens": 1676,
+      "total_gpu_limit_s": 1536,
+      "total_token_limit": 3072,
+      "with_archive_s": {
+        "1": 347.46800497482735,
+        "10": 347.46800497482735,
+        "100": 347.46800497482735
+      }
+    },
+    {
+      "accepted": 6,
+      "attempts": 384,
+      "checkpoint": 16,
+      "cold_first_seconds": 24.12685374462504,
+      "cold_modeled_gpu_hours": 0.17293028225571686,
+      "count": 24,
+      "coverage": 0.25,
+      "failed": 24,
+      "first_tokens": 447,
+      "gpu_seconds": 622.5490161205806,
+      "hundred_uses_modeled_gpu_hours": 0.17293028225571686,
+      "inference_wall_s": 2391.587432751039,
+      "marginal_first_seconds": 24.12685374462504,
+      "model_calls": 18,
+      "modeled_gpu_hours": 0.17293028225571686,
+      "per_task_s": 25.939542338357526,
+      "per_task_tokens": 111.79166666666667,
+      "policy": "oe_database",
+      "probe_seconds": 0,
+      "source_seconds": 0.0,
+      "speed": 1.0282108577165239,
+      "ten_uses_modeled_gpu_hours": 0.17293028225571686,
+      "tokens": 2683,
+      "total_gpu_limit_s": 3072,
+      "total_token_limit": 6144,
+      "with_archive_s": {
+        "1": 622.5490161205806,
+        "10": 622.5490161205806,
+        "100": 622.5490161205806
+      }
+    }
+  ],
+  "primary_unchanged": true,
+  "rebuilds": [
+    {
+      "checkpoint": 4,
+      "checks": 124,
+      "full_size": 14,
+      "peak_error_fraction": 0.00494780281491,
+      "schedules": 11
+    },
+    {
+      "checkpoint": 8,
+      "checks": 145,
+      "full_size": 15,
+      "peak_error_fraction": 0.00538879282486,
+      "schedules": 13
+    },
+    {
+      "checkpoint": 16,
+      "checks": 145,
+      "full_size": 15,
+      "peak_error_fraction": 0.00509641159714,
+      "schedules": 13
+    }
+  ],
+  "study": "post-freeze simulation"
+}

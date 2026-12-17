@@ -1,0 +1,28 @@
+{
+  "already_observed": [
+    "H100 primary scenario",
+    "W7800 archive",
+    "first H100 repeat"
+  ],
+  "comparison": "Fix each independent search agent at its 16-attempt operating point. Compare every condition to that same point. Report the intersection against minimal prompting, portfolio, evolution and the OpenEvolve adapter within each draw, with and without the source archive. Report all three draws.",
+  "constraints": "Same 24 tasks, 21 legal schedules, two simulated reference kernels, costs, errors and held-out gates. No Ada evaluations until a separate software and design freeze. Future physical measurements are outside this endpoint.",
+  "development": "Use the W6600 scenario and original source archive only for selecting the new policy.",
+  "endpoint": "Prospective follow-up simulation only",
+  "holdout": {
+    "bandwidth": 1008,
+    "family": "Ada Lovelace",
+    "fp32": 82.6,
+    "profile": "RTX4090",
+    "source": "https://images.nvidia.com/aem-dam/Solutions/geforce/ada/nvidia-ada-gpu-architecture.pdf#page=30",
+    "vendor": "NVIDIA",
+    "wave": 32
+  },
+  "intent": "Learn how to spend a limited trial budget across related shapes without paying for language model requests.",
+  "original": "794d8870a562a99959fd63e44c8e590a7b406461f362236b536b3741a6e61fac",
+  "seeds": [
+    1652843696,
+    1486247482,
+    1377674375
+  ],
+  "utc": "2026-12-17T08:47:03+00:00"
+}
