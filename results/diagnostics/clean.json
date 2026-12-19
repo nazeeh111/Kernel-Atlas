@@ -1,0 +1,49 @@
+{
+  "application": {
+    "calls": null,
+    "saving_us_per_call": -2566.0619999999994,
+    "upfront_s": 160.09065383201232
+  },
+  "checked_distances": 9804400,
+  "code": "b256w4s",
+  "digit_queries": 127,
+  "digits": {
+    "calls": null,
+    "saving_us_per_call": -1257.5,
+    "upfront_s": 104.65867362500285
+  },
+  "digits_block5_ratio": [
+    0.025454157768115538,
+    0.09504943653690316
+  ],
+  "gpu_action": "keep",
+  "graph_block5_ratio": [
+    0.24536524869047355,
+    0.7545471588234128
+  ],
+  "modeled_application": {
+    "calls": 347142299,
+    "saving_us_per_call": 0.5908429791817582,
+    "upfront_s": 205.10658963760613
+  },
+  "ptx": {
+    "sm_100": 4,
+    "sm_120": 4,
+    "sm_89": 4,
+    "sm_90": 4
+  },
+  "revision": "6536ce7b0776290bdc792dcebeda3c6d76a6b367",
+  "scope": "host timing and functional checks only",
+  "standalone": {
+    "calls": null,
+    "saving_us_per_call": -13252.542,
+    "upfront_s": 348.4596605830011
+  },
+  "tiles": {
+    "checked_binary_hashes": 4,
+    "gpu_action": "keep",
+    "instrumented": 36,
+    "paired_ptx": 14
+  },
+  "verified_gpu_savings": null
+}

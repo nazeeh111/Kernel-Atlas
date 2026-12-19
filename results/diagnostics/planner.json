@@ -1,0 +1,10 @@
+{
+  "charged_failures": 0,
+  "gpu_action": "keep",
+  "lock": "cf3b79ceed6b8ca7a7abc45e48b54b20b58d93e526fb3ff0bc01e4e0fdb006e7",
+  "logical_tickets": 43680,
+  "profiles": 65,
+  "requests": 1560,
+  "scope": "post-study API check against the historical orders",
+  "task_results": 9360
+}

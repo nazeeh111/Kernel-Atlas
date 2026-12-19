@@ -1,0 +1,83 @@
+{
+  "audit_cases": 36,
+  "hardware_action": "keep",
+  "scope": "CPU simulation of transferred tile and host baselines",
+  "summary": {
+    "distance": {
+      "kernel": {
+        "comparisons": {
+          "compiled": {
+            "lower": 0.8783182947561136,
+            "median_us": 1679.125,
+            "passes": false,
+            "ratio": 1.9923016022620168
+          }
+        },
+        "generated_us": 1262.291,
+        "incumbent": "compiled",
+        "incumbent_us": 1679.125,
+        "pairs": 41,
+        "passes": false
+      },
+      "pipeline": {
+        "comparisons": {
+          "compiled": {
+            "lower": 1.945520614091638,
+            "median_us": 1733.458,
+            "passes": true,
+            "ratio": 2.054685727252099
+          }
+        },
+        "generated_us": 724.25,
+        "incumbent": "compiled",
+        "incumbent_us": 1733.458,
+        "pairs": 41,
+        "passes": true
+      }
+    },
+    "gemm": {
+      "kernel": {
+        "comparisons": {
+          "accelerate": {
+            "lower": 0.014868561912691805,
+            "median_us": 18.083,
+            "passes": false,
+            "ratio": 0.01985690158145248
+          },
+          "compiled": {
+            "lower": 1.914321035188731,
+            "median_us": 7181.292,
+            "passes": true,
+            "ratio": 4.133264044134297
+          }
+        },
+        "generated_us": 815.083,
+        "incumbent": "accelerate",
+        "incumbent_us": 18.083,
+        "pairs": 41,
+        "passes": false
+      },
+      "pipeline": {
+        "comparisons": {
+          "accelerate": {
+            "lower": 0.009153174940176128,
+            "median_us": 34.625,
+            "passes": false,
+            "ratio": 0.04000465170368647
+          },
+          "compiled": {
+            "lower": 1.4958806509945752,
+            "median_us": 1426.041,
+            "passes": true,
+            "ratio": 1.8530588938746706
+          }
+        },
+        "generated_us": 959.958,
+        "incumbent": "accelerate",
+        "incumbent_us": 34.625,
+        "pairs": 41,
+        "passes": false
+      }
+    }
+  }
+}

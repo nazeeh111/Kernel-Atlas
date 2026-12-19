@@ -1,0 +1,103 @@
+{
+  "checked_calls": 400,
+  "checked_distances": 9804400,
+  "correct_labels": 110,
+  "eligible": false,
+  "fresh_builds": [
+    {
+      "comparisons": {
+        "accelerate": {
+          "lower": 0.007788031631962268,
+          "median_us": 79,
+          "passes": false,
+          "ratio": 0.09243062290286946
+        },
+        "compiled": {
+          "lower": 0.251083589696791,
+          "median_us": 630.708,
+          "passes": false,
+          "ratio": 0.5020899867696524
+        },
+        "scalar": {
+          "lower": 1.1193438831405966,
+          "median_us": 11301,
+          "passes": true,
+          "ratio": 2.572700721431196
+        }
+      },
+      "generated_us": 6024.75,
+      "incumbent": "accelerate",
+      "incumbent_us": 79,
+      "pairs": 41,
+      "passes": false
+    },
+    {
+      "comparisons": {
+        "accelerate": {
+          "lower": 0.03888047879399958,
+          "median_us": 79.666,
+          "passes": false,
+          "ratio": 0.09534019439679817
+        },
+        "compiled": {
+          "lower": 0.2638236932842742,
+          "median_us": 339.583,
+          "passes": false,
+          "ratio": 0.40609397024275645
+        },
+        "scalar": {
+          "lower": 0.627150780343093,
+          "median_us": 1387.584,
+          "passes": false,
+          "ratio": 1.3511966449207828
+        }
+      },
+      "generated_us": 1009.542,
+      "incumbent": "accelerate",
+      "incumbent_us": 79.666,
+      "pairs": 41,
+      "passes": false
+    }
+  ],
+  "gpu_action": "keep",
+  "gpu_hours": null,
+  "host_payback": {
+    "calls": null,
+    "saving_us_per_call": -1257.5,
+    "upfront_s": 104.65867362500285
+  },
+  "kernel": "e3939363eb48a95318a28d6cfcc0ecbed388035f616f943130b01e62abbd0dc0",
+  "paired_block_interval": [
+    0.025454157768115538,
+    0.09504943653690316
+  ],
+  "pooled": {
+    "comparisons": {
+      "accelerate": {
+        "lower": 0.03888047879399958,
+        "median_us": 79.146,
+        "passes": false,
+        "ratio": 0.09503754250323973
+      },
+      "compiled": {
+        "lower": 0.3359267463894574,
+        "median_us": 344.396,
+        "passes": false,
+        "ratio": 0.46514658471178677
+      },
+      "scalar": {
+        "lower": 1.101946344684934,
+        "median_us": 2748.2709999999997,
+        "passes": true,
+        "ratio": 1.582518257058979
+      }
+    },
+    "generated_us": 1336.646,
+    "incumbent": "accelerate",
+    "incumbent_us": 79.146,
+    "pairs": 82,
+    "passes": false
+  },
+  "queries": 127,
+  "scope": "host nearest-neighbor diagnostic, existing source archive"
+}

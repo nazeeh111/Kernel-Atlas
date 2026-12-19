@@ -1,0 +1,18 @@
+{
+  "build_s": 3.053667416999815,
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "flags": [
+    "-std=c++17",
+    "-x",
+    "cuda",
+    "--cuda-device-only",
+    "-nocudainc",
+    "-nocudalib",
+    "--cuda-gpu-arch=sm_80",
+    "-O2",
+    "-ffp-contract=off",
+    "-S",
+    "-emit-llvm"
+  ],
+  "llc": "07ba92b98ccf4318ef42477ab16f2e0eea9845a8517f5a3d5e707ca05ec58a4e"
+}

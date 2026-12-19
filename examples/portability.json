@@ -1,0 +1,36 @@
+{
+  "budget": 24,
+  "device": {
+    "cu": 40,
+    "mhz": 824,
+    "vendor": "Amd"
+  },
+  "observations": [
+    {
+      "duration": 0.146,
+      "ticket": "99fd4245ede42c6d3ce4a46de9867f6f58f3e1c4bc06040a6cada4ce9068662d"
+    },
+    {
+      "duration": 0.157,
+      "ticket": "2fac08e35004a78973c7ecaaf4530bc6fcd1aa229b5973d1d6e6e7889234352d"
+    },
+    {
+      "duration": 0.195,
+      "ticket": "513b483cabb795cf289dd4b55118fdc6de328ae574d0305f69ab72af38e1dafa"
+    },
+    {
+      "duration": 0.278,
+      "ticket": "4d6d7c5a948df54bd5b183c8db45eb4323938b8fc032a1e24c1c20cab92b380f"
+    },
+    {
+      "duration": 0.301,
+      "ticket": "2726e6c845cea4345cf7d191cba9814bd9a22678303686ce1154160cca71ff6b"
+    },
+    {
+      "duration": 0.427,
+      "ticket": "6a4a28f554d2a2b9d86f3fae3250373f72f83196797e0b0fdd46958c5b10dc3b"
+    }
+  ],
+  "regime": "familiar",
+  "strategy": "probes"
+}
