@@ -75,7 +75,7 @@ def sim_table(result):
     yield r"\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}\toprule"
     yield r"& \multicolumn{3}{c}{Suite speed $S$} & \multicolumn{4}{c}{At eight attempts per task}\\"
     yield r"\cmidrule(lr){2-4}\cmidrule(l){5-8}"
-    yield r"Search policy & 4 & 8 & 16 & Accept & GPU-s & Tokens & Fails\\\midrule"
+    yield r"Search policy & 4 & 8 & 16 & Accept & \shortstack{Modeled\\worker-seconds} & Tokens & Fails\\\midrule"
     for mode in SIM_ORDER:
         if (mode, 8) not in pairs:
             continue
@@ -195,7 +195,7 @@ def frontier(result):
     panels = [
         (
             "A. Search cost",
-            "GPU time / reference",
+            "Modeled worker time / reference",
             "Tokens / reference",
             lambda r: r["gpu_seconds"] / reference["gpu_seconds"],
             lambda r: r["tokens"] / reference["tokens"],
@@ -226,10 +226,10 @@ def frontier(result):
             xticks = range(0, int(xmax) + 1, 2 if xmax <= 10 else 4)
             yticks = [1 + i * step for i in range(int((ymax - 1) / step) + 1)]
 
-        def X(v):
+        def X(v, x0=x0, w=w, xmin=xmin, xmax=xmax):
             return x0 + w * (v - xmin) / (xmax - xmin)
 
-        def Y(v):
+        def Y(v, y0=y0, h=h, ymin=ymin, ymax=ymax):
             return y0 + h * (v - ymin) / (ymax - ymin)
 
         if i == 0:

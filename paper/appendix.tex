@@ -1,0 +1,59 @@
+\appendix
+\section{Reproduction details}
+\label{sec:details}
+
+\paragraph{Feature map.}
+For a simulated task with shape $(m,n,k)$ and stride $s$, we use base-two logarithms of $mn,k,s,B,w$ and a binary indicator for the striped layout. Let $\Delta$ denote a coordinate difference. The distance is
+\begin{align}
+ D(x,x')={}&(\Delta\log_2(mn))^2/24+(\Delta\log_2 k)^2/20
+ +0.55(\Delta\log_2 s)^2+0.60(\Delta\log_2 B)^2 \notag\\
+ &+0.50(\Delta\log_2 w)^2+0.75(\Delta\mathrm{stripe})^2
+ +0.7\,\mathbf{1}[\text{family changes}]\notag\\
+ &+2.5\,\mathbf{1}[\text{class changes}]+\|\Delta e\|_2^2.
+\end{align}
+Operator-specific coordinates $e$ are empty for the generated grid. In replay, each family occupies its own coordinate subspace. Block and tile areas give common coordinates. Matrix vector widths, shared-memory flags, tile-axis lengths, padding and unrolling are examples of family-specific coordinates. The induced squared Euclidean distance allows the Gaussian covariance to compare disjoint operator spaces without treating unrelated tuning axes as identical.
+
+\paragraph{Timing model.}
+The nominal H100-like profile is a descriptor, independent of the hidden efficiency draws. The simulator starts at a $3.2\,\mu\mathrm{s}$ launch cost scaled by a uniform factor from $0.8$ to $1.2$. It samples a preferred block from $\{64,128,256\}$ and width from $\{2,4,8\}$. With $g=\lceil mn/(Bw)\rceil$, nominal FP32 rate $f$ in TFLOP/s and warp width $h$, define
+\begin{align}
+ u &= \operatorname{clip}\big(8gB/(2200\sqrt f\,h),0.22,1\big),&
+ i &= 1-0.35\exp(1-w),\\
+ p &= \max(1,(16+aw)B/11264),&
+ \ell &= \exp\left(-.056|\log_2(B/B_*)|-.045|\log_2(w/w_*)|\right).
+\end{align}
+Here $a=6$ for the two matrix families and $3$ otherwise. Efficiency is $0.9ui\ell\exp(\epsilon)/p$, clipped to $[0.04,0.97]$. Independent device, family--schedule and task--schedule terms have log-scale standard deviations $0.07$, $0.064$ and $0.037$. Trial-level multiplicative jitter is shared within a triplet and independently perturbed per launch. Timing draws are keyed by schedule, task, phase, device and seed. Discovery within a phase shares observations across policies. A gate phase includes its checkpoint and build number. A scoring phase includes the checkpoint. A change of checkpoint therefore changes the timing block.
+
+Input stride multiplies the traffic term by $1+0.36(s-1)$. Packed coarsening adds a factor $1+0.085\log_2 w$ and the simple transpose incurs a factor of $2.1$. Matrix kernels pay at least $4mn(1+2k/(8\sqrt{w}))$ bytes, with a throughput factor $0.62$ applied to the compute ceiling. The SiLU workload charges seven times its nominal arithmetic count for transcendental work. A vendor composition for a fused task uses two launches and $1.55$ times the base traffic. Reference efficiency coefficients range from 0.49 to 0.86 before a small log-normal perturbation and a grid-size adjustment. These choices create testable opportunity costs and blind spots. They are not fitted descriptions of vendor code.
+
+\paragraph{Sampling and cost.}
+A total of 1,152 development rows from two familiar operators define the empirical source distributions. The binary build-failure model uses the unusable-row proportion times $0.25+0.75(B/128)(w/4)$ with a cap of $0.22$. The minimum per-launch log jitter is 0.015. The compilation distribution is drawn independently of latency. Its bounds and the different reference assumptions can materially affect ordering by cost. All modeled worker times use seconds internally. We divide by 3,600 for hours.
+
+The replay catalog uses the tagged input tuples at snapshot \texttt{ca104e9}~\cite{fair}. The separate Turing analysis uses clock-normalized bus widths and core counts from the manufacturer~\cite{turing}. The sorting key for the initial replay is SHA-256 of \texttt{atlas:v1:} followed by the lowercase family name, a colon and the comma-separated parameter tuple. The development cards include 15 rows with seven repeats and eight failed rows with stale sample vectors. Explicit upstream failure labels and insufficient prefixes are charged and cannot win. In 22 otherwise usable rows the reported mean did not match the 32-sample mean at the declared tolerance. We preserve both and use the raw observations. If a score suffix is missing, the incumbent stays in place and the forecast aggregate is withheld.
+
+\paragraph{Implementation checks.}
+Each generated kernel has an FP32 contract with a separate double-precision oracle. The absolute tolerance is $2\cdot10^{-5}$ plus $3\cdot10^{-5}$ times the magnitude of the reference. For dot products we add $(k+1)2^{-23}\sum_j|x_j y_j|$ to accommodate cancellation. The test harness checks error bounds, input immutability, output guards, complete coverage and the expected entry point. It exercises zero, alternating, high-dynamic-range and random inputs at strides one through three. The finite input contract excludes exceptional values and arithmetic overflow.
+
+The host adapter replaces the two CUDA thread identifiers with integer arguments and maps the external exponential to the host math library. It rejects unsupported cross-thread operations. This verifies lane-local semantics after device-front-end compilation. It cannot reveal scheduler behavior, PTX assembly failures, device-specific math differences or hardware memory violations. The optional live evaluator separately requires synchronized CUDA timing, explicit profiler evidence and clean device sanitizer runs.
+
+\paragraph{Audit boundary.}
+The functional interpreter executes only the lane-local instructions present in the compiled catalog. Integer address tracking rejects invalid loads, guard accesses, repeated stores and incomplete coverage. It rounds arithmetic to FP32 and uses a rounded host exponential for the unresolved device math symbol \texttt{\_\_nv\_expf}. The PTX modules are intermediate compiler outputs. The hardware path would still require a loadable target binary, the expected profiler event, clean memory, race, initialization and synchronization checks, and two independent timing comparisons on the target.
+
+\paragraph{Reproducibility.}
+The original protocol and source archive were frozen in revision \texttt{7652928}, before access to the two target endpoints. The archive was imported by matching the original Git object identifiers and configuration keys. A whole-object reader accommodated multiline JSON in the W7800 files. We reimported the 20 earlier panels with this reader and obtained exact equality. A separate audit checked all 24 panels, including 3,456 configurations and 108,745 raw sample values. The original reporting driver compared sorted JSON keys to the protocol order. Its replacement validates the family set and restores that order before comparison. The scoring arithmetic is unchanged.
+
+\paragraph{Access chronology and complete comparisons.}
+On 19 December 2026 we committed the
+\href{https://github.com/nazeeh111/Kernel-Atlas/commit/bb85eb7645b15aa8ee82c7ae7fc5e9e2e0f89f4f}{cross-vendor reservation}
+and the \href{https://github.com/nazeeh111/Kernel-Atlas/commit/73256de5dc298d50cc578b738bd6eab4a1a562ba}{protocol and source freeze}
+before opening calibration at 16:41 UTC. We committed the
+\href{https://github.com/nazeeh111/Kernel-Atlas/commit/0eacf25e266718cc4a949bbdc11c4646e0655211}{predictions and trial orders}
+before opening the scored measurements at 16:46 UTC.
+The \href{https://github.com/nazeeh111/Kernel-Atlas/tree/374268e823cad6e1e94f66c3e0a775ac5a556921/traces/portability}{access records and timing extracts}
+document the procedure. The \href{https://github.com/nazeeh111/Kernel-Atlas/commit/044228779303ecb4451f8f2d0cd5dcf2bcea7dec}{operator reservation} and \href{https://github.com/nazeeh111/Kernel-Atlas/commit/182d1483dd42b4fe6c51659e29a123bd54afa5cb}{second forecast commitment} preceded the \href{https://github.com/nazeeh111/Kernel-Atlas/tree/40fbc7af26d333d812b9dfa9df3f888781ced5af/traces/unseen}{operator opening} at 18:08 UTC. There was no independent custodian.
+For the simulations, the
+\href{https://github.com/nazeeh111/Kernel-Atlas/tree/6536ce7b0776290bdc792dcebeda3c6d76a6b367/results/challenge}{matched-cap controls and intervals},
+\href{https://github.com/nazeeh111/Kernel-Atlas/tree/6536ce7b0776290bdc792dcebeda3c6d76a6b367/results/frontiers}{all priced points and comparisons}
+and \href{https://github.com/nazeeh111/Kernel-Atlas/tree/6536ce7b0776290bdc792dcebeda3c6d76a6b367/results/billing}{inference and worker ledgers}
+include all failed comparisons and fallbacks. The
+\href{https://github.com/nazeeh111/Kernel-Atlas/tree/bdc2561782ad6f78139b311177028a4a79dcb348/results/diagnostics}{reselected controls and prices}
+cover all 693 paired equal-cap contrasts. The \href{https://github.com/nazeeh111/Kernel-Atlas/tree/6ccb24204c83f6dcbc468e05ba8f7f199a49dc24/traces/inference-check}{second inference ledger} and \href{https://github.com/nazeeh111/Kernel-Atlas/blob/6ccb24204c83f6dcbc468e05ba8f7f199a49dc24/results/diagnostics/duration.csv}{per-profile duration prices} support the separate cost checks.

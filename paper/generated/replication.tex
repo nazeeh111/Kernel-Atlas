@@ -1,0 +1,11 @@
+\begingroup\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+&\multicolumn{2}{c}{Familiar operator} &\multicolumn{2}{c}{Withheld operator} & Probes\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Estimator & MAE & Rank corr. & MAE & Rank corr. & per fold\\\midrule
+Laptop source only & 0.26429 & 0.777 & 0.57236 & 0.119 & 0\\
+Desktop source only & 0.26661 & 0.766 & 0.58147 & 0.076 & 0\\
+Equal weights & 0.25924 & 0.776 & 0.57539 & 0.098 & 0\\
+Hardware weights & 0.25924 & 0.776 & 0.57537 & 0.099 & 0\\
+Fixed calibration & 0.25916 & 0.776 & 0.57553 & 0.099 & 6\\
+Greedy calibration & 0.25953 & 0.776 & 0.57557 & 0.096 & 6\\
+\bottomrule\end{tabular*}\endgroup

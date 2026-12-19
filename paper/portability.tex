@@ -1,0 +1,129 @@
+\section{The price of information across 65 target profiles}
+\label{sec:price}
+
+A probe can lower prediction error yet displace a more useful experiment. To measure both effects on the same inputs, we fixed a new test procedure for the public CLBlast archive~\cite{clblast,clarchive}. CLBlast uses search to choose settings for OpenCL linear algebra kernels~\cite{cltune}. Hochgraf and Pai~\cite{few} use this archive to examine portability across devices and discuss the limitations of its crowdsourced times. We study how to spend a fixed number of target lookups. This acquisition problem differs from choosing a small universal set of versions.
+
+\subsection{Frozen profiles and measurements}
+
+We inspected metadata with numerical responses discarded during parsing. We required eight FP32 implementations with matching kernel, argument and parameter names. Of 136 complete profiles, 117 remained after consolidating repeated names and omitting one name shared between source and test. We used 52 source profiles from NVIDIA SM~7.5, 8.x and 12.x and AMD architecture tags beginning with gfx10, gfx11 and gfx12. We reserved the remaining 65 profiles in seven groups spanning 19 older NVIDIA, 13 other AMD, 13 Intel, 10 Qualcomm, six Arm, three Apple and one Imagination Technologies profile. These labels describe archive records. The physical machines and driver environments were not independently authenticated.
+
+We restricted each implementation to settings that occur exactly once on every selected profile. This conditions on support, removing some failures a real optimizer would face. The archive supplies a single duration per setting and may retain the faster of duplicate submissions. The six scored implementations were transpose (24 settings), padded copy (54), rank-one update (84), matrix multiplication (199), direct matrix multiplication (10) and matrix--vector multiplication (17). Each has one argument tuple. Matrix multiplication uses \(1{,}024^3\) and its direct variant uses \(256^3\). These implementations are related. In particular, padded copy resembles a calibration operator and the two matrix products share a mathematical operation.
+
+\paragraph{Order of access.}
+We trained on 27,664 source measurements. Before observing any target duration we committed the split, estimator, 3\% acceptance threshold, price rules, proposal procedure, development choices and analysis. The two calibration designs use three readings each on ordinary copy and AXPY. They share two reference settings per device, giving ten distinct readings per device across the designs. Each estimator pays for and observes its own six. We committed all 252,200 predicted log gains and the trial orders before decoding any of the 25,220 scored target durations. An independent reader checked the 53,534 extracted values against the pinned compressed object and reconstructed all 21,060 lookup decisions. All retained entries had valid times. The data were public throughout. The ordering of access is documented in Appendix~\ref{sec:details}.
+
+\subsection{An estimator for disjoint operators}
+
+For each setting, represent workgroup size, work per thread and a vector width proxy on base-two log scales. The neutral setting is nearest to \((\log_2 128,\log_2 4,0)\). The response is log duration of that setting minus log duration of an alternative on the same device. The familiar estimator sees source times for all eight implementations. The withheld estimator receives source measurements only for copy and AXPY. It projects their gains to each other operator by a unit-bandwidth Gaussian smoother in these three coordinates and subtracts the predicted neutral value. This masks the six source tables in both estimation and policy selection. The research team had seen the operators during source-only rehearsals. The test therefore evaluates an information restriction on fixed operators.
+
+Let \(W\) be a diagonal matrix of normalized source weights, proportional to \(\exp(-D/2)\). For each source and target pair, \(D\) is one quarter of the squared log-base-two compute-unit ratio plus the squared log-base-two clock ratio and two for differing vendors. A clock of one or less is treated as missing. These imperfect descriptors provide a stronger test of probe value than a comparison with random search alone.
+
+For each calibration operator we measure the neutral setting and the two settings with highest successive conditional variance of source gains. We update the covariance after each selection with regularization \(\lambda=0.04\). Fixed calibration instead takes the first two non-reference settings in a hashed order. Neither design observes the six scoring tasks. Denote the four nontrivial log contrasts by \(z\). Write \(X\) and \(Y\) for the matrices of weighted-mean-centered source contrasts and task responses. With their original means \(\bar x,\bar y\), the prediction is
+\begin{equation}
+ \widehat y=\bar y+(z-\bar x)^{\mathsf T}
+ (X^{\mathsf T}WX+\lambda I)^{-1}X^{\mathsf T}WY .
+\end{equation}
+Here \(\bar y\) and \(\widehat y\) are row vectors. This weighted ridge estimator uses historical covariance across tasks. Variance in the calibration tasks alone gives no assurance of useful covariance with the scored tasks.
+
+\begin{table}[tb]
+\centering
+\caption{Cross-vendor predictions on 390 device--implementation pairs per regime. MAE is mean absolute log-gain error. Best is the geometric mean fraction of the best recorded throughput in the common catalog. Harm counts top choices more than 3\% slower than the neutral setting. The last row swaps probe responses within each hardware group.}
+\label{tab:forecast}
+\input{generated/prediction}
+\end{table}
+
+\paragraph{Predictive value.}
+We averaged absolute log errors over non-reference settings, then equally over operators and devices. For each of 10,000 resamples we drew whole devices with replacement within group, preserving each group's size and pairing all methods. We required the upper one-sided 98.75th percentile of each error difference against hardware weighting and equal source weighting to be negative. This adjusts for four directional comparisons across the two regimes. Intervals condition on these groups and cannot describe variation across new vendors. The singleton contributes no within-group variation.
+
+Both regimes met this prediction criterion (Table~\ref{tab:forecast}). Compared with hardware weighting, error fell by \(0.05853\) with familiar operators (\(15.0\%\), paired 95\% interval for the change \([-0.06780,-0.04896]\)) and by \(0.01166\) with timings withheld (\(2.8\%\), \([-0.01390,-0.00946]\)). The adjusted upper endpoints were \(-0.04751\) and \(-0.00912\). Against equal weighting they were \(-0.03837\) and \(-0.00683\). The variance design improved on hardware weights on 57 and 58 of the 65 profiles, respectively. The average change remained favorable on omitting any one hardware group. Yet in the withheld regime its top choices were harmful on 192 tasks versus 157 for hardware weighting.
+
+\paragraph{Dependence on the operator mix.}
+In a post hoc check, rank-one update alone accounted for 67.8\% and 68.3\% of the summed error reductions. Removing it left improvements of 6.24\% and 1.08\%. Neither improvement reversed on dropping any single operator. Giving each hardware group equal weight changed the full six-operator reductions to 12.3\% and 2.8\%. The larger effect thus depends materially on which workloads receive weight.
+
+\paragraph{Device specificity.}
+One predeclared cyclic reassignment within group raised MAE by \(0.00676\) and \(0.00059\), with both paired intervals including zero. Most of the average improvement over the hardware baseline thus remained after the swap. We examined this further after scoring. We evaluated all 845 within-group recipient--donor pairs per regime and sampled 9,999 random permutations within groups, allowing fixed points. The average errors were 0.34017 and 0.40278. Including the observed assignment, the fractions at least as good as the original were 0.0008 and 0.0573. The familiar predictor has a measurable device-specific component in this diagnostic. The second regime shows less separation. Group membership can capture software and collection differences as well as hardware. Reassignment is not a randomized hardware intervention.
+
+\subsection{Information versus an extra local trial}
+
+Use the best equal-source prediction as the incumbent in each regime. For a device, shift each source vector of candidate gains by the difference between the forecast and its source-weighted mean. Beginning with the incumbent, add the setting with highest weighted positive improvement over the best setting already covered on each source. For shifted source gains \(g_{sj}\) and a portfolio \(A\), this utility is
+\begin{equation}
+ u(j\mid A)=\sum_s W_{ss}\left[g_{sj}-\max_{a\in A}g_{sa}\right]_+ .
+\end{equation}
+No scored time enters the order. A direct portfolio uses the hardware prediction. A calibrated portfolio uses the estimate after six probes. At a budget of 24 lookups, each pays six for the incumbents. Direct search can then try three alternatives per task. Calibration leaves two. The idealized evaluator selects the fastest recorded alternative if it reaches \timesof{1.03} against the incumbent. Otherwise the speed contribution is one. Selection and scoring use the same recorded times. The resulting ratios describe a table oracle and provide no independent correctness or timing confirmation.
+
+\begin{table}[tb]
+\centering
+\caption{Lookup replay at 24 and 48 readings per profile. \(S\) includes fallback and \(n\) counts accepted table entries out of 390. The regimes have different incumbents, so compare policies within columns. A lookup does not measure worker-seconds.}
+\label{tab:lookup}
+\input{generated/purchases}
+\end{table}
+
+A routing rule trained by holding out eight source architecture groups in turn chose between the two policies. It bought probes only for a positive predicted change in log speed and a nonnegative change in admissions, using the same hardware weights. The withheld regime used anchor projections as training outcomes. This rule arose from mixed source rehearsals. Before calibration it chose direct trials on every profile in both regimes. Its speed equals the hardware portfolio in Table~\ref{tab:lookup}. This test cannot establish successful switching between devices.
+
+At 24 lookups, calibration matched or improved both speed and admissions on ten profiles with familiar operators and eight with source timings withheld. Its aggregate speed relative to direct search was 0.97500 and 0.93178, respectively. Relative to direct search with 48 lookups the ratios fell to 0.91748 and 0.86036.
+
+\begin{figure}[tb]
+\centering
+\input{generated/opportunity}
+\caption{Why lower forecast error did not pay for calibration. Each number after a policy denotes the number of local trials per scored task. The first two contrasts in each group separate the effect of the forecast at two trials from the return to a third direct trial. The last contrast uses equal total budgets. Bars give paired 95\% intervals conditional on the recorded devices.}
+\label{fig:opportunity}
+\end{figure}
+
+\paragraph{Did more accurate profiles also run faster?}
+We cross-tabulated error and speed by device after opening the data. At 24 lookups the variance probes improved forecasts for 57 profiles with familiar operators. Of those, only 15 gained suite speed and 42 lost it. With source timings withheld, 58 profiles gained accuracy. Eight got faster, three tied and 47 got slower. Even at 48 lookups, 32 and 37 of the profiles with lower error lost speed. These comparisons hold the hardware profile and task mix fixed.
+
+\paragraph{Where the budget went.}
+As a post hoc decomposition, let \(P_j,D_j\) be the geometric suite speeds after \(j\) local trials with or without calibration, respectively. Then
+\begin{equation}
+ \log(P_2/D_3)=\log(P_2/D_2)-\log(D_3/D_2).
+\end{equation}
+With familiar operators, the forecast improved speed by \(0.65\%\) at equal local trial count, with interval \([-1.38,3.02]\%\). The extra direct trial gained \(3.23\%\) (\([1.81,5.22]\%\)). With timings withheld, the respective changes were \(-0.68\%\) and \(+6.60\%\). The opportunity cost exceeded the value of the information in both cases (Figure~\ref{fig:opportunity}).
+
+Giving both methods a third trial and treating calibration as free changed the ratios \(P_3/D_3\) to 0.9930 and 0.9734, with paired 95\% intervals \([0.9769,1.0092]\) and \([0.9554,0.9903]\). At the original price, omitting any single scored operator left \(P_2/D_3\) below one. The measured cost of displacing a trial explains only part of the gap. Improving prediction over \emph{all} configurations need not improve the top of the search order.
+
+\paragraph{Stopping and perturbations.}
+Stopping the probe portfolio when utility fell below 0.01 saved 32 of 1,560 lookups at the 24 cap and lost four admissions on familiar operators. With timings withheld it saved 199 and lost 39. Separately, we perturbed only local selection with log residuals drawn from 1,105 complete 32-sample source timing vectors in the separate HIP benchmark archive described in Section~\ref{sec:design}. We independently failed a trial with probability \(47/1{,}152\), the unusable-row fraction there. All policies observed the same perturbation for the same setting. We retained the unperturbed recorded time for scoring and held the probe responses and trial orders fixed.
+
+Across 64 draws, the familiar direct and probe portfolios achieved \timesof{1.278} and \timesof{1.247}. With timings withheld, they achieved \timesof{1.582} and \timesof{1.470}. Tripling the log residuals increased harmful choices for the familiar direct policy from 2.48 to 8.05 per 390 tasks on average. These stress conditions expose the cost of trusting one observed duration. They cannot calibrate noise on the target devices.
+
+\subsection{Forecasting previously unopened implementations}
+\label{sec:operators}
+
+The concentration of forecast gains in rank-one update motivated a second test. We had already examined the devices and previous tables. This time we withheld the new implementations' durations on \emph{all} devices, including sources.
+
+Five unused FP32 kernels had configuration records on at least 52 of the 65 profiles. Their intersection retained 63 profiles across all seven groups. Common settings numbered four each for the main dot product and epilogue, six for padded transpose, 12 for matrix--vector multiplication and 44 for its rotated variant. The two stages of the reduction, a family absent from the first panel, form one stratum. The three variants of earlier operations form the other. The dot tuner measures intermediate work that depends on a later stage~\cite{cldot}. We score the stages separately and never infer a complete dot-product dispatch from their times.
+
+We reused the copy and AXPY data, weights, geometric projection, ridge update and six purchases. For dot products only group size varies, so both stages receive identical forecasts for matching sizes. Padded transpose uses squared tile and work widths. The matrix--vector kernels use group size, work parameter and available vector width. Absent knobs default to one. We committed 22,050 predictions and all search orders before decoding 4,410 durations. The paired bootstrap weights implementations equally within each stratum and adjusts for four new directional comparisons.
+
+\begin{table}[tb]
+\centering
+\caption{Prediction error on previously unopened implementations. Each row averages over 63 profiles. The last column gives the difference between variance probes and hardware weighting. Only the stratum means enter the directional test.}
+\label{tab:operators}
+\input{generated/operators}
+\end{table}
+
+\paragraph{The joint prediction criterion failed.}
+Variance probes lowered error on reduction by 11.8\% against hardware weighting (change \(-0.02605\), paired 95\% interval \([-0.03310,-0.01869]\)) but increased it by 2.7\% on the related implementations (\(+0.01048\), \([0.00368,0.01798]\)). The adjusted upper limits against hardware and source weighting were \(-0.01749,-0.01243\) for reduction and \(0.01912,0.01938\) for related kernels. Most reduction improvement came from the main stage. Padded transpose improved, while both matrix--vector variants worsened (Table~\ref{tab:operators}). The paired intervals comparing genuine and reassigned probes included zero in both strata.
+
+At 16 lookups, five incumbents plus six probes left one local trial per implementation. The direct portfolio used two trials per implementation and a third where predicted marginal improvement was largest. Direct search achieved \timesof{1.3891} and 211 admissions out of 315, versus \timesof{1.1751} and 127 for variance probes. Their calibrated-to-direct ratio was 0.8460, with paired interval \([0.8239,0.8668]\). Space filling achieved \timesof{1.4007} with 207 admissions. Giving variance probes six \emph{additional} purchases brought their ratio to 0.9851 and matched the direct admission count. In an inspection after scoring, direct search had included the probe strategy's single proposed alternative on 312 of the 315 tasks. On those tasks the calibrated portfolio could at most tie the direct one under the lookup oracle. It also failed to win the other three. On every profile it lost on at least one task. Ordinary matrix--vector multiplication accounted for 56 of the 132 task losses.
+
+\subsection{Were the probes actually cheap?}
+\label{sec:durations}
+
+One slow matrix product can cost more time than several copies. As a post hoc sensitivity check we kept all purchases and decisions fixed and changed their prices. We counted one recorded duration per setting, including the incumbents. Let \(A\) be the sum for six probes and \(E\) the sum for the six direct trials they displaced. The remaining local trials can also differ between methods. An independent reader recovered all 23,856 charges, counting repeated prefixes, from 7,579 distinct archived values. The two reduction stages each incur a lookup charge. We do not treat them as an executable pair.
+
+On a profile with mean incumbent duration \(\bar t\), let \(P,D\) be the two total recorded durations, with and without probes, at a common cap \(n\). Adding overhead \(h\bar t\) per lookup gives the price ratio
+\begin{equation}
+ R(h)=\frac{P+n h\bar t}{D+n h\bar t},
+ \qquad R(h)\leq \tfrac12 \iff n h\bar t\leq D-2P .
+\end{equation}
+The sign of the price difference survives every common overhead. Its magnitude relative to the direct price shrinks toward zero. Equal overhead per call, common repetition counts and a common time scale within a device are assumptions. Archived values omit the build, validation and allocation history~\cite{clarchive}.
+
+\begin{table}[tb]
+\centering
+\caption{Pricing each frozen portfolio by its readings. Ratios are medians over profiles. Half counts profiles meeting \(R(0)\leq 1/2\). The final column additionally requires matching or exceeding direct speed and admissions. These are table purchases with zero model tokens on both sides.}
+\label{tab:price}
+\input{generated/duration}
+\end{table}
+
+At 24 lookups, \(A<E\) on 63 of 65 profiles in each regime. Total price fell on 60 and 53 profiles respectively. Only one in each also matched both quality measures at half price (Table~\ref{tab:price}). Matrix multiplication accounted for 96.4\% of the direct price on the Intel Ivy Bridge profile in the familiar test and 89.8\% on the Mali-G610 profile in the withheld test. Neither reached half price at \(h=1\). At 48 lookups with source timings withheld, even the median price advantage reversed despite relatively cheap probes. A lower reading cost alone cannot establish worker-time savings.

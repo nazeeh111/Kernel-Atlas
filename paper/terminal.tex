@@ -1,0 +1,88 @@
+\section{Allocating trials with a confirmation reserve}
+\label{sec:terminal}
+
+The W7800 replay showed why discarding an entire operator can be costly. In the first simulated replications, the number of admissions was competitive in aggregate, yet small speed deficits repeatedly prevented a joint pass. The final experiment tested a policy that makes its initial measurements on the very tasks it must serve. It uses no separate calibration tasks or model calls. It also changes the discovery statistic and the resource allocation. We evaluate those changes together and cannot attribute an effect to one alone.
+
+\paragraph{Discovery.}
+We begin with a single trial on every task, in decreasing order of output size. Let \(t_{ij}^{(v)},t_{ij}^{(c)},t_{ij}^{(a)}\) be respectively vendor, compiled and candidate times in discovery triplet \(j\) for a given proposal on task \(i\). The score used to compare settings is
+\begin{equation}
+ \widetilde y_i=\min_{b\in\{v,c\}}\frac{1}{7}
+              \sum_{j=1}^{7}\log\frac{t_{ij}^{(b)}}{t_{ij}^{(a)}}.
+\end{equation}
+A common multiplicative disturbance in a triplet cancels. For each source shape and device, we calculate the difference in log gain between the best schedule and each candidate, capped at 0.50. Let \(r(x)\) be the median of these differences for the same schedule and operator, using its workload class for an unseen operator. We adjust the residual model's mean by subtracting \(\lambda r(x)\) and the previous packed-layout penalty. Measurements update other shapes of the same operator. The initial trial counts as reuse if the same setting has reached \timesof{1.05} on a sibling shape. Subsequent trials retune the task.
+
+For the pooled acquisition rule we set \(m=\log(1.05)\) and stop below utility 0.00025. The policy offers the best local discovery only if \(\widetilde y_i>\log(1.02)\). These thresholds govern purchases and nomination. The independently repeated 1.03 confirmation margin and the disjoint scoring rule remain unchanged.
+
+\paragraph{Cost reserve.}
+Let \(I\) denote the setup and first-trial cost for all tasks and \(D\) the cumulative setup and discovery cost, including failures. Let \(b\) be the mean source build time, \(L\) the number of prior offers, \(H\) the number of current nominations and \(R\) the number of checkpoints remaining, including the present one. We allow another proposal when
+\begin{equation}
+ D+b\le I+q\max\{0,T-I-2b(L+RH)\}.
+\end{equation}
+The release fraction \(q\) is 0.36, 0.68 or 1 at checkpoints 4, 8 and 16. The factor two anticipates the two confirmation builds. The policy never sees the confirmation measurements or their actual prices. Realized costs can exceed the allowance \(T\). We score them in full. Time to the first result includes all discovery through the chosen checkpoint, prior confirmations and the first task's current verification.
+
+\paragraph{Prospective comparison.}
+We crossed \(T\in\{255,283\}\) seconds with \(\lambda\in\{0,0.35,0.75\}\) on the same three development draws. We used the previous eligibility and selection rule at 16 trials. It chose \(T=283\) and \(\lambda=0.35\). Selection cost 4,727.55 modeled worker-seconds, plus a separately recorded 900.22 seconds for two continuation checks that did not affect selection.
+
+We reserved four scenarios on each of two Blackwell profiles. The B200 descriptor combines one eighth of the nominal eight-device FP32 throughput and one eighth of the aggregate memory bandwidth, giving 75 TFLOP/s and 8,000 GB/s. The RTX PRO 6000 Blackwell Server Edition descriptor uses 120 TFLOP/s and 1,597 GB/s~\cite{blackwell}. We used no observation from either profile to set the policy. The study retained the previous 16 methods as controls. At 16 trials we required a pass against each of the four model agents for every draw, or 32 comparisons in total. We also computed the four conditions at the profile averages. Averages cannot satisfy the per-draw requirement.
+
+\begin{table}[tb]
+\centering
+\caption{Eight Blackwell simulations at a cap of 16. Pro denotes the RTX PRO 6000 Server Edition. The columns follow Table~\ref{tab:ada}. Each transfer run used zero model tokens. Display rounding does not determine any comparison.}
+\label{tab:terminal}
+\input{generated/challenge}
+\end{table}
+
+\paragraph{The uniform criterion failed.}
+Of 32 agent comparisons, 22 met the speed condition, 32 matched or improved admissions, 30 halved the worker time and 32 halved the tokens. Twenty passed jointly. One B200 and two Pro draws passed against every agent (Table~\ref{tab:terminal}). On the first B200 draw the minimal agent required 582.8 modeled seconds. Transfer achieved higher simulated suite speed at equal coverage, yet spent 50.045\% of its search time. The corresponding four-stage application had no projected saving on this draw. The point therefore failed. No comparison halved worker time at cold start.
+
+For B200 the four comparisons passed at the profile means even though only one draw passed all four agents. On Pro, aggregate speed trailed the portfolio and evolution. Combining all eight draws, the relative speed against the portfolio was \(0.99993\) with a paired draw interval of \([0.99889,1.00100]\). Against the imported population control the ratio was \(1.00341\) with interval \([1.00138,1.00606]\). The portfolio comparison prevents a positive aggregate conclusion. The intervals describe variation in eight synthetic draws under two sets of assumptions.
+
+\paragraph{The cost of continuing.}
+The policy admitted 42 of 192 task instances, consuming 275.34 modeled worker-seconds per suite on average. Of 11 initial reuses one failed and one valid reuse was harmful. Extending to 16 distinct trials per task required 2,138 more attempts including 95 failures, and another 3,007.79 worker-seconds. No task gained or lost admission. Changes in the selected schedules and their scores gave a geometric suite ratio of \(1.00081\) for continuation relative to stopping. We cannot infer zero stopping regret outside these continuation paths.
+
+\subsection{Which cost comparisons survive a change of reference?}
+\label{sec:all}
+
+We reselected the fastest metered control on each of 23 simulated draws at the \emph{same attempt cap} as the selected transfer policy. Both had a ceiling of eight per task for the H100 and RTX~4090 series and sixteen for the two Blackwell profiles. We broke ties by more admissions and then less worker time. The pool includes the population adapter where it was run. Every comparison uses that one competitor's own scores and costs. For instance, at eight trials on the first H100 draw, transfer beat the portfolio on speed by 0.94\% with seven versus six admissions, but its 205.11 seconds exceeded half the 355.12-second bill.
+
+At matched caps, 14 draws met the speed threshold, 21 matched admissions, seven halved modeled worker time and all 23 halved model tokens (Figure~\ref{fig:scorecard}). Three passed jointly, all under the final policy. Two tied on speed. The third improved speed by 0.185\%. None passed from cold start. In the first 15 simulations transfer never halved the matched worker bill. These post hoc counts combine successive policies under four designed profiles. They do not estimate a success probability on a new GPU.
+
+\begin{figure}[tb]
+\centering
+\input{generated/scorecard}
+\caption{All four conditions against the fastest metered agent at matched caps of eight on H100 and RTX~4090 and sixteen on B200 and RTX PRO~6000. Squares indicate a pass and dashes a miss. M, P and E denote the minimal, portfolio and evolutionary controls. The first four rows use an existing archive. The last row includes archive construction. The policy changed after the H100 and RTX~4090 series.}
+\label{fig:scorecard}
+\end{figure}
+
+For comparison, we retained the selected transfer point and gave the reference the full 16-trial ceiling on \emph{every} draw. This reproduces the original asymmetric budget comparison for the first series. Eight draws met the speed condition, 18 met admissions, 22 halved worker time and all 23 halved tokens. Seven passed jointly, four with the reference allowed twice as many attempts. Charging archive construction once or over ten deployments removed all seven passes.
+
+To quantify the effect of choosing a comparator on the observed suite, we enumerated all \(6^6=46{,}656\) ordered resamples of the six operators, keeping each operator's four shapes together. The 462 distinct compositions receive their multinomial weights. We recomputed speed and admissions and reselected the reference within each resample, keeping each realized campaign bill fixed. On the first draw against 16-trial agents, the transfer-to-fastest ratio was \(0.99983\), with 2.5th and 97.5th percentiles \(0.99195\) and \(1.00173\). The joint criterion held on 27.3\% of resamples. Including scratch, grid, scratch GP and, where available, multi-start tuning in the reference pool reduced the full-cap count from seven to six. Three of these six compared two zero-token policies. At matched caps the three joint passes each survived all 46,656 reweightings with comparator reselection. Two had a degenerate interval at 1 and the third had interval \([1,1.00555]\). These diagnostics condition on the original search outcomes and cannot resolve hardware uncertainty.
+
+\paragraph{Sensitivity to the operating point.}
+We let the reference also choose retrospectively among its three observed checkpoints, holding each transfer policy at its original cap. In three simulations the fastest model agent appeared at eight attempts. Seven draws matched speed, 18 matched coverage, 19 halved worker time and all halved tokens. Five passed jointly. Repeating that exercise with the broader search pool reduced the count to three. All three compared two zero-token policies. They meet \(2N_A\le N_R\) arithmetically and show no positive token saving. Table~\ref{tab:match} separates numerical passes from those with positive token savings. The evidence does not support a general claim of savings on both axes.
+
+\begin{table}[tb]
+\centering
+\caption{Threshold counts out of 23 draws with a pre-existing archive. \(S,C,G,N\) count the four individual conditions in Eq.~\eqref{eq:joint}. \(J\) counts their conjunction. The last column also requires a positive reference token bill. \emph{Selected} keeps each transfer policy at its study cap. \emph{Best} selects across all three reference caps on each draw.}
+\label{tab:match}
+\input{generated/matched}
+\end{table}
+
+For a transfer run taking \(G_A\) worker-seconds with an available archive, a source preparation charge \(G_0>0\) and a reference requiring \(G_R\) worker-seconds and no source archive, a necessary deployment count for halving time is
+\begin{equation}
+ k_{\min}=\left\lceil \frac{2G_0}{G_R-2G_A}\right\rceil
+ \quad\text{if }G_R>2G_A.
+\end{equation}
+Otherwise no finite count suffices. The three matched-cap passes required 23, 32 and 38 deployments. The seven comparisons that passed against full-cap agents required 13, 15, 23, 25, 32, 38 and 42 deployments respectively. This calculation assumes the same archive utility and marginal prices on every use. It does not model later cache invalidation or drift.
+
+\paragraph{Accounting audit.}
+A separate reader reconstructed 342 target search episodes, 90,170 discovery attempts including 4,100 failures, and 17,210 confirmation blocks. The 1,026 checkpoint records give 5,130 points across five archive prices and 5,015 simultaneous comparisons after excluding self-comparisons. We counted final cumulative bills only once. Including development, policy selection, archive construction, controls and supplementary diagnostics, the modeled bill was 191,098.75 worker-seconds. This is a sum of hypothetical campaigns.
+
+In the final eight simulations, 512 logical calls included 177 cache hits. The 335 distinct executions consumed 54,111 tokens and 4,621.49 summed wall-seconds. Charging each replay its original inference cost gives 73,676 tokens. These inference seconds are separate from modeled worker time.
+
+For development and target searches, 1,320 logical inference calls including replays consumed 187,191 tokens at recorded prices. Counting distinct recorded executions including pilots and a grammar check gave 888 calls and 142,854 tokens. The latter count includes 141,075 input and 1,779 sampled tokens. The sampler recorded no separate reasoning beyond the constrained output. We reserved 282 further tokens for two interrupted calls whose exact charge could not be recovered. A failed initialization produced no model context or usage reading. The reserve is a sensitivity allowance and cannot establish exact physical consumption for that attempt.
+
+\paragraph{Independent inference repeat.}
+We started with a new, empty receipt cache and reran the four prompted policies on the original W6600 and H100 scenarios with the pinned CPU engine and model. All 88 prompts, answers and token counts matched. Reconstructing the eight trajectories from these new receipts reproduced every checkpoint decision, modeled price and score. Measured inference times varied. The simulator inputs were unchanged. This checks the inference path on two known scenarios.
+
+We charged the repeat separately. It took 7,802.87 summed wall-seconds across 88 starts, with no cache hits or interruptions. The additional 12,358 tokens comprised 12,182 input and 176 sampled tokens, including end markers. Including this repeat, 976 successful executions consumed 155,212 recorded tokens. This total excludes the interruption reserve, software development and manuscript preparation.

@@ -1,0 +1,12 @@
+\begingroup\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}\toprule
+Implementation & Source & Hardware & Fixed & Probes & Swapped & $\Delta$\\\midrule
+Dot product & 0.2589 & 0.2664 & 0.2538 & 0.2199 & 0.2275 & \(-0.0466\)\\
+Dot epilogue & 0.1711 & 0.1755 & 0.1698 & 0.1699 & 0.1731 & \(-0.0056\)\\
+\addlinespace[3pt]
+Padded transpose & 0.2293 & 0.2340 & 0.2338 & 0.2139 & 0.2107 & \(-0.0201\)\\
+Matrix--vector & 0.5435 & 0.5391 & 0.5539 & 0.5626 & 0.5625 & \(+0.0234\)\\
+Rotated matrix--vector & 0.3846 & 0.3853 & 0.3989 & 0.4134 & 0.4126 & \(+0.0281\)\\
+\midrule
+\textbf{Reduction mean} & 0.2150 & 0.2209 & 0.2118 & 0.1949 & 0.2003 & \(-0.0261\)\\
+\textbf{Related mean} & 0.3858 & 0.3861 & 0.3956 & 0.3966 & 0.3953 & \(+0.0105\)\\
+\bottomrule\end{tabular*}\endgroup

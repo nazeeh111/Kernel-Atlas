@@ -1,0 +1,67 @@
+\section{Implementation checks and application payback}
+\label{sec:payback}
+
+\paragraph{Did the generated program do the work?}
+We tested each of the 126 operator--schedule pairs on ten hidden input cases in a host harness instrumented for address and undefined-behavior errors. It checked dispatch identifiers, output ownership, input integrity, padding and FP32 accuracy. We separately compiled CUDA device code to LLVM intermediate representation (IR) and PTX. A bounded interpreter executed 504 PTX cases comprising 7.51 million thread instructions. The largest numerical error used 2.32\% of its tolerance. A clean checkout reproduced the PTX digest and every functional case.
+
+After search, we independently rebuilt the union of submitted finalists at each checkpoint. The three builds contained 32, 27 and 19 distinct programs, including proposals that failed the speed gate. The host-adapted device IR passed 896 cases, including 116 distinct full-size evaluations counted within checkpoint. The corresponding PTX modules passed 312 further functional cases. This establishes source identity and functional behavior within the tested domain. It cannot certify live device dispatch, memory safety or performance. None of these results enabled a production GPU replacement.
+
+A separate boundary test checked all 126 device-IR programs on 378 inputs at three strides. The 816,102 outputs included 185,598 subnormal results. We required the expected FP32 bits on these deliberately representable values, allowing either sign for arithmetic zeros. The transpose retained the zero sign. All cases passed. The repeated compilation changed the order of functions in the PTX file. After normalizing local label ordinals, comments and spacing, all 126 instruction bodies matched.
+
+Seven admissions at the primary checkpoint used five distinct source files. We also compiled each standalone file and the complete catalog to PTX 8.0 for compute capabilities 8.9 and 9.0~\cite{hopper}. We repeated this check in PTX 8.7 for capabilities 10.0 and 12.0 after freezing the final design. The interpreter passed another 2,096 cases, four per entry per target. On the same inputs the standalone versions agreed with their catalog counterparts in numerical error and memory-access counts. These checks exercised virtual instructions. All four targets used the same host interpreter.
+
+Across the 23 simulated deployments, the three policies admitted 152 of 552 task instances and produced 30 distinct selected programs. Each emitted source is linked to its task, launch dimensions and confirmation evidence. The additional H100, Ada and Blackwell checkpoint rebuilds passed 1,849, 1,273 and 1,526 host-adapted IR cases and 612, 436 and 516 PTX cases, respectively. We count a fresh build again at a new checkpoint. Repeated uses of an identical program within a checkpoint share its functional checks.
+
+\paragraph{Why were there no compute replacements?}
+We audited all 11,592 task--schedule pairs on the 23 already opened draws after search. For each task we asked whether any buildable program in the original catalog could reach the 1.03 threshold against the faster latent reference without timing noise. Of 184 task instances per class, none qualified for compute, 50 for memory and 149 for fused operations. The three policies together admitted 0, 35 and 117, respectively. All of these admissions cleared the latent margin. The other 47 opportunities include losses from both discovery and confirmation. Increasing both reference durations by 15\% would create eight qualifying compute instances. Thus the original absence is partly a property of the simulator and candidate language. A comparison on this grid cannot establish the optimizer's ability to improve a tuned matrix library.
+
+\paragraph{A separate register tile.}
+As an engineering follow-up, we transferred five blocking dimensions from the lowest geometric-mean matrix-product time across the 52 CLBlast sources. This selected a \(16\times32\) output tile, reduction depth 32 and \(8\times8\) logical lanes. We implemented a new CUDA outer product for both matrix multiplication and squared distance. We transferred neither code nor timings from OpenCL. The new programs were outside all reported search comparisons.
+
+Each thread owns two rows and four columns. At full tiles it loads six operand words at each reduction step for eight outputs, versus 16 loads with independent dot products. Across seven shapes per operation, an interpreter of the freshly compiled PTX checked every input address, output owner and numerical result. It counted 97,852 scalar loads versus 220,264 for the flat eight-output kernel at the same block size. Total lane instructions fell from 1,601,226 to 1,298,660, but increased on four of the 14 cases. In particular, a \(9\times27\) tail at depth 65 can require more predication and unused arithmetic. These counts measure logical work. They cannot predict cache traffic, register spills or device latency.
+
+\paragraph{From a kernel to a graph.}
+We applied the selected programs to an inference block with an input \(X\in\mathbb R^{512\times128}\), weight \(W\in\mathbb R^{128\times1024}\), residual \(R\), bias \(b\) and gate \(V\). Its forward calculation is
+\begin{equation}
+ U=0.625XW+0.375R,\qquad Z=\max(0,U+b),\qquad Y=Z\odot\sigma_{\rm log}(Z)\odot V .
+\end{equation}
+Here \(\sigma_{\rm log}\) is the logistic function, \(b\) broadcasts along rows, and the last products are elementwise. We keep the matrix product and interpolation unchanged. The final two stages use 256 threads with four and eight striped outputs per lane. For serial execution, the model gives \(21.2550\,\mu{\rm s}\) before replacement and \(20.6641\,\mu{\rm s}\) after, a \timesof{1.02859} projection. A cross-operator compiler optimization saving only 2.78\% of the original time could eliminate this opportunity.
+
+For a search charge \(G\) seconds and a recurring reduction \(\Delta t\) in microseconds, the optimistic invocation threshold is
+\begin{equation}
+ Q_{\min}(G,\Delta t)=
+ \begin{cases}
+ \left\lceil 10^6G/\Delta t\right\rceil &\text{if }\Delta t>0\text{ and the gates pass},\\
+ \infty &\text{otherwise}.
+ \end{cases}
+\end{equation}
+With \(\Delta t=0.59084\,\mu{\rm s}\), charging the whole suite's target search gives 347.1 million invocations. Adding source construction gives 2.775 billion. This comparison assumes one worker-second saved during inference offsets one worker-second of search. Inference token prices, queueing, host resources and integration work can raise the economic threshold. Parallel execution can change the end-to-end saving.
+
+\paragraph{Repayment in archived benchmark calls.}
+The fifth convolution trial found a setting that reduced the held-back median from \(1{,}040.920\) to \(881.423\,\mu{\rm s}\). The complete 16-lookup continuation cost 24.4075 component seconds, including calibration. Equating those seconds with saved kernel time would require 153,028 benchmark invocations to break even. Adding both required incumbent banks raises the threshold to 418,287. The truncated policy kept the incumbent and had no finite break-even point for this task. For the thermal stencil, only 28 of 32 truncated runs at the same budget had finite payback. Their conditional median was 49,597 calls before bank costs. These calculations exclude all downstream application effects and cannot price device occupancy.
+
+\paragraph{A clean CPU replication.}
+The bias schedule occurred in 16 source observations. We retrieved the exact emitted program, rebuilt it from a fresh Git checkout and checked the full shape against an FP64 oracle. On a host that executes the CUDA lanes serially, the bias kernel and a downstream row-energy pipeline both missed their speed gates over 61 randomized comparisons. We also built the entire four-stage graph in a second clean checkout. All alternatives used the same SGEMM. The comparisons included compiler loops, a fused pointwise loop and Apple Accelerate vector routines. Every one of the 524,288 outputs was checked after every timed call. Across two independent optimized builds of 41 rounds each, the generated path's median was 67.66\,ms compared with 23.47\,ms for the best incumbent. The two separate incumbent medians were 16.13 and 52.08\,ms. Concurrent CPU work made the absolute timings noisy. Neither build passed the gate, giving no finite host payback.
+
+We assessed sensitivity to runs of adjacent CPU timings by resampling circular blocks within each build, keeping all implementations of a round together. We reselected the fastest incumbent median in each of 2,000 draws. With five-round blocks the 95\% percentile interval for the ratio of incumbent to generated median was \([0.202,0.701]\). No draw saved time. With one- and ten-round blocks, respectively five and zero draws saved time. This check conditions on the two recorded builds and their host load. It cannot predict how the same code will perform on a GPU.
+
+\paragraph{Independent rebuild and timing variability.}
+We repeated the entire transfer and four-stage application from clean revision \texttt{6536ce7}. The transfer again failed both speed gates. The four-stage medians changed substantially, to 5.00\,ms generated and 2.43\,ms incumbent. The five-round block interval was \([0.245,0.755]\), with only two draws saving time. The graph compilation and testing cost 160.09 host seconds. The large change in absolute durations across runs precludes a portable CPU latency estimate. Both decisions remained unchanged.
+
+\paragraph{Nearest-neighbor classification.}
+To exercise the new distance tile on recorded inputs, we used the first 193 images as prototypes and the last 127 as queries from a copy of the UCI optical digits test partition~\cite{digits}. Each image supplies 64 integer features from 0 to 16. For each query \(x\) we return the label of the lowest-index minimizer of
+\begin{equation}
+ d_j=\sum_{k=1}^{64}(x_k-y_{jk})^2
+     =\|x\|^2+\|y_j\|^2-2 x^{\mathsf T}y_j .
+\end{equation}
+The direct expression uses at most 16,384 for each exact squared distance. All products and sums here fit exact FP32 integer arithmetic. The second expression allows a vendor matrix product with precomputed prototype norms. We also tested a scalar feature loop and a loop over contiguous prototype columns. The timed region includes the search for the minimum and the label lookup. Inputs and transformed prototypes are resident.
+
+A development run and a clean run each used one sanitized build, two independent optimized builds, six warm-ups per implementation per build and 41 randomized timed rounds per optimized build. In the clean run we checked all 9,804,400 distances across 400 calls against integer arithmetic, with guard regions, unchanged inputs, exact neighbor indices and matching labels. All methods classified 110 of 127 queries correctly. This sample tests system behavior and does not estimate generalization.
+
+In the clean run the pooled medians were \(1{,}336.65\,\mu{\rm s}\) for the generated host path, \(2{,}748.27\,\mu{\rm s}\) for the scalar comparison, \(344.40\,\mu{\rm s}\) for the contiguous loop and \(79.15\,\mu{\rm s}\) for Accelerate. The five-round block interval for the best reference median divided by the generated median was \([0.025,0.095]\). Both optimized builds missed the vendor margin, as had the development run. The 104.66 host seconds spent deriving the tile from an available archive, compiling and checking it have no finite payback. Choosing only the scalar comparison would have reversed the sign of the estimated savings.
+
+\section{Limitations and conclusion}
+
+The simulated search is limited to a 21-choice language, a single small quantized model and six operators. Its arithmetic templates have no shared-memory tiles, and the reference model favors data reuse. The fastest reproducible control here is defined by the available model meter, schedule space and budget. We did not execute unrestricted coding agents on hardware. Authentication of the historical device instances, executable dispatch, profiler results and allocation time would require evidence absent from the archive. No usable physical GPU or allocation meter was present. We retained the existing implementation. We did not open the reserved live architectures.
+
+The practical question is what a probe displaces. In the larger archive a more accurate forecast cost one local trial per task. The displaced trial was worth more on average. In the smaller convolution study, stopping before a single local trial hid a large gain. A transfer policy should price calibration against the next available experiment, check promising programs independently and leave the incumbent in place when the evidence does not support a switch.

@@ -1,0 +1,49 @@
+\section{Robustness and additional search controls}
+\label{sec:robust}
+
+\paragraph{Fixed proposals.}
+We held the original offered programs fixed and changed the simulator seed and both reference times. For each of 12 seeds we compared the two policies at reference-time multipliers of \(0.85\), \(1\) and \(1.15\). The transfer choices matched or exceeded both quality metrics in ten, six and zero of the twelve draws, respectively. At the smallest multiplier average admissions fell below one for both arms. Apparent agreement can therefore be a joint failure to replace anything. When the reference became slower, transfer had discarded opportunities that the larger search could exploit. This exercise contains no new discovery or model calls.
+
+\paragraph{New searches.}
+We next ran both policies from the beginning on the eleven remaining seeds at the nominal incumbent factor, retaining the original budgets and checkpoints. This analysis was registered after observing the primary result and before running the new searches. We paid for the model responses to the new histories. Identical requests could use the saved answer and still incurred the full recorded cost. Each resampled unit below is an entire paired search.
+
+\begin{figure}[tb]
+\centering
+\input{generated/repeats}
+\caption{Independent searches under the H100 descriptor. Bars show the percentage change in suite speed relative to evolution. The next columns give the change in admission count, the ratio of modeled target worker times and the joint decision. Transfer used under 9\% of the comparator's tokens on every draw. The original experiment is separated from its eleven replications.}
+\label{fig:repeats}
+\end{figure}
+
+The new searches passed both resource tests on all eleven draws, the speed test on four, the coverage test on eight, and all four tests together on three (Figure~\ref{fig:repeats}). They passed none of the eleven joint tests at cold start. Across the new draws the geometric mean speed ratio was \(0.99926\) (paired 95\% interval \([0.99654,1.00236]\)). The difference in admission fraction was \(+0.00379\) (\([-0.01515,0.02652]\)). Transfer admitted 75 of 264 task instances versus 74 for evolution and used 36.1\% of its modeled worker time and 8.9\% of its tokens. Including the original draw gives four joint passes in twelve.
+
+In every additional draw the six probes reduced the average absolute prediction error compared with hardware weighting alone. The mean difference was \(-0.03775\), with paired interval \([-0.04307,-0.03147]\). This pattern was specific to the simulated setting. The simulator includes a shared device effect across tasks that the probes can track. The W7800 and RTX~2080~Ti tests supply no comparable evidence of a benefit from these probes.
+
+\paragraph{Independent implementations.}
+After opening the first target, we fixed two additional adapters and retained the original comparator. We ran Kernel Tuner's greedy multi-start search and configuration budget~\cite{tuning,ktcode}, and sampled parents and inspirations with the upstream OpenEvolve population database~\cite{evolve}. The latter used local mutations, a two-island population per shape and the same constrained language-model interface as the evolutionary control. These experiments test the imported search components under the common callback. They exclude upstream execution infrastructure and unrestricted code generation.
+
+At 16 trials, multi-start search admitted seven schedules with a speed of \timesof{1.03366} in 665.1 worker-seconds with zero tokens. Its eight-trial result was \timesof{1.01991} with six admissions. The population adapter reached \timesof{1.02821} with six admissions at 16, using 622.5 worker-seconds and 2,683 tokens. Both relative-speed intervals against transfer included one. Independent compilation and execution produced 414 host-adapted IR checks for the two adapters across the three checkpoints.
+
+\subsection{A second policy for batches of related shapes}
+
+Two failures motivated a separate experiment. The language-model choice did not improve the primary score, and one replay decision discarded an operator before any local trial. We reserved a new architecture profile before developing a policy that transfers observed residuals across shapes of an operator. Every task receives at least one local measurement. The policy uses the original six probes, Gaussian process and code generator without language-model inference.
+
+A common pool supplies the remaining trials. For a predictive log gain \(Y\sim\mathcal N(\mu,\sigma^2)\), let \(b\) be the best log gain observed on the task, \(m=\log(1.03)\) and \(z=(\mu-\max(m,b))/\sigma\). We choose the available task and schedule maximizing
+\begin{equation}
+ a(x)=\sigma\{\phi(z)+z\Phi(z)\}+0.18\,\mathbf 1[b<m]\Phi(z),
+\end{equation}
+where \(\phi\) and \(\Phi\) are the standard normal density and distribution function. The first term is expected improvement. The second rewards crossing the threshold for the first time. Only discovery data update the posterior. We stop below utility 0.0005, at the pooled trial limit or at exhaustion. The trials are coupled across tasks, so resampling families reweights one realized search.
+
+We evaluated six designs on three W6600 draws. The quota was 88, 104 or 116 trials, with a penalty of 0 or 0.08 times \(\log_2 w\) applied to the predicted log gain of packed schedules. We chose by mean \(\log S+C\) at eight, conditional on staying below 300 simulated worker-seconds on every draw. The selected design used 116 slots and penalty 0.08. Its peak bill in development was 288.96 seconds. Running the 18 configurations through their final checkpoints cost 5,836.35 simulated worker-seconds in addition to the shared source archive.
+
+We separately froze the follow-up on an Ada Lovelace RTX~4090 profile with 82.6 FP32 TFLOP/s and 1,008 GB/s~\cite{ada}. The three reserved draws use the same 24 tasks, scoring model and gate. We compare the allocation at eight with \emph{each} of the minimal, portfolio, evolutionary and upstream population agents at sixteen. Passing requires all four conditions for every such comparison within a draw. These draws test new simulator conditions after an algorithm change. They cannot serve as a correction to the original endpoint.
+
+\begin{table}[tb]
+\centering
+\caption{RTX 4090 simulations with transfer at eight trials and controls at sixteen. We use each agent's own speed \(S\), admission count \(n\), modeled worker-seconds \(G\) and tokens \(N\). The last column counts complete passes against the four agents, including the one shown. The allocation used zero tokens.}
+\label{tab:ada}
+\input{generated/ada}
+\end{table}
+
+The allocation met both resource conditions in all 12 comparisons, the speed condition in eight and the coverage condition in ten. Seven comparisons passed jointly. Only the second draw beat or matched all four controls at once (Table~\ref{tab:ada}). On the third, the fastest agent admitted one additional program. No cold comparison passed. Averaged across these three scenarios, the allocation took 279.62 worker-seconds per suite and 244.46 to the first result. Including the source increased the latter to 1,678.86 seconds.
+
+Of nine initial reuses, one was harmful. Extending the discovery paths to the full eight trials per task bought 259 more trials, including 13 failures, at a further 476.95 modeled seconds. The extension changed neither the admission set nor the reported speed on any draw. This contrasts with the premature stopping on the historical convolution. A skipped opportunity depends on what continuation would actually try.

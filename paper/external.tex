@@ -1,0 +1,28 @@
+\section{A prediction test on a separate historical corpus}
+\label{sec:replication}
+
+The first replay used a single panel per operator. Both the reference bank and the choice of calibration settings could affect the sign of the error change. To test this sensitivity, we reserved the RTX~2080~Ti tables in a separate directory of the same repository~\cite{fair}, after the primary analysis. We used RTX~3060 Laptop and RTX~3090 measurements as sources. Both are Ampere devices, while the target uses Turing~\cite{turing}. The workloads were a matrix product, a two-dimensional convolution and a point-in-polygon test. No source or development timing came from a Turing device.
+
+\paragraph{Separate calibration and scoring.}
+For each workload we hashed the intersection of the two source configuration catalogs. We split the first 2,816 keys into 16 disjoint panels. Each panel provided a bank of 16 incumbent settings, a pool of 32 potential calibration settings and 128 forecast targets. No test setting could become a probe. In each fold the policy predicted all 128 gains on one workload. It could query six settings on the other two workloads. Every queried workload incurred its own bank cost. We repeated the exercise with and without the predicted operator's source timings. Metadata and configuration keys remained available in both conditions.
+
+The fastest bank entry by median time on repetitions 1--5 defined the reference. Only these prefixes supplied source and probe labels. For scoring we used the remaining repetitions of the incumbent and the test entry. An explicit failure invalidated the prefix and the suffix. Short or invalid suffixes could invalidate a score without changing earlier decisions. We froze the procedure before requesting the target files. We then committed the forecasts before extracting the complete target panels for scoring. A second pass checked every reduced entry against the pinned Git objects and regenerated all 96 sets of predictions.
+
+\paragraph{Scope.}
+The repository labels these additional files \texttt{currently\_unused}. They have weaker provenance than the main study. The convolution script requests 32 repetitions, but usable source records have ten. The convolution and point-in-polygon scripts lack active output oracles. Our estimand here is the ratio of two recorded durations. We make no claims of numerical equivalence or interchangeable programs from these records. The timing and validity checks retained 7,582 of 8,448 sampled target records, including the calibration and incumbent pools. All 866 failed entries remained in the sample frame.
+
+\begin{table}[tb]
+\centering
+\caption{Historical forecast errors on the RTX~2080~Ti. Each column averages over 16 panels and three operators. Lower mean absolute error (MAE) in log gain is better. Rank correlation uses Spearman's statistic with average ranks. The withheld condition removes the test operator's source labels.}
+\label{tab:turing}
+\input{generated/replication}
+\end{table}
+
+\paragraph{Error and ranking.}
+The predeclared test required greedy calibration to have lower mean absolute log-gain error than both source controls, with negative upper endpoints in paired 95\% intervals. Each condition had 5,520 valid score rows and 624 failures. We averaged within each panel and workload, then equally over panels and workloads. Each of 5,000 bootstrap draws resampled the 16 panels with the three workloads kept together. These intervals measure sensitivity to the panel and reference bank on a single historical device.
+
+The criterion failed (Table~\ref{tab:turing}). With the operator present in the archive, greedy calibration increased error relative to hardware weights by \(0.000299\) (interval \([0.000016,0.000593]\)) and relative to equal weights by \(0.000290\) (\([0.000020,0.000565]\)). The changes are small. The normalized hardware weights were 0.50266 and 0.49734, so the two control predictions differed by only 0.000216 on average. Predictions from the individual source devices differed by 0.08112. Using both sources was more consequential than reweighting them or buying six probes. Assigning log gain \(-2\) to invalid trials preserved the sign of the difference against hardware weights.
+
+With the predicted operator absent, greedy calibration changed error by \(+0.000198\) compared with hardware weights, with interval \([-0.000200,0.000630]\). Mean rank correlation fell from 0.776 in the familiar condition to 0.096. None of the 48 withheld-family folds had a forecast reaching \timesof{1.03}. In 37 of those folds at least one valid setting actually cleared that threshold. For familiar operators the same rule proposed 41 settings, of which 13 had durations more than 3\% above the incumbent. Such a proposal would still have to pass a separate admission test.
+
+Across the 48 familiar folds the greedy design had two failed lookups in 288 probes, versus 30 for fixed probes. Yet the greedy design had slightly larger prediction error. It used an average of 6.72 component seconds per fold for the six lookups, plus 43.13 for the calibration banks. The cost of establishing reference times can exceed the cost of the probes themselves.

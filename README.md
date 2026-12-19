@@ -1,69 +1,84 @@
 # Kernel Atlas
 
-**Transfer-aware GPU kernel search with a fallback.** Kernel Atlas learns which schedules are promising on a new device, chooses a few measurements, and decides whether to reuse a setting, retune or stop. It emits CUDA from a bounded FP32 template. The optional CUDA evaluator returns the original callable if it cannot establish correctness, actual dispatch, memory safety and a speed advantage.
+Kernel Atlas chooses which GPU kernel settings to reuse, probe, retune or discard on an unfamiliar device. It combines a source performance model with a Gaussian process that learns from target measurements. It emits bounded FP32 CUDA programs. The [live optimizer](physical/runtime.py) returns the existing callable when it cannot verify the candidate.
 
-[Offline results explorer](docs/explorer.html) · [Try a decision](#try-a-decision) · [Plan a batch](docs/batch.md) · [Evidence](#what-the-experiment-found) · [Runtime](docs/runtime.md) · [Kernel contract](kernels/README.md) · [Study design](docs/protocol.md)
+**Current decision — keep the existing GPU implementation.** No compatible development GPU or allocation meter was available. The physical speed, generated coverage and half-cost targets remain unverified.
 
-![Simulation on the H100 profile. Seven tasks passed, six of them fused. With an existing source archive, transfer used 31.6% of the evolutionary agent's modeled worker time and 8.9% of its tokens.](docs/overview.png)
-
-Download the [standalone explorer](docs/explorer.html) and open it locally to compare the full cost frontier, adjust payback assumptions or replay the skipped convolution. It works offline.
-
-## What the experiment found
-
-The main study is a **simulation** with actual local model calls. Two separate experiments use archived GPU measurements. Compiler and memory checks run independently on a CPU. The host had no usable GPU runtime, so the GPU decision stays **keep the existing implementation**.
-
-| One H100-profile scenario | Trial cap | Suite speed | Admitted | Modeled worker time | Tokens |
-|---|---:|---:|---:|---:|---:|
-| Kernel Atlas | 8 | 1.03121× | 7/24 | 205.11 s | 240 |
-| Evolution, selected on development | 16 | 1.03055× | 7/24 | 648.07 s | 2,683 |
-| Minimal prompt | 16 | 1.03139× | 7/24 | 638.73 s | 594 |
-| Portfolio | 16 | 1.02959× | 7/24 | 658.19 s | 2,640 |
-| Kernel Tuner multi-start | 16 | 1.03366× | 7/24 | 665.10 s | 0 |
-
-The transfer policy met all four **point** targets against the frozen evolutionary reference with a pre-existing archive. It missed the fastest model agent on speed. The paired 95% interval for speed relative to the frozen reference was 0.9944–1.0078. A cold suite cost 2.53 times the reference. The model requires 13 deployments at equal marginal cost to reach the half-time threshold. Removing the language-model call selected the same seven schedules.
-
-Speed is a geometric mean over all 24 tasks relative to the faster simulated vendor or compiler reference. A fallback contributes 1× and no generated coverage. Admission here means passing the simulation gate and the independent program checks. No historical table lookup counts as a generated replacement.
-
-- **Prediction.** Six probes reduced mean absolute log-speed error on the simulated suite, but the paired interval included zero. They did not improve the W7800 archive average. In the [RTX 2080 Ti replication](docs/forecasts.md) six probes slightly increased average forecast error on familiar operators.
-- **Early stopping.** In the W7800 replay, six GEMM probes led to a premature rejection of convolution. Five local trials would have uncovered a 1.181× schedule. At 16 lookups per task the transfer policy reached 1.019× overall, compared with 1.066× for scratch GP search.
-- **Break-even.** A four-stage simulation saved 0.591 microseconds per call. Recovering the full suite's target search cost would take about 347 million calls. The [CPU application](examples/README.md) was slower than its best incumbent.
-
-[All 39 operating points](results/test/points.csv) · [Paired comparisons](results/test/scenario.json) · [Measured table replay](results/test/archive.json) · [Lookup payback](results/diagnostics/archive-payback.csv) · [Upstream strategy adapters](supplements/design.md) · [Raw event ledger](results/test/ledger.csv)
+[Paper](output/pdf/Kernel-Atlas.pdf) · [LaTeX source bundle](output/Kernel-Atlas-arXiv.tar.gz) · [Reproduction guide](docs/reproduction.md) · [Device inventory](physical/README.md) · [Kernel contract](kernels/README.md)
 
 ## Try a decision
 
-Run from the repository root with Python 3.11 or newer. The planner and replay paths use the standard library. They need no provider key, GPU, model download or installation step.
+Run from the repository root with Python 3.11 or newer. These commands use only the standard library. No model, account or GPU is needed.
 
 ```sh
 python3 -m atlas plan axpby 512 1024 --bandwidth 900 --fp32-tflops 31
 python3 -m atlas simulate bias_relu 377 1031 --stride 2 --out scratch/example.json
 python3 -m atlas emit bias_relu b256w4s > scratch/candidate.cu
-python3 scripts/batch.py --request examples/batch-one.json --out scratch/batch
+python3 scripts/clean_check.py
 ```
 
-The first command proposes a schedule for a supplied device description. Feed the next measurement back with `--measurements`. The second simulates a search. The third writes a standalone CUDA source file. The last command uses a [saved observation](examples/batch-one.json) to choose the next measurement across 24 tasks. Generating a candidate never installs it.
+The first command proposes a probe at `b128w4s` and keeps the incumbent. The next two simulate a search and write a standalone CUDA candidate. The last checks a transferred program and recomputes the application bills from archived measurements. Add `--full` to interpret the paired register-tile assembly too. To check the whole release offline, run `python3 scripts/artifact.py --out scratch/verification.json` with a fresh report filename.
 
-## Reproduce the decision
+- **One task.** Use [the runtime guide](docs/runtime.md) for measured feedback and the optional callable interface. The default CUDA ranking prior is simulated. A measured prior can be supplied separately.
+- **A batch.** Run `python3 scripts/batch.py --request examples/batch-one.json --out scratch/batch` to [choose the next task and program](docs/batch.md) from a recorded observation.
+- **Archived GPU data.** With NumPy, `python3 scripts/portable_plan.py --request examples/portability.json --out scratch/proposals.json` converts six actual calibration readings into [the next 18 configuration measurements](docs/portable-plan.md). These are CLBlast settings, separate from the CUDA generator.
 
-```sh
-python3 scripts/verify.py
-python3 scripts/transfer.py --recompute traces/clean/raw.json --out scratch/transfer
-python3 scripts/application.py --recompute traces/application/raw.json --out scratch/graph
-python3 scripts/report.py --out scratch/report
-python3 -m unittest discover -s tests
-```
+## Did calibration pay for itself?
 
-The first command checks the frozen study, verifies a selected standalone kernel and recalculates both application bills offline. The next two commands reproduce the transfer and graph calculations individually. The report verifies costs, candidate identities, gates, checkpoint builds and the complete task list. Add `--full` for decision replay and functional PTX execution. To compile a [fresh host transfer and graph](examples/README.md), run `python3 scripts/verify.py --fresh --out scratch/fresh` with a C++17 compiler, Clang's CUDA front end and host sanitizers.
+Download and open the [measurement explorer](docs/measurements.html) locally. Change the budget or hardware group, select a profile and inspect the decisions for each implementation. Both explorers are standalone HTML files and work offline.
 
-## Evidence map
+We committed the procedure and forecasts before reading the scored durations on **65 historical GPU profiles**. Six probes on copy and AXPY improved forecasts for six other implementations. At 24 lookups, direct search could also test one more setting per task. It won on overall speed in both regimes.
 
-| Question | Entry point |
+| Information on source devices | Reduction in mean absolute log-gain error | Speed with probes | Speed with direct trials | Profiles with better forecasts but lower speed |
+|---|---:|---:|---:|---:|
+| Timings for familiar operators | 15.0% | 1.256× | 1.288× | 42 of 65 |
+| Scored operator timings withheld | 2.8% | 1.490× | 1.599× | 47 of 65 |
+
+The speed columns compare recorded choices with a common source-informed incumbent **within each row**. Selection and scoring use the same archived times. A lookup gives no independent timing, correctness or generated-coverage evidence.
+
+The probes themselves were usually cheaper. When we [priced each lookup by its recorded duration](docs/duration.md), the median portfolio price fell by 20.1% and 18.3%, respectively. Only one profile per regime met both quality targets at half this price. At one mean incumbent duration of extra overhead per lookup, neither passed. Change the overhead in the explorer to inspect the cases.
+
+In a [second test](unseen/design.md) we withheld five more implementations on every device, including sources. On 63 of the original profiles, probes reduced error by 11.8% for a new reduction family and increased it by 2.7% on three related implementations. The joint prediction test failed. At 16 lookups the calibrated search lost on all 63 profiles. Direct search included the calibrated method's proposed alternative on [312 of 315 tasks](results/diagnostics/trial-overlap.csv).
+
+[Archive design](portability/design.md) · [Forecast results](results/portability/summary.json) · [Cost decomposition](results/attribution) · [Calibration sensitivity](docs/precision.md) · [Second test](results/unseen) · [Raw extractions](traces/portability) · [Access history](docs/holdouts.md)
+
+## Could transfer match the strongest search agent at half cost?
+
+![Equal trial caps on 23 simulated draws. Fourteen match speed, 21 match admissions, seven halve modeled worker time and all 23 halve tokens. Three pass jointly with an available archive. None pass from cold start.](docs/scorecard.png)
+
+At **equal trial caps**, the selected transfer policies met all four thresholds against the fastest metered agent on [3 of 23 simulated draws](results/diagnostics/matched-agents.csv) with an existing archive and **0 of 23** charging for its construction. All three passes came from the final policy, which used no model calls. Two tied on speed. The third gained 0.185%. Worker time was the main constraint. Neither of the earlier policies halved it on a single matched draw.
+
+These are retrospective comparisons of three successive policies. On 15 draws the selected cap was eight attempts per task and on eight it was sixteen. Giving every competitor 16 attempts produced seven joint point passes, including four at unequal caps. Letting each competitor choose its fastest checkpoint produced [five](results/diagnostics/checkpoints.json). Each test keeps the reference's speed, admissions, modeled worker time and tokens together. The study uses a bounded schedule language and cannot rank unrestricted coding agents on real hardware.
+
+[All equal-cap controls](results/diagnostics/matched-all.csv) · [Comparator selection and uncertainty](results/diagnostics/checkpoints.csv)
+
+The [simulation explorer](docs/explorer.html) shows every point, accepted program, fallback and first-use price. Compare the frozen reference with another agent, adjust reuse and application assumptions, or replay a premature stop.
+
+| Original H100 simulation | Trial cap | Suite speed | Admissions | Modeled worker time | Model tokens |
+|---|---:|---:|---:|---:|---:|
+| Kernel Atlas | 8 | 1.03121× | 7/24 | 205.11 s | 240 |
+| Portfolio, fastest at the same cap | 8 | 1.02156× | 6/24 | 355.12 s | 1,651 |
+| Evolution, selected in development | 16 | 1.03055× | 7/24 | 648.07 s | 2,683 |
+| Minimal prompt | 16 | 1.03139× | 7/24 | 638.73 s | 594 |
+| Portfolio | 16 | 1.02959× | 7/24 | 658.19 s | 2,640 |
+| Kernel Tuner multi-start | 16 | 1.03366× | 7/24 | 665.10 s | 0 |
+
+All tasks contribute to geometric mean speed against the faster simulated vendor or compiled implementation. Fallback contributes 1× and zero generated coverage. Against the eight-trial portfolio the first draw missed only the worker limit. In the original eight-versus-sixteen comparison, the first draw passed against the development-selected reference at the point estimate, with a paired relative-speed interval of 0.9944–1.0078. It missed the minimal agent on speed. The first result cost 16.15 modeled seconds with the archive, 1,450.56 from cold start. The full cold suite cost 2.53 times the evolutionary reference.
+
+[All 5,130 priced points](results/frontiers/points.csv) · [Single-point comparisons](results/frontiers/comparisons.csv) · [Meter and failures](results/billing/summary.json) · [Selection uncertainty](results/frontiers/resampling.csv) · [Baselines](docs/baselines.md) · [Search adapters](supplements/design.md)
+
+## What actually ran?
+
+| Evidence | What it establishes |
 |---|---|
-| What could the optimizer observe? | [Holdout history](docs/holdouts.md), [Reservation](protocols/reservation.json), [operator split](protocols/split.json), [frozen inputs](protocols/freeze.json) |
-| How are proposals selected? | [Prior and posterior](atlas/policy.py), [search policies](atlas/search.py), [inference meter](atlas/model.py) |
-| What can replace an incumbent? | [CUDA path](atlas/cuda.py), [guard conditions](docs/runtime.md), [paired tests](atlas/metrics.py) |
-| What was independently compiled? | [Selected CUDA files](examples/selected), [Four PTX targets](traces/targets), [Kernel catalog](traces/ptx), [FP32 boundary checks](traces/boundaries), [checkpoint evidence](traces/rebuilds), [clean transfer](traces/clean) |
-| What did the earlier projects contribute? | [KERNELDARWIN audit](docs/audit.md), [baseline assessment](docs/baselines.md), [data provenance](docs/data.md) |
-| What changed after the first freeze? | [Reader and reporting notes](docs/report-order.md), [adaptive repetitions](supplements/repeats.md), [second simulation](followup/design.md) |
+| [Fresh model execution](traces/inference-check) | A second empty-cache CPU run reproduced all 88 choices and eight search paths on the original W6600 and H100 scenarios. It used [12,358 additional tokens](results/replication-costs.json) and 7,802.87 summed wall-seconds. |
+| [Generated catalog](examples/catalog) and [checkpoint checks](traces/rebuilds) | Thirty distinct emitted CUDA files cover the simulated selections. Host sanitizers, device-front-end compilation and functional PTX interpretation check execution semantics. |
+| [New register tiles](tiles/README.md) | Five blocking choices transferred from measured source GEMM settings to fresh CUDA matrix and distance kernels. In 14 paired PTX cases the tiles read 55.6% fewer operand words. Four cases executed more instructions. |
+| [Clean-checkout replication](traces/clean-rebuild) | The four-stage CPU graph took 5.00 ms versus 2.43 ms for its fastest incumbent. Its simulated counterpart would require 347,142,299 calls to recover the warm search cost. |
+| [Digit classification](examples/digits/README.md) | The clean run checked 9,804,400 distances across 400 host calls. The transferred path lost to Accelerate. Neither host application had finite payback. |
+| [Historical HIP measurements](docs/forecasts.md) | An early stop on the W7800 missed a 1.181× convolution setting. Six probes slightly worsened familiar-operator prediction on the separate RTX 2080 Ti test. |
+| [KERNELDARWIN audit](docs/audit.md) | The upstream checks and 24 CPU traces informed the evaluator. No historical acceptance flag authorizes deployment. |
 
-The archived timing subset retains the [upstream license](traces/panels/LICENSE). The repository excludes weights, vendor binaries, credentials, private working data and full external checkouts.
+The [workload split](protocols/split.json) pairs familiar and unseen families across compute, memory and fused workloads. Physical Hopper and Volta remain [reserved](docs/holdouts.md). Use the [development comparison](physical/README.md) on a different, authorized device before opening a physical target.
+
+The release excludes model weights, compiler binaries, credentials, private working files and full external checkouts. The extracted [benchmark panels](traces/panels/LICENSE), [CLBlast tables](traces/portability/LICENSE) and [digit inputs](examples/digits/README.md) retain their upstream terms.

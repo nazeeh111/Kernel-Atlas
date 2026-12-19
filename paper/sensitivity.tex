@@ -1,0 +1,26 @@
+\subsection{How sensitive are the predictions to probe errors?}
+\label{sec:box}
+
+The archives do not identify the timing variability of a fresh calibration. We can ask a deterministic question instead. Keeping all scored durations, source tables and descriptors fixed, how much could errors in the six target readings change the comparison? This is a post hoc stress test of mean prediction loss. It does not repeat the significance tests or certify any search order.
+
+Let each recorded calibration time on device \(d\) be multiplied by a factor between \(1/f\) and \(f\), where \(f\geq 1\). Write \(e_d\in[-\rho,\rho]^6\) for the log multipliers, with \(\rho=\log f\). The same six errors affect \emph{every} forecast for this device. In each block of three readings the first is the reference. Define
+\begin{equation}
+ R=I_2\otimes
+ \begin{pmatrix}1&-1&0\\1&0&-1\end{pmatrix},
+ \qquad B_d=(X_d^{\mathsf T}W_dX_d+\lambda I)^{-1}X_d^{\mathsf T}W_dY_d .
+\end{equation}
+The unrounded response changes by \(e_d^{\mathsf T}R^{\mathsf T}B_d\). A common multiplicative drift within either calibration operator cancels. Let \(q_d\) be the row of original prediction errors and \(L(v)=\sum_j a_j|v_j|\), with weights \(a_j\) reproducing the mean over non-reference settings within implementations and then over implementations. For \(D\) profiles the worst mean absolute error is
+\begin{equation}
+ E(f)=\frac1D\sum_{d=1}^D \max_{s\in\{-1,1\}^{6}}
+        L\!\left(q_d+\rho s^{\mathsf T}R^{\mathsf T}B_d\right).
+\end{equation}
+Indeed, a point in a box is a convex combination of its corners. Convexity bounds its loss by the largest corner loss, attainable at that corner. Device perturbations can vary separately, so each device contributes one such maximum. Allowing each setting a different maximizing corner would overstate the damage.
+
+\begin{table}[tb]
+\centering
+\caption{Worst mean error under shared probe perturbations. Control gives the lower mean error of the two uncalibrated estimators. Crossing is the approximate factor at which the bound reaches that control. The last stratum already misses at \(f=1\).}
+\label{tab:sensitivity}
+\input{generated/precision}
+\end{table}
+
+The sets are nested, so \(E(f)\) is nondecreasing. We located each crossing by bisection and allowed \(2\cdot 10^{-10}\) in absolute loss for prediction rounding and numerical differences. A second calculation perturbed the timings and called the original estimators directly for all corners at the bracket endpoints, plus \(f=1.05\) on the related implementations. Taking the profile maxima of 28,736 direct evaluations reproduced all seven worst-case means. At \(f=1.10\) the mean advantage over both controls survives every allowed perturbation on the original six tasks in both regimes. For reduction an adverse pattern can remove the advantage over equal weighting while retaining it over hardware weighting (Table~\ref{tab:sensitivity}). The maximizing perturbations can differ across rows. These are conditional bounds, without a probability model for timing error.

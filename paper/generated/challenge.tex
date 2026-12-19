@@ -1,0 +1,15 @@
+\begingroup\footnotesize\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrlrrrrr@{}}\toprule
+&\multicolumn{3}{c}{Transfer} & \multicolumn{5}{c}{Fastest model control} & Joint\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-9}
+Draw & $S$ & $n$ & $G$ & Agent & $S$ & $n$ & $G$ & $N$ & passes\\\midrule
+B200 1 & 1.01322 & 3 & 291.7 & Minimal & 1.01073 & 3 & 582.8 & 594 & 2/4\\
+B200 2 & 1.01410 & 3 & 284.5 & Portfolio & 1.01410 & 3 & 645.2 & 2639 & 4/4\\
+B200 3 & 1.00261 & 1 & 278.6 & Minimal & 1.00296 & 1 & 603.5 & 594 & 1/4\\
+B200 4 & 1.02380 & 5 & 275.5 & Minimal & 1.02503 & 5 & 663.4 & 594 & 3/4\\
+\midrule
+Pro 1 & 1.01919 & 5 & 268.4 & Portfolio & 1.02106 & 5 & 605.5 & 2709 & 2/4\\
+Pro 2 & 1.04637 & 10 & 265.4 & Minimal & 1.04444 & 9 & 622.0 & 618 & 4/4\\
+Pro 3 & 1.03845 & 9 & 283.1 & Portfolio & 1.04127 & 9 & 682.1 & 2710 & 0/4\\
+Pro 4 & 1.03108 & 6 & 255.5 & Evolution & 1.03108 & 6 & 636.7 & 2754 & 4/4\\
+\bottomrule\end{tabular*}\endgroup

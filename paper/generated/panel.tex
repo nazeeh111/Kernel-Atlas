@@ -1,0 +1,16 @@
+\begingroup\small\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}\toprule
+&\multicolumn{3}{c}{Replay speed} &\multicolumn{3}{c}{At 16 lookups per task}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Search policy & 8 & 16 & 32 & Selected (\%) & Lookups & Trace-s\\\midrule
+Forced reuse & 1.0000 & 1.0000 & 1.0000 & 0.0 & 4.0 & 7.6\\
+Random scratch & 1.0147 & 1.0256 & 1.0536 & 31.2 & 64.0 & 118.0\\
+Space filling & 1.0161 & 1.0161 & 1.0832 & 25.0 & 64.0 & 114.5\\
+Scratch GP & 1.0331 & 1.0662 & 1.0916 & 59.4 & 64.0 & 99.9\\
+Descriptors only & 1.0000 & 1.0000 & 1.0000 & 0.0 & 2.0 & 2.1\\
+Fixed probes & 1.0000 & 1.0425 & 1.0425 & 25.0 & 64.0 & 103.4\\
+Always extrapolate & 1.0000 & 1.0000 & 1.0000 & 0.0 & 26.0 & 40.1\\
+Without stopping & 1.0085 & 1.0629 & 1.0908 & 46.9 & 64.0 & 105.2\\
+\addlinespace[2pt]
+\textbf{Transfer policy} & 1.0085 & 1.0188 & 1.0198 & 21.9 & 43.7 & 82.4\\
+\bottomrule\end{tabular*}\endgroup

@@ -1,0 +1,83 @@
+\section{Results of the original transfer policy}
+\label{sec:results}
+
+\subsection{A narrow pass against the fixed comparator}
+
+On the W6600 development profile, the full evolutionary search achieved \timesof{1.16093} with 12 of 24 tasks admitted. The transfer policy at eight attempts admitted the same number and scored \timesof{1.16081}. This was a miss under the zero speed margin. We fixed the evolutionary policy and its 16-attempt operating point before opening the target simulation or the W7800 measurements.
+
+\begin{table}[tb]
+\centering
+\caption{H100-profile simulation. The three speed columns include all fallbacks. The remaining columns show admissions out of 24, modeled worker-seconds, measured tokens and failed attempts at the eight-attempt cap. The dagger identifies the reference policy. Its \emph{16}-attempt point is the fixed comparator.}
+\label{tab:search}
+\input{generated/search}
+\end{table}
+
+On the target profile, the transfer policy tried 75 local schedules and six calibration probes, with seven failures in total. Local trials comprised five reuse decisions, eleven probes and 59 retunes. It put forward eight finalists. Seven passed, compared with seven of twelve finalists for the evolutionary agent. The other 17 tasks in each arm retained the incumbent. Whole-suite speeds were \timesof{1.03121} and \timesof{1.03055}, respectively (Table~\ref{tab:search}). Their ratio was \(1.00064\), with a family-bootstrap interval of \([0.99437,1.00776]\). The paired coverage interval was exactly zero because the two policies admitted the same tasks. Four of the seven selected schedules were identical. All eight compute tasks retained the incumbent. Six of the seven replacements were fused (Table~\ref{tab:groups}).
+
+\begin{table}[tb]
+\centering
+\caption{Results by operator class and source exposure. Each row contains four target shapes. Trials saved counts local discovery slots relative to the 16-attempt reference. The six shared calibration trials are charged separately.}
+\label{tab:groups}
+\input{generated/groups}
+\end{table}
+
+\paragraph{Which agent was strongest?}
+The minimal-prompt control reached \timesof{1.03139} at 16 trials with seven admissions, 638.73 modeled worker-seconds and 594 tokens. At that single point the transfer policy met the coverage and cost requirements but missed the speed requirement. The portfolio reached \timesof{1.02959}. Choosing the comparator using the target would mix test and selection. We therefore report both the frozen result and this failure against the fastest observed model agent. At eight attempts, fixed probes reached \timesof{1.0322} using 379.5 worker-seconds and zero tokens. A token-consuming policy cannot halve a zero-token bill.
+
+\paragraph{Dependence on the timing block.}
+At a given checkpoint, identical task and schedule choices share a timing block. The same choices at different checkpoints use distinct draws. On the first simulated profile, 384 confirmations across 13 policies used 116 distinct task--schedule--checkpoint blocks. For instance, seven policies testing the same 128-thread striped variant of the \(512\times1024\) interpolation at cap eight all received a ratio of 1.03291. The same code scored 1.02344 at cap sixteen. In an additional diagnostic we fixed all admissions and evaluated each distinct selected task--schedule pair once per block, sharing its observation across methods. In 12 fresh 41-triplet blocks the relative speed ranged from 0.99920 to 1.00065. Transfer led in seven and trailed in five. The geometric mean was 1.00006. Replacing noisy samples with latent simulator times gave 1.00014. This extra check cost 42.90 modeled worker-seconds, booked separately. Small changes to the timing draws can reverse the point comparison.
+
+\subsection{The joint cost frontier}
+
+\begin{figure}[tb]
+\centering
+\input{generated/frontier}
+\caption{Two projections of 39 operating points in the simulation. Filled small points are non-dominated in the four-dimensional comparison, open small points are dominated. The large solid point marks transfer at eight and the ring marks evolution at sixteen. Shading marks the half-cost region at left and the required performance region at right. Points can coincide in either projection.}
+\label{fig:frontier}
+\end{figure}
+
+The two primary points consumed 205.11 and 648.07 simulated worker-seconds, including failed trials, calibration, setup and verification. The corresponding model calls used 240 tokens in two requests and 2,683 tokens in 18. Local CPU inference occupied 212.87 and 1,964.32 summed wall-seconds. These durations depend on host load. The four inequalities in Eq.~(\ref{eq:joint}) hold at the original point estimates with an available source archive. Requiring the lower uncertainty limits to meet the quality thresholds rules out that conclusion. Eleven of the 39 points were non-dominated (Figure~\ref{fig:frontier}). The eight-attempt transfer policy belongs to that set. The differences between several neighboring points are smaller than the timing variation.
+
+\begin{table}[tb]
+\centering
+\caption{Resource accounting for the two primary operating points. Worker hours are simulated. Counts include the end marker and every prompt. The assigned share includes all calibration probes and the first family's prompts. The first result additionally charges preceding work on sibling shapes needed to construct those prompts.}
+\label{tab:cost}
+\input{generated/budget}
+\end{table}
+
+If \(H\) target suites share source preparation cost \(G_0\), the amortized worker charge is \(G_A+G_0/H\). For \(G_0=1{,}434.40\) seconds,
+\begin{equation}
+ H_{\min}=\left\lceil \frac{G_0}{G_R/2-G_A} \right\rceil=13.
+\end{equation}
+A nonpositive denominator precludes reaching the half-cost threshold for any finite positive \(H\). This calculation presumes that source data remain useful and that each subsequent deployment has the same marginal cost. A single suite from a cold start missed the cost requirement. With an available archive the first result cost 16.15 seconds versus 69.15, including 43.05 seconds spent on sibling shapes needed for the evolutionary prompts (Table~\ref{tab:cost}). The first task used zero transfer tokens and 446 reference tokens. Averaging across the 24 tasks gives 10 and 111.8 tokens, respectively.
+
+\subsection{Do cheap probes predict unobserved gains?}
+\label{sec:prediction}
+
+\begin{figure}[tb]
+\centering
+\input{generated/delta}
+\caption{Change in mean absolute log-speed error after adding target probes to the hardware-weighted source predictor. Values left of zero favor probes. The panels have different horizontal scales. Intervals resample whole families, preserving within-family pairing.}
+\label{fig:probes}
+\end{figure}
+
+We obtained 476 valid task--schedule labels out of 504 in the simulation. The source-only, descriptor and probe predictors achieved mean absolute log errors of 0.2666, 0.2582 and 0.2180. We averaged over valid schedules within task, then over tasks. Probes changed the error by \(-0.0402\) against descriptors (95\% interval \([-0.1255,0.0274]\)) and by \(-0.0486\) against the source-only predictor (\([-0.1448,0.0280]\)). Three of six families improved (Figure~\ref{fig:probes}). Sign accuracy fell from 85.6\% with descriptors to 82.6\% with probes. Among valid schedules, the mean difference between the best realized log gain and that of the highest-ranked schedule rose from 0.0614 to 0.0985. The highest-ranked proposal was invalid on four of 24 tasks with probes and two without. Better absolute predictions need not improve the ordering near the maximum.
+
+The descriptor policy and the no-language-model ablation both recovered exactly the same seven winners and suite speed as the full transfer policy. Their bills were 205.65 and 213.21 worker-seconds with zero tokens. Removing the layout safeguard as well reduced the score to \timesof{1.02586} and coverage to six. At this operating point we find no quality benefit from the language-model query.
+
+\subsection{Harmful reuse and premature stopping}
+
+We call a valid transfer harmful if it increases latency by more than 3\% before admission. Of 24 forced reuse proposals in the simulation, two failed and twelve were harmful. The median slowdown among harmful proposals was \timesof{1.51} and the worst was \timesof{3.45}. These describe attempted replacements. None of the harmful proposals passed the gate. Of the adaptive policy's five initial reuse decisions, one failed to build and none of the four valid choices incurred a 3\% slowdown. At cap eight the adaptive policy terminated search on 22 tasks. Relative to continuation, it avoided 117 local trials and 173.15 worker-seconds. It missed no additional accepted task, but continuation improved suite speed by 0.064\%. The 16-attempt checkpoint lost one earlier acceptance on the smallest SiLU gate shape when a fresh confirmation failed. Coverage need not be monotone under revalidation.
+
+\begin{table}[tb]
+\centering
+\caption{Counterfactual replay on archived W7800 measurements. The right-hand columns give the percentage of selected table entries, total charged lookups and seconds from recorded components at a cap of 16 per task. Randomized policies average over 32 seeds. No historical selection counts toward generated coverage.}
+\label{tab:replay}
+\input{generated/panel}
+\end{table}
+
+The archival evidence was less favorable (Table~\ref{tab:replay}). Seven W7800 convolution configurations had explicit compilation failures, leaving 505 usable search rows across the four workloads. All four forced reuse proposals were harmful, with a median slowdown of \timesof{2.15} and a worst slowdown of \timesof{5.49}. None passed the gate. Prediction errors were 0.7667 using the source, 0.7786 with descriptors and 0.7795 with probes. The probe-minus-descriptor difference was \(+0.00094\), with interval \([-0.00154,0.00392]\). Two of four families improved. The log regret conditional on valid entries remained 0.9780 for all three predictors.
+
+At 16 lookups per task, the transfer policy reached \timesof{1.01877} using 43.69 lookups and 82.35 recorded component seconds. Scratch GP search reached \timesof{1.06616} using 64 lookups and 99.85 seconds. Each comparison additionally required the same reference bank, costing 105.04 component seconds. These charges include host operations. Worker allocation cannot be inferred from them.
+
+The largest error was a decision to discard convolution after six GEMM probes, before making any convolution trial. In the no-stopping trajectory, the first four local trials produced discovery ratios of 0.182, 0.143, 0.209 and 0.842. The fifth identified entry 51, with discovery ratio 1.132, lower gate limit 1.117 and held-back ratio 1.181. The continued policy recovered \timesof{1.06287} over the four tasks. All gains of the truncated policy came from the thermal stencil, where the absence of source support had already routed the request to scratch search.

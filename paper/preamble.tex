@@ -1,0 +1,43 @@
+% Keep replication builds independent of the build clock and local paths.
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\usepackage[letterpaper,left=1.12in,right=1.12in,top=.94in,bottom=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,xcolor}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{182937}
+\definecolor{petrol}{HTML}{006C68}
+\definecolor{rust}{HTML}{AB411B}
+\definecolor{cool}{HTML}{55697E}
+\definecolor{rulegray}{HTML}{CCD5DC}
+\definecolor{shade}{HTML}{E8F4F1}
+\hypersetup{pdftitle={When Do GPU Kernel Probes Pay Off?},
+pdfsubject={Cross-device prediction, search budgets and the cost of stopping},
+pdfauthor={},colorlinks=true,linkcolor=petrol,citecolor=petrol,urlcolor=petrol}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{1.6pt}
+\setlength{\emergencystretch}{2.5em}
+\setlength{\textfloatsep}{13pt plus 3pt minus 2pt}
+\setlength{\floatsep}{10pt plus 3pt minus 2pt}
+\setlength{\abovecaptionskip}{6pt}
+\setlength{\belowcaptionskip}{5pt}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\renewcommand{\topfraction}{.91}
+\renewcommand{\bottomfraction}{.83}
+\renewcommand{\textfraction}{.09}
+\renewcommand{\floatpagefraction}{.78}
+\renewcommand{\baselinestretch}{1.035}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\widowpenalty=10000
+\clubpenalty=10000
+\raggedbottom
+\newcommand{\timesof}[1]{\ensuremath{#1\!\times}}
+\newcommand{\heading}{%
+\begingroup\centering
+{\LARGE\bfseries When Do GPU Kernel Probes Pay Off?\par}
+\vspace{5pt}
+{\large Cross-device prediction, search budgets and the cost of stopping\par}
+\endgroup\vspace{9pt}}

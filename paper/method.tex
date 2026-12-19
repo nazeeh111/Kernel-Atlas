@@ -1,0 +1,95 @@
+\section{A policy for transferring schedules}
+\label{sec:policy}
+
+The archival replay cannot check whether a proposed implementation will run. To study this question we return to the earlier search experiments, which generated complete CUDA programs. A task specifies an operator, input layout, shape and precision. A schedule determines which output cells a thread owns. The policy can reuse a setting, measure a probe, change a setting after observing a result, or discard a proposed transfer. The evaluator alone decides whether to replace the incumbent. This separation matters because a poor proposal consumes search resources even when the application ultimately keeps its original code.
+
+\paragraph{Action space.}
+Each FP32 kernel assigns blocks of $B\in\{64,128,256\}$ threads and $w\in\{1,2,4,8\}$ outputs per thread. In block $g$, thread $\ell$ owns index $gBw+\ell w+j$ in the packed layout, or $gBw+jB+\ell$ in the striped layout, for $0\leq j<w$. Removing duplicate scalar layouts leaves 21 schedules per operator. Both maps are bijections on a block-sized output rectangle. Tail predicates protect every input read and output write. These templates express coarsening and access order. They cannot synthesize tensor-core instructions, cross-thread reductions or shared-memory tiles.
+
+\paragraph{Source estimate.}
+For task--schedule pair $x$, let $y(x)=\log(t_0(x)/t(x))$, with $t_0$ the time of the faster reference. For each source device we first seek the same schedule on the same family, then candidates in the same workload class. For the diagnostic analysis of unsupported families we also allow extrapolation from the entire source archive. We fit a local constant predictor with weights $\exp[-1.5D(x,x')]$. Here $D$ is a squared feature distance over shape, stride, block size, outputs per lane, access order and categorical differences (Appendix~\ref{sec:details}). Training labels are clipped to $[-2,2]$ and a failure receives $-2$.
+
+Hardware weighting combines the resulting predictions across devices. For source $i$ and target $*$, let $b,f,v,h$ be bandwidth, peak FP32 rate, vendor and wave width. Define
+\begin{align}
+ d_i &= 0.35|\log(b_i/b_*)|+0.25|\log(f_i/f_*)|
+       +0.60|\log_2(h_i/h_*)|+0.85\,\mathbf{1}[v_i\ne v_*],\\
+ \mu_0(x)&=\frac{\sum_i e^{-1.5d_i}\widehat y_i(x)}
+                       {\sum_i e^{-1.5d_i}}.
+\end{align}
+The source-only comparator assigns equal device weights. The descriptor comparator uses $\mu_0$ without target data. We denote the weighted standard deviation across devices, capped at $0.42$, by $s_0$.
+
+\paragraph{What a probe changes.}
+We measure six small instances of schedule choices across separate calibration tasks. A Gaussian process updates the residual from the source estimate. Its covariance and posterior mean are
+\begin{align}
+ k(x,x')&=0.22^2\exp[-D(x,x')/2]+0.12^2\,\mathbf{1}[\operatorname{task}(x)=\operatorname{task}(x')],\\
+ \mu(x)&=\mu_0(x)+k_{xX}(K_{XX}+0.04^2 I)^{-1}
+             \operatorname{clip}\!\left(y_X-\mu_0(X),-1,1\right).
+\end{align}
+We add $(0.45s_0)^2$ to the conditional variance before taking its square root $\sigma(x)$. Greedy calibration maximizes $\sigma+0.25s_0-0.06n_c$, where $n_c$ counts earlier probes in the same class. This design uses descriptors and uncertainty before any probe label is released. An independent prediction test fixes all forecasts on disjoint tasks before opening their discovery data. Failed probes remain in the ledger.
+
+\paragraph{Search and stopping.}
+Among untried schedules we maximize $\mu+\beta\sigma$, with $\beta=0.2$ initially and $0.75$ after a trial. An initial choice agreeing with the source maximizer and clearing a lower confidence heuristic counts as reuse. All proposals still face checking. A small upper bound, $\max_x(\mu+1.10\sigma)$, can rule out improvement. Once a trial reaches $0.8$ times incumbent speed, a safeguard checks striped widths four and eight at blocks 128 and 256 before permitting an early stop. We added this rule after the development run stopped too early on a strided workload. A separate ablation removes it. For a workload class absent from the measured source data, the replay policy drops the transfer prior and follows a scratch Gaussian-process search. This routing rule also arose from a development failure. We report the original extrapolation policy alongside it.
+
+\section{Evaluation design}
+\label{sec:design}
+
+\subsection{Independent endpoints}
+We separate three sources of evidence. First, a controlled simulation permits matched interventions, fixed seeds and explicit accounting for a generated CUDA search. Second, archived GPU timings enable a counterfactual replay on a different device family. Third, a host compiler and a CUDA device front end check the submitted implementations. The three experiments answer different questions. A field recording a proposed schedule has no deployment authority.
+
+\begin{table}[tb]
+\centering\small
+\caption{The 24-task simulated suite. Each operator has four target shapes, including an odd strided case. Familiar operators have different source shapes. Novel families have no source timings.}
+\label{tab:split}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+Intended workload & Familiar operator & Novel family\\
+\midrule
+Arithmetic-intensive & Matrix product & Pairwise squared distances\\
+Memory-intensive & Weighted vector sum & Matrix transpose\\
+Fused & Bias addition and ReLU & SiLU multiplied by a gate\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\paragraph{Simulation.}
+The source sweep covers 12 tasks on four nominal profiles with all 21 schedules, giving 1,008 charged trials. A separate W6600 profile serves development. An H100 SXM profile with $67$ FP32 TFLOP/s and $3{,}350$ GB/s sets the test scenario~\cite{hopper}. This is a specification-driven scenario. No elapsed time measured on a physical H100 enters the study. A review used two schedules with synthetic calibration and a development seed to diagnose shared noise. The primary scenario uses an independent seed drawn before the final protocol was frozen.
+
+We use the arithmetic and traffic bounds of a roofline model~\cite{roofline}. For arithmetic work $F$, effective traffic $B_{\!e}$, peak rates $P,M$ and modeled efficiency $\eta$, the latency has the form
+\begin{equation}
+ T=L+\frac{\max(F/P,B_{\!e}/M)}{\eta}.
+ \label{eq:sim}
+\end{equation}
+The model includes launch latency, grid fill, coarsening, strided traffic, register pressure, a device preference and operator- and shape-specific variation. The two references approximate a vendor implementation and an optimizing compiler with fusion. Their efficiencies are assumptions. Development observations supply compilation charges, an error scale and a failure rate. They do not validate the latency equation. Appendix~\ref{sec:details} gives the parameterization and stress test.
+
+\paragraph{Measured-table replay.}
+We use four workloads from the FAIR Benchmark Hub~\cite{fair,hip}. The source boards are A100, RTX A4000, RTX A6000 and MI250X. The development board is W6600. The reserved RDNA~3 table is W7800. Only matrix multiplication and convolution supply source labels. Dedispersion and a temporally fused thermal stencil are new families. The stencil is restricted to two time steps per launch. We draw 144 parameter tuples per family by hashing A100 configuration keys without looking at timings. The first 16 form a disjoint incumbent bank. The remaining 128 are eligible for search. Every target key stays in the sampling frame, including missing or unsuccessful trials.
+
+We choose the incumbent and explore schedules using repetitions 1--8. Repetitions 9--20 form an independent index range for the gate. Repetitions 21--32 score the selected entry. These are consecutive segments of archived measurements. They lack fresh builds and randomized interleaving. We compare separate order statistics of reference and candidate times. Every prediction episode uses only other familiar operators for calibration. Budgets of 8, 16 and 32 lookups include failed and calibration trials. Randomized controls use 32 seeds. We geometrically average speed over seeds within an operator, then across operators, and arithmetically average selection indicators. Selection rates measure table entries alone. The original records cannot establish generated coverage.
+
+\subsection{Controls, model and cost boundaries}
+
+Uniform scratch search, an ordered grid, forced source reuse, fixed probes, descriptor-only adaptation and scratch GP-UCB~\cite{gp} share the same eligible schedules within an endpoint. The simulated experiment also evaluates three model policies. The minimal control expands one short-prompt choice locally. The portfolio allocates trials across a model lead, a coalescing heuristic, posterior exploration and diversity. Evolution retains elites in block/layout cells with alternating islands and mutation~\cite{elites,evolve}. Both receive updated discovery feedback after four and eight trials. Portfolio and evolutionary controls adapt ideas from existing systems~\cite{portfolio,hipagent}. They operate in the same constrained language as the transfer method. No published agent score enters the comparison.
+
+All model calls use the same local quantized Qwen3 0.6B model~\cite{qwen}. Constrained decoding selects one legal schedule ID, shared across the four shapes of an operator. For a novel family with a viable proposal, the transfer policy uses one query to choose among four ranked schedules. Its no-model ablation uses the predicted order. We count prompt tokens and all sampled tokens through the end marker, including unsuccessful calls where applicable. The grammar and non-thinking prompt admit no reasoning stream. Inference uses a CPU. Its elapsed time is reported separately from simulated GPU use.
+
+The search checkpoints allow 4, 8 and 16 attempts per task and 32, 64 and 128 modeled worker-seconds per task. Corresponding family token limits are 256, 512 and 1,024. We charge both incumbent preparations for each distinct task or probe shape, full build charges on failure, all timed launches and two fresh confirmation charges for each offered finalist. The simulated bill sums worker time even when trials could overlap. Replaying a stored inference receipt charges its original usage to the policy. The pre-existing source archive and its construction cost are reported separately.
+
+\subsection{Admission and the joint criterion}
+\label{sec:metric}
+
+Seven randomized timing triplets support discovery. At each checkpoint, an improving discovery can advance to two separately seeded 31-triplet confirmation blocks. Both must have one-sided median ratio lower limits of at least $1.03$ against both references. A final disjoint block of 41 triplets supplies the score. A post-selection slowdown remains in the reported ratio. We use the binomial order-statistic bound with per-task, per-policy tail probability $0.05/(3\cdot 2\cdot 2)$. This model-based gate assumes independent trial pairs within each block. It does not control error across the entire suite.
+
+Write \(v_{ij},c_{ij},a_{ij}\) for the vendor, compiled and candidate times on task \(i\) in scoring triplet \(j\). The gate uses paired ratios. For scoring, we take the faster of two reference medians and divide it by the candidate median,
+\begin{equation}
+ r_i=\frac{\min\{\operatorname{med}_{j=1}^{41} v_{ij},
+                       \operatorname{med}_{j=1}^{41} c_{ij}\}}
+                    {\operatorname{med}_{j=1}^{41} a_{ij}} .
+\end{equation}
+Let $I_i$ indicate admission on task $i$, with $r_i=1$ on fallback. Write $G$ for total modeled worker-seconds and $N$ for inference tokens. The score pair and primary decision are
+\begin{align}
+ S&=\exp\left(\frac1n\sum_i I_i\log r_i\right),&
+ C&=\frac1n\sum_i I_i,\label{eq:score}\\
+ J&=\mathbf{1}\!\left[S_A\ge S_R,\ C_A\ge C_R,\
+                    2G_A\le G_R,\ 2N_A\le N_R\right].\label{eq:joint}
+\end{align}
+Fallback contributes exactly one to the speed product and zero to the coverage count. $A$ uses the eight-attempt cap. Among the three model controls at 16 attempts we choose $R$ on development data by maximizing $\log S+C$, breaking ties by speed, then lower worker time, then name. All four inequalities use this one comparator. There is no tolerance for a quality deficit. We report the non-dominated points in $(S,C,-G,-N)$, together with paired percentile intervals from 2,000 bootstrap resamples of whole operator families. Only six simulated families and four measured families are available. These intervals describe sensitivity to task composition and cannot quantify variation across physical architectures.

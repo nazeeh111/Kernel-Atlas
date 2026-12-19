@@ -1,0 +1,20 @@
+% Self-contained source for pdfLaTeX. Run three times from the bundle root.
+\documentclass[10pt,letterpaper]{article}
+\input{preamble}
+\begin{document}
+\heading
+\begin{abstract}
+On an unfamiliar GPU, a calibration run competes for time with a local search trial. When does a better forecast repay that cost? We froze a cross-vendor prediction test before reading target durations. Across 25,220 historical measurements on 65 held-out profiles, six probes on two other operators reduced mean absolute log-gain error by 15.0\% relative to hardware weighting. With source timings for the scored operators withheld, the reduction was 2.8\%. At 24 lookups these probes cost less in recorded time than the six trials they displaced on 63 of 65 profiles in each regime. Suite speed fell by 2.5\% and 6.8\%, respectively. On five further implementations, probes helped forecast an unseen reduction family and worsened the average for three variants of familiar operations. Separately, we compared three successive transfer policies with the fastest metered agent in each of 23 simulated 24-task searches. At equal trial caps, transfer matched or exceeded suite speed and admission count while using at most half the modeled worker time and half the tokens on three draws with an existing archive and none from cold start. The three passes used no model calls. Giving the agents 16 trials or their best observed checkpoint, allowing unequal caps, yielded seven and five passes respectively. These retrospective comparisons use each agent's own prices and scores at a single point. We independently rebuilt selected programs and tested two host applications. Neither recovered its cost. These experiments establish no physical GPU speedup or allocation saving.
+\end{abstract}
+\input{introduction}
+\input{portability}
+\input{sensitivity}
+\input{method}
+\input{results}
+\input{external}
+\input{extensions}
+\input{terminal}
+\input{applications}
+\input{appendix}
+\input{references}
+\end{document}
