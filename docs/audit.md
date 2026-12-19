@@ -22,3 +22,9 @@ PYTHONPATH=src python3 -m unittest discover -s tests -p 'test_*.py'
 The host identified an Apple M4 with ten GPU cores and 32 GiB unified memory. Metal enumerated zero usable devices and the default device was null. Xcode's host compiler was available, while invoking the offline Metal compiler reported a missing toolchain component. There was no local CUDA or ROCm toolchain, device meter or attached self-hosted GPU runner. No capacity was rented. A GPU-hour cannot be reconstructed from a host clock or from a historical kernel's elapsed time alone.
 
 A local quantized Qwen3 0.6B model was present. The Ollama loopback service could not be reached from the execution environment. Model weights, prompts containing private data, service credentials and machine identifiers are excluded. Budget accounting for the experiment covers optimizer inference. Development of the software and manuscript is outside that boundary.
+
+## Recheck on resumption
+
+On 19 December 2026 the upstream head still resolved to 9288445276fb477fef4d3f75b35c09cc5f5793d6. The upstream validator and 47 tests passed again. The 24 old records and 72 observations remain useful CPU fixtures. All 20 historical winners still failed the current acceptance rule. We found no registered runner for either repository and no completed upstream GPU validation to reuse. The [device inventory](../physical/README.md) and [development receipt](../traces/physical/development.json) preserve the live limitation. The [physical exclusions](holdouts.md) still apply.
+
+The resumed model check uses the local GGUF directly through the recorded llama.cpp CPU engine. It requires no online inference service. Host wall time and sampler counters have separate meanings from accelerator allocation.
