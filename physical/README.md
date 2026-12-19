@@ -2,6 +2,10 @@
 
 The [Volta reservation](reservation.json) is an exclusion from tuning. The original physical Hopper reservation also remains closed. A new live campaign cannot be inferred from any simulator or timing table. The [protocol](protocol.json) records the intended comparison and the pieces that remain unavailable. Its scope requires the source, software and price records of a live study before exposure. There is no physical result.
 
+## Metering before a proposed purchase
+
+Use the [budget preflight](../docs/budget.md) with a closed allocation ledger and a maximum for the next ticket. It charges parallel workers additively, counts metered reasoning once and withholds proposals that would exceed either limit. Incomplete meters leave physical savings unknown. This check never submits a job.
+
 ## Development comparison
 
 Use a distinct, authorized CUDA development machine, one visible GPU, PyTorch with TorchInductor, CuPy, NumPy, profiling support and Compute Sanitizer. The example requires full FP32. The script uses the checked transfer source and a new output directory.

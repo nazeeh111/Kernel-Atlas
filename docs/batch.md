@@ -37,7 +37,7 @@ Start with this small **illustrative** document. Change the descriptors, setup c
 }
 ```
 
-`bandwidth` uses decimal GB/s and `fp32` uses TFLOP/s. The two timing inputs are seconds. Setup covers all reference builds. The allowance is a planning estimate. Initial exploration, compile failures and real confirmation costs can exceed this estimate. Enforce a strict spending limit in the measurement service before scheduling work.
+`bandwidth` uses decimal GB/s and `fp32` uses TFLOP/s. The two timing inputs are seconds. Setup covers all reference builds. The allowance is a planning estimate. Initial exploration, compile failures and real confirmation costs can exceed this estimate. Use the [optional paired cost check](budget.md) before issuing a trial. Enforce both quoted limits in the measurement service.
 
 Run `python3 scripts/batch.py --request jobs.json --out scratch/offer`. Verify the emitted SHA-256 against the request and observe the [FP32 and launch contract](../kernels/README.md). To request a subsequent choice, append one entry to `history` and repeat the command. The following row shows the **format only**. Supply the actual ticket and times from the current request.
 
