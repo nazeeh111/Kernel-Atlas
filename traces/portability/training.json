@@ -1,0 +1,1214 @@
+{
+  "panel": "d9e2859c0912f2cb4ed2a8fa6f6755523bb4466c478227664db97cef6079c106",
+  "plans": {
+    "fixed": {
+      "copy": [
+        32,
+        0,
+        1
+      ],
+      "xaxpy": [
+        6,
+        0,
+        1
+      ]
+    },
+    "probes": {
+      "copy": [
+        32,
+        15,
+        24
+      ],
+      "xaxpy": [
+        6,
+        36,
+        35
+      ]
+    }
+  },
+  "selection": {
+    "familiar": {
+      "folds": {
+        "0a5b9185d73c": {
+          "delta_admissions": 0,
+          "delta_log_speed": -0.0023310403291233184,
+          "fold": "SM7"
+        },
+        "11d6f284df98": {
+          "delta_admissions": 0,
+          "delta_log_speed": -0.027513291726574796,
+          "fold": "gfx103"
+        },
+        "19df0a219d1b": {
+          "delta_admissions": -1,
+          "delta_log_speed": 0.01348726644813042,
+          "fold": "SM12"
+        },
+        "1e637e6f4256": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.34529052652956405,
+          "fold": "SM8"
+        },
+        "2aabc1d945e0": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.009526402306658133,
+          "fold": "gfx11"
+        },
+        "2d030e16935c": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.024605999801010713,
+          "fold": "SM8"
+        },
+        "348f879f42bd": {
+          "delta_admissions": 0,
+          "delta_log_speed": -0.052276259809173664,
+          "fold": "gfx12"
+        },
+        "38eb0de2f00f": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.007753335939148842,
+          "fold": "SM7"
+        },
+        "3b92fb52e5e7": {
+          "delta_admissions": 1,
+          "delta_log_speed": 0.033445115910358515,
+          "fold": "SM7"
+        },
+        "3e6c7df405d9": {
+          "delta_admissions": 0,
+          "delta_log_speed": -0.025130338011269848,
+          "fold": "gfx103"
+        },
+        "3ee0cd1efa90": {
+          "delta_admissions": 0,
+          "delta_log_speed": -0.05268243680600673,
+          "fold": "gfx103"
+        },
+        "41eb7601ee37": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.03507599925018941,
+          "fold": "SM12"
+        },
+        "424e8b5cb8d1": {
+          "delta_admissions": -2,
+          "delta_log_speed": -0.050727617883225884,
+          "fold": "Ada"
+        },
+        "47d240f1e591": {
+          "delta_admissions": -2,
+          "delta_log_speed": -0.04519280148862752,
+          "fold": "SM7"
+        },
+        "49d34821eaca": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.005650258612613555,
+          "fold": "Ada"
+        },
+        "4cb90f699f85": {
+          "delta_admissions": 0,
+          "delta_log_speed": -0.022647450783368855,
+          "fold": "gfx103"
+        },
+        "507f23b770a0": {
+          "delta_admissions": 0,
+          "delta_log_speed": -0.041433396349841584,
+          "fold": "gfx101"
+        },
+        "53f91aae4654": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.026523463499046593,
+          "fold": "SM8"
+        },
+        "559cd5521d1b": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM8"
+        },
+        "57b7a6b603ee": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.04910154364252135,
+          "fold": "gfx103"
+        },
+        "5953f7fa013f": {
+          "delta_admissions": -1,
+          "delta_log_speed": 0.014390484166740089,
+          "fold": "gfx11"
+        },
+        "5e1613a37fae": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.05513692751873308,
+          "fold": "SM7"
+        },
+        "5ed71587e5eb": {
+          "delta_admissions": 1,
+          "delta_log_speed": 0.017917950076471123,
+          "fold": "SM8"
+        },
+        "606a5fb79dc2": {
+          "delta_admissions": 0,
+          "delta_log_speed": -0.031930361809920205,
+          "fold": "gfx101"
+        },
+        "6647663c8ab8": {
+          "delta_admissions": 0,
+          "delta_log_speed": -0.0714453753577623,
+          "fold": "gfx11"
+        },
+        "697a7b8f092e": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.006536785525546859,
+          "fold": "SM8"
+        },
+        "78edff10f304": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.0909953600550259,
+          "fold": "gfx11"
+        },
+        "7b5ef14e1dda": {
+          "delta_admissions": -2,
+          "delta_log_speed": -0.04519280148862752,
+          "fold": "SM7"
+        },
+        "7d9b284d7823": {
+          "delta_admissions": -2,
+          "delta_log_speed": -0.056524689179402815,
+          "fold": "SM7"
+        },
+        "804c321bdacf": {
+          "delta_admissions": 0,
+          "delta_log_speed": -0.007408627095138939,
+          "fold": "SM8"
+        },
+        "8d509739401d": {
+          "delta_admissions": 2,
+          "delta_log_speed": 0.05683522272073834,
+          "fold": "SM8"
+        },
+        "90c02520cc3c": {
+          "delta_admissions": 0,
+          "delta_log_speed": -0.009062358946918536,
+          "fold": "SM7"
+        },
+        "90fce040886d": {
+          "delta_admissions": 0,
+          "delta_log_speed": -0.0282683167553932,
+          "fold": "SM8"
+        },
+        "93b6891e0726": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.006833804872083812,
+          "fold": "SM7"
+        },
+        "9679e2bd3c58": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.00438621805289556,
+          "fold": "SM7"
+        },
+        "99e664c76e9b": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.003533701275100498,
+          "fold": "SM7"
+        },
+        "9e9820298e1a": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.02153528858000109,
+          "fold": "Ada"
+        },
+        "a293b7f2858a": {
+          "delta_admissions": 0,
+          "delta_log_speed": -0.01963050594273056,
+          "fold": "SM8"
+        },
+        "b833dd8de303": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "Ada"
+        },
+        "bf3ae75535ac": {
+          "delta_admissions": 1,
+          "delta_log_speed": 0.08228076534013229,
+          "fold": "SM8"
+        },
+        "c1743ffdc3af": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.006907568029232057,
+          "fold": "SM12"
+        },
+        "c4814835f8ed": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.058803562437123785,
+          "fold": "Ada"
+        },
+        "c6501b5192d0": {
+          "delta_admissions": 1,
+          "delta_log_speed": 0.023251385444791328,
+          "fold": "gfx103"
+        },
+        "cc91a9810eb0": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0013589445100296027,
+          "fold": "SM8"
+        },
+        "ccc9b4ea1a74": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.016023367818476835,
+          "fold": "Ada"
+        },
+        "d1cc60f19797": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.022851535662067865,
+          "fold": "Ada"
+        },
+        "d39d87359a8e": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.036228348851848294,
+          "fold": "SM7"
+        },
+        "da24c2375934": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.03229170876959634,
+          "fold": "Ada"
+        },
+        "dc28fc5232b9": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM12"
+        },
+        "e6aceea07a0e": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.03719059188570162,
+          "fold": "SM8"
+        },
+        "fbeea14abb58": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.01124021346592212,
+          "fold": "SM8"
+        },
+        "fc8cdaf2653a": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM12"
+        }
+      },
+      "targets": {
+        "0106c668e3b0": {
+          "decision": "hardware",
+          "expected_log_delta": -0.064538332,
+          "expected_n_delta": 0.0080867795
+        },
+        "0884d4721845": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0156711172,
+          "expected_n_delta": -0.4682048874
+        },
+        "0b0881ae438d": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0085272707,
+          "expected_n_delta": -0.4301197362
+        },
+        "0db6a1c5e904": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0230199266,
+          "expected_n_delta": -0.4581782632
+        },
+        "0e5eb578de18": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0186815106,
+          "expected_n_delta": -0.5749243629
+        },
+        "0f7286e5e69f": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0232752682,
+          "expected_n_delta": -0.4304290106
+        },
+        "0f75b81818a4": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0254602555,
+          "expected_n_delta": -0.4483634887
+        },
+        "0ffc2d3285a5": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0052942667,
+          "expected_n_delta": -0.4058425381
+        },
+        "23806608bc87": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0186766773,
+          "expected_n_delta": -0.4865700907
+        },
+        "33c07e764e6d": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0141795562,
+          "expected_n_delta": -0.4614204727
+        },
+        "396070d17324": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0210495255,
+          "expected_n_delta": -0.3751545727
+        },
+        "39bb38cb819c": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0098394532,
+          "expected_n_delta": -0.3513718771
+        },
+        "3d94ba2cf807": {
+          "decision": "hardware",
+          "expected_log_delta": 0.0062483743,
+          "expected_n_delta": -0.3129447308
+        },
+        "3df472f8d53d": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0083533585,
+          "expected_n_delta": -0.4241887083
+        },
+        "3e6111a753a9": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0212767274,
+          "expected_n_delta": -0.4616255978
+        },
+        "41f9e71e160e": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0121846172,
+          "expected_n_delta": -0.3611224592
+        },
+        "44ece21f7a8d": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0038346674,
+          "expected_n_delta": -0.3881112034
+        },
+        "4787698fde89": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0001347833,
+          "expected_n_delta": -0.4139762631
+        },
+        "48361996a3ea": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0131286766,
+          "expected_n_delta": -0.3644865312
+        },
+        "4fd8c13771aa": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0295959958,
+          "expected_n_delta": -0.4184588104
+        },
+        "5054d4537b4b": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0230199266,
+          "expected_n_delta": -0.4581782632
+        },
+        "51a13277314c": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0221052275,
+          "expected_n_delta": -0.3648332309
+        },
+        "573bf156dcdb": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0034611963,
+          "expected_n_delta": -0.3963739757
+        },
+        "5a28e7c15f77": {
+          "decision": "hardware",
+          "expected_log_delta": -0.01094692,
+          "expected_n_delta": -0.3481262394
+        },
+        "5c8936276b99": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0086264601,
+          "expected_n_delta": -0.5104348699
+        },
+        "60bc9607a7a7": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0137568659,
+          "expected_n_delta": -0.559061109
+        },
+        "63c0828a53ee": {
+          "decision": "hardware",
+          "expected_log_delta": -0.011044387,
+          "expected_n_delta": -0.4431709443
+        },
+        "63ec881c8509": {
+          "decision": "hardware",
+          "expected_log_delta": 0.0057387443,
+          "expected_n_delta": -0.3177645018
+        },
+        "671c613ca2cd": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0085272707,
+          "expected_n_delta": -0.4301197362
+        },
+        "6780352c961a": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0175731606,
+          "expected_n_delta": -0.4840348049
+        },
+        "6c6b69cdbe93": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0361614041,
+          "expected_n_delta": -0.2727567134
+        },
+        "7a344cbab8a2": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0059956584,
+          "expected_n_delta": -0.4748657353
+        },
+        "7ae661517572": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0077953658,
+          "expected_n_delta": -0.508489424
+        },
+        "7dd2141e0949": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0186794705,
+          "expected_n_delta": -0.5750025048
+        },
+        "84b317d2cc44": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0185849526,
+          "expected_n_delta": -0.5788832942
+        },
+        "84ec06a98f70": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0075640159,
+          "expected_n_delta": -0.486528351
+        },
+        "8ad450129c9d": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0137568659,
+          "expected_n_delta": -0.559061109
+        },
+        "9151d43119b1": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0185306698,
+          "expected_n_delta": -0.5814398344
+        },
+        "91b8a691c100": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0348035692,
+          "expected_n_delta": -0.3923377897
+        },
+        "96e0b16b0044": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0271657405,
+          "expected_n_delta": -0.3512453512
+        },
+        "96e77c5b9379": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0187983735,
+          "expected_n_delta": -0.4617174699
+        },
+        "a3c9a9265fa9": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0124299761,
+          "expected_n_delta": -0.3623075933
+        },
+        "a5400fbda396": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0137011439,
+          "expected_n_delta": -0.3628865247
+        },
+        "a7449eb3dafd": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0069394081,
+          "expected_n_delta": -0.5006405601
+        },
+        "b3eb1c8f2653": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0010307237,
+          "expected_n_delta": -0.3712610491
+        },
+        "b62a9d120246": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0132504272,
+          "expected_n_delta": -0.5666492806
+        },
+        "b65e07d2291f": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0124723994,
+          "expected_n_delta": -0.3624200652
+        },
+        "bc034f9cdbed": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0254602555,
+          "expected_n_delta": -0.4483634887
+        },
+        "bd68e7b2aee7": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0165983788,
+          "expected_n_delta": -0.5916824729
+        },
+        "bd9991a28b64": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0074667631,
+          "expected_n_delta": -0.4273973107
+        },
+        "c98db50c3312": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0045693936,
+          "expected_n_delta": -0.4724108825
+        },
+        "ca54483f4f3b": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0099902593,
+          "expected_n_delta": -0.351329689
+        },
+        "d56cd69c6e07": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0053401687,
+          "expected_n_delta": -0.4005321668
+        },
+        "d8ad831a9eff": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0079318559,
+          "expected_n_delta": -0.3427068294
+        },
+        "dcfb7fd5790c": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0187983735,
+          "expected_n_delta": -0.4617174699
+        },
+        "e40154bb795e": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0067007669,
+          "expected_n_delta": -0.4986218358
+        },
+        "e7d7ac0a1ad4": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0044622297,
+          "expected_n_delta": -0.4694818804
+        },
+        "ec40cdf848b1": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0106264711,
+          "expected_n_delta": -0.5415814935
+        },
+        "ee15ea21b658": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0230199266,
+          "expected_n_delta": -0.4581782632
+        },
+        "f0f78e7d4fab": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0074667631,
+          "expected_n_delta": -0.4273973107
+        },
+        "f108d77c7073": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0178381126,
+          "expected_n_delta": -0.4671659664
+        },
+        "f290dc23716d": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0038346674,
+          "expected_n_delta": -0.3881112034
+        },
+        "f5181f3e20f3": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0144926463,
+          "expected_n_delta": -0.4503769205
+        },
+        "f81f7fdc31fd": {
+          "decision": "hardware",
+          "expected_log_delta": -0.011876254,
+          "expected_n_delta": -0.5333314799
+        },
+        "fbcebc6c027b": {
+          "decision": "hardware",
+          "expected_log_delta": -0.028834215,
+          "expected_n_delta": -0.3350338248
+        }
+      }
+    },
+    "withheld": {
+      "folds": {
+        "0a5b9185d73c": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM7"
+        },
+        "11d6f284df98": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "gfx103"
+        },
+        "19df0a219d1b": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.006201609452028457,
+          "fold": "SM12"
+        },
+        "1e637e6f4256": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.005443491921368893,
+          "fold": "SM8"
+        },
+        "2aabc1d945e0": {
+          "delta_admissions": 1,
+          "delta_log_speed": 0.007211489103582693,
+          "fold": "gfx11"
+        },
+        "2d030e16935c": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM8"
+        },
+        "348f879f42bd": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.007874939660201011,
+          "fold": "gfx12"
+        },
+        "38eb0de2f00f": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM7"
+        },
+        "3b92fb52e5e7": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM7"
+        },
+        "3e6c7df405d9": {
+          "delta_admissions": 0,
+          "delta_log_speed": -0.00034702863021877917,
+          "fold": "gfx103"
+        },
+        "3ee0cd1efa90": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "gfx103"
+        },
+        "41eb7601ee37": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.01322963014922758,
+          "fold": "SM12"
+        },
+        "424e8b5cb8d1": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "Ada"
+        },
+        "47d240f1e591": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM7"
+        },
+        "49d34821eaca": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.006662016055525219,
+          "fold": "Ada"
+        },
+        "4cb90f699f85": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "gfx103"
+        },
+        "507f23b770a0": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "gfx101"
+        },
+        "53f91aae4654": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM8"
+        },
+        "559cd5521d1b": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.00023391394147417172,
+          "fold": "SM8"
+        },
+        "57b7a6b603ee": {
+          "delta_admissions": 0,
+          "delta_log_speed": -0.005661569420940642,
+          "fold": "gfx103"
+        },
+        "5953f7fa013f": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "gfx11"
+        },
+        "5e1613a37fae": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM7"
+        },
+        "5ed71587e5eb": {
+          "delta_admissions": 0,
+          "delta_log_speed": -0.0016781890201257865,
+          "fold": "SM8"
+        },
+        "606a5fb79dc2": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "gfx101"
+        },
+        "6647663c8ab8": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "gfx11"
+        },
+        "697a7b8f092e": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM8"
+        },
+        "78edff10f304": {
+          "delta_admissions": 2,
+          "delta_log_speed": 0.017266321415001028,
+          "fold": "gfx11"
+        },
+        "7b5ef14e1dda": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM7"
+        },
+        "7d9b284d7823": {
+          "delta_admissions": -1,
+          "delta_log_speed": 0.010829817743170378,
+          "fold": "SM7"
+        },
+        "804c321bdacf": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM8"
+        },
+        "8d509739401d": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM8"
+        },
+        "90c02520cc3c": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM7"
+        },
+        "90fce040886d": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM8"
+        },
+        "93b6891e0726": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM7"
+        },
+        "9679e2bd3c58": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM7"
+        },
+        "99e664c76e9b": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM7"
+        },
+        "9e9820298e1a": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "Ada"
+        },
+        "a293b7f2858a": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM8"
+        },
+        "b833dd8de303": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.0051927132557352,
+          "fold": "Ada"
+        },
+        "bf3ae75535ac": {
+          "delta_admissions": -1,
+          "delta_log_speed": -0.04309144144207696,
+          "fold": "SM8"
+        },
+        "c1743ffdc3af": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM12"
+        },
+        "c4814835f8ed": {
+          "delta_admissions": -1,
+          "delta_log_speed": 0.0058980951164063905,
+          "fold": "Ada"
+        },
+        "c6501b5192d0": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "gfx103"
+        },
+        "cc91a9810eb0": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM8"
+        },
+        "ccc9b4ea1a74": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "Ada"
+        },
+        "d1cc60f19797": {
+          "delta_admissions": -2,
+          "delta_log_speed": -0.011946337564037148,
+          "fold": "Ada"
+        },
+        "d39d87359a8e": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM7"
+        },
+        "da24c2375934": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "Ada"
+        },
+        "dc28fc5232b9": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM12"
+        },
+        "e6aceea07a0e": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM8"
+        },
+        "fbeea14abb58": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0,
+          "fold": "SM8"
+        },
+        "fc8cdaf2653a": {
+          "delta_admissions": 0,
+          "delta_log_speed": 0.0014483190674840322,
+          "fold": "SM12"
+        }
+      },
+      "targets": {
+        "0106c668e3b0": {
+          "decision": "hardware",
+          "expected_log_delta": -5.57651e-05,
+          "expected_n_delta": -0.0054379764
+        },
+        "0884d4721845": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0016121531,
+          "expected_n_delta": -0.1767318536
+        },
+        "0b0881ae438d": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0015266385,
+          "expected_n_delta": -0.1803345193
+        },
+        "0db6a1c5e904": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0011225604,
+          "expected_n_delta": -0.1171793041
+        },
+        "0e5eb578de18": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0022368039,
+          "expected_n_delta": -0.2300405303
+        },
+        "0f7286e5e69f": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0017059009,
+          "expected_n_delta": -0.1728323067
+        },
+        "0f75b81818a4": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0010745295,
+          "expected_n_delta": -0.1084183711
+        },
+        "0ffc2d3285a5": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0014889692,
+          "expected_n_delta": -0.1815554714
+        },
+        "23806608bc87": {
+          "decision": "hardware",
+          "expected_log_delta": -0.001429827,
+          "expected_n_delta": -0.1557595438
+        },
+        "33c07e764e6d": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0016095863,
+          "expected_n_delta": -0.1788319454
+        },
+        "396070d17324": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0007150199,
+          "expected_n_delta": -0.0688832285
+        },
+        "39bb38cb819c": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0008895152,
+          "expected_n_delta": -0.0974756182
+        },
+        "3d94ba2cf807": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0013641232,
+          "expected_n_delta": -0.2086132842
+        },
+        "3df472f8d53d": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0015741635,
+          "expected_n_delta": -0.1838447643
+        },
+        "3e6111a753a9": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0011513639,
+          "expected_n_delta": -0.1229643563
+        },
+        "41f9e71e160e": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0010034558,
+          "expected_n_delta": -0.1089409993
+        },
+        "44ece21f7a8d": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0015288411,
+          "expected_n_delta": -0.1853283279
+        },
+        "4787698fde89": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0016748934,
+          "expected_n_delta": -0.217499994
+        },
+        "48361996a3ea": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0009538526,
+          "expected_n_delta": -0.102359173
+        },
+        "4fd8c13771aa": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0009728703,
+          "expected_n_delta": -0.0921830949
+        },
+        "5054d4537b4b": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0011225604,
+          "expected_n_delta": -0.1171793041
+        },
+        "51a13277314c": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0010306484,
+          "expected_n_delta": -0.1042020902
+        },
+        "573bf156dcdb": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0013278195,
+          "expected_n_delta": -0.17290461
+        },
+        "5a28e7c15f77": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0011699862,
+          "expected_n_delta": -0.1287921813
+        },
+        "5c8936276b99": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0019119848,
+          "expected_n_delta": -0.2267167456
+        },
+        "60bc9607a7a7": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0020850238,
+          "expected_n_delta": -0.2310985405
+        },
+        "63c0828a53ee": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0015947882,
+          "expected_n_delta": -0.1820899588
+        },
+        "63ec881c8509": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0013527436,
+          "expected_n_delta": -0.2050008543
+        },
+        "671c613ca2cd": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0015266385,
+          "expected_n_delta": -0.1803345193
+        },
+        "6780352c961a": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0014377092,
+          "expected_n_delta": -0.1585619666
+        },
+        "6c6b69cdbe93": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0012696624,
+          "expected_n_delta": -0.1229791243
+        },
+        "7a344cbab8a2": {
+          "decision": "hardware",
+          "expected_log_delta": -0.001872738,
+          "expected_n_delta": -0.224793718
+        },
+        "7ae661517572": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0018045472,
+          "expected_n_delta": -0.222282897
+        },
+        "7dd2141e0949": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0022365856,
+          "expected_n_delta": -0.2300375782
+        },
+        "84b317d2cc44": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0022241975,
+          "expected_n_delta": -0.2297758919
+        },
+        "84ec06a98f70": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0019507838,
+          "expected_n_delta": -0.2273310627
+        },
+        "8ad450129c9d": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0020850238,
+          "expected_n_delta": -0.2310985405
+        },
+        "9151d43119b1": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0022141779,
+          "expected_n_delta": -0.2294644134
+        },
+        "91b8a691c100": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0014731087,
+          "expected_n_delta": -0.138288518
+        },
+        "96e0b16b0044": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0009861174,
+          "expected_n_delta": -0.0962639807
+        },
+        "96e77c5b9379": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0011848299,
+          "expected_n_delta": -0.130459063
+        },
+        "a3c9a9265fa9": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0009467169,
+          "expected_n_delta": -0.102108965
+        },
+        "a5400fbda396": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0010652569,
+          "expected_n_delta": -0.1146356062
+        },
+        "a7449eb3dafd": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0017545264,
+          "expected_n_delta": -0.2203290025
+        },
+        "b3eb1c8f2653": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0014458413,
+          "expected_n_delta": -0.1837840661
+        },
+        "b62a9d120246": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0019165499,
+          "expected_n_delta": -0.2229101312
+        },
+        "b65e07d2291f": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0009373864,
+          "expected_n_delta": -0.1009724568
+        },
+        "bc034f9cdbed": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0010745295,
+          "expected_n_delta": -0.1084183711
+        },
+        "bd68e7b2aee7": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0020136057,
+          "expected_n_delta": -0.222536207
+        },
+        "bd9991a28b64": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0013700186,
+          "expected_n_delta": -0.1696639594
+        },
+        "c98db50c3312": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0017176981,
+          "expected_n_delta": -0.2197082837
+        },
+        "ca54483f4f3b": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0008670065,
+          "expected_n_delta": -0.0945521818
+        },
+        "d56cd69c6e07": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0015450512,
+          "expected_n_delta": -0.1849811307
+        },
+        "d8ad831a9eff": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0011194609,
+          "expected_n_delta": -0.1263565523
+        },
+        "dcfb7fd5790c": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0011848299,
+          "expected_n_delta": -0.130459063
+        },
+        "e40154bb795e": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0017369087,
+          "expected_n_delta": -0.2196050505
+        },
+        "e7d7ac0a1ad4": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0017352055,
+          "expected_n_delta": -0.2203830922
+        },
+        "ec40cdf848b1": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0018301857,
+          "expected_n_delta": -0.2212828413
+        },
+        "ee15ea21b658": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0011225604,
+          "expected_n_delta": -0.1171793041
+        },
+        "f0f78e7d4fab": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0013700186,
+          "expected_n_delta": -0.1696639594
+        },
+        "f108d77c7073": {
+          "decision": "hardware",
+          "expected_log_delta": -0.001664985,
+          "expected_n_delta": -0.1775224468
+        },
+        "f290dc23716d": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0015288411,
+          "expected_n_delta": -0.1853283279
+        },
+        "f5181f3e20f3": {
+          "decision": "hardware",
+          "expected_log_delta": -0.001225018,
+          "expected_n_delta": -0.1415352419
+        },
+        "f81f7fdc31fd": {
+          "decision": "hardware",
+          "expected_log_delta": -0.002079528,
+          "expected_n_delta": -0.2318983609
+        },
+        "fbcebc6c027b": {
+          "decision": "hardware",
+          "expected_log_delta": -0.0010343296,
+          "expected_n_delta": -0.1013595743
+        }
+      }
+    }
+  },
+  "source": "b92095b915d5b30f359d958def6f6e57fdf8cdbd9f4dcebd0ed5fb2b95bd7b82"
+}
