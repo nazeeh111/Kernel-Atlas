@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-12-19T15:37:46+00:00",
+  "resumed_from": "c37a6cbaae86fa66d3e983f90426c53d02bd99cf",
+  "held_out": {
+    "architecture": "NVIDIA Volta",
+    "target": "Tesla V100",
+    "compute_capability": "7.0",
+    "scope": "All Volta devices and measurements. No development, simulation or archive fitting on this family."
+  },
+  "prior_holdout": "Physical Hopper remains unopened. The H100 profile has been simulated. Do not pool or substitute devices.",
+  "prior_exposure": "See docs/holdouts.md. All existing simulation profiles and historical timing panels are development or replication data for this reservation.",
+  "development": "Apple M4 if accessible, or an already authorized non-held-out CUDA device. CPU compilation and replay test functionality only.",
+  "opening_rule": "Before any target purchase, commit source, optimizer, baselines, budgets, margins, tasks, evaluator and meter. Require a successful disjoint development GPU comparison and a compatible verified toolchain. Keep the incumbent if evidence is incomplete.",
+  "allocation": "Study reservation only. No machine booked, purchased or measured."
+}
