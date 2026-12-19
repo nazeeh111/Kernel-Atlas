@@ -1,0 +1,7 @@
+{
+  "bootstrap_endpoints": 24,
+  "decisions": 2520,
+  "forecasts": 22050,
+  "gpu_action": "keep",
+  "upstream": 4410
+}

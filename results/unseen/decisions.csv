@@ -1,0 +1,2521 @@
+id,group,kernel,rule,reference,trials,chosen,purchases,failed,admitted,speed
+5a28e7c15f77,other AMD,Xdot,scratch,2,1 3,1,3,0,True,2.4437869822485205
+5a28e7c15f77,other AMD,XdotEpilogue,scratch,2,1 3,3,3,0,True,1.1359223300970875
+5a28e7c15f77,other AMD,TransposePadMatrix,scratch,0,4 3 2,3,4,0,True,1.0626959247648904
+5a28e7c15f77,other AMD,Xgemv,scratch,4,3 5,3,3,0,True,3.89
+5a28e7c15f77,other AMD,XgemvFastRot,scratch,35,24 28,35,3,0,False,1.0
+5a28e7c15f77,other AMD,Xdot,grid,2,1 0,1,3,0,True,2.4437869822485205
+5a28e7c15f77,other AMD,XdotEpilogue,grid,2,1 0,0,3,0,True,1.1584158415841583
+5a28e7c15f77,other AMD,TransposePadMatrix,grid,0,2 1 3,3,4,0,True,1.0626959247648904
+5a28e7c15f77,other AMD,Xgemv,grid,4,11 1,11,3,0,True,3.7284345047923324
+5a28e7c15f77,other AMD,XgemvFastRot,grid,35,41 0,0,3,0,True,1.1113956466069141
+5a28e7c15f77,other AMD,Xdot,source,2,1 0,1,3,0,True,2.4437869822485205
+5a28e7c15f77,other AMD,XdotEpilogue,source,2,1 0,0,3,0,True,1.1584158415841583
+5a28e7c15f77,other AMD,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+5a28e7c15f77,other AMD,Xgemv,source,4,5 10,10,3,0,True,3.0469973890339426
+5a28e7c15f77,other AMD,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.3013493253373312
+5a28e7c15f77,other AMD,Xdot,hardware,2,1 0,1,3,0,True,2.4437869822485205
+5a28e7c15f77,other AMD,XdotEpilogue,hardware,2,1 0,0,3,0,True,1.1584158415841583
+5a28e7c15f77,other AMD,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+5a28e7c15f77,other AMD,Xgemv,hardware,4,10 5,10,3,0,True,3.0469973890339426
+5a28e7c15f77,other AMD,XgemvFastRot,hardware,35,37 19 31,37,4,0,True,1.3013493253373312
+5a28e7c15f77,other AMD,Xdot,fixed,2,1,1,2,0,True,2.4437869822485205
+5a28e7c15f77,other AMD,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+5a28e7c15f77,other AMD,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+5a28e7c15f77,other AMD,Xgemv,fixed,4,5,4,2,0,False,1.0
+5a28e7c15f77,other AMD,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+5a28e7c15f77,other AMD,Xdot,probes,2,1,1,2,0,True,2.4437869822485205
+5a28e7c15f77,other AMD,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+5a28e7c15f77,other AMD,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+5a28e7c15f77,other AMD,Xgemv,probes,4,5,4,2,0,False,1.0
+5a28e7c15f77,other AMD,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+5a28e7c15f77,other AMD,Xdot,probes_extra,2,1 3,1,3,0,True,2.4437869822485205
+5a28e7c15f77,other AMD,XdotEpilogue,probes_extra,2,1 3,3,3,0,True,1.1359223300970875
+5a28e7c15f77,other AMD,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+5a28e7c15f77,other AMD,Xgemv,probes_extra,4,5 11,11,3,0,True,3.7284345047923324
+5a28e7c15f77,other AMD,XgemvFastRot,probes_extra,35,19 37 11,37,4,0,True,1.3013493253373312
+5a28e7c15f77,other AMD,Xdot,fixed_extra,2,1 3,1,3,0,True,2.4437869822485205
+5a28e7c15f77,other AMD,XdotEpilogue,fixed_extra,2,1 3,3,3,0,True,1.1359223300970875
+5a28e7c15f77,other AMD,TransposePadMatrix,fixed_extra,0,1 2,0,3,0,False,1.0
+5a28e7c15f77,other AMD,Xgemv,fixed_extra,4,5 10 11,11,4,0,True,3.7284345047923324
+5a28e7c15f77,other AMD,XgemvFastRot,fixed_extra,35,19 5,5,3,0,True,1.1666666666666667
+39bb38cb819c,other AMD,Xdot,scratch,2,1 3,1,3,0,True,4.824561403508772
+39bb38cb819c,other AMD,XdotEpilogue,scratch,2,0 1,0,3,0,True,1.0434782608695652
+39bb38cb819c,other AMD,TransposePadMatrix,scratch,0,5 2,0,3,0,False,1.0
+39bb38cb819c,other AMD,Xgemv,scratch,4,8 6,6,3,0,True,1.8104089219330854
+39bb38cb819c,other AMD,XgemvFastRot,scratch,35,15 2 6,2,4,0,True,1.3541666666666665
+39bb38cb819c,other AMD,Xdot,grid,2,1 0,1,3,0,True,4.824561403508772
+39bb38cb819c,other AMD,XdotEpilogue,grid,2,1 0,0,3,0,True,1.0434782608695652
+39bb38cb819c,other AMD,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+39bb38cb819c,other AMD,Xgemv,grid,4,11 1,1,3,0,True,2.0991379310344827
+39bb38cb819c,other AMD,XgemvFastRot,grid,35,41 0 19,0,4,0,True,1.2926136363636365
+39bb38cb819c,other AMD,Xdot,source,2,1 0,1,3,0,True,4.824561403508772
+39bb38cb819c,other AMD,XdotEpilogue,source,2,1 0,0,3,0,True,1.0434782608695652
+39bb38cb819c,other AMD,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+39bb38cb819c,other AMD,Xgemv,source,4,5 10,10,3,0,True,1.591503267973856
+39bb38cb819c,other AMD,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.5371621621621623
+39bb38cb819c,other AMD,Xdot,hardware,2,1 0,1,3,0,True,4.824561403508772
+39bb38cb819c,other AMD,XdotEpilogue,hardware,2,1 0,0,3,0,True,1.0434782608695652
+39bb38cb819c,other AMD,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+39bb38cb819c,other AMD,Xgemv,hardware,4,5 10,10,3,0,True,1.591503267973856
+39bb38cb819c,other AMD,XgemvFastRot,hardware,35,37 19 31,37,4,0,True,1.5371621621621623
+39bb38cb819c,other AMD,Xdot,fixed,2,1,1,2,0,True,4.824561403508772
+39bb38cb819c,other AMD,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+39bb38cb819c,other AMD,TransposePadMatrix,fixed,0,2,0,2,0,False,1.0
+39bb38cb819c,other AMD,Xgemv,fixed,4,5,4,2,0,False,1.0
+39bb38cb819c,other AMD,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+39bb38cb819c,other AMD,Xdot,probes,2,1,1,2,0,True,4.824561403508772
+39bb38cb819c,other AMD,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+39bb38cb819c,other AMD,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+39bb38cb819c,other AMD,Xgemv,probes,4,5,4,2,0,False,1.0
+39bb38cb819c,other AMD,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+39bb38cb819c,other AMD,Xdot,probes_extra,2,1 3,1,3,0,True,4.824561403508772
+39bb38cb819c,other AMD,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+39bb38cb819c,other AMD,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+39bb38cb819c,other AMD,Xgemv,probes_extra,4,5 11,4,3,0,False,1.0
+39bb38cb819c,other AMD,XgemvFastRot,probes_extra,35,19 0 11,0,4,0,True,1.2926136363636365
+39bb38cb819c,other AMD,Xdot,fixed_extra,2,1 0,1,3,0,True,4.824561403508772
+39bb38cb819c,other AMD,XdotEpilogue,fixed_extra,2,1 0,0,3,0,True,1.0434782608695652
+39bb38cb819c,other AMD,TransposePadMatrix,fixed_extra,0,2 1,0,3,0,False,1.0
+39bb38cb819c,other AMD,Xgemv,fixed_extra,4,5 10 11,10,4,0,True,1.591503267973856
+39bb38cb819c,other AMD,XgemvFastRot,fixed_extra,35,19 37,37,3,0,True,1.5371621621621623
+96e0b16b0044,other AMD,Xdot,scratch,2,3 0 1,0,4,0,True,2.533980582524272
+96e0b16b0044,other AMD,XdotEpilogue,scratch,2,1 0,0,3,0,True,3.1124260355029585
+96e0b16b0044,other AMD,TransposePadMatrix,scratch,0,1 2,2,3,0,True,3.7085285848172447
+96e0b16b0044,other AMD,Xgemv,scratch,4,8 7,4,3,0,False,1.0
+96e0b16b0044,other AMD,XgemvFastRot,scratch,35,4 9,35,3,0,False,1.0
+96e0b16b0044,other AMD,Xdot,grid,2,1 0 3,0,4,0,True,2.533980582524272
+96e0b16b0044,other AMD,XdotEpilogue,grid,2,1 0,0,3,0,True,3.1124260355029585
+96e0b16b0044,other AMD,TransposePadMatrix,grid,0,2 1,2,3,0,True,3.7085285848172447
+96e0b16b0044,other AMD,Xgemv,grid,4,11 1,4,3,0,False,1.0
+96e0b16b0044,other AMD,XgemvFastRot,grid,35,41 0,0,3,0,True,1.8382352941176472
+96e0b16b0044,other AMD,Xdot,source,2,1 0,0,3,0,True,2.533980582524272
+96e0b16b0044,other AMD,XdotEpilogue,source,2,1 0,0,3,0,True,3.1124260355029585
+96e0b16b0044,other AMD,TransposePadMatrix,source,0,1 2,2,3,0,True,3.7085285848172447
+96e0b16b0044,other AMD,Xgemv,source,4,5 10,10,3,0,True,1.579434447300771
+96e0b16b0044,other AMD,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.6054030115146147
+96e0b16b0044,other AMD,Xdot,hardware,2,1 0,0,3,0,True,2.533980582524272
+96e0b16b0044,other AMD,XdotEpilogue,hardware,2,1 0,0,3,0,True,3.1124260355029585
+96e0b16b0044,other AMD,TransposePadMatrix,hardware,0,1 2,2,3,0,True,3.7085285848172447
+96e0b16b0044,other AMD,Xgemv,hardware,4,10 5 11,10,4,0,True,1.579434447300771
+96e0b16b0044,other AMD,XgemvFastRot,hardware,35,37 19,37,3,0,True,1.6054030115146147
+96e0b16b0044,other AMD,Xdot,fixed,2,1,1,2,0,True,2.139344262295082
+96e0b16b0044,other AMD,XdotEpilogue,fixed,2,1,1,2,0,True,2.711340206185567
+96e0b16b0044,other AMD,TransposePadMatrix,fixed,0,1,1,2,0,True,1.1707100591715975
+96e0b16b0044,other AMD,Xgemv,fixed,4,5,5,2,0,True,1.0748775367389782
+96e0b16b0044,other AMD,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+96e0b16b0044,other AMD,Xdot,probes,2,1,1,2,0,True,2.139344262295082
+96e0b16b0044,other AMD,XdotEpilogue,probes,2,1,1,2,0,True,2.711340206185567
+96e0b16b0044,other AMD,TransposePadMatrix,probes,0,2,2,2,0,True,3.7085285848172447
+96e0b16b0044,other AMD,Xgemv,probes,4,5,5,2,0,True,1.0748775367389782
+96e0b16b0044,other AMD,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+96e0b16b0044,other AMD,Xdot,probes_extra,2,1 3,1,3,0,True,2.139344262295082
+96e0b16b0044,other AMD,XdotEpilogue,probes_extra,2,1 3,3,3,0,True,4.077519379844961
+96e0b16b0044,other AMD,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,3.7085285848172447
+96e0b16b0044,other AMD,Xgemv,probes_extra,4,5 10,10,3,0,True,1.579434447300771
+96e0b16b0044,other AMD,XgemvFastRot,probes_extra,35,19 37 11,37,4,0,True,1.6054030115146147
+96e0b16b0044,other AMD,Xdot,fixed_extra,2,1 0,0,3,0,True,2.533980582524272
+96e0b16b0044,other AMD,XdotEpilogue,fixed_extra,2,1 0,0,3,0,True,3.1124260355029585
+96e0b16b0044,other AMD,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,3.7085285848172447
+96e0b16b0044,other AMD,Xgemv,fixed_extra,4,5 10 11,10,4,0,True,1.579434447300771
+96e0b16b0044,other AMD,XgemvFastRot,fixed_extra,35,19 37,37,3,0,True,1.6054030115146147
+41f9e71e160e,other AMD,Xdot,scratch,2,0 3,3,3,0,True,3.544554455445544
+41f9e71e160e,other AMD,XdotEpilogue,scratch,2,1 0,2,3,0,False,1.0
+41f9e71e160e,other AMD,TransposePadMatrix,scratch,0,3 1 4,4,4,0,True,1.3710144927536232
+41f9e71e160e,other AMD,Xgemv,scratch,4,10 0,10,3,0,True,2.955357142857143
+41f9e71e160e,other AMD,XgemvFastRot,scratch,35,13 2,2,3,0,True,1.5017667844522968
+41f9e71e160e,other AMD,Xdot,grid,2,1 0,1,3,0,True,1.9403794037940378
+41f9e71e160e,other AMD,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+41f9e71e160e,other AMD,TransposePadMatrix,grid,0,2 1 3,0,4,0,False,1.0
+41f9e71e160e,other AMD,Xgemv,grid,4,11 1,11,3,0,True,1.7653333333333334
+41f9e71e160e,other AMD,XgemvFastRot,grid,35,41 0,0,3,0,True,1.1024643320363163
+41f9e71e160e,other AMD,Xdot,source,2,1 0,1,3,0,True,1.9403794037940378
+41f9e71e160e,other AMD,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+41f9e71e160e,other AMD,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+41f9e71e160e,other AMD,Xgemv,source,4,5 10,10,3,0,True,2.955357142857143
+41f9e71e160e,other AMD,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.070528967254408
+41f9e71e160e,other AMD,Xdot,hardware,2,1 0,1,3,0,True,1.9403794037940378
+41f9e71e160e,other AMD,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+41f9e71e160e,other AMD,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+41f9e71e160e,other AMD,Xgemv,hardware,4,5 10,10,3,0,True,2.955357142857143
+41f9e71e160e,other AMD,XgemvFastRot,hardware,35,37 19 31,31,4,0,True,1.070528967254408
+41f9e71e160e,other AMD,Xdot,fixed,2,1,1,2,0,True,1.9403794037940378
+41f9e71e160e,other AMD,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+41f9e71e160e,other AMD,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+41f9e71e160e,other AMD,Xgemv,fixed,4,10,10,2,0,True,2.955357142857143
+41f9e71e160e,other AMD,XgemvFastRot,fixed,35,25,35,2,0,False,1.0
+41f9e71e160e,other AMD,Xdot,probes,2,1,1,2,0,True,1.9403794037940378
+41f9e71e160e,other AMD,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+41f9e71e160e,other AMD,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+41f9e71e160e,other AMD,Xgemv,probes,4,5,5,2,0,True,1.4422657952069717
+41f9e71e160e,other AMD,XgemvFastRot,probes,35,37,37,2,0,True,1.0651629072681703
+41f9e71e160e,other AMD,Xdot,probes_extra,2,1 3,3,3,0,True,3.544554455445544
+41f9e71e160e,other AMD,XdotEpilogue,probes_extra,2,1 3,3,3,0,True,1.1710526315789473
+41f9e71e160e,other AMD,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+41f9e71e160e,other AMD,Xgemv,probes_extra,4,5 10 11,10,4,0,True,2.955357142857143
+41f9e71e160e,other AMD,XgemvFastRot,probes_extra,35,37 19,37,3,0,True,1.0651629072681703
+41f9e71e160e,other AMD,Xdot,fixed_extra,2,1 3,3,3,0,True,3.544554455445544
+41f9e71e160e,other AMD,XdotEpilogue,fixed_extra,2,1 3,3,3,0,True,1.1710526315789473
+41f9e71e160e,other AMD,TransposePadMatrix,fixed_extra,0,1 2,0,3,0,False,1.0
+41f9e71e160e,other AMD,Xgemv,fixed_extra,4,10 6,10,3,0,True,2.955357142857143
+41f9e71e160e,other AMD,XgemvFastRot,fixed_extra,35,25 36 37,36,4,0,True,1.2372634643377
+a5400fbda396,other AMD,Xdot,scratch,2,1 0,1,3,0,True,1.1819548872180452
+a5400fbda396,other AMD,XdotEpilogue,scratch,2,3 1,2,3,0,False,1.0
+a5400fbda396,other AMD,TransposePadMatrix,scratch,0,1 4,4,3,0,True,1.5884194053208136
+a5400fbda396,other AMD,Xgemv,scratch,4,0 10,0,3,0,True,1.5768136557610244
+a5400fbda396,other AMD,XgemvFastRot,scratch,35,40 32 29,35,4,0,False,1.0
+a5400fbda396,other AMD,Xdot,grid,2,1 0,1,3,0,True,1.1819548872180452
+a5400fbda396,other AMD,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+a5400fbda396,other AMD,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.7469879518072289
+a5400fbda396,other AMD,Xgemv,grid,4,11 1,1,3,0,True,1.4166134185303516
+a5400fbda396,other AMD,XgemvFastRot,grid,35,41 0 19,35,4,0,False,1.0
+a5400fbda396,other AMD,Xdot,source,2,1 0,1,3,0,True,1.1819548872180452
+a5400fbda396,other AMD,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+a5400fbda396,other AMD,TransposePadMatrix,source,0,1 2,2,3,0,True,1.7469879518072289
+a5400fbda396,other AMD,Xgemv,source,4,5 10,10,3,0,True,1.3685185185185185
+a5400fbda396,other AMD,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.1282327586206895
+a5400fbda396,other AMD,Xdot,hardware,2,1 0,1,3,0,True,1.1819548872180452
+a5400fbda396,other AMD,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+a5400fbda396,other AMD,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.7469879518072289
+a5400fbda396,other AMD,Xgemv,hardware,4,10 5,10,3,0,True,1.3685185185185185
+a5400fbda396,other AMD,XgemvFastRot,hardware,35,37 19 31,31,4,0,True,1.1282327586206895
+a5400fbda396,other AMD,Xdot,fixed,2,1,1,2,0,True,1.1819548872180452
+a5400fbda396,other AMD,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+a5400fbda396,other AMD,TransposePadMatrix,fixed,0,2,2,2,0,True,1.7469879518072289
+a5400fbda396,other AMD,Xgemv,fixed,4,11,11,2,0,True,1.3761638733705774
+a5400fbda396,other AMD,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+a5400fbda396,other AMD,Xdot,probes,2,1,1,2,0,True,1.1819548872180452
+a5400fbda396,other AMD,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+a5400fbda396,other AMD,TransposePadMatrix,probes,0,2,2,2,0,True,1.7469879518072289
+a5400fbda396,other AMD,Xgemv,probes,4,5,5,2,0,True,1.2553793884484712
+a5400fbda396,other AMD,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+a5400fbda396,other AMD,Xdot,probes_extra,2,1 3,3,3,0,True,1.2718446601941749
+a5400fbda396,other AMD,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+a5400fbda396,other AMD,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.7469879518072289
+a5400fbda396,other AMD,Xgemv,probes_extra,4,5 10,10,3,0,True,1.3685185185185185
+a5400fbda396,other AMD,XgemvFastRot,probes_extra,35,19 37 11,35,4,0,False,1.0
+a5400fbda396,other AMD,Xdot,fixed_extra,2,1 3,3,3,0,True,1.2718446601941749
+a5400fbda396,other AMD,XdotEpilogue,fixed_extra,2,1 3,2,3,0,False,1.0
+a5400fbda396,other AMD,TransposePadMatrix,fixed_extra,0,2 1,2,3,0,True,1.7469879518072289
+a5400fbda396,other AMD,Xgemv,fixed_extra,4,11 5 10,11,4,0,True,1.3761638733705774
+a5400fbda396,other AMD,XgemvFastRot,fixed_extra,35,19 0,35,3,0,False,1.0
+d8ad831a9eff,other AMD,Xdot,scratch,2,1 0,1,3,0,True,3.662222222222222
+d8ad831a9eff,other AMD,XdotEpilogue,scratch,2,1 3 0,2,4,0,False,1.0
+d8ad831a9eff,other AMD,TransposePadMatrix,scratch,0,1 3,0,3,0,False,1.0
+d8ad831a9eff,other AMD,Xgemv,scratch,4,5 7,7,3,0,True,1.0482485128883015
+d8ad831a9eff,other AMD,XgemvFastRot,scratch,35,38 30,38,3,0,True,1.3303670745272524
+d8ad831a9eff,other AMD,Xdot,grid,2,1 0,1,3,0,True,3.662222222222222
+d8ad831a9eff,other AMD,XdotEpilogue,grid,2,1 0 3,2,4,0,False,1.0
+d8ad831a9eff,other AMD,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+d8ad831a9eff,other AMD,Xgemv,grid,4,11 1,1,3,0,True,1.709051724137931
+d8ad831a9eff,other AMD,XgemvFastRot,grid,35,41 0,0,3,0,True,1.2832618025751072
+d8ad831a9eff,other AMD,Xdot,source,2,1 0,1,3,0,True,3.662222222222222
+d8ad831a9eff,other AMD,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+d8ad831a9eff,other AMD,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+d8ad831a9eff,other AMD,Xgemv,source,4,5 10,10,3,0,True,1.4906015037593985
+d8ad831a9eff,other AMD,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.4187425860023726
+d8ad831a9eff,other AMD,Xdot,hardware,2,1 0,1,3,0,True,3.662222222222222
+d8ad831a9eff,other AMD,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+d8ad831a9eff,other AMD,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+d8ad831a9eff,other AMD,Xgemv,hardware,4,10 5,10,3,0,True,1.4906015037593985
+d8ad831a9eff,other AMD,XgemvFastRot,hardware,35,37 19 31,31,4,0,True,1.4187425860023726
+d8ad831a9eff,other AMD,Xdot,fixed,2,1,1,2,0,True,3.662222222222222
+d8ad831a9eff,other AMD,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+d8ad831a9eff,other AMD,TransposePadMatrix,fixed,0,2,0,2,0,False,1.0
+d8ad831a9eff,other AMD,Xgemv,fixed,4,5,4,2,0,False,1.0
+d8ad831a9eff,other AMD,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+d8ad831a9eff,other AMD,Xdot,probes,2,1,1,2,0,True,3.662222222222222
+d8ad831a9eff,other AMD,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+d8ad831a9eff,other AMD,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+d8ad831a9eff,other AMD,Xgemv,probes,4,5,4,2,0,False,1.0
+d8ad831a9eff,other AMD,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+d8ad831a9eff,other AMD,Xdot,probes_extra,2,1 0,1,3,0,True,3.662222222222222
+d8ad831a9eff,other AMD,XdotEpilogue,probes_extra,2,1 0,2,3,0,False,1.0
+d8ad831a9eff,other AMD,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+d8ad831a9eff,other AMD,Xgemv,probes_extra,4,5 11,11,3,0,True,1.6004036326942483
+d8ad831a9eff,other AMD,XgemvFastRot,probes_extra,35,19 0 11,0,4,0,True,1.2832618025751072
+d8ad831a9eff,other AMD,Xdot,fixed_extra,2,1 3,1,3,0,True,3.662222222222222
+d8ad831a9eff,other AMD,XdotEpilogue,fixed_extra,2,1 3,2,3,0,False,1.0
+d8ad831a9eff,other AMD,TransposePadMatrix,fixed_extra,0,2 1,0,3,0,False,1.0
+d8ad831a9eff,other AMD,Xgemv,fixed_extra,4,5 11 10,11,4,0,True,1.6004036326942483
+d8ad831a9eff,other AMD,XgemvFastRot,fixed_extra,35,19 0,0,3,0,True,1.2832618025751072
+a3c9a9265fa9,other AMD,Xdot,scratch,2,3 1,1,3,0,True,2.3831521739130435
+a3c9a9265fa9,other AMD,XdotEpilogue,scratch,2,0 3 1,2,4,0,False,1.0
+a3c9a9265fa9,other AMD,TransposePadMatrix,scratch,0,2 1,2,3,0,True,1.3489655172413793
+a3c9a9265fa9,other AMD,Xgemv,scratch,4,5 3,3,3,0,True,3.6732117812061715
+a3c9a9265fa9,other AMD,XgemvFastRot,scratch,35,0 28,0,3,0,True,1.1537190082644628
+a3c9a9265fa9,other AMD,Xdot,grid,2,1 0,0,3,0,True,2.3896457765667574
+a3c9a9265fa9,other AMD,XdotEpilogue,grid,2,1 0 3,2,4,0,False,1.0
+a3c9a9265fa9,other AMD,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.3489655172413793
+a3c9a9265fa9,other AMD,Xgemv,grid,4,11 1,11,3,0,True,3.8122270742358078
+a3c9a9265fa9,other AMD,XgemvFastRot,grid,35,41 0,0,3,0,True,1.1537190082644628
+a3c9a9265fa9,other AMD,Xdot,source,2,1 0,0,3,0,True,2.3896457765667574
+a3c9a9265fa9,other AMD,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+a3c9a9265fa9,other AMD,TransposePadMatrix,source,0,1 2,2,3,0,True,1.3489655172413793
+a3c9a9265fa9,other AMD,Xgemv,source,4,5 10,10,3,0,True,2.9931428571428573
+a3c9a9265fa9,other AMD,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.4957142857142858
+a3c9a9265fa9,other AMD,Xdot,hardware,2,1 0,0,3,0,True,2.3896457765667574
+a3c9a9265fa9,other AMD,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+a3c9a9265fa9,other AMD,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.3489655172413793
+a3c9a9265fa9,other AMD,Xgemv,hardware,4,5 10,10,3,0,True,2.9931428571428573
+a3c9a9265fa9,other AMD,XgemvFastRot,hardware,35,37 19 31,31,4,0,True,1.4957142857142858
+a3c9a9265fa9,other AMD,Xdot,fixed,2,1,1,2,0,True,2.3831521739130435
+a3c9a9265fa9,other AMD,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+a3c9a9265fa9,other AMD,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+a3c9a9265fa9,other AMD,Xgemv,fixed,4,5,4,2,0,False,1.0
+a3c9a9265fa9,other AMD,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+a3c9a9265fa9,other AMD,Xdot,probes,2,1,1,2,0,True,2.3831521739130435
+a3c9a9265fa9,other AMD,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+a3c9a9265fa9,other AMD,TransposePadMatrix,probes,0,2,2,2,0,True,1.3489655172413793
+a3c9a9265fa9,other AMD,Xgemv,probes,4,5,4,2,0,False,1.0
+a3c9a9265fa9,other AMD,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+a3c9a9265fa9,other AMD,Xdot,probes_extra,2,1 0,0,3,0,True,2.3896457765667574
+a3c9a9265fa9,other AMD,XdotEpilogue,probes_extra,2,1 0,2,3,0,False,1.0
+a3c9a9265fa9,other AMD,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.3489655172413793
+a3c9a9265fa9,other AMD,Xgemv,probes_extra,4,5 10,10,3,0,True,2.9931428571428573
+a3c9a9265fa9,other AMD,XgemvFastRot,probes_extra,35,19 37 11,37,4,0,True,1.2606863335340155
+a3c9a9265fa9,other AMD,Xdot,fixed_extra,2,1 0,0,3,0,True,2.3896457765667574
+a3c9a9265fa9,other AMD,XdotEpilogue,fixed_extra,2,1 0,2,3,0,False,1.0
+a3c9a9265fa9,other AMD,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,1.3489655172413793
+a3c9a9265fa9,other AMD,Xgemv,fixed_extra,4,5 10,10,3,0,True,2.9931428571428573
+a3c9a9265fa9,other AMD,XgemvFastRot,fixed_extra,35,19 37 7,37,4,0,True,1.2606863335340155
+48361996a3ea,other AMD,Xdot,scratch,2,3 0 1,0,4,0,True,1.5781990521327016
+48361996a3ea,other AMD,XdotEpilogue,scratch,2,3 1,2,3,0,False,1.0
+48361996a3ea,other AMD,TransposePadMatrix,scratch,0,1 2,0,3,0,False,1.0
+48361996a3ea,other AMD,Xgemv,scratch,4,9 0,0,3,0,True,1.8228699551569505
+48361996a3ea,other AMD,XgemvFastRot,scratch,35,16 37,35,3,0,False,1.0
+48361996a3ea,other AMD,Xdot,grid,2,1 0 3,0,4,0,True,1.5781990521327016
+48361996a3ea,other AMD,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+48361996a3ea,other AMD,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+48361996a3ea,other AMD,Xgemv,grid,4,11 1,11,3,0,True,2.903571428571428
+48361996a3ea,other AMD,XgemvFastRot,grid,35,41 0,0,3,0,True,1.1521739130434785
+48361996a3ea,other AMD,Xdot,source,2,1 0,0,3,0,True,1.5781990521327016
+48361996a3ea,other AMD,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+48361996a3ea,other AMD,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+48361996a3ea,other AMD,Xgemv,source,4,5 10,10,3,0,True,2.277310924369748
+48361996a3ea,other AMD,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.244131455399061
+48361996a3ea,other AMD,Xdot,hardware,2,1 0,0,3,0,True,1.5781990521327016
+48361996a3ea,other AMD,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+48361996a3ea,other AMD,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+48361996a3ea,other AMD,Xgemv,hardware,4,5 10,10,3,0,True,2.277310924369748
+48361996a3ea,other AMD,XgemvFastRot,hardware,35,37 19 31,31,4,0,True,1.244131455399061
+48361996a3ea,other AMD,Xdot,fixed,2,1,1,2,0,True,1.563380281690141
+48361996a3ea,other AMD,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+48361996a3ea,other AMD,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+48361996a3ea,other AMD,Xgemv,fixed,4,5,4,2,0,False,1.0
+48361996a3ea,other AMD,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+48361996a3ea,other AMD,Xdot,probes,2,1,1,2,0,True,1.563380281690141
+48361996a3ea,other AMD,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+48361996a3ea,other AMD,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+48361996a3ea,other AMD,Xgemv,probes,4,5,4,2,0,False,1.0
+48361996a3ea,other AMD,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+48361996a3ea,other AMD,Xdot,probes_extra,2,1 3,1,3,0,True,1.563380281690141
+48361996a3ea,other AMD,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+48361996a3ea,other AMD,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+48361996a3ea,other AMD,Xgemv,probes_extra,4,5 10,10,3,0,True,2.277310924369748
+48361996a3ea,other AMD,XgemvFastRot,probes_extra,35,19 31 37,31,4,0,True,1.244131455399061
+48361996a3ea,other AMD,Xdot,fixed_extra,2,1 3,1,3,0,True,1.563380281690141
+48361996a3ea,other AMD,XdotEpilogue,fixed_extra,2,1 3,2,3,0,False,1.0
+48361996a3ea,other AMD,TransposePadMatrix,fixed_extra,0,1 2,0,3,0,False,1.0
+48361996a3ea,other AMD,Xgemv,fixed_extra,4,5 10 11,11,4,0,True,2.903571428571428
+48361996a3ea,other AMD,XgemvFastRot,fixed_extra,35,19 37,35,3,0,False,1.0
+b65e07d2291f,other AMD,Xdot,scratch,2,1 0 3,0,4,0,True,2.165094339622642
+b65e07d2291f,other AMD,XdotEpilogue,scratch,2,3 0,3,3,0,True,1.106060606060606
+b65e07d2291f,other AMD,TransposePadMatrix,scratch,0,5 4,0,3,0,False,1.0
+b65e07d2291f,other AMD,Xgemv,scratch,4,2 8,2,3,0,True,1.5688816855753647
+b65e07d2291f,other AMD,XgemvFastRot,scratch,35,40 4,35,3,0,False,1.0
+b65e07d2291f,other AMD,Xdot,grid,2,1 0 3,0,4,0,True,2.165094339622642
+b65e07d2291f,other AMD,XdotEpilogue,grid,2,1 0,0,3,0,True,1.0735294117647058
+b65e07d2291f,other AMD,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+b65e07d2291f,other AMD,Xgemv,grid,4,11 1,1,3,0,True,2.136865342163355
+b65e07d2291f,other AMD,XgemvFastRot,grid,35,41 0,0,3,0,True,1.1194581280788176
+b65e07d2291f,other AMD,Xdot,source,2,1 0,0,3,0,True,2.165094339622642
+b65e07d2291f,other AMD,XdotEpilogue,source,2,1 0,0,3,0,True,1.0735294117647058
+b65e07d2291f,other AMD,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+b65e07d2291f,other AMD,Xgemv,source,4,5 10,10,3,0,True,2.0862068965517238
+b65e07d2291f,other AMD,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.1851368970013039
+b65e07d2291f,other AMD,Xdot,hardware,2,1 0,0,3,0,True,2.165094339622642
+b65e07d2291f,other AMD,XdotEpilogue,hardware,2,1 0,0,3,0,True,1.0735294117647058
+b65e07d2291f,other AMD,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+b65e07d2291f,other AMD,Xgemv,hardware,4,5 10,10,3,0,True,2.0862068965517238
+b65e07d2291f,other AMD,XgemvFastRot,hardware,35,37 19 31,31,4,0,True,1.1851368970013039
+b65e07d2291f,other AMD,Xdot,fixed,2,1,1,2,0,True,2.1448598130841123
+b65e07d2291f,other AMD,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+b65e07d2291f,other AMD,TransposePadMatrix,fixed,0,2,0,2,0,False,1.0
+b65e07d2291f,other AMD,Xgemv,fixed,4,5,4,2,0,False,1.0
+b65e07d2291f,other AMD,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+b65e07d2291f,other AMD,Xdot,probes,2,1,1,2,0,True,2.1448598130841123
+b65e07d2291f,other AMD,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+b65e07d2291f,other AMD,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+b65e07d2291f,other AMD,Xgemv,probes,4,5,4,2,0,False,1.0
+b65e07d2291f,other AMD,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+b65e07d2291f,other AMD,Xdot,probes_extra,2,1 3,1,3,0,True,2.1448598130841123
+b65e07d2291f,other AMD,XdotEpilogue,probes_extra,2,1 3,3,3,0,True,1.106060606060606
+b65e07d2291f,other AMD,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+b65e07d2291f,other AMD,Xgemv,probes_extra,4,5 11,11,3,0,True,2.068376068376068
+b65e07d2291f,other AMD,XgemvFastRot,probes_extra,35,19 0 11,0,4,0,True,1.1194581280788176
+b65e07d2291f,other AMD,Xdot,fixed_extra,2,1 0,0,3,0,True,2.165094339622642
+b65e07d2291f,other AMD,XdotEpilogue,fixed_extra,2,1 0,0,3,0,True,1.0735294117647058
+b65e07d2291f,other AMD,TransposePadMatrix,fixed_extra,0,2 1,0,3,0,False,1.0
+b65e07d2291f,other AMD,Xgemv,fixed_extra,4,5 10,10,3,0,True,2.0862068965517238
+b65e07d2291f,other AMD,XgemvFastRot,fixed_extra,35,19 11 5,35,4,0,False,1.0
+396070d17324,other AMD,Xdot,scratch,2,1 0 3,2,4,0,False,1.0
+396070d17324,other AMD,XdotEpilogue,scratch,2,0 1,2,3,0,False,1.0
+396070d17324,other AMD,TransposePadMatrix,scratch,0,5 2,0,3,0,False,1.0
+396070d17324,other AMD,Xgemv,scratch,4,8 2,2,3,0,True,1.2906976744186047
+396070d17324,other AMD,XgemvFastRot,scratch,35,21 29,21,3,0,True,1.4366925064599485
+396070d17324,other AMD,Xdot,grid,2,1 0 3,2,4,0,False,1.0
+396070d17324,other AMD,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+396070d17324,other AMD,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+396070d17324,other AMD,Xgemv,grid,4,11 1,11,3,0,True,1.4821958456973292
+396070d17324,other AMD,XgemvFastRot,grid,35,41 0,0,3,0,True,1.1042701092353528
+396070d17324,other AMD,Xdot,source,2,1 0,2,3,0,False,1.0
+396070d17324,other AMD,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+396070d17324,other AMD,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+396070d17324,other AMD,Xgemv,source,4,5 10,10,3,0,True,1.335561497326203
+396070d17324,other AMD,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.2900232018561486
+396070d17324,other AMD,Xdot,hardware,2,1 0,2,3,0,False,1.0
+396070d17324,other AMD,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+396070d17324,other AMD,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+396070d17324,other AMD,Xgemv,hardware,4,5 10 11,11,4,0,True,1.4821958456973292
+396070d17324,other AMD,XgemvFastRot,hardware,35,37 19,37,3,0,True,1.0682036503362153
+396070d17324,other AMD,Xdot,fixed,2,1,2,2,0,False,1.0
+396070d17324,other AMD,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+396070d17324,other AMD,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+396070d17324,other AMD,Xgemv,fixed,4,5,4,2,0,False,1.0
+396070d17324,other AMD,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+396070d17324,other AMD,Xdot,probes,2,1,2,2,0,False,1.0
+396070d17324,other AMD,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+396070d17324,other AMD,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+396070d17324,other AMD,Xgemv,probes,4,5,4,2,0,False,1.0
+396070d17324,other AMD,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+396070d17324,other AMD,Xdot,probes_extra,2,1 0,2,3,0,False,1.0
+396070d17324,other AMD,XdotEpilogue,probes_extra,2,1 0,2,3,0,False,1.0
+396070d17324,other AMD,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+396070d17324,other AMD,Xgemv,probes_extra,4,5 10 11,11,4,0,True,1.4821958456973292
+396070d17324,other AMD,XgemvFastRot,probes_extra,35,19 37,37,3,0,True,1.0682036503362153
+396070d17324,other AMD,Xdot,fixed_extra,2,1 3,2,3,0,False,1.0
+396070d17324,other AMD,XdotEpilogue,fixed_extra,2,1 3,3,3,0,True,1.0397350993377483
+396070d17324,other AMD,TransposePadMatrix,fixed_extra,0,1 2,0,3,0,False,1.0
+396070d17324,other AMD,Xgemv,fixed_extra,4,5 10 11,11,4,0,True,1.4821958456973292
+396070d17324,other AMD,XgemvFastRot,fixed_extra,35,19 37,37,3,0,True,1.0682036503362153
+ca54483f4f3b,other AMD,Xdot,scratch,2,3 1,1,3,0,True,4.316666666666667
+ca54483f4f3b,other AMD,XdotEpilogue,scratch,2,0 1,2,3,0,False,1.0
+ca54483f4f3b,other AMD,TransposePadMatrix,scratch,0,3 1,0,3,0,False,1.0
+ca54483f4f3b,other AMD,Xgemv,scratch,4,6 2 9,6,4,0,True,11.664092664092664
+ca54483f4f3b,other AMD,XgemvFastRot,scratch,35,5 2,2,3,0,True,1.4451219512195121
+ca54483f4f3b,other AMD,Xdot,grid,2,1 0,1,3,0,True,4.316666666666667
+ca54483f4f3b,other AMD,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+ca54483f4f3b,other AMD,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+ca54483f4f3b,other AMD,Xgemv,grid,4,11 1 5,1,4,0,True,14.183098591549296
+ca54483f4f3b,other AMD,XgemvFastRot,grid,35,41 0,0,3,0,True,1.1532846715328466
+ca54483f4f3b,other AMD,Xdot,source,2,1 0,1,3,0,True,4.316666666666667
+ca54483f4f3b,other AMD,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+ca54483f4f3b,other AMD,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+ca54483f4f3b,other AMD,Xgemv,source,4,5 10,10,3,0,True,13.077922077922077
+ca54483f4f3b,other AMD,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.4720496894409936
+ca54483f4f3b,other AMD,Xdot,hardware,2,1 0,1,3,0,True,4.316666666666667
+ca54483f4f3b,other AMD,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+ca54483f4f3b,other AMD,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+ca54483f4f3b,other AMD,Xgemv,hardware,4,5 10,10,3,0,True,13.077922077922077
+ca54483f4f3b,other AMD,XgemvFastRot,hardware,35,37 19 31,31,4,0,True,1.4720496894409936
+ca54483f4f3b,other AMD,Xdot,fixed,2,1,1,2,0,True,4.316666666666667
+ca54483f4f3b,other AMD,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+ca54483f4f3b,other AMD,TransposePadMatrix,fixed,0,2,0,2,0,False,1.0
+ca54483f4f3b,other AMD,Xgemv,fixed,4,5,4,2,0,False,1.0
+ca54483f4f3b,other AMD,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+ca54483f4f3b,other AMD,Xdot,probes,2,1,1,2,0,True,4.316666666666667
+ca54483f4f3b,other AMD,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+ca54483f4f3b,other AMD,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+ca54483f4f3b,other AMD,Xgemv,probes,4,5,4,2,0,False,1.0
+ca54483f4f3b,other AMD,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+ca54483f4f3b,other AMD,Xdot,probes_extra,2,1 3,1,3,0,True,4.316666666666667
+ca54483f4f3b,other AMD,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+ca54483f4f3b,other AMD,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+ca54483f4f3b,other AMD,Xgemv,probes_extra,4,5 11,11,3,0,True,3.163350785340314
+ca54483f4f3b,other AMD,XgemvFastRot,probes_extra,35,19 0 11,0,4,0,True,1.1532846715328466
+ca54483f4f3b,other AMD,Xdot,fixed_extra,2,1 0,1,3,0,True,4.316666666666667
+ca54483f4f3b,other AMD,XdotEpilogue,fixed_extra,2,1 0,2,3,0,False,1.0
+ca54483f4f3b,other AMD,TransposePadMatrix,fixed_extra,0,2 1,0,3,0,False,1.0
+ca54483f4f3b,other AMD,Xgemv,fixed_extra,4,5 10 11,10,4,0,True,13.077922077922077
+ca54483f4f3b,other AMD,XgemvFastRot,fixed_extra,35,19 37,37,3,0,True,1.4149253731343283
+fbcebc6c027b,other AMD,Xdot,scratch,2,1 3,1,3,0,True,3.389396709323583
+fbcebc6c027b,other AMD,XdotEpilogue,scratch,2,3 0,2,3,0,False,1.0
+fbcebc6c027b,other AMD,TransposePadMatrix,scratch,0,4 5,4,3,0,True,1.4712
+fbcebc6c027b,other AMD,Xgemv,scratch,4,0 8 9,4,4,0,False,1.0
+fbcebc6c027b,other AMD,XgemvFastRot,scratch,35,24 17,35,3,0,False,1.0
+fbcebc6c027b,other AMD,Xdot,grid,2,1 0,1,3,0,True,3.389396709323583
+fbcebc6c027b,other AMD,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+fbcebc6c027b,other AMD,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.376497005988024
+fbcebc6c027b,other AMD,Xgemv,grid,4,11 1 5,5,4,0,True,1.3318777292576418
+fbcebc6c027b,other AMD,XgemvFastRot,grid,35,41 0,35,3,0,False,1.0
+fbcebc6c027b,other AMD,Xdot,source,2,1 0,1,3,0,True,3.389396709323583
+fbcebc6c027b,other AMD,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+fbcebc6c027b,other AMD,TransposePadMatrix,source,0,1 2,2,3,0,True,1.376497005988024
+fbcebc6c027b,other AMD,Xgemv,source,4,5 10,10,3,0,True,1.9182389937106916
+fbcebc6c027b,other AMD,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.5440521083304766
+fbcebc6c027b,other AMD,Xdot,hardware,2,1 0,1,3,0,True,3.389396709323583
+fbcebc6c027b,other AMD,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+fbcebc6c027b,other AMD,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.376497005988024
+fbcebc6c027b,other AMD,Xgemv,hardware,4,10 5 11,10,4,0,True,1.9182389937106916
+fbcebc6c027b,other AMD,XgemvFastRot,hardware,35,37 19,37,3,0,True,1.1539841147834997
+fbcebc6c027b,other AMD,Xdot,fixed,2,0,0,2,0,True,3.3405405405405406
+fbcebc6c027b,other AMD,XdotEpilogue,fixed,2,0,2,2,0,False,1.0
+fbcebc6c027b,other AMD,TransposePadMatrix,fixed,0,1,1,2,0,True,1.1653992395437263
+fbcebc6c027b,other AMD,Xgemv,fixed,4,10,10,2,0,True,1.9182389937106916
+fbcebc6c027b,other AMD,XgemvFastRot,fixed,35,28,35,2,0,False,1.0
+fbcebc6c027b,other AMD,Xdot,probes,2,1,1,2,0,True,3.389396709323583
+fbcebc6c027b,other AMD,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+fbcebc6c027b,other AMD,TransposePadMatrix,probes,0,2,2,2,0,True,1.376497005988024
+fbcebc6c027b,other AMD,Xgemv,probes,4,5,5,2,0,True,1.3318777292576418
+fbcebc6c027b,other AMD,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+fbcebc6c027b,other AMD,Xdot,probes_extra,2,1 3,1,3,0,True,3.389396709323583
+fbcebc6c027b,other AMD,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+fbcebc6c027b,other AMD,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.376497005988024
+fbcebc6c027b,other AMD,Xgemv,probes_extra,4,5 11,5,3,0,True,1.3318777292576418
+fbcebc6c027b,other AMD,XgemvFastRot,probes_extra,35,19 37 11,37,4,0,True,1.1539841147834997
+fbcebc6c027b,other AMD,Xdot,fixed_extra,2,0 3 1,1,4,0,True,3.389396709323583
+fbcebc6c027b,other AMD,XdotEpilogue,fixed_extra,2,0 3,2,3,0,False,1.0
+fbcebc6c027b,other AMD,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,1.376497005988024
+fbcebc6c027b,other AMD,Xgemv,fixed_extra,4,10 9,10,3,0,True,1.9182389937106916
+fbcebc6c027b,other AMD,XgemvFastRot,fixed_extra,35,28 19,35,3,0,False,1.0
+0884d4721845,Apple,Xdot,scratch,2,0 1,1,3,0,True,1.162217659137577
+0884d4721845,Apple,XdotEpilogue,scratch,2,3 0,2,3,0,False,1.0
+0884d4721845,Apple,TransposePadMatrix,scratch,0,2 4,0,3,0,False,1.0
+0884d4721845,Apple,Xgemv,scratch,4,3 8 5,3,4,0,True,3.2265624999999996
+0884d4721845,Apple,XgemvFastRot,scratch,35,38 4,38,3,0,True,1.6282051282051282
+0884d4721845,Apple,Xdot,grid,2,1 0,1,3,0,True,1.162217659137577
+0884d4721845,Apple,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+0884d4721845,Apple,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+0884d4721845,Apple,Xgemv,grid,4,11 1 5,11,4,0,True,3.2077669902912618
+0884d4721845,Apple,XgemvFastRot,grid,35,41 0,0,3,0,True,1.5606758832565284
+0884d4721845,Apple,Xdot,source,2,1 0,1,3,0,True,1.162217659137577
+0884d4721845,Apple,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+0884d4721845,Apple,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+0884d4721845,Apple,Xgemv,source,4,5 10,10,3,0,True,2.1206675224646983
+0884d4721845,Apple,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.558282208588957
+0884d4721845,Apple,Xdot,hardware,2,1 0,1,3,0,True,1.162217659137577
+0884d4721845,Apple,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+0884d4721845,Apple,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+0884d4721845,Apple,Xgemv,hardware,4,10 5 11,11,4,0,True,3.2077669902912618
+0884d4721845,Apple,XgemvFastRot,hardware,35,37 19,37,3,0,True,1.558282208588957
+0884d4721845,Apple,Xdot,fixed,2,1,1,2,0,True,1.162217659137577
+0884d4721845,Apple,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+0884d4721845,Apple,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+0884d4721845,Apple,Xgemv,fixed,4,5,5,2,0,True,1.4950226244343892
+0884d4721845,Apple,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+0884d4721845,Apple,Xdot,probes,2,1,1,2,0,True,1.162217659137577
+0884d4721845,Apple,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+0884d4721845,Apple,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+0884d4721845,Apple,Xgemv,probes,4,5,5,2,0,True,1.4950226244343892
+0884d4721845,Apple,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+0884d4721845,Apple,Xdot,probes_extra,2,1 3,3,3,0,True,1.1767151767151767
+0884d4721845,Apple,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+0884d4721845,Apple,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+0884d4721845,Apple,Xgemv,probes_extra,4,5 10 11,11,4,0,True,3.2077669902912618
+0884d4721845,Apple,XgemvFastRot,probes_extra,35,19 37,37,3,0,True,1.558282208588957
+0884d4721845,Apple,Xdot,fixed_extra,2,1 0,1,3,0,True,1.162217659137577
+0884d4721845,Apple,XdotEpilogue,fixed_extra,2,1 0,2,3,0,False,1.0
+0884d4721845,Apple,TransposePadMatrix,fixed_extra,0,1 2,0,3,0,False,1.0
+0884d4721845,Apple,Xgemv,fixed_extra,4,5 10 11,11,4,0,True,3.2077669902912618
+0884d4721845,Apple,XgemvFastRot,fixed_extra,35,19 5,5,3,0,True,1.3528628495339547
+d56cd69c6e07,Apple,Xdot,scratch,2,1 3 0,1,4,0,True,2.432692307692308
+d56cd69c6e07,Apple,XdotEpilogue,scratch,2,0 1,1,3,0,True,1.0442477876106193
+d56cd69c6e07,Apple,TransposePadMatrix,scratch,0,3 1,0,3,0,False,1.0
+d56cd69c6e07,Apple,Xgemv,scratch,4,5 9,9,3,0,True,1.8576051779935274
+d56cd69c6e07,Apple,XgemvFastRot,scratch,35,34 4,35,3,0,False,1.0
+d56cd69c6e07,Apple,Xdot,grid,2,1 0 3,1,4,0,True,2.432692307692308
+d56cd69c6e07,Apple,XdotEpilogue,grid,2,1 0,1,3,0,True,1.0442477876106193
+d56cd69c6e07,Apple,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+d56cd69c6e07,Apple,Xgemv,grid,4,11 1,11,3,0,True,1.3650416171224733
+d56cd69c6e07,Apple,XgemvFastRot,grid,35,41 0,0,3,0,True,1.5060658578856154
+d56cd69c6e07,Apple,Xdot,source,2,1 0,1,3,0,True,2.432692307692308
+d56cd69c6e07,Apple,XdotEpilogue,source,2,1 0,1,3,0,True,1.0442477876106193
+d56cd69c6e07,Apple,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+d56cd69c6e07,Apple,Xgemv,source,4,5 10,5,3,0,True,1.7937499999999997
+d56cd69c6e07,Apple,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.6334586466165413
+d56cd69c6e07,Apple,Xdot,hardware,2,1 0,1,3,0,True,2.432692307692308
+d56cd69c6e07,Apple,XdotEpilogue,hardware,2,1 0,1,3,0,True,1.0442477876106193
+d56cd69c6e07,Apple,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+d56cd69c6e07,Apple,Xgemv,hardware,4,10 5,5,3,0,True,1.7937499999999997
+d56cd69c6e07,Apple,XgemvFastRot,hardware,35,37 19 25,37,4,0,True,1.6334586466165413
+d56cd69c6e07,Apple,Xdot,fixed,2,3,3,2,0,True,1.5617283950617284
+d56cd69c6e07,Apple,XdotEpilogue,fixed,2,3,2,2,0,False,1.0
+d56cd69c6e07,Apple,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+d56cd69c6e07,Apple,Xgemv,fixed,4,10,10,2,0,True,1.53475935828877
+d56cd69c6e07,Apple,XgemvFastRot,fixed,35,28,35,2,0,False,1.0
+d56cd69c6e07,Apple,Xdot,probes,2,1,1,2,0,True,2.432692307692308
+d56cd69c6e07,Apple,XdotEpilogue,probes,2,1,1,2,0,True,1.0442477876106193
+d56cd69c6e07,Apple,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+d56cd69c6e07,Apple,Xgemv,probes,4,5,5,2,0,True,1.7937499999999997
+d56cd69c6e07,Apple,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+d56cd69c6e07,Apple,Xdot,probes_extra,2,1 3,1,3,0,True,2.432692307692308
+d56cd69c6e07,Apple,XdotEpilogue,probes_extra,2,1 3,1,3,0,True,1.0442477876106193
+d56cd69c6e07,Apple,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+d56cd69c6e07,Apple,Xgemv,probes_extra,4,5 10 11,5,4,0,True,1.7937499999999997
+d56cd69c6e07,Apple,XgemvFastRot,probes_extra,35,19 37,37,3,0,True,1.6334586466165413
+d56cd69c6e07,Apple,Xdot,fixed_extra,2,3 0,0,3,0,True,2.0737704918032787
+d56cd69c6e07,Apple,XdotEpilogue,fixed_extra,2,3 0,2,3,0,False,1.0
+d56cd69c6e07,Apple,TransposePadMatrix,fixed_extra,0,1 3,0,3,0,False,1.0
+d56cd69c6e07,Apple,Xgemv,fixed_extra,4,10 6,10,3,0,True,1.53475935828877
+d56cd69c6e07,Apple,XgemvFastRot,fixed_extra,35,28 25 31,31,4,0,True,1.3859649122807018
+33c07e764e6d,Apple,Xdot,scratch,2,0 3,3,3,0,True,1.4145569620253164
+33c07e764e6d,Apple,XdotEpilogue,scratch,2,1 0 3,2,4,0,False,1.0
+33c07e764e6d,Apple,TransposePadMatrix,scratch,0,2 4,4,3,0,True,1.8605769230769231
+33c07e764e6d,Apple,Xgemv,scratch,4,10 9,9,3,0,True,1.4189655172413793
+33c07e764e6d,Apple,XgemvFastRot,scratch,35,2 4,2,3,0,True,2.4491803278688526
+33c07e764e6d,Apple,Xdot,grid,2,1 0,0,3,0,True,1.228021978021978
+33c07e764e6d,Apple,XdotEpilogue,grid,2,1 0 3,2,4,0,False,1.0
+33c07e764e6d,Apple,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.2986577181208054
+33c07e764e6d,Apple,Xgemv,grid,4,11 1,11,3,0,True,3.003649635036496
+33c07e764e6d,Apple,XgemvFastRot,grid,35,41 0,0,3,0,True,2.5322033898305087
+33c07e764e6d,Apple,Xdot,source,2,1 0,0,3,0,True,1.228021978021978
+33c07e764e6d,Apple,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+33c07e764e6d,Apple,TransposePadMatrix,source,0,1 2,2,3,0,True,1.2986577181208054
+33c07e764e6d,Apple,Xgemv,source,4,5 10,5,3,0,True,2.4939393939393937
+33c07e764e6d,Apple,XgemvFastRot,source,35,37 19 31,37,4,0,True,2.5322033898305087
+33c07e764e6d,Apple,Xdot,hardware,2,1 0,0,3,0,True,1.228021978021978
+33c07e764e6d,Apple,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+33c07e764e6d,Apple,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.2986577181208054
+33c07e764e6d,Apple,Xgemv,hardware,4,10 5 11,11,4,0,True,3.003649635036496
+33c07e764e6d,Apple,XgemvFastRot,hardware,35,37 19,37,3,0,True,2.5322033898305087
+33c07e764e6d,Apple,Xdot,fixed,2,1,2,2,0,False,1.0
+33c07e764e6d,Apple,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+33c07e764e6d,Apple,TransposePadMatrix,fixed,0,2,2,2,0,True,1.2986577181208054
+33c07e764e6d,Apple,Xgemv,fixed,4,5,5,2,0,True,2.4939393939393937
+33c07e764e6d,Apple,XgemvFastRot,fixed,35,19,19,2,0,True,2.140401146131805
+33c07e764e6d,Apple,Xdot,probes,2,1,2,2,0,False,1.0
+33c07e764e6d,Apple,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+33c07e764e6d,Apple,TransposePadMatrix,probes,0,2,2,2,0,True,1.2986577181208054
+33c07e764e6d,Apple,Xgemv,probes,4,5,5,2,0,True,2.4939393939393937
+33c07e764e6d,Apple,XgemvFastRot,probes,35,19,19,2,0,True,2.140401146131805
+33c07e764e6d,Apple,Xdot,probes_extra,2,1 3,3,3,0,True,1.4145569620253164
+33c07e764e6d,Apple,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+33c07e764e6d,Apple,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.2986577181208054
+33c07e764e6d,Apple,Xgemv,probes_extra,4,5 11,11,3,0,True,3.003649635036496
+33c07e764e6d,Apple,XgemvFastRot,probes_extra,35,19 0 11,0,4,0,True,2.5322033898305087
+33c07e764e6d,Apple,Xdot,fixed_extra,2,1 3,3,3,0,True,1.4145569620253164
+33c07e764e6d,Apple,XdotEpilogue,fixed_extra,2,1 3,2,3,0,False,1.0
+33c07e764e6d,Apple,TransposePadMatrix,fixed_extra,0,2 1,2,3,0,True,1.2986577181208054
+33c07e764e6d,Apple,Xgemv,fixed_extra,4,5 6,5,3,0,True,2.4939393939393937
+33c07e764e6d,Apple,XgemvFastRot,fixed_extra,35,19 5 4,4,4,0,True,2.236526946107784
+f108d77c7073,Arm,Xdot,scratch,2,0 3,0,3,0,True,1.0831127580730544
+f108d77c7073,Arm,XdotEpilogue,scratch,2,0 3 1,3,4,0,True,1.4852459016393444
+f108d77c7073,Arm,TransposePadMatrix,scratch,0,4 2,4,3,0,True,1.3115942028985508
+f108d77c7073,Arm,Xgemv,scratch,4,10 5,10,3,0,True,2.029885961462839
+f108d77c7073,Arm,XgemvFastRot,scratch,35,13 32,35,3,0,False,1.0
+f108d77c7073,Arm,Xdot,grid,2,1 0,1,3,0,True,1.2949367088607593
+f108d77c7073,Arm,XdotEpilogue,grid,2,1 0 3,3,4,0,True,1.4852459016393444
+f108d77c7073,Arm,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.2921471718835806
+f108d77c7073,Arm,Xgemv,grid,4,11 1,11,3,0,True,3.1523664122137407
+f108d77c7073,Arm,XgemvFastRot,grid,35,41 0,0,3,0,True,1.5316503391107763
+f108d77c7073,Arm,Xdot,source,2,1 0,1,3,0,True,1.2949367088607593
+f108d77c7073,Arm,XdotEpilogue,source,2,1 0,1,3,0,True,1.3130434782608698
+f108d77c7073,Arm,TransposePadMatrix,source,0,1 2,2,3,0,True,1.2921471718835806
+f108d77c7073,Arm,Xgemv,source,4,5 10,10,3,0,True,2.029885961462839
+f108d77c7073,Arm,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.5800725576574242
+f108d77c7073,Arm,Xdot,hardware,2,1 0,1,3,0,True,1.2949367088607593
+f108d77c7073,Arm,XdotEpilogue,hardware,2,1 0,1,3,0,True,1.3130434782608698
+f108d77c7073,Arm,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.2921471718835806
+f108d77c7073,Arm,Xgemv,hardware,4,10 5 11,11,4,0,True,3.1523664122137407
+f108d77c7073,Arm,XgemvFastRot,hardware,35,37 19,37,3,0,True,1.5800725576574242
+f108d77c7073,Arm,Xdot,fixed,2,1,1,2,0,True,1.2949367088607593
+f108d77c7073,Arm,XdotEpilogue,fixed,2,1,1,2,0,True,1.3130434782608698
+f108d77c7073,Arm,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+f108d77c7073,Arm,Xgemv,fixed,4,10,10,2,0,True,2.029885961462839
+f108d77c7073,Arm,XgemvFastRot,fixed,35,37,37,2,0,True,1.5800725576574242
+f108d77c7073,Arm,Xdot,probes,2,1,1,2,0,True,1.2949367088607593
+f108d77c7073,Arm,XdotEpilogue,probes,2,1,1,2,0,True,1.3130434782608698
+f108d77c7073,Arm,TransposePadMatrix,probes,0,2,2,2,0,True,1.2921471718835806
+f108d77c7073,Arm,Xgemv,probes,4,5,5,2,0,True,1.7261327537201137
+f108d77c7073,Arm,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+f108d77c7073,Arm,Xdot,probes_extra,2,1 0,1,3,0,True,1.2949367088607593
+f108d77c7073,Arm,XdotEpilogue,probes_extra,2,1 0,1,3,0,True,1.3130434782608698
+f108d77c7073,Arm,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.2921471718835806
+f108d77c7073,Arm,Xgemv,probes_extra,4,5 10 11,11,4,0,True,3.1523664122137407
+f108d77c7073,Arm,XgemvFastRot,probes_extra,35,19 37,37,3,0,True,1.5800725576574242
+f108d77c7073,Arm,Xdot,fixed_extra,2,1 3,1,3,0,True,1.2949367088607593
+f108d77c7073,Arm,XdotEpilogue,fixed_extra,2,1 3,3,3,0,True,1.4852459016393444
+f108d77c7073,Arm,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,1.2921471718835806
+f108d77c7073,Arm,Xgemv,fixed_extra,4,10 11,11,3,0,True,3.1523664122137407
+f108d77c7073,Arm,XgemvFastRot,fixed_extra,35,37 28 19,37,4,0,True,1.5800725576574242
+23806608bc87,Arm,Xdot,scratch,2,3 1,1,3,0,True,1.9558823529411766
+23806608bc87,Arm,XdotEpilogue,scratch,2,3 0 1,3,4,0,True,1.125
+23806608bc87,Arm,TransposePadMatrix,scratch,0,3 2,2,3,0,True,1.1488916771225428
+23806608bc87,Arm,Xgemv,scratch,4,11 9,11,3,0,True,1.55751619387983
+23806608bc87,Arm,XgemvFastRot,scratch,35,39 26,39,3,0,True,1.1041666666666667
+23806608bc87,Arm,Xdot,grid,2,1 0,1,3,0,True,1.9558823529411766
+23806608bc87,Arm,XdotEpilogue,grid,2,1 0 3,3,4,0,True,1.125
+23806608bc87,Arm,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.1488916771225428
+23806608bc87,Arm,Xgemv,grid,4,11 1,1,3,0,True,2.2967720685111987
+23806608bc87,Arm,XgemvFastRot,grid,35,41 0,35,3,0,False,1.0
+23806608bc87,Arm,Xdot,source,2,1 0,1,3,0,True,1.9558823529411766
+23806608bc87,Arm,XdotEpilogue,source,2,1 0,0,3,0,True,1.0714285714285714
+23806608bc87,Arm,TransposePadMatrix,source,0,1 2,2,3,0,True,1.1488916771225428
+23806608bc87,Arm,Xgemv,source,4,5 10,10,3,0,True,1.7555387713997985
+23806608bc87,Arm,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.5368563685636858
+23806608bc87,Arm,Xdot,hardware,2,1 0,1,3,0,True,1.9558823529411766
+23806608bc87,Arm,XdotEpilogue,hardware,2,1 0,0,3,0,True,1.0714285714285714
+23806608bc87,Arm,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.1488916771225428
+23806608bc87,Arm,Xgemv,hardware,4,5 10 11,10,4,0,True,1.7555387713997985
+23806608bc87,Arm,XgemvFastRot,hardware,35,37 19,37,3,0,True,1.5368563685636858
+23806608bc87,Arm,Xdot,fixed,2,1,1,2,0,True,1.9558823529411766
+23806608bc87,Arm,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+23806608bc87,Arm,TransposePadMatrix,fixed,0,1,1,2,0,True,1.0926809864757359
+23806608bc87,Arm,Xgemv,fixed,4,5,4,2,0,False,1.0
+23806608bc87,Arm,XgemvFastRot,fixed,35,19,19,2,0,True,1.3176115241635689
+23806608bc87,Arm,Xdot,probes,2,1,1,2,0,True,1.9558823529411766
+23806608bc87,Arm,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+23806608bc87,Arm,TransposePadMatrix,probes,0,2,2,2,0,True,1.1488916771225428
+23806608bc87,Arm,Xgemv,probes,4,5,4,2,0,False,1.0
+23806608bc87,Arm,XgemvFastRot,probes,35,19,19,2,0,True,1.3176115241635689
+23806608bc87,Arm,Xdot,probes_extra,2,1 0,1,3,0,True,1.9558823529411766
+23806608bc87,Arm,XdotEpilogue,probes_extra,2,1 0,0,3,0,True,1.0714285714285714
+23806608bc87,Arm,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.1488916771225428
+23806608bc87,Arm,Xgemv,probes_extra,4,5 10 11,10,4,0,True,1.7555387713997985
+23806608bc87,Arm,XgemvFastRot,probes_extra,35,19 37,37,3,0,True,1.5368563685636858
+23806608bc87,Arm,Xdot,fixed_extra,2,1 0,1,3,0,True,1.9558823529411766
+23806608bc87,Arm,XdotEpilogue,fixed_extra,2,1 0,0,3,0,True,1.0714285714285714
+23806608bc87,Arm,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,1.1488916771225428
+23806608bc87,Arm,Xgemv,fixed_extra,4,5 6 11,11,4,0,True,1.55751619387983
+23806608bc87,Arm,XgemvFastRot,fixed_extra,35,19 5,19,3,0,True,1.3176115241635689
+6780352c961a,Arm,Xdot,scratch,2,0 3,0,3,0,True,1.1025641025641024
+6780352c961a,Arm,XdotEpilogue,scratch,2,3 0,2,3,0,False,1.0
+6780352c961a,Arm,TransposePadMatrix,scratch,0,5 1 4,0,4,0,False,1.0
+6780352c961a,Arm,Xgemv,scratch,4,5 11,11,3,0,True,1.2068671358498613
+6780352c961a,Arm,XgemvFastRot,scratch,35,22 43,43,3,0,True,1.0397821812131296
+6780352c961a,Arm,Xdot,grid,2,1 0,0,3,0,True,1.1025641025641024
+6780352c961a,Arm,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+6780352c961a,Arm,TransposePadMatrix,grid,0,2 1 3,0,4,0,False,1.0
+6780352c961a,Arm,Xgemv,grid,4,11 1,1,3,0,True,1.5789620535714284
+6780352c961a,Arm,XgemvFastRot,grid,35,41 0,0,3,0,True,1.1445221445221445
+6780352c961a,Arm,Xdot,source,2,1 0,0,3,0,True,1.1025641025641024
+6780352c961a,Arm,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+6780352c961a,Arm,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+6780352c961a,Arm,Xgemv,source,4,5 10,10,3,0,True,1.4243644601057135
+6780352c961a,Arm,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.1026628168110362
+6780352c961a,Arm,Xdot,hardware,2,1 0,0,3,0,True,1.1025641025641024
+6780352c961a,Arm,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+6780352c961a,Arm,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+6780352c961a,Arm,Xgemv,hardware,4,5 10 11,10,4,0,True,1.4243644601057135
+6780352c961a,Arm,XgemvFastRot,hardware,35,37 19,37,3,0,True,1.1026628168110362
+6780352c961a,Arm,Xdot,fixed,2,0,0,2,0,True,1.1025641025641024
+6780352c961a,Arm,XdotEpilogue,fixed,2,0,2,2,0,False,1.0
+6780352c961a,Arm,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+6780352c961a,Arm,Xgemv,fixed,4,11,11,2,0,True,1.2068671358498613
+6780352c961a,Arm,XgemvFastRot,fixed,35,28,35,2,0,False,1.0
+6780352c961a,Arm,Xdot,probes,2,1,2,2,0,False,1.0
+6780352c961a,Arm,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+6780352c961a,Arm,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+6780352c961a,Arm,Xgemv,probes,4,5,4,2,0,False,1.0
+6780352c961a,Arm,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+6780352c961a,Arm,Xdot,probes_extra,2,1 3,3,3,0,True,1.060538116591928
+6780352c961a,Arm,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+6780352c961a,Arm,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+6780352c961a,Arm,Xgemv,probes_extra,4,5 11,11,3,0,True,1.2068671358498613
+6780352c961a,Arm,XgemvFastRot,probes_extra,35,19 37 11,37,4,0,True,1.1026628168110362
+6780352c961a,Arm,Xdot,fixed_extra,2,0 3,0,3,0,True,1.1025641025641024
+6780352c961a,Arm,XdotEpilogue,fixed_extra,2,0 3,2,3,0,False,1.0
+6780352c961a,Arm,TransposePadMatrix,fixed_extra,0,1 2,0,3,0,False,1.0
+6780352c961a,Arm,Xgemv,fixed_extra,4,11 6,11,3,0,True,1.2068671358498613
+6780352c961a,Arm,XgemvFastRot,fixed_extra,35,28 37 33,37,4,0,True,1.1026628168110362
+0106c668e3b0,Arm,Xdot,scratch,2,0 3,2,3,0,False,1.0
+0106c668e3b0,Arm,XdotEpilogue,scratch,2,0 3,0,3,0,True,1.3478260869565217
+0106c668e3b0,Arm,TransposePadMatrix,scratch,0,5 3,5,3,0,True,1.5127314814814814
+0106c668e3b0,Arm,Xgemv,scratch,4,0 2 7,0,4,0,True,2.1713250517598346
+0106c668e3b0,Arm,XgemvFastRot,scratch,35,19 3,35,3,0,False,1.0
+0106c668e3b0,Arm,Xdot,grid,2,1 0,2,3,0,False,1.0
+0106c668e3b0,Arm,XdotEpilogue,grid,2,1 0,1,3,0,True,1.3893557422969187
+0106c668e3b0,Arm,TransposePadMatrix,grid,0,2 1,1,3,0,True,1.5034509202453987
+0106c668e3b0,Arm,Xgemv,grid,4,11 1 5,1,4,0,True,3.38989898989899
+0106c668e3b0,Arm,XgemvFastRot,grid,35,41 0,35,3,0,False,1.0
+0106c668e3b0,Arm,Xdot,source,2,1 0,2,3,0,False,1.0
+0106c668e3b0,Arm,XdotEpilogue,source,2,1 0,1,3,0,True,1.3893557422969187
+0106c668e3b0,Arm,TransposePadMatrix,source,0,1 2,1,3,0,True,1.5034509202453987
+0106c668e3b0,Arm,Xgemv,source,4,5 10,10,3,0,True,3.233140655105973
+0106c668e3b0,Arm,XgemvFastRot,source,35,37 19 31,35,4,0,False,1.0
+0106c668e3b0,Arm,Xdot,hardware,2,1 0,2,3,0,False,1.0
+0106c668e3b0,Arm,XdotEpilogue,hardware,2,1 0,1,3,0,True,1.3893557422969187
+0106c668e3b0,Arm,TransposePadMatrix,hardware,0,1 2,1,3,0,True,1.5034509202453987
+0106c668e3b0,Arm,Xgemv,hardware,4,10 5,10,3,0,True,3.233140655105973
+0106c668e3b0,Arm,XgemvFastRot,hardware,35,34 25 38,35,4,0,False,1.0
+0106c668e3b0,Arm,Xdot,fixed,2,1,2,2,0,False,1.0
+0106c668e3b0,Arm,XdotEpilogue,fixed,2,1,1,2,0,True,1.3893557422969187
+0106c668e3b0,Arm,TransposePadMatrix,fixed,0,1,1,2,0,True,1.5034509202453987
+0106c668e3b0,Arm,Xgemv,fixed,4,5,5,2,0,True,1.230566148430625
+0106c668e3b0,Arm,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+0106c668e3b0,Arm,Xdot,probes,2,1,2,2,0,False,1.0
+0106c668e3b0,Arm,XdotEpilogue,probes,2,1,1,2,0,True,1.3893557422969187
+0106c668e3b0,Arm,TransposePadMatrix,probes,0,2,2,2,0,True,1.0520525892138448
+0106c668e3b0,Arm,Xgemv,probes,4,5,5,2,0,True,1.230566148430625
+0106c668e3b0,Arm,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+0106c668e3b0,Arm,Xdot,probes_extra,2,1 3,2,3,0,False,1.0
+0106c668e3b0,Arm,XdotEpilogue,probes_extra,2,1 3,1,3,0,True,1.3893557422969187
+0106c668e3b0,Arm,TransposePadMatrix,probes_extra,0,2 1,1,3,0,True,1.5034509202453987
+0106c668e3b0,Arm,Xgemv,probes_extra,4,5 10,10,3,0,True,3.233140655105973
+0106c668e3b0,Arm,XgemvFastRot,probes_extra,35,19 34 25,35,4,0,False,1.0
+0106c668e3b0,Arm,Xdot,fixed_extra,2,1 0,2,3,0,False,1.0
+0106c668e3b0,Arm,XdotEpilogue,fixed_extra,2,1 0,1,3,0,True,1.3893557422969187
+0106c668e3b0,Arm,TransposePadMatrix,fixed_extra,0,1 2,1,3,0,True,1.5034509202453987
+0106c668e3b0,Arm,Xgemv,fixed_extra,4,5 10,10,3,0,True,3.233140655105973
+0106c668e3b0,Arm,XgemvFastRot,fixed_extra,35,19 34 25,35,4,0,False,1.0
+0f7286e5e69f,Arm,Xdot,scratch,2,1 3,2,3,0,False,1.0
+0f7286e5e69f,Arm,XdotEpilogue,scratch,2,1 3,3,3,0,True,1.0934579439252337
+0f7286e5e69f,Arm,TransposePadMatrix,scratch,0,3 2 4,0,4,0,False,1.0
+0f7286e5e69f,Arm,Xgemv,scratch,4,6 8,6,3,0,True,1.2448957890259464
+0f7286e5e69f,Arm,XgemvFastRot,scratch,35,38 34,35,3,0,False,1.0
+0f7286e5e69f,Arm,Xdot,grid,2,1 0,2,3,0,False,1.0
+0f7286e5e69f,Arm,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+0f7286e5e69f,Arm,TransposePadMatrix,grid,0,2 1 3,0,4,0,False,1.0
+0f7286e5e69f,Arm,Xgemv,grid,4,11 1,4,3,0,False,1.0
+0f7286e5e69f,Arm,XgemvFastRot,grid,35,41 0,35,3,0,False,1.0
+0f7286e5e69f,Arm,Xdot,source,2,1 0,2,3,0,False,1.0
+0f7286e5e69f,Arm,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+0f7286e5e69f,Arm,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+0f7286e5e69f,Arm,Xgemv,source,4,5 10,10,3,0,True,1.1681301137497506
+0f7286e5e69f,Arm,XgemvFastRot,source,35,37 19 31,35,4,0,False,1.0
+0f7286e5e69f,Arm,Xdot,hardware,2,1 0,2,3,0,False,1.0
+0f7286e5e69f,Arm,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+0f7286e5e69f,Arm,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+0f7286e5e69f,Arm,Xgemv,hardware,4,10 5 11,10,4,0,True,1.1681301137497506
+0f7286e5e69f,Arm,XgemvFastRot,hardware,35,37 19,35,3,0,False,1.0
+0f7286e5e69f,Arm,Xdot,fixed,2,1,2,2,0,False,1.0
+0f7286e5e69f,Arm,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+0f7286e5e69f,Arm,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+0f7286e5e69f,Arm,Xgemv,fixed,4,5,4,2,0,False,1.0
+0f7286e5e69f,Arm,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+0f7286e5e69f,Arm,Xdot,probes,2,1,2,2,0,False,1.0
+0f7286e5e69f,Arm,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+0f7286e5e69f,Arm,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+0f7286e5e69f,Arm,Xgemv,probes,4,5,4,2,0,False,1.0
+0f7286e5e69f,Arm,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+0f7286e5e69f,Arm,Xdot,probes_extra,2,1 3,2,3,0,False,1.0
+0f7286e5e69f,Arm,XdotEpilogue,probes_extra,2,1 3,3,3,0,True,1.0934579439252337
+0f7286e5e69f,Arm,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+0f7286e5e69f,Arm,Xgemv,probes_extra,4,5 11,4,3,0,False,1.0
+0f7286e5e69f,Arm,XgemvFastRot,probes_extra,35,19 0 4,35,4,0,False,1.0
+0f7286e5e69f,Arm,Xdot,fixed_extra,2,1 0,2,3,0,False,1.0
+0f7286e5e69f,Arm,XdotEpilogue,fixed_extra,2,1 0,2,3,0,False,1.0
+0f7286e5e69f,Arm,TransposePadMatrix,fixed_extra,0,1 2,0,3,0,False,1.0
+0f7286e5e69f,Arm,Xgemv,fixed_extra,4,5 10,10,3,0,True,1.1681301137497506
+0f7286e5e69f,Arm,XgemvFastRot,fixed_extra,35,19 37 25,35,4,0,False,1.0
+6c6b69cdbe93,Arm,Xdot,scratch,2,3 1,1,3,0,True,1.047002062176569
+6c6b69cdbe93,Arm,XdotEpilogue,scratch,2,0 3 1,2,4,0,False,1.0
+6c6b69cdbe93,Arm,TransposePadMatrix,scratch,0,4 1,4,3,0,True,1.585945446139621
+6c6b69cdbe93,Arm,Xgemv,scratch,4,0 6,6,3,0,True,1.0469473340232012
+6c6b69cdbe93,Arm,XgemvFastRot,scratch,35,2 1,35,3,0,False,1.0
+6c6b69cdbe93,Arm,Xdot,grid,2,1 0,0,3,0,True,1.0935950581159066
+6c6b69cdbe93,Arm,XdotEpilogue,grid,2,1 0 3,2,4,0,False,1.0
+6c6b69cdbe93,Arm,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.614002070198551
+6c6b69cdbe93,Arm,Xgemv,grid,4,11 1,1,3,0,True,1.1743539617569796
+6c6b69cdbe93,Arm,XgemvFastRot,grid,35,41 0,35,3,0,False,1.0
+6c6b69cdbe93,Arm,Xdot,source,2,1 0,0,3,0,True,1.0935950581159066
+6c6b69cdbe93,Arm,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+6c6b69cdbe93,Arm,TransposePadMatrix,source,0,1 2,2,3,0,True,1.614002070198551
+6c6b69cdbe93,Arm,Xgemv,source,4,5 10,4,3,0,False,1.0
+6c6b69cdbe93,Arm,XgemvFastRot,source,35,37 19 31,19,4,0,True,1.0531291936074174
+6c6b69cdbe93,Arm,Xdot,hardware,2,1 0,0,3,0,True,1.0935950581159066
+6c6b69cdbe93,Arm,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+6c6b69cdbe93,Arm,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.614002070198551
+6c6b69cdbe93,Arm,Xgemv,hardware,4,10 5 11,4,4,0,False,1.0
+6c6b69cdbe93,Arm,XgemvFastRot,hardware,35,37 19,19,3,0,True,1.0531291936074174
+6c6b69cdbe93,Arm,Xdot,fixed,2,1,1,2,0,True,1.047002062176569
+6c6b69cdbe93,Arm,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+6c6b69cdbe93,Arm,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+6c6b69cdbe93,Arm,Xgemv,fixed,4,10,4,2,0,False,1.0
+6c6b69cdbe93,Arm,XgemvFastRot,fixed,35,37,35,2,0,False,1.0
+6c6b69cdbe93,Arm,Xdot,probes,2,1,1,2,0,True,1.047002062176569
+6c6b69cdbe93,Arm,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+6c6b69cdbe93,Arm,TransposePadMatrix,probes,0,2,2,2,0,True,1.614002070198551
+6c6b69cdbe93,Arm,Xgemv,probes,4,5,4,2,0,False,1.0
+6c6b69cdbe93,Arm,XgemvFastRot,probes,35,19,19,2,0,True,1.0531291936074174
+6c6b69cdbe93,Arm,Xdot,probes_extra,2,1 3,1,3,0,True,1.047002062176569
+6c6b69cdbe93,Arm,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+6c6b69cdbe93,Arm,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.614002070198551
+6c6b69cdbe93,Arm,Xgemv,probes_extra,4,5 10,4,3,0,False,1.0
+6c6b69cdbe93,Arm,XgemvFastRot,probes_extra,35,19 25 37,19,4,0,True,1.0531291936074174
+6c6b69cdbe93,Arm,Xdot,fixed_extra,2,1 0,0,3,0,True,1.0935950581159066
+6c6b69cdbe93,Arm,XdotEpilogue,fixed_extra,2,1 0,2,3,0,False,1.0
+6c6b69cdbe93,Arm,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,1.614002070198551
+6c6b69cdbe93,Arm,Xgemv,fixed_extra,4,10 11,4,3,0,False,1.0
+6c6b69cdbe93,Arm,XgemvFastRot,fixed_extra,35,37 25 28,35,4,0,False,1.0
+91b8a691c100,Imagination Technologies,Xdot,scratch,2,3 1,2,3,0,False,1.0
+91b8a691c100,Imagination Technologies,XdotEpilogue,scratch,2,0 3,2,3,0,False,1.0
+91b8a691c100,Imagination Technologies,TransposePadMatrix,scratch,0,2 3,3,3,0,True,1.0928759894459104
+91b8a691c100,Imagination Technologies,Xgemv,scratch,4,0 10 9,4,4,0,False,1.0
+91b8a691c100,Imagination Technologies,XgemvFastRot,scratch,35,3 2,3,3,0,True,1.7066022757343213
+91b8a691c100,Imagination Technologies,Xdot,grid,2,1 0,2,3,0,False,1.0
+91b8a691c100,Imagination Technologies,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+91b8a691c100,Imagination Technologies,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+91b8a691c100,Imagination Technologies,Xgemv,grid,4,11 1 5,4,4,0,False,1.0
+91b8a691c100,Imagination Technologies,XgemvFastRot,grid,35,41 0,0,3,0,True,1.3319392812887239
+91b8a691c100,Imagination Technologies,Xdot,source,2,1 0,2,3,0,False,1.0
+91b8a691c100,Imagination Technologies,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+91b8a691c100,Imagination Technologies,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+91b8a691c100,Imagination Technologies,Xgemv,source,4,5 10,4,3,0,False,1.0
+91b8a691c100,Imagination Technologies,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.6743687934055949
+91b8a691c100,Imagination Technologies,Xdot,hardware,2,1 0,2,3,0,False,1.0
+91b8a691c100,Imagination Technologies,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+91b8a691c100,Imagination Technologies,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+91b8a691c100,Imagination Technologies,Xgemv,hardware,4,10 11 5,4,4,0,False,1.0
+91b8a691c100,Imagination Technologies,XgemvFastRot,hardware,35,37 19,37,3,0,True,1.3235339387409575
+91b8a691c100,Imagination Technologies,Xdot,fixed,2,1,2,2,0,False,1.0
+91b8a691c100,Imagination Technologies,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+91b8a691c100,Imagination Technologies,TransposePadMatrix,fixed,0,2,0,2,0,False,1.0
+91b8a691c100,Imagination Technologies,Xgemv,fixed,4,5,4,2,0,False,1.0
+91b8a691c100,Imagination Technologies,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+91b8a691c100,Imagination Technologies,Xdot,probes,2,1,2,2,0,False,1.0
+91b8a691c100,Imagination Technologies,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+91b8a691c100,Imagination Technologies,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+91b8a691c100,Imagination Technologies,Xgemv,probes,4,5,4,2,0,False,1.0
+91b8a691c100,Imagination Technologies,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+91b8a691c100,Imagination Technologies,Xdot,probes_extra,2,1 3,2,3,0,False,1.0
+91b8a691c100,Imagination Technologies,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+91b8a691c100,Imagination Technologies,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+91b8a691c100,Imagination Technologies,Xgemv,probes_extra,4,5 10 11,4,4,0,False,1.0
+91b8a691c100,Imagination Technologies,XgemvFastRot,probes_extra,35,19 37,37,3,0,True,1.3235339387409575
+91b8a691c100,Imagination Technologies,Xdot,fixed_extra,2,1 3,2,3,0,False,1.0
+91b8a691c100,Imagination Technologies,XdotEpilogue,fixed_extra,2,1 3,2,3,0,False,1.0
+91b8a691c100,Imagination Technologies,TransposePadMatrix,fixed_extra,0,2 1,0,3,0,False,1.0
+91b8a691c100,Imagination Technologies,Xgemv,fixed_extra,4,5 10,4,3,0,False,1.0
+91b8a691c100,Imagination Technologies,XgemvFastRot,fixed_extra,35,19 37 25,37,4,0,True,1.3235339387409575
+63ec881c8509,Intel,Xdot,scratch,2,1 0,0,3,0,True,1.7291666666666667
+63ec881c8509,Intel,XdotEpilogue,scratch,2,1 0,1,3,0,True,1.1818181818181819
+63ec881c8509,Intel,TransposePadMatrix,scratch,0,1 5 3,3,4,0,True,1.1491228070175439
+63ec881c8509,Intel,Xgemv,scratch,4,7 6,6,3,0,True,1.7612612612612613
+63ec881c8509,Intel,XgemvFastRot,scratch,35,5 22,5,3,0,True,1.174089068825911
+63ec881c8509,Intel,Xdot,grid,2,1 0,0,3,0,True,1.7291666666666667
+63ec881c8509,Intel,XdotEpilogue,grid,2,1 0,1,3,0,True,1.1818181818181819
+63ec881c8509,Intel,TransposePadMatrix,grid,0,2 1 3,2,4,0,True,1.1592920353982301
+63ec881c8509,Intel,Xgemv,grid,4,11 1,11,3,0,True,2.4361370716510904
+63ec881c8509,Intel,XgemvFastRot,grid,35,41 0,35,3,0,False,1.0
+63ec881c8509,Intel,Xdot,source,2,1 0,0,3,0,True,1.7291666666666667
+63ec881c8509,Intel,XdotEpilogue,source,2,1 0,1,3,0,True,1.1818181818181819
+63ec881c8509,Intel,TransposePadMatrix,source,0,1 2,2,3,0,True,1.1592920353982301
+63ec881c8509,Intel,Xgemv,source,4,5 10,10,3,0,True,2.7632508833922267
+63ec881c8509,Intel,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.086142322097378
+63ec881c8509,Intel,Xdot,hardware,2,1 0,0,3,0,True,1.7291666666666667
+63ec881c8509,Intel,XdotEpilogue,hardware,2,1 0,1,3,0,True,1.1818181818181819
+63ec881c8509,Intel,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.1592920353982301
+63ec881c8509,Intel,Xgemv,hardware,4,5 10,10,3,0,True,2.7632508833922267
+63ec881c8509,Intel,XgemvFastRot,hardware,35,37 31 11,31,4,0,True,1.086142322097378
+63ec881c8509,Intel,Xdot,fixed,2,1,1,2,0,True,1.6852791878172588
+63ec881c8509,Intel,XdotEpilogue,fixed,2,1,1,2,0,True,1.1818181818181819
+63ec881c8509,Intel,TransposePadMatrix,fixed,0,2,2,2,0,True,1.1592920353982301
+63ec881c8509,Intel,Xgemv,fixed,4,5,4,2,0,False,1.0
+63ec881c8509,Intel,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+63ec881c8509,Intel,Xdot,probes,2,1,1,2,0,True,1.6852791878172588
+63ec881c8509,Intel,XdotEpilogue,probes,2,1,1,2,0,True,1.1818181818181819
+63ec881c8509,Intel,TransposePadMatrix,probes,0,2,2,2,0,True,1.1592920353982301
+63ec881c8509,Intel,Xgemv,probes,4,5,4,2,0,False,1.0
+63ec881c8509,Intel,XgemvFastRot,probes,35,11,35,2,0,False,1.0
+63ec881c8509,Intel,Xdot,probes_extra,2,1 3,1,3,0,True,1.6852791878172588
+63ec881c8509,Intel,XdotEpilogue,probes_extra,2,1 3,1,3,0,True,1.1818181818181819
+63ec881c8509,Intel,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.1592920353982301
+63ec881c8509,Intel,Xgemv,probes_extra,4,5 10,10,3,0,True,2.7632508833922267
+63ec881c8509,Intel,XgemvFastRot,probes_extra,35,11 31 36,36,4,0,True,1.1983471074380165
+63ec881c8509,Intel,Xdot,fixed_extra,2,1 0,0,3,0,True,1.7291666666666667
+63ec881c8509,Intel,XdotEpilogue,fixed_extra,2,1 0,1,3,0,True,1.1818181818181819
+63ec881c8509,Intel,TransposePadMatrix,fixed_extra,0,2 1,2,3,0,True,1.1592920353982301
+63ec881c8509,Intel,Xgemv,fixed_extra,4,5 10 11,10,4,0,True,2.7632508833922267
+63ec881c8509,Intel,XgemvFastRot,fixed_extra,35,19 37,35,3,0,False,1.0
+3d94ba2cf807,Intel,Xdot,scratch,2,0 1 3,1,4,0,True,1.7814207650273226
+3d94ba2cf807,Intel,XdotEpilogue,scratch,2,3 1,2,3,0,False,1.0
+3d94ba2cf807,Intel,TransposePadMatrix,scratch,0,1 4,0,3,0,False,1.0
+3d94ba2cf807,Intel,Xgemv,scratch,4,8 1,1,3,0,True,2.2193732193732196
+3d94ba2cf807,Intel,XgemvFastRot,scratch,35,21 43,21,3,0,True,1.16015625
+3d94ba2cf807,Intel,Xdot,grid,2,1 0 3,1,4,0,True,1.7814207650273226
+3d94ba2cf807,Intel,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+3d94ba2cf807,Intel,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+3d94ba2cf807,Intel,Xgemv,grid,4,11 1,1,3,0,True,2.2193732193732196
+3d94ba2cf807,Intel,XgemvFastRot,grid,35,41 0,35,3,0,False,1.0
+3d94ba2cf807,Intel,Xdot,source,2,1 0,1,3,0,True,1.7814207650273226
+3d94ba2cf807,Intel,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+3d94ba2cf807,Intel,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+3d94ba2cf807,Intel,Xgemv,source,4,5 10,10,3,0,True,2.6678082191780823
+3d94ba2cf807,Intel,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.1082089552238805
+3d94ba2cf807,Intel,Xdot,hardware,2,1 0,1,3,0,True,1.7814207650273226
+3d94ba2cf807,Intel,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+3d94ba2cf807,Intel,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+3d94ba2cf807,Intel,Xgemv,hardware,4,5 10,10,3,0,True,2.6678082191780823
+3d94ba2cf807,Intel,XgemvFastRot,hardware,35,37 31 11,31,4,0,True,1.1082089552238805
+3d94ba2cf807,Intel,Xdot,fixed,2,1,1,2,0,True,1.7814207650273226
+3d94ba2cf807,Intel,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+3d94ba2cf807,Intel,TransposePadMatrix,fixed,0,2,0,2,0,False,1.0
+3d94ba2cf807,Intel,Xgemv,fixed,4,5,4,2,0,False,1.0
+3d94ba2cf807,Intel,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+3d94ba2cf807,Intel,Xdot,probes,2,1,1,2,0,True,1.7814207650273226
+3d94ba2cf807,Intel,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+3d94ba2cf807,Intel,TransposePadMatrix,probes,0,1,0,2,0,False,1.0
+3d94ba2cf807,Intel,Xgemv,probes,4,5,4,2,0,False,1.0
+3d94ba2cf807,Intel,XgemvFastRot,probes,35,11,35,2,0,False,1.0
+3d94ba2cf807,Intel,Xdot,probes_extra,2,1 0,1,3,0,True,1.7814207650273226
+3d94ba2cf807,Intel,XdotEpilogue,probes_extra,2,1 0,2,3,0,False,1.0
+3d94ba2cf807,Intel,TransposePadMatrix,probes_extra,0,1 2,0,3,0,False,1.0
+3d94ba2cf807,Intel,Xgemv,probes_extra,4,5 10,10,3,0,True,2.6678082191780823
+3d94ba2cf807,Intel,XgemvFastRot,probes_extra,35,11 31 38,38,4,0,True,1.1123595505617976
+3d94ba2cf807,Intel,Xdot,fixed_extra,2,1 3,1,3,0,True,1.7814207650273226
+3d94ba2cf807,Intel,XdotEpilogue,fixed_extra,2,1 3,2,3,0,False,1.0
+3d94ba2cf807,Intel,TransposePadMatrix,fixed_extra,0,2 1,0,3,0,False,1.0
+3d94ba2cf807,Intel,Xgemv,fixed_extra,4,5 10 11,10,4,0,True,2.6678082191780823
+3d94ba2cf807,Intel,XgemvFastRot,fixed_extra,35,19 37,35,3,0,False,1.0
+573bf156dcdb,Intel,Xdot,scratch,2,0 3,2,3,0,False,1.0
+573bf156dcdb,Intel,XdotEpilogue,scratch,2,3 0,2,3,0,False,1.0
+573bf156dcdb,Intel,TransposePadMatrix,scratch,0,4 5,4,3,0,True,1.2689655172413794
+573bf156dcdb,Intel,Xgemv,scratch,4,6 9,6,3,0,True,1.7859424920127798
+573bf156dcdb,Intel,XgemvFastRot,scratch,35,15 41 32,35,4,0,False,1.0
+573bf156dcdb,Intel,Xdot,grid,2,1 0,2,3,0,False,1.0
+573bf156dcdb,Intel,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+573bf156dcdb,Intel,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.1645569620253164
+573bf156dcdb,Intel,Xgemv,grid,4,11 1,11,3,0,True,1.9822695035460998
+573bf156dcdb,Intel,XgemvFastRot,grid,35,41 0 19,35,4,0,False,1.0
+573bf156dcdb,Intel,Xdot,source,2,1 0,2,3,0,False,1.0
+573bf156dcdb,Intel,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+573bf156dcdb,Intel,TransposePadMatrix,source,0,1 2,2,3,0,True,1.1645569620253164
+573bf156dcdb,Intel,Xgemv,source,4,5 10,10,3,0,True,1.947735191637631
+573bf156dcdb,Intel,XgemvFastRot,source,35,37 19 31,35,4,0,False,1.0
+573bf156dcdb,Intel,Xdot,hardware,2,1 0,2,3,0,False,1.0
+573bf156dcdb,Intel,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+573bf156dcdb,Intel,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.1645569620253164
+573bf156dcdb,Intel,Xgemv,hardware,4,5 10,10,3,0,True,1.947735191637631
+573bf156dcdb,Intel,XgemvFastRot,hardware,35,37 19 31,35,4,0,False,1.0
+573bf156dcdb,Intel,Xdot,fixed,2,1,2,2,0,False,1.0
+573bf156dcdb,Intel,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+573bf156dcdb,Intel,TransposePadMatrix,fixed,0,2,2,2,0,True,1.1645569620253164
+573bf156dcdb,Intel,Xgemv,fixed,4,5,4,2,0,False,1.0
+573bf156dcdb,Intel,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+573bf156dcdb,Intel,Xdot,probes,2,1,2,2,0,False,1.0
+573bf156dcdb,Intel,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+573bf156dcdb,Intel,TransposePadMatrix,probes,0,2,2,2,0,True,1.1645569620253164
+573bf156dcdb,Intel,Xgemv,probes,4,5,4,2,0,False,1.0
+573bf156dcdb,Intel,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+573bf156dcdb,Intel,Xdot,probes_extra,2,1 0,2,3,0,False,1.0
+573bf156dcdb,Intel,XdotEpilogue,probes_extra,2,1 0,2,3,0,False,1.0
+573bf156dcdb,Intel,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.1645569620253164
+573bf156dcdb,Intel,Xgemv,probes_extra,4,5 10,10,3,0,True,1.947735191637631
+573bf156dcdb,Intel,XgemvFastRot,probes_extra,35,19 31 11,35,4,0,False,1.0
+573bf156dcdb,Intel,Xdot,fixed_extra,2,1 0,2,3,0,False,1.0
+573bf156dcdb,Intel,XdotEpilogue,fixed_extra,2,1 0,2,3,0,False,1.0
+573bf156dcdb,Intel,TransposePadMatrix,fixed_extra,0,2 1,2,3,0,True,1.1645569620253164
+573bf156dcdb,Intel,Xgemv,fixed_extra,4,5 10,10,3,0,True,1.947735191637631
+573bf156dcdb,Intel,XgemvFastRot,fixed_extra,35,19 37 11,35,4,0,False,1.0
+44ece21f7a8d,Intel,Xdot,scratch,2,3 0,2,3,0,False,1.0
+44ece21f7a8d,Intel,XdotEpilogue,scratch,2,3 0,2,3,0,False,1.0
+44ece21f7a8d,Intel,TransposePadMatrix,scratch,0,3 5,0,3,0,False,1.0
+44ece21f7a8d,Intel,Xgemv,scratch,4,7 10 6,10,4,0,True,1.4985673352435531
+44ece21f7a8d,Intel,XgemvFastRot,scratch,35,32 0,0,3,0,True,1.4405233941316418
+44ece21f7a8d,Intel,Xdot,grid,2,1 0,1,3,0,True,1.0430594900849859
+44ece21f7a8d,Intel,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+44ece21f7a8d,Intel,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.2955064737242956
+44ece21f7a8d,Intel,Xgemv,grid,4,11 1 5,11,4,0,True,1.5159420289855072
+44ece21f7a8d,Intel,XgemvFastRot,grid,35,41 0,0,3,0,True,1.4405233941316418
+44ece21f7a8d,Intel,Xdot,source,2,1 0,1,3,0,True,1.0430594900849859
+44ece21f7a8d,Intel,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+44ece21f7a8d,Intel,TransposePadMatrix,source,0,1 2,2,3,0,True,1.2955064737242956
+44ece21f7a8d,Intel,Xgemv,source,4,5 10,10,3,0,True,1.4985673352435531
+44ece21f7a8d,Intel,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.193103448275862
+44ece21f7a8d,Intel,Xdot,hardware,2,1 0,1,3,0,True,1.0430594900849859
+44ece21f7a8d,Intel,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+44ece21f7a8d,Intel,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.2955064737242956
+44ece21f7a8d,Intel,Xgemv,hardware,4,10 5,10,3,0,True,1.4985673352435531
+44ece21f7a8d,Intel,XgemvFastRot,hardware,35,37 19 25,37,4,0,True,1.193103448275862
+44ece21f7a8d,Intel,Xdot,fixed,2,1,1,2,0,True,1.0430594900849859
+44ece21f7a8d,Intel,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+44ece21f7a8d,Intel,TransposePadMatrix,fixed,0,2,2,2,0,True,1.2955064737242956
+44ece21f7a8d,Intel,Xgemv,fixed,4,5,4,2,0,False,1.0
+44ece21f7a8d,Intel,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+44ece21f7a8d,Intel,Xdot,probes,2,1,1,2,0,True,1.0430594900849859
+44ece21f7a8d,Intel,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+44ece21f7a8d,Intel,TransposePadMatrix,probes,0,2,2,2,0,True,1.2955064737242956
+44ece21f7a8d,Intel,Xgemv,probes,4,5,4,2,0,False,1.0
+44ece21f7a8d,Intel,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+44ece21f7a8d,Intel,Xdot,probes_extra,2,1 3,1,3,0,True,1.0430594900849859
+44ece21f7a8d,Intel,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+44ece21f7a8d,Intel,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.2955064737242956
+44ece21f7a8d,Intel,Xgemv,probes_extra,4,5 10,10,3,0,True,1.4985673352435531
+44ece21f7a8d,Intel,XgemvFastRot,probes_extra,35,19 31 11,31,4,0,True,1.1317757009345795
+44ece21f7a8d,Intel,Xdot,fixed_extra,2,1 3,1,3,0,True,1.0430594900849859
+44ece21f7a8d,Intel,XdotEpilogue,fixed_extra,2,1 3,2,3,0,False,1.0
+44ece21f7a8d,Intel,TransposePadMatrix,fixed_extra,0,2 1,2,3,0,True,1.2955064737242956
+44ece21f7a8d,Intel,Xgemv,fixed_extra,4,5 10,10,3,0,True,1.4985673352435531
+44ece21f7a8d,Intel,XgemvFastRot,fixed_extra,35,19 5 11,35,4,0,False,1.0
+63c0828a53ee,Intel,Xdot,scratch,2,0 1,1,3,0,True,1.1286601597160604
+63c0828a53ee,Intel,XdotEpilogue,scratch,2,1 3,1,3,0,True,1.438095238095238
+63c0828a53ee,Intel,TransposePadMatrix,scratch,0,1 4,4,3,0,True,1.2983490566037736
+63c0828a53ee,Intel,Xgemv,scratch,4,2 3 5,3,4,0,True,1.7536342769701607
+63c0828a53ee,Intel,XgemvFastRot,scratch,35,30 5,5,3,0,True,1.707127545551983
+63c0828a53ee,Intel,Xdot,grid,2,1 0,1,3,0,True,1.1286601597160604
+63c0828a53ee,Intel,XdotEpilogue,grid,2,1 0,1,3,0,True,1.438095238095238
+63c0828a53ee,Intel,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.29301233118027
+63c0828a53ee,Intel,Xgemv,grid,4,11 1 5,11,4,0,True,1.7864380358534684
+63c0828a53ee,Intel,XgemvFastRot,grid,35,41 0,0,3,0,True,2.590890605937373
+63c0828a53ee,Intel,Xdot,source,2,1 0,1,3,0,True,1.1286601597160604
+63c0828a53ee,Intel,XdotEpilogue,source,2,1 0,1,3,0,True,1.438095238095238
+63c0828a53ee,Intel,TransposePadMatrix,source,0,1 2,2,3,0,True,1.29301233118027
+63c0828a53ee,Intel,Xgemv,source,4,5 10,10,3,0,True,1.367541766109785
+63c0828a53ee,Intel,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.6984804052252733
+63c0828a53ee,Intel,Xdot,hardware,2,1 0,1,3,0,True,1.1286601597160604
+63c0828a53ee,Intel,XdotEpilogue,hardware,2,1 0,1,3,0,True,1.438095238095238
+63c0828a53ee,Intel,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.29301233118027
+63c0828a53ee,Intel,Xgemv,hardware,4,10 5,10,3,0,True,1.367541766109785
+63c0828a53ee,Intel,XgemvFastRot,hardware,35,37 19 25,37,4,0,True,1.6984804052252733
+63c0828a53ee,Intel,Xdot,fixed,2,1,1,2,0,True,1.1286601597160604
+63c0828a53ee,Intel,XdotEpilogue,fixed,2,1,1,2,0,True,1.438095238095238
+63c0828a53ee,Intel,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+63c0828a53ee,Intel,Xgemv,fixed,4,5,4,2,0,False,1.0
+63c0828a53ee,Intel,XgemvFastRot,fixed,35,19,19,2,0,True,1.0325769854132902
+63c0828a53ee,Intel,Xdot,probes,2,1,1,2,0,True,1.1286601597160604
+63c0828a53ee,Intel,XdotEpilogue,probes,2,1,1,2,0,True,1.438095238095238
+63c0828a53ee,Intel,TransposePadMatrix,probes,0,2,2,2,0,True,1.29301233118027
+63c0828a53ee,Intel,Xgemv,probes,4,5,4,2,0,False,1.0
+63c0828a53ee,Intel,XgemvFastRot,probes,35,19,19,2,0,True,1.0325769854132902
+63c0828a53ee,Intel,Xdot,probes_extra,2,1 3,1,3,0,True,1.1286601597160604
+63c0828a53ee,Intel,XdotEpilogue,probes_extra,2,1 3,1,3,0,True,1.438095238095238
+63c0828a53ee,Intel,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.29301233118027
+63c0828a53ee,Intel,Xgemv,probes_extra,4,5 10,10,3,0,True,1.367541766109785
+63c0828a53ee,Intel,XgemvFastRot,probes_extra,35,19 37 31,37,4,0,True,1.6984804052252733
+63c0828a53ee,Intel,Xdot,fixed_extra,2,1 0,1,3,0,True,1.1286601597160604
+63c0828a53ee,Intel,XdotEpilogue,fixed_extra,2,1 0,1,3,0,True,1.438095238095238
+63c0828a53ee,Intel,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,1.29301233118027
+63c0828a53ee,Intel,Xgemv,fixed_extra,4,5 10,10,3,0,True,1.367541766109785
+63c0828a53ee,Intel,XgemvFastRot,fixed_extra,35,19 5 11,5,4,0,True,1.707127545551983
+3df472f8d53d,Intel,Xdot,scratch,2,0 3,2,3,0,False,1.0
+3df472f8d53d,Intel,XdotEpilogue,scratch,2,1 3,2,3,0,False,1.0
+3df472f8d53d,Intel,TransposePadMatrix,scratch,0,5 1,5,3,0,True,1.2011128775834656
+3df472f8d53d,Intel,Xgemv,scratch,4,11 3 6,3,4,0,True,2.399402985074627
+3df472f8d53d,Intel,XgemvFastRot,scratch,35,22 28,22,3,0,True,1.2040468986384265
+3df472f8d53d,Intel,Xdot,grid,2,1 0,2,3,0,False,1.0
+3df472f8d53d,Intel,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+3df472f8d53d,Intel,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.2344771241830064
+3df472f8d53d,Intel,Xgemv,grid,4,11 1 5,11,4,0,True,1.565031152647975
+3df472f8d53d,Intel,XgemvFastRot,grid,35,41 0,0,3,0,True,1.7894884766722878
+3df472f8d53d,Intel,Xdot,source,2,1 0,2,3,0,False,1.0
+3df472f8d53d,Intel,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+3df472f8d53d,Intel,TransposePadMatrix,source,0,1 2,2,3,0,True,1.2344771241830064
+3df472f8d53d,Intel,Xgemv,source,4,5 10,10,3,0,True,2.4037081339712922
+3df472f8d53d,Intel,XgemvFastRot,source,35,37 19 31,19,4,0,True,1.3106216550020586
+3df472f8d53d,Intel,Xdot,hardware,2,1 0,2,3,0,False,1.0
+3df472f8d53d,Intel,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+3df472f8d53d,Intel,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.2344771241830064
+3df472f8d53d,Intel,Xgemv,hardware,4,10 5,10,3,0,True,2.4037081339712922
+3df472f8d53d,Intel,XgemvFastRot,hardware,35,37 19 25,19,4,0,True,1.3106216550020586
+3df472f8d53d,Intel,Xdot,fixed,2,1,2,2,0,False,1.0
+3df472f8d53d,Intel,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+3df472f8d53d,Intel,TransposePadMatrix,fixed,0,2,2,2,0,True,1.2344771241830064
+3df472f8d53d,Intel,Xgemv,fixed,4,5,5,2,0,True,1.1622325043377675
+3df472f8d53d,Intel,XgemvFastRot,fixed,35,19,19,2,0,True,1.3106216550020586
+3df472f8d53d,Intel,Xdot,probes,2,1,2,2,0,False,1.0
+3df472f8d53d,Intel,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+3df472f8d53d,Intel,TransposePadMatrix,probes,0,2,2,2,0,True,1.2344771241830064
+3df472f8d53d,Intel,Xgemv,probes,4,5,5,2,0,True,1.1622325043377675
+3df472f8d53d,Intel,XgemvFastRot,probes,35,19,19,2,0,True,1.3106216550020586
+3df472f8d53d,Intel,Xdot,probes_extra,2,1 3,2,3,0,False,1.0
+3df472f8d53d,Intel,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+3df472f8d53d,Intel,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.2344771241830064
+3df472f8d53d,Intel,Xgemv,probes_extra,4,5 6,6,3,0,True,1.4619861767915605
+3df472f8d53d,Intel,XgemvFastRot,probes_extra,35,19 31 4,4,4,0,True,1.4583142464498398
+3df472f8d53d,Intel,Xdot,fixed_extra,2,1 3,2,3,0,False,1.0
+3df472f8d53d,Intel,XdotEpilogue,fixed_extra,2,1 3,2,3,0,False,1.0
+3df472f8d53d,Intel,TransposePadMatrix,fixed_extra,0,2 1,2,3,0,True,1.2344771241830064
+3df472f8d53d,Intel,Xgemv,fixed_extra,4,5 10 11,10,4,0,True,2.4037081339712922
+3df472f8d53d,Intel,XgemvFastRot,fixed_extra,35,19 37,19,3,0,True,1.3106216550020586
+f290dc23716d,Intel,Xdot,scratch,2,3 1 0,2,4,0,False,1.0
+f290dc23716d,Intel,XdotEpilogue,scratch,2,1 0,1,3,0,True,1.043956043956044
+f290dc23716d,Intel,TransposePadMatrix,scratch,0,3 4,4,3,0,True,1.1458333333333335
+f290dc23716d,Intel,Xgemv,scratch,4,0 8,4,3,0,False,1.0
+f290dc23716d,Intel,XgemvFastRot,scratch,35,43 37,37,3,0,True,1.420756234915527
+f290dc23716d,Intel,Xdot,grid,2,1 0 3,2,4,0,False,1.0
+f290dc23716d,Intel,XdotEpilogue,grid,2,1 0,1,3,0,True,1.043956043956044
+f290dc23716d,Intel,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+f290dc23716d,Intel,Xgemv,grid,4,11 1,11,3,0,True,1.234215885947047
+f290dc23716d,Intel,XgemvFastRot,grid,35,41 0,0,3,0,True,1.3169276659209546
+f290dc23716d,Intel,Xdot,source,2,1 0,2,3,0,False,1.0
+f290dc23716d,Intel,XdotEpilogue,source,2,1 0,1,3,0,True,1.043956043956044
+f290dc23716d,Intel,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+f290dc23716d,Intel,Xgemv,source,4,5 10,10,3,0,True,1.1274418604651162
+f290dc23716d,Intel,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.420756234915527
+f290dc23716d,Intel,Xdot,hardware,2,1 0,2,3,0,False,1.0
+f290dc23716d,Intel,XdotEpilogue,hardware,2,1 0,1,3,0,True,1.043956043956044
+f290dc23716d,Intel,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+f290dc23716d,Intel,Xgemv,hardware,4,10 5,10,3,0,True,1.1274418604651162
+f290dc23716d,Intel,XgemvFastRot,hardware,35,37 19 25,37,4,0,True,1.420756234915527
+f290dc23716d,Intel,Xdot,fixed,2,1,2,2,0,False,1.0
+f290dc23716d,Intel,XdotEpilogue,fixed,2,1,1,2,0,True,1.043956043956044
+f290dc23716d,Intel,TransposePadMatrix,fixed,0,2,0,2,0,False,1.0
+f290dc23716d,Intel,Xgemv,fixed,4,5,4,2,0,False,1.0
+f290dc23716d,Intel,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+f290dc23716d,Intel,Xdot,probes,2,1,2,2,0,False,1.0
+f290dc23716d,Intel,XdotEpilogue,probes,2,1,1,2,0,True,1.043956043956044
+f290dc23716d,Intel,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+f290dc23716d,Intel,Xgemv,probes,4,5,4,2,0,False,1.0
+f290dc23716d,Intel,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+f290dc23716d,Intel,Xdot,probes_extra,2,1 3,2,3,0,False,1.0
+f290dc23716d,Intel,XdotEpilogue,probes_extra,2,1 3,1,3,0,True,1.043956043956044
+f290dc23716d,Intel,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+f290dc23716d,Intel,Xgemv,probes_extra,4,5 6,6,3,0,True,1.3694915254237288
+f290dc23716d,Intel,XgemvFastRot,probes_extra,35,19 4 31,31,4,0,True,1.12269548633185
+f290dc23716d,Intel,Xdot,fixed_extra,2,1 3,2,3,0,False,1.0
+f290dc23716d,Intel,XdotEpilogue,fixed_extra,2,1 3,1,3,0,True,1.043956043956044
+f290dc23716d,Intel,TransposePadMatrix,fixed_extra,0,2 1,0,3,0,False,1.0
+f290dc23716d,Intel,Xgemv,fixed_extra,4,5 6,6,3,0,True,1.3694915254237288
+f290dc23716d,Intel,XgemvFastRot,fixed_extra,35,19 0 11,0,4,0,True,1.3169276659209546
+b3eb1c8f2653,Intel,Xdot,scratch,2,3 0 1,0,4,0,True,1.3963302752293578
+b3eb1c8f2653,Intel,XdotEpilogue,scratch,2,1 0,2,3,0,False,1.0
+b3eb1c8f2653,Intel,TransposePadMatrix,scratch,0,5 3,5,3,0,True,1.0635964912280702
+b3eb1c8f2653,Intel,Xgemv,scratch,4,10 5,10,3,0,True,2.8939393939393936
+b3eb1c8f2653,Intel,XgemvFastRot,scratch,35,28 12,12,3,0,True,1.505893909626719
+b3eb1c8f2653,Intel,Xdot,grid,2,1 0 3,0,4,0,True,1.3963302752293578
+b3eb1c8f2653,Intel,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+b3eb1c8f2653,Intel,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.5396825396825395
+b3eb1c8f2653,Intel,Xgemv,grid,4,11 1,11,3,0,True,3.302593659942363
+b3eb1c8f2653,Intel,XgemvFastRot,grid,35,41 0,0,3,0,True,1.6939226519337016
+b3eb1c8f2653,Intel,Xdot,source,2,1 0,0,3,0,True,1.3963302752293578
+b3eb1c8f2653,Intel,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+b3eb1c8f2653,Intel,TransposePadMatrix,source,0,1 2,2,3,0,True,1.5396825396825395
+b3eb1c8f2653,Intel,Xgemv,source,4,5 10,10,3,0,True,2.8939393939393936
+b3eb1c8f2653,Intel,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.7014428412874583
+b3eb1c8f2653,Intel,Xdot,hardware,2,1 0,0,3,0,True,1.3963302752293578
+b3eb1c8f2653,Intel,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+b3eb1c8f2653,Intel,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.5396825396825395
+b3eb1c8f2653,Intel,Xgemv,hardware,4,10 5,10,3,0,True,2.8939393939393936
+b3eb1c8f2653,Intel,XgemvFastRot,hardware,35,37 19 31,37,4,0,True,1.7014428412874583
+b3eb1c8f2653,Intel,Xdot,fixed,2,1,1,2,0,True,1.3280977312390927
+b3eb1c8f2653,Intel,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+b3eb1c8f2653,Intel,TransposePadMatrix,fixed,0,2,2,2,0,True,1.5396825396825395
+b3eb1c8f2653,Intel,Xgemv,fixed,4,5,4,2,0,False,1.0
+b3eb1c8f2653,Intel,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+b3eb1c8f2653,Intel,Xdot,probes,2,1,1,2,0,True,1.3280977312390927
+b3eb1c8f2653,Intel,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+b3eb1c8f2653,Intel,TransposePadMatrix,probes,0,2,2,2,0,True,1.5396825396825395
+b3eb1c8f2653,Intel,Xgemv,probes,4,5,4,2,0,False,1.0
+b3eb1c8f2653,Intel,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+b3eb1c8f2653,Intel,Xdot,probes_extra,2,1 0,0,3,0,True,1.3963302752293578
+b3eb1c8f2653,Intel,XdotEpilogue,probes_extra,2,1 0,2,3,0,False,1.0
+b3eb1c8f2653,Intel,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.5396825396825395
+b3eb1c8f2653,Intel,Xgemv,probes_extra,4,5 10,10,3,0,True,2.8939393939393936
+b3eb1c8f2653,Intel,XgemvFastRot,probes_extra,35,19 37 11,37,4,0,True,1.7014428412874583
+b3eb1c8f2653,Intel,Xdot,fixed_extra,2,1 3,3,3,0,True,1.3540925266903914
+b3eb1c8f2653,Intel,XdotEpilogue,fixed_extra,2,1 3,2,3,0,False,1.0
+b3eb1c8f2653,Intel,TransposePadMatrix,fixed_extra,0,2 1,2,3,0,True,1.5396825396825395
+b3eb1c8f2653,Intel,Xgemv,fixed_extra,4,5 10,10,3,0,True,2.8939393939393936
+b3eb1c8f2653,Intel,XgemvFastRot,fixed_extra,35,19 37 11,37,4,0,True,1.7014428412874583
+f0f78e7d4fab,Intel,Xdot,scratch,2,0 3 1,1,4,0,True,1.8623481781376519
+f0f78e7d4fab,Intel,XdotEpilogue,scratch,2,1 3,2,3,0,False,1.0
+f0f78e7d4fab,Intel,TransposePadMatrix,scratch,0,5 2,0,3,0,False,1.0
+f0f78e7d4fab,Intel,Xgemv,scratch,4,6 9,6,3,0,True,1.616052060737527
+f0f78e7d4fab,Intel,XgemvFastRot,scratch,35,16 28,16,3,0,True,1.2126168224299065
+f0f78e7d4fab,Intel,Xdot,grid,2,1 0 3,1,4,0,True,1.8623481781376519
+f0f78e7d4fab,Intel,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+f0f78e7d4fab,Intel,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+f0f78e7d4fab,Intel,Xgemv,grid,4,11 1,1,3,0,True,2.6325088339222615
+f0f78e7d4fab,Intel,XgemvFastRot,grid,35,41 0,0,3,0,True,2.4423529411764706
+f0f78e7d4fab,Intel,Xdot,source,2,1 0,1,3,0,True,1.8623481781376519
+f0f78e7d4fab,Intel,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+f0f78e7d4fab,Intel,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+f0f78e7d4fab,Intel,Xgemv,source,4,5 10,10,3,0,True,1.8395061728395061
+f0f78e7d4fab,Intel,XgemvFastRot,source,35,37 19 31,19,4,0,True,1.272058823529412
+f0f78e7d4fab,Intel,Xdot,hardware,2,1 0,1,3,0,True,1.8623481781376519
+f0f78e7d4fab,Intel,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+f0f78e7d4fab,Intel,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+f0f78e7d4fab,Intel,Xgemv,hardware,4,10 5,10,3,0,True,1.8395061728395061
+f0f78e7d4fab,Intel,XgemvFastRot,hardware,35,37 19 31,19,4,0,True,1.272058823529412
+f0f78e7d4fab,Intel,Xdot,fixed,2,1,1,2,0,True,1.8623481781376519
+f0f78e7d4fab,Intel,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+f0f78e7d4fab,Intel,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+f0f78e7d4fab,Intel,Xgemv,fixed,4,5,4,2,0,False,1.0
+f0f78e7d4fab,Intel,XgemvFastRot,fixed,35,19,19,2,0,True,1.272058823529412
+f0f78e7d4fab,Intel,Xdot,probes,2,1,1,2,0,True,1.8623481781376519
+f0f78e7d4fab,Intel,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+f0f78e7d4fab,Intel,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+f0f78e7d4fab,Intel,Xgemv,probes,4,5,4,2,0,False,1.0
+f0f78e7d4fab,Intel,XgemvFastRot,probes,35,19,19,2,0,True,1.272058823529412
+f0f78e7d4fab,Intel,Xdot,probes_extra,2,1 0,1,3,0,True,1.8623481781376519
+f0f78e7d4fab,Intel,XdotEpilogue,probes_extra,2,1 0,2,3,0,False,1.0
+f0f78e7d4fab,Intel,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+f0f78e7d4fab,Intel,Xgemv,probes_extra,4,5 10,10,3,0,True,1.8395061728395061
+f0f78e7d4fab,Intel,XgemvFastRot,probes_extra,35,19 11 31,11,4,0,True,1.3622047244094488
+f0f78e7d4fab,Intel,Xdot,fixed_extra,2,1 3,1,3,0,True,1.8623481781376519
+f0f78e7d4fab,Intel,XdotEpilogue,fixed_extra,2,1 3,2,3,0,False,1.0
+f0f78e7d4fab,Intel,TransposePadMatrix,fixed_extra,0,1 2,0,3,0,False,1.0
+f0f78e7d4fab,Intel,Xgemv,fixed_extra,4,5 10,10,3,0,True,1.8395061728395061
+f0f78e7d4fab,Intel,XgemvFastRot,fixed_extra,35,19 8 11,8,4,0,True,1.5585585585585586
+671c613ca2cd,Intel,Xdot,scratch,2,3 1,2,3,0,False,1.0
+671c613ca2cd,Intel,XdotEpilogue,scratch,2,1 0,2,3,0,False,1.0
+671c613ca2cd,Intel,TransposePadMatrix,scratch,0,2 3 4,4,4,0,True,1.145922746781116
+671c613ca2cd,Intel,Xgemv,scratch,4,10 2,10,3,0,True,1.448160535117057
+671c613ca2cd,Intel,XgemvFastRot,scratch,35,39 23,23,3,0,True,1.1808353808353809
+671c613ca2cd,Intel,Xdot,grid,2,1 0,2,3,0,False,1.0
+671c613ca2cd,Intel,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+671c613ca2cd,Intel,TransposePadMatrix,grid,0,2 1 3,3,4,0,True,1.0308880308880308
+671c613ca2cd,Intel,Xgemv,grid,4,11 1,11,3,0,True,1.4905335628227194
+671c613ca2cd,Intel,XgemvFastRot,grid,35,41 0,0,3,0,True,3.3305613305613306
+671c613ca2cd,Intel,Xdot,source,2,1 0,2,3,0,False,1.0
+671c613ca2cd,Intel,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+671c613ca2cd,Intel,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+671c613ca2cd,Intel,Xgemv,source,4,5 10,10,3,0,True,1.448160535117057
+671c613ca2cd,Intel,XgemvFastRot,source,35,37 19 31,37,4,0,True,3.52863436123348
+671c613ca2cd,Intel,Xdot,hardware,2,1 0,2,3,0,False,1.0
+671c613ca2cd,Intel,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+671c613ca2cd,Intel,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+671c613ca2cd,Intel,Xgemv,hardware,4,10 5,10,3,0,True,1.448160535117057
+671c613ca2cd,Intel,XgemvFastRot,hardware,35,37 19 25,37,4,0,True,3.52863436123348
+671c613ca2cd,Intel,Xdot,fixed,2,1,2,2,0,False,1.0
+671c613ca2cd,Intel,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+671c613ca2cd,Intel,TransposePadMatrix,fixed,0,2,0,2,0,False,1.0
+671c613ca2cd,Intel,Xgemv,fixed,4,5,4,2,0,False,1.0
+671c613ca2cd,Intel,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+671c613ca2cd,Intel,Xdot,probes,2,1,2,2,0,False,1.0
+671c613ca2cd,Intel,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+671c613ca2cd,Intel,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+671c613ca2cd,Intel,Xgemv,probes,4,5,4,2,0,False,1.0
+671c613ca2cd,Intel,XgemvFastRot,probes,35,31,31,2,0,True,1.6397134083930398
+671c613ca2cd,Intel,Xdot,probes_extra,2,1 3,2,3,0,False,1.0
+671c613ca2cd,Intel,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+671c613ca2cd,Intel,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+671c613ca2cd,Intel,Xgemv,probes_extra,4,5 10,10,3,0,True,1.448160535117057
+671c613ca2cd,Intel,XgemvFastRot,probes_extra,35,31 19 25,31,4,0,True,1.6397134083930398
+671c613ca2cd,Intel,Xdot,fixed_extra,2,1 3,2,3,0,False,1.0
+671c613ca2cd,Intel,XdotEpilogue,fixed_extra,2,1 3,2,3,0,False,1.0
+671c613ca2cd,Intel,TransposePadMatrix,fixed_extra,0,2 1,0,3,0,False,1.0
+671c613ca2cd,Intel,Xgemv,fixed_extra,4,5 10 11,11,4,0,True,1.4905335628227194
+671c613ca2cd,Intel,XgemvFastRot,fixed_extra,35,19 37,37,3,0,True,3.52863436123348
+0b0881ae438d,Intel,Xdot,scratch,2,0 1,2,3,0,False,1.0
+0b0881ae438d,Intel,XdotEpilogue,scratch,2,0 1,2,3,0,False,1.0
+0b0881ae438d,Intel,TransposePadMatrix,scratch,0,4 2,4,3,0,True,1.1627358490566038
+0b0881ae438d,Intel,Xgemv,scratch,4,0 2 7,2,4,0,True,1.1766233766233767
+0b0881ae438d,Intel,XgemvFastRot,scratch,35,12 39,12,3,0,True,1.8989690721649484
+0b0881ae438d,Intel,Xdot,grid,2,1 0,2,3,0,False,1.0
+0b0881ae438d,Intel,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+0b0881ae438d,Intel,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+0b0881ae438d,Intel,Xgemv,grid,4,11 1 5,11,4,0,True,1.3111432706222867
+0b0881ae438d,Intel,XgemvFastRot,grid,35,41 0,0,3,0,True,2.724852071005917
+0b0881ae438d,Intel,Xdot,source,2,1 0,2,3,0,False,1.0
+0b0881ae438d,Intel,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+0b0881ae438d,Intel,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+0b0881ae438d,Intel,Xgemv,source,4,5 10,10,3,0,True,1.3054755043227666
+0b0881ae438d,Intel,XgemvFastRot,source,35,37 19 31,37,4,0,True,2.7685370741482966
+0b0881ae438d,Intel,Xdot,hardware,2,1 0,2,3,0,False,1.0
+0b0881ae438d,Intel,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+0b0881ae438d,Intel,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+0b0881ae438d,Intel,Xgemv,hardware,4,10 5,10,3,0,True,1.3054755043227666
+0b0881ae438d,Intel,XgemvFastRot,hardware,35,37 19 25,37,4,0,True,2.7685370741482966
+0b0881ae438d,Intel,Xdot,fixed,2,1,2,2,0,False,1.0
+0b0881ae438d,Intel,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+0b0881ae438d,Intel,TransposePadMatrix,fixed,0,2,0,2,0,False,1.0
+0b0881ae438d,Intel,Xgemv,fixed,4,5,4,2,0,False,1.0
+0b0881ae438d,Intel,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+0b0881ae438d,Intel,Xdot,probes,2,1,2,2,0,False,1.0
+0b0881ae438d,Intel,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+0b0881ae438d,Intel,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+0b0881ae438d,Intel,Xgemv,probes,4,5,4,2,0,False,1.0
+0b0881ae438d,Intel,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+0b0881ae438d,Intel,Xdot,probes_extra,2,1 3,3,3,0,True,1.0951661631419938
+0b0881ae438d,Intel,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+0b0881ae438d,Intel,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+0b0881ae438d,Intel,Xgemv,probes_extra,4,5 10,10,3,0,True,1.3054755043227666
+0b0881ae438d,Intel,XgemvFastRot,probes_extra,35,19 31 11,31,4,0,True,1.5409927495817066
+0b0881ae438d,Intel,Xdot,fixed_extra,2,1 3,3,3,0,True,1.0951661631419938
+0b0881ae438d,Intel,XdotEpilogue,fixed_extra,2,1 3,2,3,0,False,1.0
+0b0881ae438d,Intel,TransposePadMatrix,fixed_extra,0,2 1,0,3,0,False,1.0
+0b0881ae438d,Intel,Xgemv,fixed_extra,4,5 10,10,3,0,True,1.3054755043227666
+0b0881ae438d,Intel,XgemvFastRot,fixed_extra,35,19 37 11,37,4,0,True,2.7685370741482966
+bd9991a28b64,Intel,Xdot,scratch,2,1 0,1,3,0,True,1.452054794520548
+bd9991a28b64,Intel,XdotEpilogue,scratch,2,3 1,2,3,0,False,1.0
+bd9991a28b64,Intel,TransposePadMatrix,scratch,0,4 2,0,3,0,False,1.0
+bd9991a28b64,Intel,Xgemv,scratch,4,7 3,3,3,0,True,2.2608695652173916
+bd9991a28b64,Intel,XgemvFastRot,scratch,35,21 36 41,21,4,0,True,1.8935574229691878
+bd9991a28b64,Intel,Xdot,grid,2,1 0,1,3,0,True,1.452054794520548
+bd9991a28b64,Intel,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+bd9991a28b64,Intel,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+bd9991a28b64,Intel,Xgemv,grid,4,11 1,11,3,0,True,2.218009478672986
+bd9991a28b64,Intel,XgemvFastRot,grid,35,41 0 19,0,4,0,True,3.2500000000000004
+bd9991a28b64,Intel,Xdot,source,2,1 0,1,3,0,True,1.452054794520548
+bd9991a28b64,Intel,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+bd9991a28b64,Intel,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+bd9991a28b64,Intel,Xgemv,source,4,5 10,10,3,0,True,2.0085836909871246
+bd9991a28b64,Intel,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.2730696798493408
+bd9991a28b64,Intel,Xdot,hardware,2,1 0,1,3,0,True,1.452054794520548
+bd9991a28b64,Intel,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+bd9991a28b64,Intel,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+bd9991a28b64,Intel,Xgemv,hardware,4,10 5,10,3,0,True,2.0085836909871246
+bd9991a28b64,Intel,XgemvFastRot,hardware,35,37 19 31,37,4,0,True,1.2730696798493408
+bd9991a28b64,Intel,Xdot,fixed,2,1,1,2,0,True,1.452054794520548
+bd9991a28b64,Intel,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+bd9991a28b64,Intel,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+bd9991a28b64,Intel,Xgemv,fixed,4,5,5,2,0,True,1.0684931506849316
+bd9991a28b64,Intel,XgemvFastRot,fixed,35,19,19,2,0,True,1.2268602540834845
+bd9991a28b64,Intel,Xdot,probes,2,1,1,2,0,True,1.452054794520548
+bd9991a28b64,Intel,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+bd9991a28b64,Intel,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+bd9991a28b64,Intel,Xgemv,probes,4,5,5,2,0,True,1.0684931506849316
+bd9991a28b64,Intel,XgemvFastRot,probes,35,19,19,2,0,True,1.2268602540834845
+bd9991a28b64,Intel,Xdot,probes_extra,2,1 3,1,3,0,True,1.452054794520548
+bd9991a28b64,Intel,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+bd9991a28b64,Intel,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+bd9991a28b64,Intel,Xgemv,probes_extra,4,5 11 10,11,4,0,True,2.218009478672986
+bd9991a28b64,Intel,XgemvFastRot,probes_extra,35,19 37,37,3,0,True,1.2730696798493408
+bd9991a28b64,Intel,Xdot,fixed_extra,2,1 0,1,3,0,True,1.452054794520548
+bd9991a28b64,Intel,XdotEpilogue,fixed_extra,2,1 0,2,3,0,False,1.0
+bd9991a28b64,Intel,TransposePadMatrix,fixed_extra,0,1 2,0,3,0,False,1.0
+bd9991a28b64,Intel,Xgemv,fixed_extra,4,5 6,6,3,0,True,1.3928571428571428
+bd9991a28b64,Intel,XgemvFastRot,fixed_extra,35,19 5 11,5,4,0,True,1.6732673267326732
+0ffc2d3285a5,Intel,Xdot,scratch,2,1 0,2,3,0,False,1.0
+0ffc2d3285a5,Intel,XdotEpilogue,scratch,2,3 1,3,3,0,True,1.1666666666666667
+0ffc2d3285a5,Intel,TransposePadMatrix,scratch,0,1 4 2,0,4,0,False,1.0
+0ffc2d3285a5,Intel,Xgemv,scratch,4,1 3,3,3,0,True,1.528813559322034
+0ffc2d3285a5,Intel,XgemvFastRot,scratch,35,3 30,30,3,0,True,1.2388915432393692
+0ffc2d3285a5,Intel,Xdot,grid,2,1 0,2,3,0,False,1.0
+0ffc2d3285a5,Intel,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+0ffc2d3285a5,Intel,TransposePadMatrix,grid,0,2 1 3,0,4,0,False,1.0
+0ffc2d3285a5,Intel,Xgemv,grid,4,11 1,1,3,0,True,1.5008319467554077
+0ffc2d3285a5,Intel,XgemvFastRot,grid,35,41 0,0,3,0,True,2.081059390048154
+0ffc2d3285a5,Intel,Xdot,source,2,1 0,2,3,0,False,1.0
+0ffc2d3285a5,Intel,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+0ffc2d3285a5,Intel,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+0ffc2d3285a5,Intel,Xgemv,source,4,5 10,10,3,0,True,1.4811165845648604
+0ffc2d3285a5,Intel,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.808228730822873
+0ffc2d3285a5,Intel,Xdot,hardware,2,1 0,2,3,0,False,1.0
+0ffc2d3285a5,Intel,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+0ffc2d3285a5,Intel,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+0ffc2d3285a5,Intel,Xgemv,hardware,4,10 5,10,3,0,True,1.4811165845648604
+0ffc2d3285a5,Intel,XgemvFastRot,hardware,35,37 19 25,37,4,0,True,1.808228730822873
+0ffc2d3285a5,Intel,Xdot,fixed,2,1,2,2,0,False,1.0
+0ffc2d3285a5,Intel,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+0ffc2d3285a5,Intel,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+0ffc2d3285a5,Intel,Xgemv,fixed,4,10,10,2,0,True,1.4811165845648604
+0ffc2d3285a5,Intel,XgemvFastRot,fixed,35,28,28,2,0,True,1.4177145981410606
+0ffc2d3285a5,Intel,Xdot,probes,2,1,2,2,0,False,1.0
+0ffc2d3285a5,Intel,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+0ffc2d3285a5,Intel,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+0ffc2d3285a5,Intel,Xgemv,probes,4,5,4,2,0,False,1.0
+0ffc2d3285a5,Intel,XgemvFastRot,probes,35,19,19,2,0,True,1.0432508549587607
+0ffc2d3285a5,Intel,Xdot,probes_extra,2,1 3,2,3,0,False,1.0
+0ffc2d3285a5,Intel,XdotEpilogue,probes_extra,2,1 3,3,3,0,True,1.1666666666666667
+0ffc2d3285a5,Intel,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+0ffc2d3285a5,Intel,Xgemv,probes_extra,4,5 11,11,3,0,True,1.3284241531664212
+0ffc2d3285a5,Intel,XgemvFastRot,probes_extra,35,19 37 11,37,4,0,True,1.808228730822873
+0ffc2d3285a5,Intel,Xdot,fixed_extra,2,1 3,2,3,0,False,1.0
+0ffc2d3285a5,Intel,XdotEpilogue,fixed_extra,2,1 3,3,3,0,True,1.1666666666666667
+0ffc2d3285a5,Intel,TransposePadMatrix,fixed_extra,0,1 2,0,3,0,False,1.0
+0ffc2d3285a5,Intel,Xgemv,fixed_extra,4,10 8,10,3,0,True,1.4811165845648604
+0ffc2d3285a5,Intel,XgemvFastRot,fixed_extra,35,28 19 8,8,4,0,True,2.1394389438943895
+84b317d2cc44,NVIDIA through SM6.x,Xdot,scratch,2,1 0,1,3,0,True,1.3377431906614787
+84b317d2cc44,NVIDIA through SM6.x,XdotEpilogue,scratch,2,1 3,3,3,0,True,1.3076923076923077
+84b317d2cc44,NVIDIA through SM6.x,TransposePadMatrix,scratch,0,3 1,0,3,0,False,1.0
+84b317d2cc44,NVIDIA through SM6.x,Xgemv,scratch,4,11 8,4,3,0,False,1.0
+84b317d2cc44,NVIDIA through SM6.x,XgemvFastRot,scratch,35,21 9 41,35,4,0,False,1.0
+84b317d2cc44,NVIDIA through SM6.x,Xdot,grid,2,1 0,1,3,0,True,1.3377431906614787
+84b317d2cc44,NVIDIA through SM6.x,XdotEpilogue,grid,2,1 0,0,3,0,True,1.3385826771653544
+84b317d2cc44,NVIDIA through SM6.x,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.054127198917456
+84b317d2cc44,NVIDIA through SM6.x,Xgemv,grid,4,11 1,4,3,0,False,1.0
+84b317d2cc44,NVIDIA through SM6.x,XgemvFastRot,grid,35,41 0 19,19,4,0,True,1.0577367205542727
+84b317d2cc44,NVIDIA through SM6.x,Xdot,source,2,1 0,1,3,0,True,1.3377431906614787
+84b317d2cc44,NVIDIA through SM6.x,XdotEpilogue,source,2,1 0,0,3,0,True,1.3385826771653544
+84b317d2cc44,NVIDIA through SM6.x,TransposePadMatrix,source,0,1 2,2,3,0,True,1.054127198917456
+84b317d2cc44,NVIDIA through SM6.x,Xgemv,source,4,5 10,4,3,0,False,1.0
+84b317d2cc44,NVIDIA through SM6.x,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.068429237947123
+84b317d2cc44,NVIDIA through SM6.x,Xdot,hardware,2,1 0,1,3,0,True,1.3377431906614787
+84b317d2cc44,NVIDIA through SM6.x,XdotEpilogue,hardware,2,1 0,0,3,0,True,1.3385826771653544
+84b317d2cc44,NVIDIA through SM6.x,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.054127198917456
+84b317d2cc44,NVIDIA through SM6.x,Xgemv,hardware,4,10 5 11,4,4,0,False,1.0
+84b317d2cc44,NVIDIA through SM6.x,XgemvFastRot,hardware,35,37 19,19,3,0,True,1.0577367205542727
+84b317d2cc44,NVIDIA through SM6.x,Xdot,fixed,2,1,1,2,0,True,1.3377431906614787
+84b317d2cc44,NVIDIA through SM6.x,XdotEpilogue,fixed,2,1,1,2,0,True,1.2686567164179106
+84b317d2cc44,NVIDIA through SM6.x,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+84b317d2cc44,NVIDIA through SM6.x,Xgemv,fixed,4,5,4,2,0,False,1.0
+84b317d2cc44,NVIDIA through SM6.x,XgemvFastRot,fixed,35,19,19,2,0,True,1.0577367205542727
+84b317d2cc44,NVIDIA through SM6.x,Xdot,probes,2,1,1,2,0,True,1.3377431906614787
+84b317d2cc44,NVIDIA through SM6.x,XdotEpilogue,probes,2,1,1,2,0,True,1.2686567164179106
+84b317d2cc44,NVIDIA through SM6.x,TransposePadMatrix,probes,0,2,2,2,0,True,1.054127198917456
+84b317d2cc44,NVIDIA through SM6.x,Xgemv,probes,4,5,4,2,0,False,1.0
+84b317d2cc44,NVIDIA through SM6.x,XgemvFastRot,probes,35,19,19,2,0,True,1.0577367205542727
+84b317d2cc44,NVIDIA through SM6.x,Xdot,probes_extra,2,1 3,1,3,0,True,1.3377431906614787
+84b317d2cc44,NVIDIA through SM6.x,XdotEpilogue,probes_extra,2,1 3,3,3,0,True,1.3076923076923077
+84b317d2cc44,NVIDIA through SM6.x,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.054127198917456
+84b317d2cc44,NVIDIA through SM6.x,Xgemv,probes_extra,4,5 10 11,4,4,0,False,1.0
+84b317d2cc44,NVIDIA through SM6.x,XgemvFastRot,probes_extra,35,19 37,19,3,0,True,1.0577367205542727
+84b317d2cc44,NVIDIA through SM6.x,Xdot,fixed_extra,2,1 0,1,3,0,True,1.3377431906614787
+84b317d2cc44,NVIDIA through SM6.x,XdotEpilogue,fixed_extra,2,1 0,0,3,0,True,1.3385826771653544
+84b317d2cc44,NVIDIA through SM6.x,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,1.054127198917456
+84b317d2cc44,NVIDIA through SM6.x,Xgemv,fixed_extra,4,5 10 11,4,4,0,False,1.0
+84b317d2cc44,NVIDIA through SM6.x,XgemvFastRot,fixed_extra,35,19 37,19,3,0,True,1.0577367205542727
+9151d43119b1,NVIDIA through SM6.x,Xdot,scratch,2,3 1,2,3,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,XdotEpilogue,scratch,2,0 3,2,3,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,TransposePadMatrix,scratch,0,1 5 3,0,4,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,Xgemv,scratch,4,2 8,4,3,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,XgemvFastRot,scratch,35,1 2,2,3,0,True,1.046171171171171
+9151d43119b1,NVIDIA through SM6.x,Xdot,grid,2,1 0,2,3,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,TransposePadMatrix,grid,0,2 1 3,2,4,0,True,1.1824817518248174
+9151d43119b1,NVIDIA through SM6.x,Xgemv,grid,4,11 1,4,3,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,XgemvFastRot,grid,35,41 0,0,3,0,True,1.9327323162274619
+9151d43119b1,NVIDIA through SM6.x,Xdot,source,2,1 0,2,3,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,TransposePadMatrix,source,0,1 2,2,3,0,True,1.1824817518248174
+9151d43119b1,NVIDIA through SM6.x,Xgemv,source,4,5 10,4,3,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.9354166666666668
+9151d43119b1,NVIDIA through SM6.x,Xdot,hardware,2,1 0,2,3,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.1824817518248174
+9151d43119b1,NVIDIA through SM6.x,Xgemv,hardware,4,10 5 11,4,4,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,XgemvFastRot,hardware,35,37 19,37,3,0,True,1.9354166666666668
+9151d43119b1,NVIDIA through SM6.x,Xdot,fixed,2,1,2,2,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,Xgemv,fixed,4,5,4,2,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,Xdot,probes,2,1,2,2,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,TransposePadMatrix,probes,0,2,2,2,0,True,1.1824817518248174
+9151d43119b1,NVIDIA through SM6.x,Xgemv,probes,4,5,4,2,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,Xdot,probes_extra,2,1 3,2,3,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.1824817518248174
+9151d43119b1,NVIDIA through SM6.x,Xgemv,probes_extra,4,5 10 11,4,4,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,XgemvFastRot,probes_extra,35,19 37,37,3,0,True,1.9354166666666668
+9151d43119b1,NVIDIA through SM6.x,Xdot,fixed_extra,2,1 0,2,3,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,XdotEpilogue,fixed_extra,2,1 0,2,3,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,1.1824817518248174
+9151d43119b1,NVIDIA through SM6.x,Xgemv,fixed_extra,4,5 10 11,4,4,0,False,1.0
+9151d43119b1,NVIDIA through SM6.x,XgemvFastRot,fixed_extra,35,19 37,37,3,0,True,1.9354166666666668
+b62a9d120246,NVIDIA through SM6.x,Xdot,scratch,2,1 3 0,0,4,0,True,1.094420600858369
+b62a9d120246,NVIDIA through SM6.x,XdotEpilogue,scratch,2,0 1,2,3,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,TransposePadMatrix,scratch,0,5 3,0,3,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,Xgemv,scratch,4,10 7,10,3,0,True,1.4766355140186915
+b62a9d120246,NVIDIA through SM6.x,XgemvFastRot,scratch,35,31 5,35,3,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,Xdot,grid,2,1 0 3,0,4,0,True,1.094420600858369
+b62a9d120246,NVIDIA through SM6.x,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,Xgemv,grid,4,11 1,11,3,0,True,1.3221757322175733
+b62a9d120246,NVIDIA through SM6.x,XgemvFastRot,grid,35,41 0,35,3,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,Xdot,source,2,1 0,0,3,0,True,1.094420600858369
+b62a9d120246,NVIDIA through SM6.x,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,Xgemv,source,4,5 10,10,3,0,True,1.4766355140186915
+b62a9d120246,NVIDIA through SM6.x,XgemvFastRot,source,35,37 19 31,35,4,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,Xdot,hardware,2,1 0,0,3,0,True,1.094420600858369
+b62a9d120246,NVIDIA through SM6.x,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,Xgemv,hardware,4,10 5 11,10,4,0,True,1.4766355140186915
+b62a9d120246,NVIDIA through SM6.x,XgemvFastRot,hardware,35,37 19,35,3,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,Xdot,fixed,2,1,2,2,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,TransposePadMatrix,fixed,0,2,0,2,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,Xgemv,fixed,4,5,4,2,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,Xdot,probes,2,1,2,2,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,Xgemv,probes,4,5,4,2,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,Xdot,probes_extra,2,1 3,2,3,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,Xgemv,probes_extra,4,5 6,6,3,0,True,1.2392156862745098
+b62a9d120246,NVIDIA through SM6.x,XgemvFastRot,probes_extra,35,19 37 4,35,4,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,Xdot,fixed_extra,2,1 0,0,3,0,True,1.094420600858369
+b62a9d120246,NVIDIA through SM6.x,XdotEpilogue,fixed_extra,2,1 0,2,3,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,TransposePadMatrix,fixed_extra,0,2 1,0,3,0,False,1.0
+b62a9d120246,NVIDIA through SM6.x,Xgemv,fixed_extra,4,5 6 11,11,4,0,True,1.3221757322175733
+b62a9d120246,NVIDIA through SM6.x,XgemvFastRot,fixed_extra,35,19 5,35,3,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,Xdot,scratch,2,0 3,0,3,0,True,1.7977528089887642
+a7449eb3dafd,NVIDIA through SM6.x,XdotEpilogue,scratch,2,0 1,2,3,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,TransposePadMatrix,scratch,0,5 2,0,3,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,Xgemv,scratch,4,7 2,4,3,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,XgemvFastRot,scratch,35,21 19 6,35,4,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,Xdot,grid,2,1 0,1,3,0,True,1.8181818181818183
+a7449eb3dafd,NVIDIA through SM6.x,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,Xgemv,grid,4,11 1,1,3,0,True,2.254901960784314
+a7449eb3dafd,NVIDIA through SM6.x,XgemvFastRot,grid,35,41 0 19,35,4,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,Xdot,source,2,1 0,1,3,0,True,1.8181818181818183
+a7449eb3dafd,NVIDIA through SM6.x,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,Xgemv,source,4,5 10,10,3,0,True,2.254901960784314
+a7449eb3dafd,NVIDIA through SM6.x,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.098901098901099
+a7449eb3dafd,NVIDIA through SM6.x,Xdot,hardware,2,1 0,1,3,0,True,1.8181818181818183
+a7449eb3dafd,NVIDIA through SM6.x,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,Xgemv,hardware,4,10 5,10,3,0,True,2.254901960784314
+a7449eb3dafd,NVIDIA through SM6.x,XgemvFastRot,hardware,35,37 19 25,35,4,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,Xdot,fixed,2,1,1,2,0,True,1.8181818181818183
+a7449eb3dafd,NVIDIA through SM6.x,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,Xgemv,fixed,4,5,4,2,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,Xdot,probes,2,1,1,2,0,True,1.8181818181818183
+a7449eb3dafd,NVIDIA through SM6.x,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,Xgemv,probes,4,5,4,2,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,Xdot,probes_extra,2,1 0,1,3,0,True,1.8181818181818183
+a7449eb3dafd,NVIDIA through SM6.x,XdotEpilogue,probes_extra,2,1 0,2,3,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,Xgemv,probes_extra,4,5 10 11,10,4,0,True,2.254901960784314
+a7449eb3dafd,NVIDIA through SM6.x,XgemvFastRot,probes_extra,35,19 37,35,3,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,Xdot,fixed_extra,2,1 0,1,3,0,True,1.8181818181818183
+a7449eb3dafd,NVIDIA through SM6.x,XdotEpilogue,fixed_extra,2,1 0,2,3,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,TransposePadMatrix,fixed_extra,0,1 2,0,3,0,False,1.0
+a7449eb3dafd,NVIDIA through SM6.x,Xgemv,fixed_extra,4,5 10 11,10,4,0,True,2.254901960784314
+a7449eb3dafd,NVIDIA through SM6.x,XgemvFastRot,fixed_extra,35,19 37,35,3,0,False,1.0
+e40154bb795e,NVIDIA through SM6.x,Xdot,scratch,2,1 0,1,3,0,True,2.146341463414634
+e40154bb795e,NVIDIA through SM6.x,XdotEpilogue,scratch,2,1 0 3,0,4,0,True,1.1818181818181819
+e40154bb795e,NVIDIA through SM6.x,TransposePadMatrix,scratch,0,1 5,0,3,0,False,1.0
+e40154bb795e,NVIDIA through SM6.x,Xgemv,scratch,4,9 1,1,3,0,True,2.482758620689655
+e40154bb795e,NVIDIA through SM6.x,XgemvFastRot,scratch,35,26 33,35,3,0,False,1.0
+e40154bb795e,NVIDIA through SM6.x,Xdot,grid,2,1 0,1,3,0,True,2.146341463414634
+e40154bb795e,NVIDIA through SM6.x,XdotEpilogue,grid,2,1 0 3,0,4,0,True,1.1818181818181819
+e40154bb795e,NVIDIA through SM6.x,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.0638297872340425
+e40154bb795e,NVIDIA through SM6.x,Xgemv,grid,4,11 1,11,3,0,True,2.571428571428571
+e40154bb795e,NVIDIA through SM6.x,XgemvFastRot,grid,35,41 0,0,3,0,True,1.5730994152046784
+e40154bb795e,NVIDIA through SM6.x,Xdot,source,2,1 0,1,3,0,True,2.146341463414634
+e40154bb795e,NVIDIA through SM6.x,XdotEpilogue,source,2,1 0,0,3,0,True,1.1818181818181819
+e40154bb795e,NVIDIA through SM6.x,TransposePadMatrix,source,0,1 2,2,3,0,True,1.0638297872340425
+e40154bb795e,NVIDIA through SM6.x,Xgemv,source,4,5 10,10,3,0,True,2.796116504854369
+e40154bb795e,NVIDIA through SM6.x,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.5730994152046784
+e40154bb795e,NVIDIA through SM6.x,Xdot,hardware,2,1 0,1,3,0,True,2.146341463414634
+e40154bb795e,NVIDIA through SM6.x,XdotEpilogue,hardware,2,1 0,0,3,0,True,1.1818181818181819
+e40154bb795e,NVIDIA through SM6.x,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.0638297872340425
+e40154bb795e,NVIDIA through SM6.x,Xgemv,hardware,4,10 5,10,3,0,True,2.796116504854369
+e40154bb795e,NVIDIA through SM6.x,XgemvFastRot,hardware,35,37 19 25,37,4,0,True,1.5730994152046784
+e40154bb795e,NVIDIA through SM6.x,Xdot,fixed,2,1,1,2,0,True,2.146341463414634
+e40154bb795e,NVIDIA through SM6.x,XdotEpilogue,fixed,2,1,1,2,0,True,1.0833333333333333
+e40154bb795e,NVIDIA through SM6.x,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+e40154bb795e,NVIDIA through SM6.x,Xgemv,fixed,4,5,4,2,0,False,1.0
+e40154bb795e,NVIDIA through SM6.x,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+e40154bb795e,NVIDIA through SM6.x,Xdot,probes,2,1,1,2,0,True,2.146341463414634
+e40154bb795e,NVIDIA through SM6.x,XdotEpilogue,probes,2,1,1,2,0,True,1.0833333333333333
+e40154bb795e,NVIDIA through SM6.x,TransposePadMatrix,probes,0,2,2,2,0,True,1.0638297872340425
+e40154bb795e,NVIDIA through SM6.x,Xgemv,probes,4,5,4,2,0,False,1.0
+e40154bb795e,NVIDIA through SM6.x,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+e40154bb795e,NVIDIA through SM6.x,Xdot,probes_extra,2,1 3,1,3,0,True,2.146341463414634
+e40154bb795e,NVIDIA through SM6.x,XdotEpilogue,probes_extra,2,1 3,3,3,0,True,1.1818181818181819
+e40154bb795e,NVIDIA through SM6.x,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.0638297872340425
+e40154bb795e,NVIDIA through SM6.x,Xgemv,probes_extra,4,5 10,10,3,0,True,2.796116504854369
+e40154bb795e,NVIDIA through SM6.x,XgemvFastRot,probes_extra,35,19 37 11,37,4,0,True,1.5730994152046784
+e40154bb795e,NVIDIA through SM6.x,Xdot,fixed_extra,2,1 0,1,3,0,True,2.146341463414634
+e40154bb795e,NVIDIA through SM6.x,XdotEpilogue,fixed_extra,2,1 0,0,3,0,True,1.1818181818181819
+e40154bb795e,NVIDIA through SM6.x,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,1.0638297872340425
+e40154bb795e,NVIDIA through SM6.x,Xgemv,fixed_extra,4,5 10 11,10,4,0,True,2.796116504854369
+e40154bb795e,NVIDIA through SM6.x,XgemvFastRot,fixed_extra,35,19 5,5,3,0,True,1.268867924528302
+c98db50c3312,NVIDIA through SM6.x,Xdot,scratch,2,0 1,1,3,0,True,2.661971830985916
+c98db50c3312,NVIDIA through SM6.x,XdotEpilogue,scratch,2,1 3,1,3,0,True,1.0454545454545454
+c98db50c3312,NVIDIA through SM6.x,TransposePadMatrix,scratch,0,3 5 2,0,4,0,False,1.0
+c98db50c3312,NVIDIA through SM6.x,Xgemv,scratch,4,11 8,11,3,0,True,2.4444444444444446
+c98db50c3312,NVIDIA through SM6.x,XgemvFastRot,scratch,35,30 17,30,3,0,True,1.3236714975845412
+c98db50c3312,NVIDIA through SM6.x,Xdot,grid,2,1 0,1,3,0,True,2.661971830985916
+c98db50c3312,NVIDIA through SM6.x,XdotEpilogue,grid,2,1 0,1,3,0,True,1.0454545454545454
+c98db50c3312,NVIDIA through SM6.x,TransposePadMatrix,grid,0,2 1 3,0,4,0,False,1.0
+c98db50c3312,NVIDIA through SM6.x,Xgemv,grid,4,11 1,11,3,0,True,2.4444444444444446
+c98db50c3312,NVIDIA through SM6.x,XgemvFastRot,grid,35,41 0,0,3,0,True,1.5138121546961327
+c98db50c3312,NVIDIA through SM6.x,Xdot,source,2,1 0,1,3,0,True,2.661971830985916
+c98db50c3312,NVIDIA through SM6.x,XdotEpilogue,source,2,1 0,1,3,0,True,1.0454545454545454
+c98db50c3312,NVIDIA through SM6.x,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+c98db50c3312,NVIDIA through SM6.x,Xgemv,source,4,5 10,10,3,0,True,2.75
+c98db50c3312,NVIDIA through SM6.x,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.7125000000000001
+c98db50c3312,NVIDIA through SM6.x,Xdot,hardware,2,1 0,1,3,0,True,2.661971830985916
+c98db50c3312,NVIDIA through SM6.x,XdotEpilogue,hardware,2,1 0,1,3,0,True,1.0454545454545454
+c98db50c3312,NVIDIA through SM6.x,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+c98db50c3312,NVIDIA through SM6.x,Xgemv,hardware,4,10 5,10,3,0,True,2.75
+c98db50c3312,NVIDIA through SM6.x,XgemvFastRot,hardware,35,37 19 25,37,4,0,True,1.7125000000000001
+c98db50c3312,NVIDIA through SM6.x,Xdot,fixed,2,1,1,2,0,True,2.661971830985916
+c98db50c3312,NVIDIA through SM6.x,XdotEpilogue,fixed,2,1,1,2,0,True,1.0454545454545454
+c98db50c3312,NVIDIA through SM6.x,TransposePadMatrix,fixed,0,2,0,2,0,False,1.0
+c98db50c3312,NVIDIA through SM6.x,Xgemv,fixed,4,5,4,2,0,False,1.0
+c98db50c3312,NVIDIA through SM6.x,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+c98db50c3312,NVIDIA through SM6.x,Xdot,probes,2,1,1,2,0,True,2.661971830985916
+c98db50c3312,NVIDIA through SM6.x,XdotEpilogue,probes,2,1,1,2,0,True,1.0454545454545454
+c98db50c3312,NVIDIA through SM6.x,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+c98db50c3312,NVIDIA through SM6.x,Xgemv,probes,4,5,4,2,0,False,1.0
+c98db50c3312,NVIDIA through SM6.x,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+c98db50c3312,NVIDIA through SM6.x,Xdot,probes_extra,2,1 3,1,3,0,True,2.661971830985916
+c98db50c3312,NVIDIA through SM6.x,XdotEpilogue,probes_extra,2,1 3,1,3,0,True,1.0454545454545454
+c98db50c3312,NVIDIA through SM6.x,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+c98db50c3312,NVIDIA through SM6.x,Xgemv,probes_extra,4,5 10,10,3,0,True,2.75
+c98db50c3312,NVIDIA through SM6.x,XgemvFastRot,probes_extra,35,19 37 31,37,4,0,True,1.7125000000000001
+c98db50c3312,NVIDIA through SM6.x,Xdot,fixed_extra,2,1 3,1,3,0,True,2.661971830985916
+c98db50c3312,NVIDIA through SM6.x,XdotEpilogue,fixed_extra,2,1 3,1,3,0,True,1.0454545454545454
+c98db50c3312,NVIDIA through SM6.x,TransposePadMatrix,fixed_extra,0,2 1,0,3,0,False,1.0
+c98db50c3312,NVIDIA through SM6.x,Xgemv,fixed_extra,4,5 10 11,10,4,0,True,2.75
+c98db50c3312,NVIDIA through SM6.x,XgemvFastRot,fixed_extra,35,19 37,37,3,0,True,1.7125000000000001
+7ae661517572,NVIDIA through SM6.x,Xdot,scratch,2,1 0,0,3,0,True,1.909090909090909
+7ae661517572,NVIDIA through SM6.x,XdotEpilogue,scratch,2,1 0,1,3,0,True,1.2941176470588234
+7ae661517572,NVIDIA through SM6.x,TransposePadMatrix,scratch,0,1 2,2,3,0,True,1.2201834862385321
+7ae661517572,NVIDIA through SM6.x,Xgemv,scratch,4,5 2,2,3,0,True,1.9896907216494846
+7ae661517572,NVIDIA through SM6.x,XgemvFastRot,scratch,35,13 26 10,13,4,0,True,2.330065359477124
+7ae661517572,NVIDIA through SM6.x,Xdot,grid,2,1 0,0,3,0,True,1.909090909090909
+7ae661517572,NVIDIA through SM6.x,XdotEpilogue,grid,2,1 0,1,3,0,True,1.2941176470588234
+7ae661517572,NVIDIA through SM6.x,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.2201834862385321
+7ae661517572,NVIDIA through SM6.x,Xgemv,grid,4,11 1,11,3,0,True,3.5090909090909093
+7ae661517572,NVIDIA through SM6.x,XgemvFastRot,grid,35,41 0 19,19,4,0,True,1.8376288659793814
+7ae661517572,NVIDIA through SM6.x,Xdot,source,2,1 0,0,3,0,True,1.909090909090909
+7ae661517572,NVIDIA through SM6.x,XdotEpilogue,source,2,1 0,1,3,0,True,1.2941176470588234
+7ae661517572,NVIDIA through SM6.x,TransposePadMatrix,source,0,1 2,2,3,0,True,1.2201834862385321
+7ae661517572,NVIDIA through SM6.x,Xgemv,source,4,5 10,10,3,0,True,3.2711864406779663
+7ae661517572,NVIDIA through SM6.x,XgemvFastRot,source,35,37 19 31,37,4,0,True,2.0141242937853105
+7ae661517572,NVIDIA through SM6.x,Xdot,hardware,2,1 0,0,3,0,True,1.909090909090909
+7ae661517572,NVIDIA through SM6.x,XdotEpilogue,hardware,2,1 0,1,3,0,True,1.2941176470588234
+7ae661517572,NVIDIA through SM6.x,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.2201834862385321
+7ae661517572,NVIDIA through SM6.x,Xgemv,hardware,4,10 5,10,3,0,True,3.2711864406779663
+7ae661517572,NVIDIA through SM6.x,XgemvFastRot,hardware,35,37 19 25,37,4,0,True,2.0141242937853105
+7ae661517572,NVIDIA through SM6.x,Xdot,fixed,2,1,1,2,0,True,1.6258064516129032
+7ae661517572,NVIDIA through SM6.x,XdotEpilogue,fixed,2,1,1,2,0,True,1.2941176470588234
+7ae661517572,NVIDIA through SM6.x,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+7ae661517572,NVIDIA through SM6.x,Xgemv,fixed,4,5,5,2,0,True,1.0575342465753426
+7ae661517572,NVIDIA through SM6.x,XgemvFastRot,fixed,35,19,19,2,0,True,1.8376288659793814
+7ae661517572,NVIDIA through SM6.x,Xdot,probes,2,1,1,2,0,True,1.6258064516129032
+7ae661517572,NVIDIA through SM6.x,XdotEpilogue,probes,2,1,1,2,0,True,1.2941176470588234
+7ae661517572,NVIDIA through SM6.x,TransposePadMatrix,probes,0,2,2,2,0,True,1.2201834862385321
+7ae661517572,NVIDIA through SM6.x,Xgemv,probes,4,5,5,2,0,True,1.0575342465753426
+7ae661517572,NVIDIA through SM6.x,XgemvFastRot,probes,35,19,19,2,0,True,1.8376288659793814
+7ae661517572,NVIDIA through SM6.x,Xdot,probes_extra,2,1 3,1,3,0,True,1.6258064516129032
+7ae661517572,NVIDIA through SM6.x,XdotEpilogue,probes_extra,2,1 3,3,3,0,True,1.3333333333333333
+7ae661517572,NVIDIA through SM6.x,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.2201834862385321
+7ae661517572,NVIDIA through SM6.x,Xgemv,probes_extra,4,5 11,11,3,0,True,3.5090909090909093
+7ae661517572,NVIDIA through SM6.x,XgemvFastRot,probes_extra,35,19 0 4,19,4,0,True,1.8376288659793814
+7ae661517572,NVIDIA through SM6.x,Xdot,fixed_extra,2,1 0,0,3,0,True,1.909090909090909
+7ae661517572,NVIDIA through SM6.x,XdotEpilogue,fixed_extra,2,1 0,1,3,0,True,1.2941176470588234
+7ae661517572,NVIDIA through SM6.x,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,1.2201834862385321
+7ae661517572,NVIDIA through SM6.x,Xgemv,fixed_extra,4,5 10 11,11,4,0,True,3.5090909090909093
+7ae661517572,NVIDIA through SM6.x,XgemvFastRot,fixed_extra,35,19 37,37,3,0,True,2.0141242937853105
+8ad450129c9d,NVIDIA through SM6.x,Xdot,scratch,2,3 1,3,3,0,True,1.1735537190082643
+8ad450129c9d,NVIDIA through SM6.x,XdotEpilogue,scratch,2,1 0,2,3,0,False,1.0
+8ad450129c9d,NVIDIA through SM6.x,TransposePadMatrix,scratch,0,1 3,0,3,0,False,1.0
+8ad450129c9d,NVIDIA through SM6.x,Xgemv,scratch,4,6 10 11,10,4,0,True,1.6919831223628694
+8ad450129c9d,NVIDIA through SM6.x,XgemvFastRot,scratch,35,33 40,35,3,0,False,1.0
+8ad450129c9d,NVIDIA through SM6.x,Xdot,grid,2,1 0,0,3,0,True,1.168724279835391
+8ad450129c9d,NVIDIA through SM6.x,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+8ad450129c9d,NVIDIA through SM6.x,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.2857142857142856
+8ad450129c9d,NVIDIA through SM6.x,Xgemv,grid,4,11 1 5,11,4,0,True,1.6919831223628694
+8ad450129c9d,NVIDIA through SM6.x,XgemvFastRot,grid,35,41 0,0,3,0,True,1.300395256916996
+8ad450129c9d,NVIDIA through SM6.x,Xdot,source,2,1 0,0,3,0,True,1.168724279835391
+8ad450129c9d,NVIDIA through SM6.x,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+8ad450129c9d,NVIDIA through SM6.x,TransposePadMatrix,source,0,1 2,2,3,0,True,1.2857142857142856
+8ad450129c9d,NVIDIA through SM6.x,Xgemv,source,4,5 10,10,3,0,True,1.6919831223628694
+8ad450129c9d,NVIDIA through SM6.x,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.1771019677996422
+8ad450129c9d,NVIDIA through SM6.x,Xdot,hardware,2,1 0,0,3,0,True,1.168724279835391
+8ad450129c9d,NVIDIA through SM6.x,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+8ad450129c9d,NVIDIA through SM6.x,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.2857142857142856
+8ad450129c9d,NVIDIA through SM6.x,Xgemv,hardware,4,10 5 11,10,4,0,True,1.6919831223628694
+8ad450129c9d,NVIDIA through SM6.x,XgemvFastRot,hardware,35,37 19,37,3,0,True,1.1771019677996422
+8ad450129c9d,NVIDIA through SM6.x,Xdot,fixed,2,1,1,2,0,True,1.136
+8ad450129c9d,NVIDIA through SM6.x,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+8ad450129c9d,NVIDIA through SM6.x,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+8ad450129c9d,NVIDIA through SM6.x,Xgemv,fixed,4,5,4,2,0,False,1.0
+8ad450129c9d,NVIDIA through SM6.x,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+8ad450129c9d,NVIDIA through SM6.x,Xdot,probes,2,1,1,2,0,True,1.136
+8ad450129c9d,NVIDIA through SM6.x,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+8ad450129c9d,NVIDIA through SM6.x,TransposePadMatrix,probes,0,2,2,2,0,True,1.2857142857142856
+8ad450129c9d,NVIDIA through SM6.x,Xgemv,probes,4,5,4,2,0,False,1.0
+8ad450129c9d,NVIDIA through SM6.x,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+8ad450129c9d,NVIDIA through SM6.x,Xdot,probes_extra,2,1 3,3,3,0,True,1.1735537190082643
+8ad450129c9d,NVIDIA through SM6.x,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+8ad450129c9d,NVIDIA through SM6.x,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.2857142857142856
+8ad450129c9d,NVIDIA through SM6.x,Xgemv,probes_extra,4,5 10 11,10,4,0,True,1.6919831223628694
+8ad450129c9d,NVIDIA through SM6.x,XgemvFastRot,probes_extra,35,19 37,37,3,0,True,1.1771019677996422
+8ad450129c9d,NVIDIA through SM6.x,Xdot,fixed_extra,2,1 0,0,3,0,True,1.168724279835391
+8ad450129c9d,NVIDIA through SM6.x,XdotEpilogue,fixed_extra,2,1 0,2,3,0,False,1.0
+8ad450129c9d,NVIDIA through SM6.x,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,1.2857142857142856
+8ad450129c9d,NVIDIA through SM6.x,Xgemv,fixed_extra,4,5 10 11,10,4,0,True,1.6919831223628694
+8ad450129c9d,NVIDIA through SM6.x,XgemvFastRot,fixed_extra,35,19 5,35,3,0,False,1.0
+f81f7fdc31fd,NVIDIA through SM6.x,Xdot,scratch,2,0 1,1,3,0,True,2.7730496453900715
+f81f7fdc31fd,NVIDIA through SM6.x,XdotEpilogue,scratch,2,0 3 1,2,4,0,False,1.0
+f81f7fdc31fd,NVIDIA through SM6.x,TransposePadMatrix,scratch,0,2 4,4,3,0,True,1.7522935779816513
+f81f7fdc31fd,NVIDIA through SM6.x,Xgemv,scratch,4,2 5,2,3,0,True,2.0921409214092144
+f81f7fdc31fd,NVIDIA through SM6.x,XgemvFastRot,scratch,35,6 19,6,3,0,True,1.342888643880926
+f81f7fdc31fd,NVIDIA through SM6.x,Xdot,grid,2,1 0,1,3,0,True,2.7730496453900715
+f81f7fdc31fd,NVIDIA through SM6.x,XdotEpilogue,grid,2,1 0 3,2,4,0,False,1.0
+f81f7fdc31fd,NVIDIA through SM6.x,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.7207207207207207
+f81f7fdc31fd,NVIDIA through SM6.x,Xgemv,grid,4,11 1,11,3,0,True,3.6244131455399065
+f81f7fdc31fd,NVIDIA through SM6.x,XgemvFastRot,grid,35,41 0,0,3,0,True,2.082051282051282
+f81f7fdc31fd,NVIDIA through SM6.x,Xdot,source,2,1 0,1,3,0,True,2.7730496453900715
+f81f7fdc31fd,NVIDIA through SM6.x,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+f81f7fdc31fd,NVIDIA through SM6.x,TransposePadMatrix,source,0,1 2,2,3,0,True,1.7207207207207207
+f81f7fdc31fd,NVIDIA through SM6.x,Xgemv,source,4,5 10,10,3,0,True,3.3275862068965516
+f81f7fdc31fd,NVIDIA through SM6.x,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.6026315789473684
+f81f7fdc31fd,NVIDIA through SM6.x,Xdot,hardware,2,1 0,1,3,0,True,2.7730496453900715
+f81f7fdc31fd,NVIDIA through SM6.x,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+f81f7fdc31fd,NVIDIA through SM6.x,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.7207207207207207
+f81f7fdc31fd,NVIDIA through SM6.x,Xgemv,hardware,4,10 5 11,11,4,0,True,3.6244131455399065
+f81f7fdc31fd,NVIDIA through SM6.x,XgemvFastRot,hardware,35,37 19,37,3,0,True,1.6026315789473684
+f81f7fdc31fd,NVIDIA through SM6.x,Xdot,fixed,2,1,1,2,0,True,2.7730496453900715
+f81f7fdc31fd,NVIDIA through SM6.x,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+f81f7fdc31fd,NVIDIA through SM6.x,TransposePadMatrix,fixed,0,1,1,2,0,True,1.0552486187845305
+f81f7fdc31fd,NVIDIA through SM6.x,Xgemv,fixed,4,5,5,2,0,True,1.1044349070100143
+f81f7fdc31fd,NVIDIA through SM6.x,XgemvFastRot,fixed,35,19,19,2,0,True,1.1825242718446602
+f81f7fdc31fd,NVIDIA through SM6.x,Xdot,probes,2,1,1,2,0,True,2.7730496453900715
+f81f7fdc31fd,NVIDIA through SM6.x,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+f81f7fdc31fd,NVIDIA through SM6.x,TransposePadMatrix,probes,0,2,2,2,0,True,1.7207207207207207
+f81f7fdc31fd,NVIDIA through SM6.x,Xgemv,probes,4,5,5,2,0,True,1.1044349070100143
+f81f7fdc31fd,NVIDIA through SM6.x,XgemvFastRot,probes,35,19,19,2,0,True,1.1825242718446602
+f81f7fdc31fd,NVIDIA through SM6.x,Xdot,probes_extra,2,1 3,1,3,0,True,2.7730496453900715
+f81f7fdc31fd,NVIDIA through SM6.x,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+f81f7fdc31fd,NVIDIA through SM6.x,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.7207207207207207
+f81f7fdc31fd,NVIDIA through SM6.x,Xgemv,probes_extra,4,5 11,11,3,0,True,3.6244131455399065
+f81f7fdc31fd,NVIDIA through SM6.x,XgemvFastRot,probes_extra,35,19 4 0,0,4,0,True,2.082051282051282
+f81f7fdc31fd,NVIDIA through SM6.x,Xdot,fixed_extra,2,1 0,1,3,0,True,2.7730496453900715
+f81f7fdc31fd,NVIDIA through SM6.x,XdotEpilogue,fixed_extra,2,1 0,2,3,0,False,1.0
+f81f7fdc31fd,NVIDIA through SM6.x,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,1.7207207207207207
+f81f7fdc31fd,NVIDIA through SM6.x,Xgemv,fixed_extra,4,5 10 11,11,4,0,True,3.6244131455399065
+f81f7fdc31fd,NVIDIA through SM6.x,XgemvFastRot,fixed_extra,35,19 5,5,3,0,True,1.3503325942350333
+5c8936276b99,NVIDIA through SM6.x,Xdot,scratch,2,1 0,0,3,0,True,2.166666666666667
+5c8936276b99,NVIDIA through SM6.x,XdotEpilogue,scratch,2,0 3,2,3,0,False,1.0
+5c8936276b99,NVIDIA through SM6.x,TransposePadMatrix,scratch,0,4 1,4,3,0,True,1.3305785123966942
+5c8936276b99,NVIDIA through SM6.x,Xgemv,scratch,4,1 8 5,1,4,0,True,1.9281767955801103
+5c8936276b99,NVIDIA through SM6.x,XgemvFastRot,scratch,35,21 28,35,3,0,False,1.0
+5c8936276b99,NVIDIA through SM6.x,Xdot,grid,2,1 0,0,3,0,True,2.166666666666667
+5c8936276b99,NVIDIA through SM6.x,XdotEpilogue,grid,2,1 0,1,3,0,True,1.0491803278688525
+5c8936276b99,NVIDIA through SM6.x,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.3089430894308944
+5c8936276b99,NVIDIA through SM6.x,Xgemv,grid,4,11 1 5,11,4,0,True,1.9281767955801103
+5c8936276b99,NVIDIA through SM6.x,XgemvFastRot,grid,35,41 0,35,3,0,False,1.0
+5c8936276b99,NVIDIA through SM6.x,Xdot,source,2,1 0,0,3,0,True,2.166666666666667
+5c8936276b99,NVIDIA through SM6.x,XdotEpilogue,source,2,1 0,1,3,0,True,1.0491803278688525
+5c8936276b99,NVIDIA through SM6.x,TransposePadMatrix,source,0,1 2,2,3,0,True,1.3089430894308944
+5c8936276b99,NVIDIA through SM6.x,Xgemv,source,4,5 10,10,3,0,True,1.7989690721649483
+5c8936276b99,NVIDIA through SM6.x,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.0738636363636365
+5c8936276b99,NVIDIA through SM6.x,Xdot,hardware,2,1 0,0,3,0,True,2.166666666666667
+5c8936276b99,NVIDIA through SM6.x,XdotEpilogue,hardware,2,1 0,1,3,0,True,1.0491803278688525
+5c8936276b99,NVIDIA through SM6.x,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.3089430894308944
+5c8936276b99,NVIDIA through SM6.x,Xgemv,hardware,4,10 5,10,3,0,True,1.7989690721649483
+5c8936276b99,NVIDIA through SM6.x,XgemvFastRot,hardware,35,37 19 25,35,4,0,False,1.0
+5c8936276b99,NVIDIA through SM6.x,Xdot,fixed,2,1,1,2,0,True,2.085561497326203
+5c8936276b99,NVIDIA through SM6.x,XdotEpilogue,fixed,2,1,1,2,0,True,1.0491803278688525
+5c8936276b99,NVIDIA through SM6.x,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+5c8936276b99,NVIDIA through SM6.x,Xgemv,fixed,4,5,4,2,0,False,1.0
+5c8936276b99,NVIDIA through SM6.x,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+5c8936276b99,NVIDIA through SM6.x,Xdot,probes,2,1,1,2,0,True,2.085561497326203
+5c8936276b99,NVIDIA through SM6.x,XdotEpilogue,probes,2,1,1,2,0,True,1.0491803278688525
+5c8936276b99,NVIDIA through SM6.x,TransposePadMatrix,probes,0,2,2,2,0,True,1.3089430894308944
+5c8936276b99,NVIDIA through SM6.x,Xgemv,probes,4,5,4,2,0,False,1.0
+5c8936276b99,NVIDIA through SM6.x,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+5c8936276b99,NVIDIA through SM6.x,Xdot,probes_extra,2,1 3,1,3,0,True,2.085561497326203
+5c8936276b99,NVIDIA through SM6.x,XdotEpilogue,probes_extra,2,1 3,1,3,0,True,1.0491803278688525
+5c8936276b99,NVIDIA through SM6.x,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.3089430894308944
+5c8936276b99,NVIDIA through SM6.x,Xgemv,probes_extra,4,5 10 11,11,4,0,True,1.9281767955801103
+5c8936276b99,NVIDIA through SM6.x,XgemvFastRot,probes_extra,35,19 37,35,3,0,False,1.0
+5c8936276b99,NVIDIA through SM6.x,Xdot,fixed_extra,2,1 0,0,3,0,True,2.166666666666667
+5c8936276b99,NVIDIA through SM6.x,XdotEpilogue,fixed_extra,2,1 0,1,3,0,True,1.0491803278688525
+5c8936276b99,NVIDIA through SM6.x,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,1.3089430894308944
+5c8936276b99,NVIDIA through SM6.x,Xgemv,fixed_extra,4,5 10 11,11,4,0,True,1.9281767955801103
+5c8936276b99,NVIDIA through SM6.x,XgemvFastRot,fixed_extra,35,19 37,35,3,0,False,1.0
+84ec06a98f70,NVIDIA through SM6.x,Xdot,scratch,2,3 1,1,3,0,True,2.3583333333333334
+84ec06a98f70,NVIDIA through SM6.x,XdotEpilogue,scratch,2,0 1,2,3,0,False,1.0
+84ec06a98f70,NVIDIA through SM6.x,TransposePadMatrix,scratch,0,3 4,4,3,0,True,1.3380281690140847
+84ec06a98f70,NVIDIA through SM6.x,Xgemv,scratch,4,10 0 7,10,4,0,True,5.287292817679558
+84ec06a98f70,NVIDIA through SM6.x,XgemvFastRot,scratch,35,15 1,35,3,0,False,1.0
+84ec06a98f70,NVIDIA through SM6.x,Xdot,grid,2,1 0,1,3,0,True,2.3583333333333334
+84ec06a98f70,NVIDIA through SM6.x,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+84ec06a98f70,NVIDIA through SM6.x,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.3194444444444446
+84ec06a98f70,NVIDIA through SM6.x,Xgemv,grid,4,11 1 5,11,4,0,True,6.174193548387096
+84ec06a98f70,NVIDIA through SM6.x,XgemvFastRot,grid,35,41 0,0,3,0,True,1.1574074074074074
+84ec06a98f70,NVIDIA through SM6.x,Xdot,source,2,1 0,1,3,0,True,2.3583333333333334
+84ec06a98f70,NVIDIA through SM6.x,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+84ec06a98f70,NVIDIA through SM6.x,TransposePadMatrix,source,0,1 2,2,3,0,True,1.3194444444444446
+84ec06a98f70,NVIDIA through SM6.x,Xgemv,source,4,5 10,10,3,0,True,5.287292817679558
+84ec06a98f70,NVIDIA through SM6.x,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.3537906137184115
+84ec06a98f70,NVIDIA through SM6.x,Xdot,hardware,2,1 0,1,3,0,True,2.3583333333333334
+84ec06a98f70,NVIDIA through SM6.x,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+84ec06a98f70,NVIDIA through SM6.x,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.3194444444444446
+84ec06a98f70,NVIDIA through SM6.x,Xgemv,hardware,4,10 5,10,3,0,True,5.287292817679558
+84ec06a98f70,NVIDIA through SM6.x,XgemvFastRot,hardware,35,37 19 25,37,4,0,True,1.3537906137184115
+84ec06a98f70,NVIDIA through SM6.x,Xdot,fixed,2,1,1,2,0,True,2.3583333333333334
+84ec06a98f70,NVIDIA through SM6.x,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+84ec06a98f70,NVIDIA through SM6.x,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+84ec06a98f70,NVIDIA through SM6.x,Xgemv,fixed,4,5,5,2,0,True,1.194756554307116
+84ec06a98f70,NVIDIA through SM6.x,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+84ec06a98f70,NVIDIA through SM6.x,Xdot,probes,2,1,1,2,0,True,2.3583333333333334
+84ec06a98f70,NVIDIA through SM6.x,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+84ec06a98f70,NVIDIA through SM6.x,TransposePadMatrix,probes,0,2,2,2,0,True,1.3194444444444446
+84ec06a98f70,NVIDIA through SM6.x,Xgemv,probes,4,5,5,2,0,True,1.194756554307116
+84ec06a98f70,NVIDIA through SM6.x,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+84ec06a98f70,NVIDIA through SM6.x,Xdot,probes_extra,2,1 3,1,3,0,True,2.3583333333333334
+84ec06a98f70,NVIDIA through SM6.x,XdotEpilogue,probes_extra,2,1 3,3,3,0,True,1.05
+84ec06a98f70,NVIDIA through SM6.x,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.3194444444444446
+84ec06a98f70,NVIDIA through SM6.x,Xgemv,probes_extra,4,5 11,11,3,0,True,6.174193548387096
+84ec06a98f70,NVIDIA through SM6.x,XgemvFastRot,probes_extra,35,19 37 11,37,4,0,True,1.3537906137184115
+84ec06a98f70,NVIDIA through SM6.x,Xdot,fixed_extra,2,1 3,1,3,0,True,2.3583333333333334
+84ec06a98f70,NVIDIA through SM6.x,XdotEpilogue,fixed_extra,2,1 3,3,3,0,True,1.05
+84ec06a98f70,NVIDIA through SM6.x,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,1.3194444444444446
+84ec06a98f70,NVIDIA through SM6.x,Xgemv,fixed_extra,4,5 10 11,11,4,0,True,6.174193548387096
+84ec06a98f70,NVIDIA through SM6.x,XgemvFastRot,fixed_extra,35,19 37,37,3,0,True,1.3537906137184115
+7dd2141e0949,NVIDIA through SM6.x,Xdot,scratch,2,1 0 3,1,4,0,True,1.2659984579799537
+7dd2141e0949,NVIDIA through SM6.x,XdotEpilogue,scratch,2,1 0,2,3,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,TransposePadMatrix,scratch,0,5 1,0,3,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,Xgemv,scratch,4,6 5,4,3,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,XgemvFastRot,scratch,35,39 25,35,3,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,Xdot,grid,2,1 0 3,1,4,0,True,1.2659984579799537
+7dd2141e0949,NVIDIA through SM6.x,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,Xgemv,grid,4,11 1,4,3,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,XgemvFastRot,grid,35,41 0,0,3,0,True,1.1312594840667678
+7dd2141e0949,NVIDIA through SM6.x,Xdot,source,2,1 0,1,3,0,True,1.2659984579799537
+7dd2141e0949,NVIDIA through SM6.x,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,Xgemv,source,4,5 10,4,3,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.1261329305135952
+7dd2141e0949,NVIDIA through SM6.x,Xdot,hardware,2,1 0,1,3,0,True,1.2659984579799537
+7dd2141e0949,NVIDIA through SM6.x,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,Xgemv,hardware,4,10 5 11,4,4,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,XgemvFastRot,hardware,35,37 19,37,3,0,True,1.0361362056984016
+7dd2141e0949,NVIDIA through SM6.x,Xdot,fixed,2,1,1,2,0,True,1.2659984579799537
+7dd2141e0949,NVIDIA through SM6.x,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,Xgemv,fixed,4,5,4,2,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,Xdot,probes,2,1,1,2,0,True,1.2659984579799537
+7dd2141e0949,NVIDIA through SM6.x,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,Xgemv,probes,4,5,4,2,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,Xdot,probes_extra,2,1 3,1,3,0,True,1.2659984579799537
+7dd2141e0949,NVIDIA through SM6.x,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,Xgemv,probes_extra,4,5 10 11,4,4,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,XgemvFastRot,probes_extra,35,19 37,37,3,0,True,1.0361362056984016
+7dd2141e0949,NVIDIA through SM6.x,Xdot,fixed_extra,2,1 0,1,3,0,True,1.2659984579799537
+7dd2141e0949,NVIDIA through SM6.x,XdotEpilogue,fixed_extra,2,1 0,2,3,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,TransposePadMatrix,fixed_extra,0,1 2,0,3,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,Xgemv,fixed_extra,4,5 6 11,4,4,0,False,1.0
+7dd2141e0949,NVIDIA through SM6.x,XgemvFastRot,fixed_extra,35,19 5,35,3,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,Xdot,scratch,2,3 0,2,3,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,XdotEpilogue,scratch,2,1 0 3,2,4,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,TransposePadMatrix,scratch,0,2 5,5,3,0,True,1.0916666666666668
+ec40cdf848b1,NVIDIA through SM6.x,Xgemv,scratch,4,1 9,1,3,0,True,2.024390243902439
+ec40cdf848b1,NVIDIA through SM6.x,XgemvFastRot,scratch,35,19 18,35,3,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,Xdot,grid,2,1 0,2,3,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,XdotEpilogue,grid,2,1 0 3,2,4,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.0564516129032258
+ec40cdf848b1,NVIDIA through SM6.x,Xgemv,grid,4,11 1,1,3,0,True,2.024390243902439
+ec40cdf848b1,NVIDIA through SM6.x,XgemvFastRot,grid,35,41 0,35,3,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,Xdot,source,2,1 0,2,3,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,TransposePadMatrix,source,0,1 2,2,3,0,True,1.0564516129032258
+ec40cdf848b1,NVIDIA through SM6.x,Xgemv,source,4,5 10,10,3,0,True,1.5885167464114833
+ec40cdf848b1,NVIDIA through SM6.x,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.1019417475728157
+ec40cdf848b1,NVIDIA through SM6.x,Xdot,hardware,2,1 0,2,3,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.0564516129032258
+ec40cdf848b1,NVIDIA through SM6.x,Xgemv,hardware,4,10 5,10,3,0,True,1.5885167464114833
+ec40cdf848b1,NVIDIA through SM6.x,XgemvFastRot,hardware,35,37 19 25,37,4,0,True,1.1019417475728157
+ec40cdf848b1,NVIDIA through SM6.x,Xdot,fixed,2,1,2,2,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,Xgemv,fixed,4,5,4,2,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,Xdot,probes,2,1,2,2,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,TransposePadMatrix,probes,0,2,2,2,0,True,1.0564516129032258
+ec40cdf848b1,NVIDIA through SM6.x,Xgemv,probes,4,5,4,2,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,Xdot,probes_extra,2,1 3,2,3,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.0564516129032258
+ec40cdf848b1,NVIDIA through SM6.x,Xgemv,probes_extra,4,5 10 11,10,4,0,True,1.5885167464114833
+ec40cdf848b1,NVIDIA through SM6.x,XgemvFastRot,probes_extra,35,19 37,37,3,0,True,1.1019417475728157
+ec40cdf848b1,NVIDIA through SM6.x,Xdot,fixed_extra,2,1 0,2,3,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,XdotEpilogue,fixed_extra,2,1 0,2,3,0,False,1.0
+ec40cdf848b1,NVIDIA through SM6.x,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,1.0564516129032258
+ec40cdf848b1,NVIDIA through SM6.x,Xgemv,fixed_extra,4,5 6,6,3,0,True,1.502262443438914
+ec40cdf848b1,NVIDIA through SM6.x,XgemvFastRot,fixed_extra,35,19 5 4,35,4,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,Xdot,scratch,2,0 1,0,3,0,True,1.2137767220902613
+bd68e7b2aee7,NVIDIA through SM6.x,XdotEpilogue,scratch,2,1 0,2,3,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,TransposePadMatrix,scratch,0,5 3 1,0,4,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,Xgemv,scratch,4,11 8,4,3,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,XgemvFastRot,scratch,35,40 5,35,3,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,Xdot,grid,2,1 0,0,3,0,True,1.2137767220902613
+bd68e7b2aee7,NVIDIA through SM6.x,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,TransposePadMatrix,grid,0,2 1 3,2,4,0,True,1.037037037037037
+bd68e7b2aee7,NVIDIA through SM6.x,Xgemv,grid,4,11 1,4,3,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,XgemvFastRot,grid,35,41 0,35,3,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,Xdot,source,2,1 0,0,3,0,True,1.2137767220902613
+bd68e7b2aee7,NVIDIA through SM6.x,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,TransposePadMatrix,source,0,1 2,2,3,0,True,1.037037037037037
+bd68e7b2aee7,NVIDIA through SM6.x,Xgemv,source,4,5 10,4,3,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.2336448598130842
+bd68e7b2aee7,NVIDIA through SM6.x,Xdot,hardware,2,1 0,0,3,0,True,1.2137767220902613
+bd68e7b2aee7,NVIDIA through SM6.x,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.037037037037037
+bd68e7b2aee7,NVIDIA through SM6.x,Xgemv,hardware,4,10 5 11,4,4,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,XgemvFastRot,hardware,35,37 19,35,3,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,Xdot,fixed,2,1,1,2,0,True,1.1693363844393594
+bd68e7b2aee7,NVIDIA through SM6.x,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,Xgemv,fixed,4,5,4,2,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,Xdot,probes,2,1,1,2,0,True,1.1693363844393594
+bd68e7b2aee7,NVIDIA through SM6.x,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,TransposePadMatrix,probes,0,1,0,2,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,Xgemv,probes,4,5,4,2,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,Xdot,probes_extra,2,1 3,1,3,0,True,1.1693363844393594
+bd68e7b2aee7,NVIDIA through SM6.x,XdotEpilogue,probes_extra,2,1 3,3,3,0,True,1.0625
+bd68e7b2aee7,NVIDIA through SM6.x,TransposePadMatrix,probes_extra,0,1 2,2,3,0,True,1.037037037037037
+bd68e7b2aee7,NVIDIA through SM6.x,Xgemv,probes_extra,4,5 10,4,3,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,XgemvFastRot,probes_extra,35,19 37 25,35,4,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,Xdot,fixed_extra,2,1 0,0,3,0,True,1.2137767220902613
+bd68e7b2aee7,NVIDIA through SM6.x,XdotEpilogue,fixed_extra,2,1 0,2,3,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,1.037037037037037
+bd68e7b2aee7,NVIDIA through SM6.x,Xgemv,fixed_extra,4,5 10 11,4,4,0,False,1.0
+bd68e7b2aee7,NVIDIA through SM6.x,XgemvFastRot,fixed_extra,35,19 37,35,3,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,Xdot,scratch,2,1 0,2,3,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,XdotEpilogue,scratch,2,1 3,2,3,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,TransposePadMatrix,scratch,0,4 2 5,4,4,0,True,1.1785714285714286
+60bc9607a7a7,NVIDIA through SM6.x,Xgemv,scratch,4,9 1,1,3,0,True,1.140625
+60bc9607a7a7,NVIDIA through SM6.x,XgemvFastRot,scratch,35,25 37,35,3,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,Xdot,grid,2,1 0,2,3,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,TransposePadMatrix,grid,0,2 1 3,2,4,0,True,1.1785714285714286
+60bc9607a7a7,NVIDIA through SM6.x,Xgemv,grid,4,11 1,11,3,0,True,1.1541501976284585
+60bc9607a7a7,NVIDIA through SM6.x,XgemvFastRot,grid,35,41 0,0,3,0,True,1.0360721442885772
+60bc9607a7a7,NVIDIA through SM6.x,Xdot,source,2,1 0,2,3,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,TransposePadMatrix,source,0,1 2,2,3,0,True,1.1785714285714286
+60bc9607a7a7,NVIDIA through SM6.x,Xgemv,source,4,5 10,10,3,0,True,1.1450980392156862
+60bc9607a7a7,NVIDIA through SM6.x,XgemvFastRot,source,35,37 19 31,35,4,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,Xdot,hardware,2,1 0,2,3,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.1785714285714286
+60bc9607a7a7,NVIDIA through SM6.x,Xgemv,hardware,4,10 5 11,11,4,0,True,1.1541501976284585
+60bc9607a7a7,NVIDIA through SM6.x,XgemvFastRot,hardware,35,37 19,35,3,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,Xdot,fixed,2,1,2,2,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,Xgemv,fixed,4,5,4,2,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,Xdot,probes,2,1,2,2,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,TransposePadMatrix,probes,0,2,2,2,0,True,1.1785714285714286
+60bc9607a7a7,NVIDIA through SM6.x,Xgemv,probes,4,5,4,2,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,Xdot,probes_extra,2,1 3,2,3,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.1785714285714286
+60bc9607a7a7,NVIDIA through SM6.x,Xgemv,probes_extra,4,5 10 11,11,4,0,True,1.1541501976284585
+60bc9607a7a7,NVIDIA through SM6.x,XgemvFastRot,probes_extra,35,19 37,35,3,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,Xdot,fixed_extra,2,1 0,2,3,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,XdotEpilogue,fixed_extra,2,1 0,2,3,0,False,1.0
+60bc9607a7a7,NVIDIA through SM6.x,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,1.1785714285714286
+60bc9607a7a7,NVIDIA through SM6.x,Xgemv,fixed_extra,4,5 10 11,11,4,0,True,1.1541501976284585
+60bc9607a7a7,NVIDIA through SM6.x,XgemvFastRot,fixed_extra,35,19 37,35,3,0,False,1.0
+4787698fde89,NVIDIA through SM6.x,Xdot,scratch,2,3 0,0,3,0,True,2.966666666666667
+4787698fde89,NVIDIA through SM6.x,XdotEpilogue,scratch,2,0 3,2,3,0,False,1.0
+4787698fde89,NVIDIA through SM6.x,TransposePadMatrix,scratch,0,3 1,0,3,0,False,1.0
+4787698fde89,NVIDIA through SM6.x,Xgemv,scratch,4,1 0,1,3,0,True,2.3233082706766917
+4787698fde89,NVIDIA through SM6.x,XgemvFastRot,scratch,35,27 17 16,35,4,0,False,1.0
+4787698fde89,NVIDIA through SM6.x,Xdot,grid,2,1 0,1,3,0,True,4.238095238095238
+4787698fde89,NVIDIA through SM6.x,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+4787698fde89,NVIDIA through SM6.x,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.1666666666666667
+4787698fde89,NVIDIA through SM6.x,Xgemv,grid,4,11 1,1,3,0,True,2.3233082706766917
+4787698fde89,NVIDIA through SM6.x,XgemvFastRot,grid,35,41 0 19,35,4,0,False,1.0
+4787698fde89,NVIDIA through SM6.x,Xdot,source,2,1 0,1,3,0,True,4.238095238095238
+4787698fde89,NVIDIA through SM6.x,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+4787698fde89,NVIDIA through SM6.x,TransposePadMatrix,source,0,1 2,2,3,0,True,1.1666666666666667
+4787698fde89,NVIDIA through SM6.x,Xgemv,source,4,5 10,10,3,0,True,3.059405940594059
+4787698fde89,NVIDIA through SM6.x,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.576470588235294
+4787698fde89,NVIDIA through SM6.x,Xdot,hardware,2,1 0,1,3,0,True,4.238095238095238
+4787698fde89,NVIDIA through SM6.x,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+4787698fde89,NVIDIA through SM6.x,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.1666666666666667
+4787698fde89,NVIDIA through SM6.x,Xgemv,hardware,4,10 5,10,3,0,True,3.059405940594059
+4787698fde89,NVIDIA through SM6.x,XgemvFastRot,hardware,35,37 19 25,35,4,0,False,1.0
+4787698fde89,NVIDIA through SM6.x,Xdot,fixed,2,1,1,2,0,True,4.238095238095238
+4787698fde89,NVIDIA through SM6.x,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+4787698fde89,NVIDIA through SM6.x,TransposePadMatrix,fixed,0,2,2,2,0,True,1.1666666666666667
+4787698fde89,NVIDIA through SM6.x,Xgemv,fixed,4,5,4,2,0,False,1.0
+4787698fde89,NVIDIA through SM6.x,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+4787698fde89,NVIDIA through SM6.x,Xdot,probes,2,1,1,2,0,True,4.238095238095238
+4787698fde89,NVIDIA through SM6.x,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+4787698fde89,NVIDIA through SM6.x,TransposePadMatrix,probes,0,2,2,2,0,True,1.1666666666666667
+4787698fde89,NVIDIA through SM6.x,Xgemv,probes,4,5,4,2,0,False,1.0
+4787698fde89,NVIDIA through SM6.x,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+4787698fde89,NVIDIA through SM6.x,Xdot,probes_extra,2,1 3,1,3,0,True,4.238095238095238
+4787698fde89,NVIDIA through SM6.x,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+4787698fde89,NVIDIA through SM6.x,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.1666666666666667
+4787698fde89,NVIDIA through SM6.x,Xgemv,probes_extra,4,5 11,11,3,0,True,2.1020408163265305
+4787698fde89,NVIDIA through SM6.x,XgemvFastRot,probes_extra,35,19 37 11,35,4,0,False,1.0
+4787698fde89,NVIDIA through SM6.x,Xdot,fixed_extra,2,1 3,1,3,0,True,4.238095238095238
+4787698fde89,NVIDIA through SM6.x,XdotEpilogue,fixed_extra,2,1 3,2,3,0,False,1.0
+4787698fde89,NVIDIA through SM6.x,TransposePadMatrix,fixed_extra,0,2 1,2,3,0,True,1.1666666666666667
+4787698fde89,NVIDIA through SM6.x,Xgemv,fixed_extra,4,5 10,10,3,0,True,3.059405940594059
+4787698fde89,NVIDIA through SM6.x,XgemvFastRot,fixed_extra,35,19 37 11,35,4,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,Xdot,scratch,2,3 1,2,3,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,XdotEpilogue,scratch,2,0 3 1,2,4,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,TransposePadMatrix,scratch,0,2 5,0,3,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,Xgemv,scratch,4,6 8,6,3,0,True,1.5510204081632653
+7a344cbab8a2,NVIDIA through SM6.x,XgemvFastRot,scratch,35,11 31,31,3,0,True,1.323699421965318
+7a344cbab8a2,NVIDIA through SM6.x,Xdot,grid,2,1 0,2,3,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,XdotEpilogue,grid,2,1 0 3,2,4,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,Xgemv,grid,4,11 1,11,3,0,True,2.125874125874126
+7a344cbab8a2,NVIDIA through SM6.x,XgemvFastRot,grid,35,41 0,0,3,0,True,1.1116504854368934
+7a344cbab8a2,NVIDIA through SM6.x,Xdot,source,2,1 0,2,3,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,Xgemv,source,4,5 10,10,3,0,True,1.9487179487179487
+7a344cbab8a2,NVIDIA through SM6.x,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.323699421965318
+7a344cbab8a2,NVIDIA through SM6.x,Xdot,hardware,2,1 0,2,3,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,Xgemv,hardware,4,10 5,10,3,0,True,1.9487179487179487
+7a344cbab8a2,NVIDIA through SM6.x,XgemvFastRot,hardware,35,37 19 25,37,4,0,True,1.1336633663366336
+7a344cbab8a2,NVIDIA through SM6.x,Xdot,fixed,2,1,2,2,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,TransposePadMatrix,fixed,0,2,0,2,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,Xgemv,fixed,4,5,4,2,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,Xdot,probes,2,1,2,2,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,Xgemv,probes,4,5,4,2,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,Xdot,probes_extra,2,1 0,2,3,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,XdotEpilogue,probes_extra,2,1 0,2,3,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,Xgemv,probes_extra,4,5 10 11,11,4,0,True,2.125874125874126
+7a344cbab8a2,NVIDIA through SM6.x,XgemvFastRot,probes_extra,35,19 37,37,3,0,True,1.1336633663366336
+7a344cbab8a2,NVIDIA through SM6.x,Xdot,fixed_extra,2,1 3,2,3,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,XdotEpilogue,fixed_extra,2,1 3,2,3,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,TransposePadMatrix,fixed_extra,0,2 1,0,3,0,False,1.0
+7a344cbab8a2,NVIDIA through SM6.x,Xgemv,fixed_extra,4,5 10 11,11,4,0,True,2.125874125874126
+7a344cbab8a2,NVIDIA through SM6.x,XgemvFastRot,fixed_extra,35,19 5,35,3,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,Xdot,scratch,2,1 3,1,3,0,True,2.7333333333333334
+e7d7ac0a1ad4,NVIDIA through SM6.x,XdotEpilogue,scratch,2,1 0,2,3,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,TransposePadMatrix,scratch,0,3 4,0,3,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,Xgemv,scratch,4,5 9 1,1,4,0,True,2.3499999999999996
+e7d7ac0a1ad4,NVIDIA through SM6.x,XgemvFastRot,scratch,35,5 3,3,3,0,True,1.3981900452488687
+e7d7ac0a1ad4,NVIDIA through SM6.x,Xdot,grid,2,1 0,1,3,0,True,2.7333333333333334
+e7d7ac0a1ad4,NVIDIA through SM6.x,XdotEpilogue,grid,2,1 0,2,3,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,Xgemv,grid,4,11 1 5,1,4,0,True,2.3499999999999996
+e7d7ac0a1ad4,NVIDIA through SM6.x,XgemvFastRot,grid,35,41 0,0,3,0,True,1.5846153846153845
+e7d7ac0a1ad4,NVIDIA through SM6.x,Xdot,source,2,1 0,1,3,0,True,2.7333333333333334
+e7d7ac0a1ad4,NVIDIA through SM6.x,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,Xgemv,source,4,5 10,10,3,0,True,2.7378640776699026
+e7d7ac0a1ad4,NVIDIA through SM6.x,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.7359550561797754
+e7d7ac0a1ad4,NVIDIA through SM6.x,Xdot,hardware,2,1 0,1,3,0,True,2.7333333333333334
+e7d7ac0a1ad4,NVIDIA through SM6.x,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,Xgemv,hardware,4,10 5,10,3,0,True,2.7378640776699026
+e7d7ac0a1ad4,NVIDIA through SM6.x,XgemvFastRot,hardware,35,37 19 25,37,4,0,True,1.7359550561797754
+e7d7ac0a1ad4,NVIDIA through SM6.x,Xdot,fixed,2,1,1,2,0,True,2.7333333333333334
+e7d7ac0a1ad4,NVIDIA through SM6.x,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,TransposePadMatrix,fixed,0,2,0,2,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,Xgemv,fixed,4,5,4,2,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,Xdot,probes,2,1,1,2,0,True,2.7333333333333334
+e7d7ac0a1ad4,NVIDIA through SM6.x,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,Xgemv,probes,4,5,4,2,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,Xdot,probes_extra,2,1 3,1,3,0,True,2.7333333333333334
+e7d7ac0a1ad4,NVIDIA through SM6.x,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,Xgemv,probes_extra,4,5 10,10,3,0,True,2.7378640776699026
+e7d7ac0a1ad4,NVIDIA through SM6.x,XgemvFastRot,probes_extra,35,19 37 11,37,4,0,True,1.7359550561797754
+e7d7ac0a1ad4,NVIDIA through SM6.x,Xdot,fixed_extra,2,1 3,1,3,0,True,2.7333333333333334
+e7d7ac0a1ad4,NVIDIA through SM6.x,XdotEpilogue,fixed_extra,2,1 3,2,3,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,TransposePadMatrix,fixed_extra,0,2 1,0,3,0,False,1.0
+e7d7ac0a1ad4,NVIDIA through SM6.x,Xgemv,fixed_extra,4,5 10 11,10,4,0,True,2.7378640776699026
+e7d7ac0a1ad4,NVIDIA through SM6.x,XgemvFastRot,fixed_extra,35,19 37,37,3,0,True,1.7359550561797754
+bc034f9cdbed,Qualcomm,Xdot,scratch,2,1 0 3,3,4,0,True,1.4527027027027026
+bc034f9cdbed,Qualcomm,XdotEpilogue,scratch,2,0 1,0,3,0,True,1.1590909090909092
+bc034f9cdbed,Qualcomm,TransposePadMatrix,scratch,0,3 2,2,3,0,True,1.1494623655913978
+bc034f9cdbed,Qualcomm,Xgemv,scratch,4,9 11,11,3,0,True,2.682162162162162
+bc034f9cdbed,Qualcomm,XgemvFastRot,scratch,35,3 27,3,3,0,True,1.3122529644268774
+bc034f9cdbed,Qualcomm,Xdot,grid,2,1 0 3,3,4,0,True,1.4527027027027026
+bc034f9cdbed,Qualcomm,XdotEpilogue,grid,2,1 0,0,3,0,True,1.1590909090909092
+bc034f9cdbed,Qualcomm,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.1494623655913978
+bc034f9cdbed,Qualcomm,Xgemv,grid,4,11 1,11,3,0,True,2.682162162162162
+bc034f9cdbed,Qualcomm,XgemvFastRot,grid,35,41 0,35,3,0,False,1.0
+bc034f9cdbed,Qualcomm,Xdot,source,2,1 0,1,3,0,True,1.3125763125763126
+bc034f9cdbed,Qualcomm,XdotEpilogue,source,2,1 0,0,3,0,True,1.1590909090909092
+bc034f9cdbed,Qualcomm,TransposePadMatrix,source,0,1 2,2,3,0,True,1.1494623655913978
+bc034f9cdbed,Qualcomm,Xgemv,source,4,5 10,5,3,0,True,2.0972104818258663
+bc034f9cdbed,Qualcomm,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.0452577725305
+bc034f9cdbed,Qualcomm,Xdot,hardware,2,1 0,1,3,0,True,1.3125763125763126
+bc034f9cdbed,Qualcomm,XdotEpilogue,hardware,2,1 0,0,3,0,True,1.1590909090909092
+bc034f9cdbed,Qualcomm,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.1494623655913978
+bc034f9cdbed,Qualcomm,Xgemv,hardware,4,5 10 11,11,4,0,True,2.682162162162162
+bc034f9cdbed,Qualcomm,XgemvFastRot,hardware,35,37 19,35,3,0,False,1.0
+bc034f9cdbed,Qualcomm,Xdot,fixed,2,1,1,2,0,True,1.3125763125763126
+bc034f9cdbed,Qualcomm,XdotEpilogue,fixed,2,1,1,2,0,True,1.0851063829787233
+bc034f9cdbed,Qualcomm,TransposePadMatrix,fixed,0,2,2,2,0,True,1.1494623655913978
+bc034f9cdbed,Qualcomm,Xgemv,fixed,4,5,5,2,0,True,2.0972104818258663
+bc034f9cdbed,Qualcomm,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+bc034f9cdbed,Qualcomm,Xdot,probes,2,1,1,2,0,True,1.3125763125763126
+bc034f9cdbed,Qualcomm,XdotEpilogue,probes,2,1,1,2,0,True,1.0851063829787233
+bc034f9cdbed,Qualcomm,TransposePadMatrix,probes,0,2,2,2,0,True,1.1494623655913978
+bc034f9cdbed,Qualcomm,Xgemv,probes,4,5,5,2,0,True,2.0972104818258663
+bc034f9cdbed,Qualcomm,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+bc034f9cdbed,Qualcomm,Xdot,probes_extra,2,1 0,1,3,0,True,1.3125763125763126
+bc034f9cdbed,Qualcomm,XdotEpilogue,probes_extra,2,1 0,0,3,0,True,1.1590909090909092
+bc034f9cdbed,Qualcomm,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.1494623655913978
+bc034f9cdbed,Qualcomm,Xgemv,probes_extra,4,5 10,5,3,0,True,2.0972104818258663
+bc034f9cdbed,Qualcomm,XgemvFastRot,probes_extra,35,19 37 4,35,4,0,False,1.0
+bc034f9cdbed,Qualcomm,Xdot,fixed_extra,2,1 0,1,3,0,True,1.3125763125763126
+bc034f9cdbed,Qualcomm,XdotEpilogue,fixed_extra,2,1 0,0,3,0,True,1.1590909090909092
+bc034f9cdbed,Qualcomm,TransposePadMatrix,fixed_extra,0,2 1,2,3,0,True,1.1494623655913978
+bc034f9cdbed,Qualcomm,Xgemv,fixed_extra,4,5 10 11,11,4,0,True,2.682162162162162
+bc034f9cdbed,Qualcomm,XgemvFastRot,fixed_extra,35,19 37,35,3,0,False,1.0
+ee15ea21b658,Qualcomm,Xdot,scratch,2,0 3,2,3,0,False,1.0
+ee15ea21b658,Qualcomm,XdotEpilogue,scratch,2,0 1,1,3,0,True,1.032258064516129
+ee15ea21b658,Qualcomm,TransposePadMatrix,scratch,0,1 2,2,3,0,True,1.0302593659942363
+ee15ea21b658,Qualcomm,Xgemv,scratch,4,11 8,11,3,0,True,1.874493927125506
+ee15ea21b658,Qualcomm,XgemvFastRot,scratch,35,28 6 13,13,4,0,True,1.1581805838424981
+ee15ea21b658,Qualcomm,Xdot,grid,2,1 0,1,3,0,True,1.0368589743589745
+ee15ea21b658,Qualcomm,XdotEpilogue,grid,2,1 0,1,3,0,True,1.032258064516129
+ee15ea21b658,Qualcomm,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.0302593659942363
+ee15ea21b658,Qualcomm,Xgemv,grid,4,11 1,1,3,0,True,2.433639947437582
+ee15ea21b658,Qualcomm,XgemvFastRot,grid,35,41 0 19,35,4,0,False,1.0
+ee15ea21b658,Qualcomm,Xdot,source,2,1 0,1,3,0,True,1.0368589743589745
+ee15ea21b658,Qualcomm,XdotEpilogue,source,2,1 0,1,3,0,True,1.032258064516129
+ee15ea21b658,Qualcomm,TransposePadMatrix,source,0,1 2,2,3,0,True,1.0302593659942363
+ee15ea21b658,Qualcomm,Xgemv,source,4,5 10,10,3,0,True,1.9956896551724137
+ee15ea21b658,Qualcomm,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.2731343283582088
+ee15ea21b658,Qualcomm,Xdot,hardware,2,1 0,1,3,0,True,1.0368589743589745
+ee15ea21b658,Qualcomm,XdotEpilogue,hardware,2,1 0,1,3,0,True,1.032258064516129
+ee15ea21b658,Qualcomm,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.0302593659942363
+ee15ea21b658,Qualcomm,Xgemv,hardware,4,5 10 11,10,4,0,True,1.9956896551724137
+ee15ea21b658,Qualcomm,XgemvFastRot,hardware,35,37 19,35,3,0,False,1.0
+ee15ea21b658,Qualcomm,Xdot,fixed,2,1,1,2,0,True,1.0368589743589745
+ee15ea21b658,Qualcomm,XdotEpilogue,fixed,2,1,1,2,0,True,1.032258064516129
+ee15ea21b658,Qualcomm,TransposePadMatrix,fixed,0,2,2,2,0,True,1.0302593659942363
+ee15ea21b658,Qualcomm,Xgemv,fixed,4,5,5,2,0,True,1.2297476759628154
+ee15ea21b658,Qualcomm,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+ee15ea21b658,Qualcomm,Xdot,probes,2,1,1,2,0,True,1.0368589743589745
+ee15ea21b658,Qualcomm,XdotEpilogue,probes,2,1,1,2,0,True,1.032258064516129
+ee15ea21b658,Qualcomm,TransposePadMatrix,probes,0,2,2,2,0,True,1.0302593659942363
+ee15ea21b658,Qualcomm,Xgemv,probes,4,5,5,2,0,True,1.2297476759628154
+ee15ea21b658,Qualcomm,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+ee15ea21b658,Qualcomm,Xdot,probes_extra,2,1 0,1,3,0,True,1.0368589743589745
+ee15ea21b658,Qualcomm,XdotEpilogue,probes_extra,2,1 0,1,3,0,True,1.032258064516129
+ee15ea21b658,Qualcomm,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.0302593659942363
+ee15ea21b658,Qualcomm,Xgemv,probes_extra,4,5 10 11,10,4,0,True,1.9956896551724137
+ee15ea21b658,Qualcomm,XgemvFastRot,probes_extra,35,19 37,35,3,0,False,1.0
+ee15ea21b658,Qualcomm,Xdot,fixed_extra,2,1 0,1,3,0,True,1.0368589743589745
+ee15ea21b658,Qualcomm,XdotEpilogue,fixed_extra,2,1 0,1,3,0,True,1.032258064516129
+ee15ea21b658,Qualcomm,TransposePadMatrix,fixed_extra,0,2 1,2,3,0,True,1.0302593659942363
+ee15ea21b658,Qualcomm,Xgemv,fixed_extra,4,5 10 11,10,4,0,True,1.9956896551724137
+ee15ea21b658,Qualcomm,XgemvFastRot,fixed_extra,35,19 37,35,3,0,False,1.0
+0db6a1c5e904,Qualcomm,Xdot,scratch,2,1 3,3,3,0,True,1.0648148148148149
+0db6a1c5e904,Qualcomm,XdotEpilogue,scratch,2,3 1 0,3,4,0,True,1.076923076923077
+0db6a1c5e904,Qualcomm,TransposePadMatrix,scratch,0,3 4,4,3,0,True,1.0855978260869565
+0db6a1c5e904,Qualcomm,Xgemv,scratch,4,6 3,3,3,0,True,2.336380255941499
+0db6a1c5e904,Qualcomm,XgemvFastRot,scratch,35,38 24,35,3,0,False,1.0
+0db6a1c5e904,Qualcomm,Xdot,grid,2,1 0,2,3,0,False,1.0
+0db6a1c5e904,Qualcomm,XdotEpilogue,grid,2,1 0 3,3,4,0,True,1.076923076923077
+0db6a1c5e904,Qualcomm,TransposePadMatrix,grid,0,2 1,2,3,0,True,1.030967741935484
+0db6a1c5e904,Qualcomm,Xgemv,grid,4,11 1,1,3,0,True,2.319419237749546
+0db6a1c5e904,Qualcomm,XgemvFastRot,grid,35,41 0,35,3,0,False,1.0
+0db6a1c5e904,Qualcomm,Xdot,source,2,1 0,2,3,0,False,1.0
+0db6a1c5e904,Qualcomm,XdotEpilogue,source,2,1 0,1,3,0,True,1.037037037037037
+0db6a1c5e904,Qualcomm,TransposePadMatrix,source,0,1 2,2,3,0,True,1.030967741935484
+0db6a1c5e904,Qualcomm,Xgemv,source,4,5 10,10,3,0,True,2.184615384615385
+0db6a1c5e904,Qualcomm,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.0766694146743612
+0db6a1c5e904,Qualcomm,Xdot,hardware,2,1 0,2,3,0,False,1.0
+0db6a1c5e904,Qualcomm,XdotEpilogue,hardware,2,1 0,1,3,0,True,1.037037037037037
+0db6a1c5e904,Qualcomm,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.030967741935484
+0db6a1c5e904,Qualcomm,Xgemv,hardware,4,5 10 11,10,4,0,True,2.184615384615385
+0db6a1c5e904,Qualcomm,XgemvFastRot,hardware,35,37 19,35,3,0,False,1.0
+0db6a1c5e904,Qualcomm,Xdot,fixed,2,1,2,2,0,False,1.0
+0db6a1c5e904,Qualcomm,XdotEpilogue,fixed,2,1,1,2,0,True,1.037037037037037
+0db6a1c5e904,Qualcomm,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+0db6a1c5e904,Qualcomm,Xgemv,fixed,4,5,4,2,0,False,1.0
+0db6a1c5e904,Qualcomm,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+0db6a1c5e904,Qualcomm,Xdot,probes,2,1,2,2,0,False,1.0
+0db6a1c5e904,Qualcomm,XdotEpilogue,probes,2,1,1,2,0,True,1.037037037037037
+0db6a1c5e904,Qualcomm,TransposePadMatrix,probes,0,2,2,2,0,True,1.030967741935484
+0db6a1c5e904,Qualcomm,Xgemv,probes,4,5,4,2,0,False,1.0
+0db6a1c5e904,Qualcomm,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+0db6a1c5e904,Qualcomm,Xdot,probes_extra,2,1 3,3,3,0,True,1.0648148148148149
+0db6a1c5e904,Qualcomm,XdotEpilogue,probes_extra,2,1 3,3,3,0,True,1.076923076923077
+0db6a1c5e904,Qualcomm,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.030967741935484
+0db6a1c5e904,Qualcomm,Xgemv,probes_extra,4,5 10 11,10,4,0,True,2.184615384615385
+0db6a1c5e904,Qualcomm,XgemvFastRot,probes_extra,35,19 37,35,3,0,False,1.0
+0db6a1c5e904,Qualcomm,Xdot,fixed_extra,2,1 0,2,3,0,False,1.0
+0db6a1c5e904,Qualcomm,XdotEpilogue,fixed_extra,2,1 0,1,3,0,True,1.037037037037037
+0db6a1c5e904,Qualcomm,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,1.030967741935484
+0db6a1c5e904,Qualcomm,Xgemv,fixed_extra,4,5 10 11,10,4,0,True,2.184615384615385
+0db6a1c5e904,Qualcomm,XgemvFastRot,fixed_extra,35,19 5,35,3,0,False,1.0
+4fd8c13771aa,Qualcomm,Xdot,scratch,2,1 0,1,3,0,True,1.119876256767208
+4fd8c13771aa,Qualcomm,XdotEpilogue,scratch,2,1 0,0,3,0,True,1.3132530120481927
+4fd8c13771aa,Qualcomm,TransposePadMatrix,scratch,0,3 1 5,3,4,0,True,1.0512820512820513
+4fd8c13771aa,Qualcomm,Xgemv,scratch,4,8 11,11,3,0,True,2.52972972972973
+4fd8c13771aa,Qualcomm,XgemvFastRot,scratch,35,14 0,35,3,0,False,1.0
+4fd8c13771aa,Qualcomm,Xdot,grid,2,1 0,1,3,0,True,1.119876256767208
+4fd8c13771aa,Qualcomm,XdotEpilogue,grid,2,1 0,0,3,0,True,1.3132530120481927
+4fd8c13771aa,Qualcomm,TransposePadMatrix,grid,0,2 1 3,2,4,0,True,1.1216702663786897
+4fd8c13771aa,Qualcomm,Xgemv,grid,4,11 1,11,3,0,True,2.52972972972973
+4fd8c13771aa,Qualcomm,XgemvFastRot,grid,35,41 0,35,3,0,False,1.0
+4fd8c13771aa,Qualcomm,Xdot,source,2,1 0,1,3,0,True,1.119876256767208
+4fd8c13771aa,Qualcomm,XdotEpilogue,source,2,1 0,0,3,0,True,1.3132530120481927
+4fd8c13771aa,Qualcomm,TransposePadMatrix,source,0,1 2,2,3,0,True,1.1216702663786897
+4fd8c13771aa,Qualcomm,Xgemv,source,4,5 10,5,3,0,True,2.1296928327645053
+4fd8c13771aa,Qualcomm,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.294482533463924
+4fd8c13771aa,Qualcomm,Xdot,hardware,2,1 0,1,3,0,True,1.119876256767208
+4fd8c13771aa,Qualcomm,XdotEpilogue,hardware,2,1 0,0,3,0,True,1.3132530120481927
+4fd8c13771aa,Qualcomm,TransposePadMatrix,hardware,0,1 2,2,3,0,True,1.1216702663786897
+4fd8c13771aa,Qualcomm,Xgemv,hardware,4,5 10 11,11,4,0,True,2.52972972972973
+4fd8c13771aa,Qualcomm,XgemvFastRot,hardware,35,37 19,35,3,0,False,1.0
+4fd8c13771aa,Qualcomm,Xdot,fixed,2,1,1,2,0,True,1.119876256767208
+4fd8c13771aa,Qualcomm,XdotEpilogue,fixed,2,1,1,2,0,True,1.2247191011235956
+4fd8c13771aa,Qualcomm,TransposePadMatrix,fixed,0,2,2,2,0,True,1.1216702663786897
+4fd8c13771aa,Qualcomm,Xgemv,fixed,4,5,5,2,0,True,2.1296928327645053
+4fd8c13771aa,Qualcomm,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+4fd8c13771aa,Qualcomm,Xdot,probes,2,1,1,2,0,True,1.119876256767208
+4fd8c13771aa,Qualcomm,XdotEpilogue,probes,2,1,1,2,0,True,1.2247191011235956
+4fd8c13771aa,Qualcomm,TransposePadMatrix,probes,0,2,2,2,0,True,1.1216702663786897
+4fd8c13771aa,Qualcomm,Xgemv,probes,4,5,5,2,0,True,2.1296928327645053
+4fd8c13771aa,Qualcomm,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+4fd8c13771aa,Qualcomm,Xdot,probes_extra,2,1 0,1,3,0,True,1.119876256767208
+4fd8c13771aa,Qualcomm,XdotEpilogue,probes_extra,2,1 0,0,3,0,True,1.3132530120481927
+4fd8c13771aa,Qualcomm,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,1.1216702663786897
+4fd8c13771aa,Qualcomm,Xgemv,probes_extra,4,5 10 11,11,4,0,True,2.52972972972973
+4fd8c13771aa,Qualcomm,XgemvFastRot,probes_extra,35,19 37,35,3,0,False,1.0
+4fd8c13771aa,Qualcomm,Xdot,fixed_extra,2,1 0,1,3,0,True,1.119876256767208
+4fd8c13771aa,Qualcomm,XdotEpilogue,fixed_extra,2,1 0,0,3,0,True,1.3132530120481927
+4fd8c13771aa,Qualcomm,TransposePadMatrix,fixed_extra,0,2 1,2,3,0,True,1.1216702663786897
+4fd8c13771aa,Qualcomm,Xgemv,fixed_extra,4,5 10 11,11,4,0,True,2.52972972972973
+4fd8c13771aa,Qualcomm,XgemvFastRot,fixed_extra,35,19 37,35,3,0,False,1.0
+0f75b81818a4,Qualcomm,Xdot,scratch,2,1 0,1,3,0,True,1.1033925686591277
+0f75b81818a4,Qualcomm,XdotEpilogue,scratch,2,0 3,0,3,0,True,1.2280701754385965
+0f75b81818a4,Qualcomm,TransposePadMatrix,scratch,0,3 5 1,0,4,0,False,1.0
+0f75b81818a4,Qualcomm,Xgemv,scratch,4,11 6,11,3,0,True,1.0929741151611199
+0f75b81818a4,Qualcomm,XgemvFastRot,scratch,35,34 15,35,3,0,False,1.0
+0f75b81818a4,Qualcomm,Xdot,grid,2,1 0,1,3,0,True,1.1033925686591277
+0f75b81818a4,Qualcomm,XdotEpilogue,grid,2,1 0,0,3,0,True,1.2280701754385965
+0f75b81818a4,Qualcomm,TransposePadMatrix,grid,0,2 1 3,0,4,0,False,1.0
+0f75b81818a4,Qualcomm,Xgemv,grid,4,11 1,1,3,0,True,1.2308149910767399
+0f75b81818a4,Qualcomm,XgemvFastRot,grid,35,41 0,0,3,0,True,1.0731452455590387
+0f75b81818a4,Qualcomm,Xdot,source,2,1 0,1,3,0,True,1.1033925686591277
+0f75b81818a4,Qualcomm,XdotEpilogue,source,2,1 0,0,3,0,True,1.2280701754385965
+0f75b81818a4,Qualcomm,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+0f75b81818a4,Qualcomm,Xgemv,source,4,5 10,10,3,0,True,1.1591036414565827
+0f75b81818a4,Qualcomm,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.1951124903025603
+0f75b81818a4,Qualcomm,Xdot,hardware,2,1 0,1,3,0,True,1.1033925686591277
+0f75b81818a4,Qualcomm,XdotEpilogue,hardware,2,1 0,0,3,0,True,1.2280701754385965
+0f75b81818a4,Qualcomm,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+0f75b81818a4,Qualcomm,Xgemv,hardware,4,5 10 11,10,4,0,True,1.1591036414565827
+0f75b81818a4,Qualcomm,XgemvFastRot,hardware,35,37 19,35,3,0,False,1.0
+0f75b81818a4,Qualcomm,Xdot,fixed,2,1,1,2,0,True,1.1033925686591277
+0f75b81818a4,Qualcomm,XdotEpilogue,fixed,2,1,1,2,0,True,1.076923076923077
+0f75b81818a4,Qualcomm,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+0f75b81818a4,Qualcomm,Xgemv,fixed,4,5,4,2,0,False,1.0
+0f75b81818a4,Qualcomm,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+0f75b81818a4,Qualcomm,Xdot,probes,2,1,1,2,0,True,1.1033925686591277
+0f75b81818a4,Qualcomm,XdotEpilogue,probes,2,1,1,2,0,True,1.076923076923077
+0f75b81818a4,Qualcomm,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+0f75b81818a4,Qualcomm,Xgemv,probes,4,5,4,2,0,False,1.0
+0f75b81818a4,Qualcomm,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+0f75b81818a4,Qualcomm,Xdot,probes_extra,2,1 3,1,3,0,True,1.1033925686591277
+0f75b81818a4,Qualcomm,XdotEpilogue,probes_extra,2,1 3,1,3,0,True,1.076923076923077
+0f75b81818a4,Qualcomm,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+0f75b81818a4,Qualcomm,Xgemv,probes_extra,4,5 10 11,10,4,0,True,1.1591036414565827
+0f75b81818a4,Qualcomm,XgemvFastRot,probes_extra,35,19 37,35,3,0,False,1.0
+0f75b81818a4,Qualcomm,Xdot,fixed_extra,2,1 0,1,3,0,True,1.1033925686591277
+0f75b81818a4,Qualcomm,XdotEpilogue,fixed_extra,2,1 0,0,3,0,True,1.2280701754385965
+0f75b81818a4,Qualcomm,TransposePadMatrix,fixed_extra,0,1 2,0,3,0,False,1.0
+0f75b81818a4,Qualcomm,Xgemv,fixed_extra,4,5 10 11,10,4,0,True,1.1591036414565827
+0f75b81818a4,Qualcomm,XgemvFastRot,fixed_extra,35,19 37,35,3,0,False,1.0
+5054d4537b4b,Qualcomm,Xdot,scratch,2,3 1 0,2,4,0,False,1.0
+5054d4537b4b,Qualcomm,XdotEpilogue,scratch,2,0 1,0,3,0,True,1.2185792349726776
+5054d4537b4b,Qualcomm,TransposePadMatrix,scratch,0,2 1,1,3,0,True,1.2471337579617834
+5054d4537b4b,Qualcomm,Xgemv,scratch,4,3 10,10,3,0,True,3.2573099415204676
+5054d4537b4b,Qualcomm,XgemvFastRot,scratch,35,12 28,12,3,0,True,1.263446215139442
+5054d4537b4b,Qualcomm,Xdot,grid,2,1 0 3,2,4,0,False,1.0
+5054d4537b4b,Qualcomm,XdotEpilogue,grid,2,1 0,0,3,0,True,1.2185792349726776
+5054d4537b4b,Qualcomm,TransposePadMatrix,grid,0,2 1,1,3,0,True,1.2471337579617834
+5054d4537b4b,Qualcomm,Xgemv,grid,4,11 1,1,3,0,True,4.02373581011352
+5054d4537b4b,Qualcomm,XgemvFastRot,grid,35,41 0,0,3,0,True,1.2596822244289971
+5054d4537b4b,Qualcomm,Xdot,source,2,1 0,2,3,0,False,1.0
+5054d4537b4b,Qualcomm,XdotEpilogue,source,2,1 0,0,3,0,True,1.2185792349726776
+5054d4537b4b,Qualcomm,TransposePadMatrix,source,0,1 2,1,3,0,True,1.2471337579617834
+5054d4537b4b,Qualcomm,Xgemv,source,4,5 10,10,3,0,True,3.2573099415204676
+5054d4537b4b,Qualcomm,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.349468085106383
+5054d4537b4b,Qualcomm,Xdot,hardware,2,1 0,2,3,0,False,1.0
+5054d4537b4b,Qualcomm,XdotEpilogue,hardware,2,1 0,0,3,0,True,1.2185792349726776
+5054d4537b4b,Qualcomm,TransposePadMatrix,hardware,0,1 2,1,3,0,True,1.2471337579617834
+5054d4537b4b,Qualcomm,Xgemv,hardware,4,5 10 11,10,4,0,True,3.2573099415204676
+5054d4537b4b,Qualcomm,XgemvFastRot,hardware,35,37 19,37,3,0,True,1.2800201816347123
+5054d4537b4b,Qualcomm,Xdot,fixed,2,1,2,2,0,False,1.0
+5054d4537b4b,Qualcomm,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+5054d4537b4b,Qualcomm,TransposePadMatrix,fixed,0,2,0,2,0,False,1.0
+5054d4537b4b,Qualcomm,Xgemv,fixed,4,5,5,2,0,True,1.1220143884892086
+5054d4537b4b,Qualcomm,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+5054d4537b4b,Qualcomm,Xdot,probes,2,1,2,2,0,False,1.0
+5054d4537b4b,Qualcomm,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+5054d4537b4b,Qualcomm,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+5054d4537b4b,Qualcomm,Xgemv,probes,4,5,5,2,0,True,1.1220143884892086
+5054d4537b4b,Qualcomm,XgemvFastRot,probes,35,11,35,2,0,False,1.0
+5054d4537b4b,Qualcomm,Xdot,probes_extra,2,1 3,2,3,0,False,1.0
+5054d4537b4b,Qualcomm,XdotEpilogue,probes_extra,2,1 3,2,3,0,False,1.0
+5054d4537b4b,Qualcomm,TransposePadMatrix,probes_extra,0,2 1,1,3,0,True,1.2471337579617834
+5054d4537b4b,Qualcomm,Xgemv,probes_extra,4,5 11,11,3,0,True,1.9984623270117887
+5054d4537b4b,Qualcomm,XgemvFastRot,probes_extra,35,11 0 19,0,4,0,True,1.2596822244289971
+5054d4537b4b,Qualcomm,Xdot,fixed_extra,2,1 3,2,3,0,False,1.0
+5054d4537b4b,Qualcomm,XdotEpilogue,fixed_extra,2,1 3,2,3,0,False,1.0
+5054d4537b4b,Qualcomm,TransposePadMatrix,fixed_extra,0,2 1,1,3,0,True,1.2471337579617834
+5054d4537b4b,Qualcomm,Xgemv,fixed_extra,4,5 6,6,3,0,True,3.554238833181404
+5054d4537b4b,Qualcomm,XgemvFastRot,fixed_extra,35,19 4 0,0,4,0,True,1.2596822244289971
+96e77c5b9379,Qualcomm,Xdot,scratch,2,0 3,3,3,0,True,1.6717363751584282
+96e77c5b9379,Qualcomm,XdotEpilogue,scratch,2,1 3,1,3,0,True,2.2857142857142856
+96e77c5b9379,Qualcomm,TransposePadMatrix,scratch,0,1 3,0,3,0,False,1.0
+96e77c5b9379,Qualcomm,Xgemv,scratch,4,10 0,10,3,0,True,1.0955223880597014
+96e77c5b9379,Qualcomm,XgemvFastRot,scratch,35,17 15 6,35,4,0,False,1.0
+96e77c5b9379,Qualcomm,Xdot,grid,2,1 0,0,3,0,True,1.3528205128205129
+96e77c5b9379,Qualcomm,XdotEpilogue,grid,2,1 0,1,3,0,True,2.2857142857142856
+96e77c5b9379,Qualcomm,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+96e77c5b9379,Qualcomm,Xgemv,grid,4,11 1,11,3,0,True,1.0963405526512322
+96e77c5b9379,Qualcomm,XgemvFastRot,grid,35,41 0 19,35,4,0,False,1.0
+96e77c5b9379,Qualcomm,Xdot,source,2,1 0,0,3,0,True,1.3528205128205129
+96e77c5b9379,Qualcomm,XdotEpilogue,source,2,1 0,1,3,0,True,2.2857142857142856
+96e77c5b9379,Qualcomm,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+96e77c5b9379,Qualcomm,Xgemv,source,4,5 10,10,3,0,True,1.0955223880597014
+96e77c5b9379,Qualcomm,XgemvFastRot,source,35,37 19 31,31,4,0,True,1.1246177370030581
+96e77c5b9379,Qualcomm,Xdot,hardware,2,1 0,0,3,0,True,1.3528205128205129
+96e77c5b9379,Qualcomm,XdotEpilogue,hardware,2,1 0,1,3,0,True,2.2857142857142856
+96e77c5b9379,Qualcomm,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+96e77c5b9379,Qualcomm,Xgemv,hardware,4,5 10 11,11,4,0,True,1.0963405526512322
+96e77c5b9379,Qualcomm,XgemvFastRot,hardware,35,37 19,35,3,0,False,1.0
+96e77c5b9379,Qualcomm,Xdot,fixed,2,1,2,2,0,False,1.0
+96e77c5b9379,Qualcomm,XdotEpilogue,fixed,2,1,1,2,0,True,2.2857142857142856
+96e77c5b9379,Qualcomm,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+96e77c5b9379,Qualcomm,Xgemv,fixed,4,5,4,2,0,False,1.0
+96e77c5b9379,Qualcomm,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+96e77c5b9379,Qualcomm,Xdot,probes,2,1,2,2,0,False,1.0
+96e77c5b9379,Qualcomm,XdotEpilogue,probes,2,1,1,2,0,True,2.2857142857142856
+96e77c5b9379,Qualcomm,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+96e77c5b9379,Qualcomm,Xgemv,probes,4,5,4,2,0,False,1.0
+96e77c5b9379,Qualcomm,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+96e77c5b9379,Qualcomm,Xdot,probes_extra,2,1 3,3,3,0,True,1.6717363751584282
+96e77c5b9379,Qualcomm,XdotEpilogue,probes_extra,2,1 3,1,3,0,True,2.2857142857142856
+96e77c5b9379,Qualcomm,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+96e77c5b9379,Qualcomm,Xgemv,probes_extra,4,5 11,11,3,0,True,1.0963405526512322
+96e77c5b9379,Qualcomm,XgemvFastRot,probes_extra,35,19 37 11,35,4,0,False,1.0
+96e77c5b9379,Qualcomm,Xdot,fixed_extra,2,1 0,0,3,0,True,1.3528205128205129
+96e77c5b9379,Qualcomm,XdotEpilogue,fixed_extra,2,1 0,1,3,0,True,2.2857142857142856
+96e77c5b9379,Qualcomm,TransposePadMatrix,fixed_extra,0,1 2,0,3,0,False,1.0
+96e77c5b9379,Qualcomm,Xgemv,fixed_extra,4,5 10 11,11,4,0,True,1.0963405526512322
+96e77c5b9379,Qualcomm,XgemvFastRot,fixed_extra,35,19 37,35,3,0,False,1.0
+dcfb7fd5790c,Qualcomm,Xdot,scratch,2,1 3,3,3,0,True,1.4921722113502933
+dcfb7fd5790c,Qualcomm,XdotEpilogue,scratch,2,1 3,2,3,0,False,1.0
+dcfb7fd5790c,Qualcomm,TransposePadMatrix,scratch,0,3 4 1,4,4,0,True,3.2789783889980355
+dcfb7fd5790c,Qualcomm,Xgemv,scratch,4,2 1,1,3,0,True,4.431338028169014
+dcfb7fd5790c,Qualcomm,XgemvFastRot,scratch,35,21 19,21,3,0,True,1.124537607891492
+dcfb7fd5790c,Qualcomm,Xdot,grid,2,1 0,1,3,0,True,1.1163982430453878
+dcfb7fd5790c,Qualcomm,XdotEpilogue,grid,2,1 0,0,3,0,True,1.0464135021097047
+dcfb7fd5790c,Qualcomm,TransposePadMatrix,grid,0,2 1 3,2,4,0,True,3.5815450643776825
+dcfb7fd5790c,Qualcomm,Xgemv,grid,4,11 1,11,3,0,True,4.502683363148479
+dcfb7fd5790c,Qualcomm,XgemvFastRot,grid,35,41 0,0,3,0,True,1.1464487743557512
+dcfb7fd5790c,Qualcomm,Xdot,source,2,1 0,1,3,0,True,1.1163982430453878
+dcfb7fd5790c,Qualcomm,XdotEpilogue,source,2,1 0,0,3,0,True,1.0464135021097047
+dcfb7fd5790c,Qualcomm,TransposePadMatrix,source,0,1 2,2,3,0,True,3.5815450643776825
+dcfb7fd5790c,Qualcomm,Xgemv,source,4,5 10,10,3,0,True,3.351531291611185
+dcfb7fd5790c,Qualcomm,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.1722365038560412
+dcfb7fd5790c,Qualcomm,Xdot,hardware,2,1 0,1,3,0,True,1.1163982430453878
+dcfb7fd5790c,Qualcomm,XdotEpilogue,hardware,2,1 0,0,3,0,True,1.0464135021097047
+dcfb7fd5790c,Qualcomm,TransposePadMatrix,hardware,0,1 2,2,3,0,True,3.5815450643776825
+dcfb7fd5790c,Qualcomm,Xgemv,hardware,4,5 10 11,11,4,0,True,4.502683363148479
+dcfb7fd5790c,Qualcomm,XgemvFastRot,hardware,35,37 19,37,3,0,True,1.1722365038560412
+dcfb7fd5790c,Qualcomm,Xdot,fixed,2,1,1,2,0,True,1.1163982430453878
+dcfb7fd5790c,Qualcomm,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+dcfb7fd5790c,Qualcomm,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+dcfb7fd5790c,Qualcomm,Xgemv,fixed,4,2,2,2,0,True,4.119476268412439
+dcfb7fd5790c,Qualcomm,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+dcfb7fd5790c,Qualcomm,Xdot,probes,2,1,1,2,0,True,1.1163982430453878
+dcfb7fd5790c,Qualcomm,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+dcfb7fd5790c,Qualcomm,TransposePadMatrix,probes,0,2,2,2,0,True,3.5815450643776825
+dcfb7fd5790c,Qualcomm,Xgemv,probes,4,5,5,2,0,True,3.174022698612862
+dcfb7fd5790c,Qualcomm,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+dcfb7fd5790c,Qualcomm,Xdot,probes_extra,2,1 0,1,3,0,True,1.1163982430453878
+dcfb7fd5790c,Qualcomm,XdotEpilogue,probes_extra,2,1 0,0,3,0,True,1.0464135021097047
+dcfb7fd5790c,Qualcomm,TransposePadMatrix,probes_extra,0,2 1,2,3,0,True,3.5815450643776825
+dcfb7fd5790c,Qualcomm,Xgemv,probes_extra,4,5 11 10,11,4,0,True,4.502683363148479
+dcfb7fd5790c,Qualcomm,XgemvFastRot,probes_extra,35,19 37,37,3,0,True,1.1722365038560412
+dcfb7fd5790c,Qualcomm,Xdot,fixed_extra,2,1 0,1,3,0,True,1.1163982430453878
+dcfb7fd5790c,Qualcomm,XdotEpilogue,fixed_extra,2,1 0,0,3,0,True,1.0464135021097047
+dcfb7fd5790c,Qualcomm,TransposePadMatrix,fixed_extra,0,1 2,2,3,0,True,3.5815450643776825
+dcfb7fd5790c,Qualcomm,Xgemv,fixed_extra,4,2 10 8,2,4,0,True,4.119476268412439
+dcfb7fd5790c,Qualcomm,XgemvFastRot,fixed_extra,35,19 5,5,3,0,True,1.308464849354376
+f5181f3e20f3,Qualcomm,Xdot,scratch,2,1 3,1,3,0,True,1.0994263862332694
+f5181f3e20f3,Qualcomm,XdotEpilogue,scratch,2,0 1 3,2,4,0,False,1.0
+f5181f3e20f3,Qualcomm,TransposePadMatrix,scratch,0,4 3,4,3,0,True,1.2937853107344635
+f5181f3e20f3,Qualcomm,Xgemv,scratch,4,7 1,1,3,0,True,5.4200426439232405
+f5181f3e20f3,Qualcomm,XgemvFastRot,scratch,35,7 18,18,3,0,True,1.5259467040673214
+f5181f3e20f3,Qualcomm,Xdot,grid,2,1 0,1,3,0,True,1.0994263862332694
+f5181f3e20f3,Qualcomm,XdotEpilogue,grid,2,1 0 3,2,4,0,False,1.0
+f5181f3e20f3,Qualcomm,TransposePadMatrix,grid,0,2 1,1,3,0,True,1.2617079889807163
+f5181f3e20f3,Qualcomm,Xgemv,grid,4,11 1,11,3,0,True,5.51409978308026
+f5181f3e20f3,Qualcomm,XgemvFastRot,grid,35,41 0,0,3,0,True,1.807308970099668
+f5181f3e20f3,Qualcomm,Xdot,source,2,1 0,1,3,0,True,1.0994263862332694
+f5181f3e20f3,Qualcomm,XdotEpilogue,source,2,1 0,2,3,0,False,1.0
+f5181f3e20f3,Qualcomm,TransposePadMatrix,source,0,1 2,1,3,0,True,1.2617079889807163
+f5181f3e20f3,Qualcomm,Xgemv,source,4,5 10,5,3,0,True,3.7382352941176467
+f5181f3e20f3,Qualcomm,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.500689655172414
+f5181f3e20f3,Qualcomm,Xdot,hardware,2,1 0,1,3,0,True,1.0994263862332694
+f5181f3e20f3,Qualcomm,XdotEpilogue,hardware,2,1 0,2,3,0,False,1.0
+f5181f3e20f3,Qualcomm,TransposePadMatrix,hardware,0,1 2,1,3,0,True,1.2617079889807163
+f5181f3e20f3,Qualcomm,Xgemv,hardware,4,5 10 11,11,4,0,True,5.51409978308026
+f5181f3e20f3,Qualcomm,XgemvFastRot,hardware,35,37 19,37,3,0,True,1.500689655172414
+f5181f3e20f3,Qualcomm,Xdot,fixed,2,1,1,2,0,True,1.0994263862332694
+f5181f3e20f3,Qualcomm,XdotEpilogue,fixed,2,1,2,2,0,False,1.0
+f5181f3e20f3,Qualcomm,TransposePadMatrix,fixed,0,2,2,2,0,True,1.0983213429256595
+f5181f3e20f3,Qualcomm,Xgemv,fixed,4,5,5,2,0,True,3.7382352941176467
+f5181f3e20f3,Qualcomm,XgemvFastRot,fixed,35,19,35,2,0,False,1.0
+f5181f3e20f3,Qualcomm,Xdot,probes,2,1,1,2,0,True,1.0994263862332694
+f5181f3e20f3,Qualcomm,XdotEpilogue,probes,2,1,2,2,0,False,1.0
+f5181f3e20f3,Qualcomm,TransposePadMatrix,probes,0,2,2,2,0,True,1.0983213429256595
+f5181f3e20f3,Qualcomm,Xgemv,probes,4,5,5,2,0,True,3.7382352941176467
+f5181f3e20f3,Qualcomm,XgemvFastRot,probes,35,19,35,2,0,False,1.0
+f5181f3e20f3,Qualcomm,Xdot,probes_extra,2,1 0,1,3,0,True,1.0994263862332694
+f5181f3e20f3,Qualcomm,XdotEpilogue,probes_extra,2,1 0,2,3,0,False,1.0
+f5181f3e20f3,Qualcomm,TransposePadMatrix,probes_extra,0,2 1,1,3,0,True,1.2617079889807163
+f5181f3e20f3,Qualcomm,Xgemv,probes_extra,4,5 10 11,11,4,0,True,5.51409978308026
+f5181f3e20f3,Qualcomm,XgemvFastRot,probes_extra,35,19 37,37,3,0,True,1.500689655172414
+f5181f3e20f3,Qualcomm,Xdot,fixed_extra,2,1 0,1,3,0,True,1.0994263862332694
+f5181f3e20f3,Qualcomm,XdotEpilogue,fixed_extra,2,1 0,2,3,0,False,1.0
+f5181f3e20f3,Qualcomm,TransposePadMatrix,fixed_extra,0,2 1,1,3,0,True,1.2617079889807163
+f5181f3e20f3,Qualcomm,Xgemv,fixed_extra,4,5 10 11,11,4,0,True,5.51409978308026
+f5181f3e20f3,Qualcomm,XgemvFastRot,fixed_extra,35,19 37,37,3,0,True,1.500689655172414
+3e6111a753a9,Qualcomm,Xdot,scratch,2,0 3,0,3,0,True,1.6285631741140216
+3e6111a753a9,Qualcomm,XdotEpilogue,scratch,2,1 0,1,3,0,True,5.038461538461539
+3e6111a753a9,Qualcomm,TransposePadMatrix,scratch,0,4 5,0,3,0,False,1.0
+3e6111a753a9,Qualcomm,Xgemv,scratch,4,3 2 10,3,4,0,True,1.563487940630798
+3e6111a753a9,Qualcomm,XgemvFastRot,scratch,35,26 5,5,3,0,True,1.345319886542704
+3e6111a753a9,Qualcomm,Xdot,grid,2,1 0,0,3,0,True,1.6285631741140216
+3e6111a753a9,Qualcomm,XdotEpilogue,grid,2,1 0,1,3,0,True,5.038461538461539
+3e6111a753a9,Qualcomm,TransposePadMatrix,grid,0,2 1,0,3,0,False,1.0
+3e6111a753a9,Qualcomm,Xgemv,grid,4,11 1 5,1,4,0,True,1.8355114131381776
+3e6111a753a9,Qualcomm,XgemvFastRot,grid,35,41 0,0,3,0,True,1.5904839971682998
+3e6111a753a9,Qualcomm,Xdot,source,2,1 0,0,3,0,True,1.6285631741140216
+3e6111a753a9,Qualcomm,XdotEpilogue,source,2,1 0,1,3,0,True,5.038461538461539
+3e6111a753a9,Qualcomm,TransposePadMatrix,source,0,1 2,0,3,0,False,1.0
+3e6111a753a9,Qualcomm,Xgemv,source,4,5 10,10,3,0,True,1.0846934047263554
+3e6111a753a9,Qualcomm,XgemvFastRot,source,35,37 19 31,37,4,0,True,1.3176626744042472
+3e6111a753a9,Qualcomm,Xdot,hardware,2,1 0,0,3,0,True,1.6285631741140216
+3e6111a753a9,Qualcomm,XdotEpilogue,hardware,2,1 0,1,3,0,True,5.038461538461539
+3e6111a753a9,Qualcomm,TransposePadMatrix,hardware,0,1 2,0,3,0,False,1.0
+3e6111a753a9,Qualcomm,Xgemv,hardware,4,5 10 11,10,4,0,True,1.0846934047263554
+3e6111a753a9,Qualcomm,XgemvFastRot,hardware,35,37 19,37,3,0,True,1.3176626744042472
+3e6111a753a9,Qualcomm,Xdot,fixed,2,1,2,2,0,False,1.0
+3e6111a753a9,Qualcomm,XdotEpilogue,fixed,2,1,1,2,0,True,5.038461538461539
+3e6111a753a9,Qualcomm,TransposePadMatrix,fixed,0,1,0,2,0,False,1.0
+3e6111a753a9,Qualcomm,Xgemv,fixed,4,5,4,2,0,False,1.0
+3e6111a753a9,Qualcomm,XgemvFastRot,fixed,35,19,19,2,0,True,1.296492027334852
+3e6111a753a9,Qualcomm,Xdot,probes,2,1,2,2,0,False,1.0
+3e6111a753a9,Qualcomm,XdotEpilogue,probes,2,1,1,2,0,True,5.038461538461539
+3e6111a753a9,Qualcomm,TransposePadMatrix,probes,0,2,0,2,0,False,1.0
+3e6111a753a9,Qualcomm,Xgemv,probes,4,5,4,2,0,False,1.0
+3e6111a753a9,Qualcomm,XgemvFastRot,probes,35,19,19,2,0,True,1.296492027334852
+3e6111a753a9,Qualcomm,Xdot,probes_extra,2,1 3,3,3,0,True,1.4332570556826851
+3e6111a753a9,Qualcomm,XdotEpilogue,probes_extra,2,1 3,3,3,0,True,5.24
+3e6111a753a9,Qualcomm,TransposePadMatrix,probes_extra,0,2 1,0,3,0,False,1.0
+3e6111a753a9,Qualcomm,Xgemv,probes_extra,4,5 11,4,3,0,False,1.0
+3e6111a753a9,Qualcomm,XgemvFastRot,probes_extra,35,19 37 11,37,4,0,True,1.3176626744042472
+3e6111a753a9,Qualcomm,Xdot,fixed_extra,2,1 0,0,3,0,True,1.6285631741140216
+3e6111a753a9,Qualcomm,XdotEpilogue,fixed_extra,2,1 0,1,3,0,True,5.038461538461539
+3e6111a753a9,Qualcomm,TransposePadMatrix,fixed_extra,0,1 2,0,3,0,False,1.0
+3e6111a753a9,Qualcomm,Xgemv,fixed_extra,4,5 10,10,3,0,True,1.0846934047263554
+3e6111a753a9,Qualcomm,XgemvFastRot,fixed_extra,35,19 37 25,37,4,0,True,1.3176626744042472
