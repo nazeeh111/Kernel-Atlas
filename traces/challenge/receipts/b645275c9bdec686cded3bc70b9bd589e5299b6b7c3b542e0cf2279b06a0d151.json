@@ -1,0 +1,25 @@
+{
+  "answer": "L",
+  "elapsed_s": 3.69623012500233,
+  "key": "b645275c9bdec686cded3bc70b9bd589e5299b6b7c3b542e0cf2279b06a0d151",
+  "meter_log": "common_perf_print:  sampling time =      75.11 ms\ncommon_perf_print:  samplers time =       0.66 ms /   171 tokens\ncommon_perf_print:  load time =    2204.27 ms\ncommon_perf_print:  prompt eval time =    2201.96 ms /   169 tokens (   13.03 ms per token,    76.75 tokens per second)\ncommon_perf_print:  eval time =      73.56 ms /     1 runs   (   73.56 ms per token,    13.60 tokens per second)\ncommon_perf_print:  total time =    2353.04 ms /   170 tokens\ncommon_perf_print:  unaccounted time =       2.41 ms /   0.1 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "RTXPRO6000SE",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"B\" | \"C\" | \"D\" | \"E\" | \"F\" | \"G\" | \"I\" | \"J\" | \"K\" | \"L\" | \"M\" | \"N\" | \"O\" | \"P\" | \"Q\" | \"R\" | \"S\" | \"T\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "gemm",
+    "policy": "portfolio",
+    "prompt": "<|im_start|>user\nFP32 gemm on RTXPRO6000SE. Choose a lead for parallel trials. Consider adjacent memory accesses and occupancy. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. Trials (letter: median speed ratio, 0 failed): O:0.36 U:0.30 H:0.30 G:0.27. Remaining schedules: B C D E F G I J K L M N O P Q R S T. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 169,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 171
+  }
+}

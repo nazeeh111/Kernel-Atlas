@@ -1,0 +1,73 @@
+{
+  "archive_suites": [
+    "available",
+    1,
+    10,
+    13,
+    100
+  ],
+  "distinct_points": 1026,
+  "four_axis_comparisons": 5015,
+  "hardware_action": "keep",
+  "income_unit": "modeled microseconds per call",
+  "profiles": [
+    {
+      "accepted": 82,
+      "draws": 12,
+      "efficient": 2,
+      "fastest_agent_passes": 3,
+      "finite_paybacks": 11,
+      "graph_speed": 1.0414533423881447,
+      "mean_task_speed": 1.0345465882976441,
+      "median_if_finite": 243574735,
+      "no_finite": 1,
+      "profile": "H100",
+      "tasks": 288,
+      "wins_after_three_percent_fusion": 9
+    },
+    {
+      "accepted": 28,
+      "draws": 3,
+      "efficient": 3,
+      "fastest_agent_passes": 1,
+      "finite_paybacks": 3,
+      "graph_speed": 1.0812607005317367,
+      "mean_task_speed": 1.0602916903893589,
+      "median_if_finite": 87057950,
+      "no_finite": 0,
+      "profile": "RTX 4090",
+      "tasks": 72,
+      "wins_after_three_percent_fusion": 3
+    },
+    {
+      "accepted": 12,
+      "draws": 4,
+      "efficient": 0,
+      "fastest_agent_passes": 1,
+      "finite_paybacks": 2,
+      "graph_speed": 1.0086184965044014,
+      "mean_task_speed": 1.013404915997736,
+      "median_if_finite": 892475680.5,
+      "no_finite": 2,
+      "profile": "B200",
+      "tasks": 96,
+      "wins_after_three_percent_fusion": 0
+    },
+    {
+      "accepted": 30,
+      "draws": 4,
+      "efficient": 3,
+      "fastest_agent_passes": 2,
+      "finite_paybacks": 4,
+      "graph_speed": 1.0387590732532324,
+      "mean_task_speed": 1.0337219592477547,
+      "median_if_finite": 249523510.5,
+      "no_finite": 0,
+      "profile": "RTX PRO 6000",
+      "tasks": 96,
+      "wins_after_three_percent_fusion": 3
+    }
+  ],
+  "tokens_priced_in_application": false,
+  "worker_unit": "modeled seconds"
+}

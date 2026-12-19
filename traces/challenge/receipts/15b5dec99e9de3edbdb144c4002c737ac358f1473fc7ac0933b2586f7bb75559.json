@@ -1,0 +1,25 @@
+{
+  "answer": "F",
+  "elapsed_s": 46.844088041980285,
+  "key": "15b5dec99e9de3edbdb144c4002c737ac358f1473fc7ac0933b2586f7bb75559",
+  "meter_log": "common_perf_print:  sampling time =     622.94 ms\ncommon_perf_print:  samplers time =       1.08 ms /   166 tokens\ncommon_perf_print:  load time =   24845.10 ms\ncommon_perf_print:  prompt eval time =   24738.63 ms /   164 tokens (  150.85 ms per token,     6.63 tokens per second)\ncommon_perf_print:  eval time =    1022.74 ms /     1 runs   ( 1022.74 ms per token,     0.98 tokens per second)\ncommon_perf_print:  total time =   26600.21 ms /   165 tokens\ncommon_perf_print:  unaccounted time =     215.90 ms /   0.8 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "B200",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"B\" | \"C\" | \"D\" | \"E\" | \"F\" | \"G\" | \"I\" | \"J\" | \"K\" | \"M\" | \"N\" | \"O\" | \"P\" | \"R\" | \"S\" | \"T\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "axpby",
+    "policy": "portfolio",
+    "prompt": "<|im_start|>user\nFP32 axpby on B200. Choose a lead for parallel trials. Consider adjacent memory accesses and occupancy. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. Trials (letter: median speed ratio, 0 failed): P:0.99 Q:0.95 L:0.95 U:0.92. Remaining schedules: B C D E F G I J K M N O P R S T. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 164,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 166
+  }
+}

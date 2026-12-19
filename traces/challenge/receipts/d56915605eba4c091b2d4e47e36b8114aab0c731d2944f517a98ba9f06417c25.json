@@ -1,0 +1,25 @@
+{
+  "answer": "F",
+  "elapsed_s": 3.6435382499767,
+  "key": "d56915605eba4c091b2d4e47e36b8114aab0c731d2944f517a98ba9f06417c25",
+  "meter_log": "common_perf_print:  sampling time =      66.31 ms\ncommon_perf_print:  samplers time =       0.60 ms /   170 tokens\ncommon_perf_print:  load time =    2188.31 ms\ncommon_perf_print:  prompt eval time =    2184.52 ms /   168 tokens (   13.00 ms per token,    76.90 tokens per second)\ncommon_perf_print:  eval time =      64.03 ms /     1 runs   (   64.03 ms per token,    15.62 tokens per second)\ncommon_perf_print:  total time =    2318.75 ms /   169 tokens\ncommon_perf_print:  unaccounted time =       3.88 ms /   0.2 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "RTXPRO6000SE",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"C\" | \"D\" | \"E\" | \"F\" | \"G\" | \"J\" | \"K\" | \"L\" | \"M\" | \"N\" | \"O\" | \"Q\" | \"R\" | \"S\" | \"T\" | \"U\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "transpose",
+    "policy": "evolution",
+    "prompt": "<|im_start|>user\nFP32 transpose on RTXPRO6000SE. Select a parent for mutation. Explore a different block or width if gains stall. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. Trials (letter: median speed ratio, 0 failed): Q:0.80 R:0.64 P:0.62 B:0.60. Remaining schedules: C D E F G J K L M N O Q R S T U. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 168,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 170
+  }
+}

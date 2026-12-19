@@ -1,0 +1,2395 @@
+{
+  "additional_only": {
+    "all_points": [
+      {
+        "accepted": 62,
+        "checkpoint": 4,
+        "coverage": 0.23484848484848486,
+        "failures": 5.454545454545454,
+        "gpu_seconds": 180.52647787951946,
+        "policy": "atlas",
+        "speed": 1.0300708647168686,
+        "tokens": 240.0
+      },
+      {
+        "accepted": 75,
+        "checkpoint": 8,
+        "coverage": 0.2840909090909091,
+        "failures": 6.181818181818182,
+        "gpu_seconds": 225.6698473022464,
+        "policy": "atlas",
+        "speed": 1.0348503759063095,
+        "tokens": 240.0
+      },
+      {
+        "accepted": 73,
+        "checkpoint": 16,
+        "coverage": 0.2765151515151515,
+        "failures": 6.181818181818182,
+        "gpu_seconds": 247.81063788437984,
+        "policy": "atlas",
+        "speed": 1.0345365364049703,
+        "tokens": 240.0
+      },
+      {
+        "accepted": 28,
+        "checkpoint": 4,
+        "coverage": 0.10606060606060605,
+        "failures": 1.7272727272727273,
+        "gpu_seconds": 200.3181456961877,
+        "policy": "evolution",
+        "speed": 1.0090614164163427,
+        "tokens": 660.0
+      },
+      {
+        "accepted": 46,
+        "checkpoint": 8,
+        "coverage": 0.17424242424242425,
+        "failures": 4.909090909090909,
+        "gpu_seconds": 345.1450991356762,
+        "policy": "evolution",
+        "speed": 1.0186863536978972,
+        "tokens": 1677.0
+      },
+      {
+        "accepted": 74,
+        "checkpoint": 16,
+        "coverage": 0.28030303030303033,
+        "failures": 13.636363636363637,
+        "gpu_seconds": 625.9734054435232,
+        "policy": "evolution",
+        "speed": 1.0356165490940723,
+        "tokens": 2682.4545454545455
+      },
+      {
+        "accepted": 50,
+        "checkpoint": 4,
+        "coverage": 0.18939393939393942,
+        "failures": 3.3636363636363638,
+        "gpu_seconds": 210.33598630590387,
+        "policy": "scratch",
+        "speed": 1.0199461169349782,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 62,
+        "checkpoint": 8,
+        "coverage": 0.23484848484848483,
+        "failures": 7.636363636363637,
+        "gpu_seconds": 367.7443773281038,
+        "policy": "scratch",
+        "speed": 1.0271218310087158,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 73,
+        "checkpoint": 16,
+        "coverage": 0.2765151515151515,
+        "failures": 16.818181818181817,
+        "gpu_seconds": 649.6206245751438,
+        "policy": "scratch",
+        "speed": 1.0354087049372094,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 39,
+        "checkpoint": 4,
+        "coverage": 0.14772727272727273,
+        "failures": 1.4545454545454546,
+        "gpu_seconds": 112.40812458945024,
+        "policy": "forced",
+        "speed": 1.0161739933442038,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 39,
+        "checkpoint": 8,
+        "coverage": 0.14772727272727273,
+        "failures": 1.4545454545454546,
+        "gpu_seconds": 128.44990147490228,
+        "policy": "forced",
+        "speed": 1.0162799044439783,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 37,
+        "checkpoint": 16,
+        "coverage": 0.14015151515151517,
+        "failures": 1.4545454545454546,
+        "gpu_seconds": 144.37400819828812,
+        "policy": "forced",
+        "speed": 1.0159371621947964,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 70,
+        "checkpoint": 4,
+        "coverage": 0.26515151515151514,
+        "failures": 4.0,
+        "gpu_seconds": 233.85995226250105,
+        "policy": "fixed",
+        "speed": 1.0312561651755314,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 80,
+        "checkpoint": 8,
+        "coverage": 0.30303030303030304,
+        "failures": 6.7272727272727275,
+        "gpu_seconds": 393.94601277478563,
+        "policy": "fixed",
+        "speed": 1.0371942154942189,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 78,
+        "checkpoint": 16,
+        "coverage": 0.29545454545454547,
+        "failures": 15.0,
+        "gpu_seconds": 676.4317299676275,
+        "policy": "fixed",
+        "speed": 1.0376097616621474,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 63,
+        "checkpoint": 4,
+        "coverage": 0.23863636363636365,
+        "failures": 3.5454545454545454,
+        "gpu_seconds": 213.33178628589042,
+        "policy": "autotune",
+        "speed": 1.0268511217161709,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 73,
+        "checkpoint": 8,
+        "coverage": 0.2765151515151515,
+        "failures": 6.909090909090909,
+        "gpu_seconds": 373.70049823001494,
+        "policy": "autotune",
+        "speed": 1.034935066922367,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 79,
+        "checkpoint": 16,
+        "coverage": 0.29924242424242425,
+        "failures": 14.363636363636363,
+        "gpu_seconds": 659.5925985604704,
+        "policy": "autotune",
+        "speed": 1.038269247089877,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 50,
+        "checkpoint": 4,
+        "coverage": 0.18939393939393942,
+        "failures": 4.363636363636363,
+        "gpu_seconds": 211.68187809105692,
+        "policy": "gp",
+        "speed": 1.0230058867071563,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 75,
+        "checkpoint": 8,
+        "coverage": 0.2840909090909091,
+        "failures": 9.0,
+        "gpu_seconds": 361.9249920943672,
+        "policy": "gp",
+        "speed": 1.035015676033757,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 79,
+        "checkpoint": 16,
+        "coverage": 0.29924242424242425,
+        "failures": 16.545454545454547,
+        "gpu_seconds": 646.5494873918201,
+        "policy": "gp",
+        "speed": 1.038269247089877,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 26,
+        "checkpoint": 4,
+        "coverage": 0.09848484848484848,
+        "failures": 2.090909090909091,
+        "gpu_seconds": 201.84142736092036,
+        "policy": "minimal",
+        "speed": 1.0111525469452027,
+        "tokens": 594.0
+      },
+      {
+        "accepted": 55,
+        "checkpoint": 8,
+        "coverage": 0.20833333333333331,
+        "failures": 5.545454545454546,
+        "gpu_seconds": 356.44820854211036,
+        "policy": "minimal",
+        "speed": 1.0262448557915778,
+        "tokens": 594.0
+      },
+      {
+        "accepted": 75,
+        "checkpoint": 16,
+        "coverage": 0.2840909090909091,
+        "failures": 16.818181818181817,
+        "gpu_seconds": 636.5507629889388,
+        "policy": "minimal",
+        "speed": 1.0366318529187288,
+        "tokens": 594.0
+      },
+      {
+        "accepted": 38,
+        "checkpoint": 4,
+        "coverage": 0.14393939393939392,
+        "failures": 4.363636363636363,
+        "gpu_seconds": 204.1943926427846,
+        "policy": "portfolio",
+        "speed": 1.016132964057221,
+        "tokens": 648.0
+      },
+      {
+        "accepted": 66,
+        "checkpoint": 8,
+        "coverage": 0.25,
+        "failures": 8.636363636363637,
+        "gpu_seconds": 365.3883755844576,
+        "policy": "portfolio",
+        "speed": 1.0313148778715173,
+        "tokens": 1650.8181818181818
+      },
+      {
+        "accepted": 77,
+        "checkpoint": 16,
+        "coverage": 0.2916666666666667,
+        "failures": 18.272727272727273,
+        "gpu_seconds": 639.9774643911846,
+        "policy": "portfolio",
+        "speed": 1.0371603459465966,
+        "tokens": 2638.4545454545455
+      },
+      {
+        "accepted": 70,
+        "checkpoint": 4,
+        "coverage": 0.26515151515151514,
+        "failures": 4.7272727272727275,
+        "gpu_seconds": 168.58509332272092,
+        "policy": "specs",
+        "speed": 1.0316363199776928,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 75,
+        "checkpoint": 8,
+        "coverage": 0.2840909090909091,
+        "failures": 6.090909090909091,
+        "gpu_seconds": 220.66060278114776,
+        "policy": "specs",
+        "speed": 1.0348062560870397,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 73,
+        "checkpoint": 16,
+        "coverage": 0.2765151515151515,
+        "failures": 6.090909090909091,
+        "gpu_seconds": 244.56994179550756,
+        "policy": "specs",
+        "speed": 1.0345636292557694,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 68,
+        "checkpoint": 4,
+        "coverage": 0.25757575757575757,
+        "failures": 5.2727272727272725,
+        "gpu_seconds": 182.83290383098372,
+        "policy": "atlas_no_model",
+        "speed": 1.0316787868184165,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 76,
+        "checkpoint": 8,
+        "coverage": 0.28787878787878785,
+        "failures": 6.181818181818182,
+        "gpu_seconds": 228.07977330636612,
+        "policy": "atlas_no_model",
+        "speed": 1.0352517130903003,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 74,
+        "checkpoint": 16,
+        "coverage": 0.28030303030303033,
+        "failures": 6.181818181818182,
+        "gpu_seconds": 250.66391121883805,
+        "policy": "atlas_no_model",
+        "speed": 1.0349142647305665,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 62,
+        "checkpoint": 4,
+        "coverage": 0.23484848484848486,
+        "failures": 6.7272727272727275,
+        "gpu_seconds": 232.9159354757092,
+        "policy": "atlas_full",
+        "speed": 1.0300708647168686,
+        "tokens": 240.0
+      },
+      {
+        "accepted": 79,
+        "checkpoint": 8,
+        "coverage": 0.29924242424242425,
+        "failures": 9.727272727272727,
+        "gpu_seconds": 392.66508777941993,
+        "policy": "atlas_full",
+        "speed": 1.0368590474225905,
+        "tokens": 240.0
+      },
+      {
+        "accepted": 79,
+        "checkpoint": 16,
+        "coverage": 0.29924242424242425,
+        "failures": 16.09090909090909,
+        "gpu_seconds": 669.8954017251544,
+        "policy": "atlas_full",
+        "speed": 1.038031655140199,
+        "tokens": 240.0
+      },
+      {
+        "accepted": 68,
+        "checkpoint": 4,
+        "coverage": 0.25757575757575757,
+        "failures": 2.909090909090909,
+        "gpu_seconds": 163.34784955743558,
+        "policy": "atlas_sparse",
+        "speed": 1.031236388090136,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 71,
+        "checkpoint": 8,
+        "coverage": 0.268939393939394,
+        "failures": 3.0,
+        "gpu_seconds": 187.53784749570784,
+        "policy": "atlas_sparse",
+        "speed": 1.032472318157431,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 69,
+        "checkpoint": 16,
+        "coverage": 0.26136363636363635,
+        "failures": 3.0,
+        "gpu_seconds": 206.53557783262815,
+        "policy": "atlas_sparse",
+        "speed": 1.032024748380373,
+        "tokens": 0.0
+      }
+    ],
+    "comparisons": {
+      "atlas-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.007575757575757561,
+          0.022727272727272728
+        ],
+        "coverage_difference": 0.0075757575757575794,
+        "gpu_ratio": 0.9106543981680739,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 10,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 6
+        },
+        "quality": 6,
+        "speed_ci": [
+          0.9993534419445492,
+          1.0013233761022737
+        ],
+        "speed_ratio": 1.0003033624142745,
+        "token_ratio": 1.0
+      },
+      "atlas-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          0.0,
+          0.0
+        ],
+        "coverage_difference": 0.0,
+        "gpu_ratio": 1.0,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 11,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 11
+        },
+        "quality": 11,
+        "speed_ci": [
+          1.0,
+          1.0
+        ],
+        "speed_ratio": 1.0,
+        "token_ratio": 1.0
+      },
+      "atlas_full-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.03030303030303029,
+          5.109549147422252e-18
+        ],
+        "coverage_difference": -0.015151515151515145,
+        "gpu_ratio": 0.3368732592000005,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 6,
+          "half_gpu": 11,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 2
+        },
+        "quality": 2,
+        "speed_ci": [
+          0.9951732954985252,
+          0.9988262706734966
+        ],
+        "speed_ratio": 0.9969352772450281,
+        "token_ratio": 1.0
+      },
+      "atlas_full-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.026515151515151523,
+          -0.0037878787878787897
+        ],
+        "coverage_difference": -0.015151515151515154,
+        "gpu_ratio": 0.5747132972234514,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 7,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 3
+        },
+        "quality": 3,
+        "speed_ci": [
+          0.9969518514496089,
+          0.9990253386592799
+        ],
+        "speed_ratio": 0.9980627342537309,
+        "token_ratio": 1.0
+      },
+      "atlas_no_model-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.007575757575757569,
+          0.01515151515151516
+        ],
+        "coverage_difference": 0.003787878787878792,
+        "gpu_ratio": 0.9002885425546122,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 10,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 5
+        },
+        "quality": 5,
+        "speed_ci": [
+          0.9987918845751161,
+          1.0011130166099549
+        ],
+        "speed_ratio": 0.9999382665536323,
+        "token_ratio": null
+      },
+      "atlas_no_model-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.01136363636363637,
+          0.0
+        ],
+        "coverage_difference": -0.0037878787878787897,
+        "gpu_ratio": 0.9894338460215734,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 10,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 9
+        },
+        "quality": 9,
+        "speed_ci": [
+          0.9990888635231098,
+          1.0
+        ],
+        "speed_ratio": 0.9996123288868629,
+        "token_ratio": null
+      },
+      "atlas_sparse-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          1.0092936587501423e-17,
+          0.045454545454545456
+        ],
+        "coverage_difference": 0.02272727272727273,
+        "gpu_ratio": 1.0926439389785145,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 10,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 7
+        },
+        "quality": 7,
+        "speed_ci": [
+          1.0004781751487564,
+          1.0052761711060598
+        ],
+        "speed_ratio": 1.0027379455099026,
+        "token_ratio": null
+      },
+      "atlas_sparse-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.007575757575757574,
+          0.03787878787878789
+        ],
+        "coverage_difference": 0.015151515151515154,
+        "gpu_ratio": 1.2033296228773838,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 9,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 8
+        },
+        "quality": 8,
+        "speed_ci": [
+          0.9998960879141744,
+          1.004921028571506
+        ],
+        "speed_ratio": 1.0023032653825745,
+        "token_ratio": null
+      },
+      "autotune-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.03030303030303029,
+          5.109549147422252e-18
+        ],
+        "coverage_difference": -0.015151515151515145,
+        "gpu_ratio": 0.34213520253981045,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 6,
+          "half_gpu": 11,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 2
+        },
+        "quality": 2,
+        "speed_ci": [
+          0.9950013905675843,
+          0.9986931462104427
+        ],
+        "speed_ratio": 0.9967071439386749,
+        "token_ratio": null
+      },
+      "autotune-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.015151515151515154,
+          0.030303030303030307
+        ],
+        "coverage_difference": 0.007575757575757577,
+        "gpu_ratio": 0.603878904018333,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 8,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 6
+        },
+        "quality": 5,
+        "speed_ci": [
+          0.9980094138978438,
+          1.0018562441476655
+        ],
+        "speed_ratio": 0.9999181677974162,
+        "token_ratio": null
+      },
+      "evolution-16": {
+        "both_budgets": 11,
+        "coverage_ci": [
+          -0.015151515151515148,
+          0.026515151515151523
+        ],
+        "coverage_difference": 0.003787878787878796,
+        "gpu_ratio": 0.3605102794141098,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 8,
+          "half_gpu": 11,
+          "half_tokens": 11,
+          "pass": 3,
+          "speed": 4
+        },
+        "quality": 3,
+        "speed_ci": [
+          0.996543692897166,
+          1.0023551121867784
+        ],
+        "speed_ratio": 0.9992601767628829,
+        "token_ratio": 0.08947029518419358
+      },
+      "evolution-8": {
+        "both_budgets": 1,
+        "coverage_ci": [
+          0.06439393939393939,
+          0.1590909090909091
+        ],
+        "coverage_difference": 0.10984848484848486,
+        "gpu_ratio": 0.6538405090130971,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 11,
+          "half_gpu": 1,
+          "half_tokens": 11,
+          "pass": 0,
+          "speed": 10
+        },
+        "quality": 10,
+        "speed_ci": [
+          1.010267896747178,
+          1.0213148568838728
+        ],
+        "speed_ratio": 1.015867516188605,
+        "token_ratio": 0.14311270125223613
+      },
+      "fixed-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.030303030303030287,
+          0.007575757575757582
+        ],
+        "coverage_difference": -0.011363636363636355,
+        "gpu_ratio": 0.33361806861580323,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 6,
+          "half_gpu": 11,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 2
+        },
+        "quality": 2,
+        "speed_ci": [
+          0.9959367809436279,
+          0.9990256204192117
+        ],
+        "speed_ratio": 0.997340632424836,
+        "token_ratio": null
+      },
+      "fixed-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.04166666666666666,
+          0.0037878787878787897
+        ],
+        "coverage_difference": -0.018939393939393936,
+        "gpu_ratio": 0.57284460302752,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 5,
+          "half_gpu": 1,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 3
+        },
+        "quality": 3,
+        "speed_ci": [
+          0.9965234416455512,
+          0.9991336119916163
+        ],
+        "speed_ratio": 0.9977402114735161,
+        "token_ratio": null
+      },
+      "forced-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          0.11363636363636363,
+          0.18560606060606058
+        ],
+        "coverage_difference": 0.14393939393939392,
+        "gpu_ratio": 1.5630919312865779,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 11,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 11
+        },
+        "quality": 11,
+        "speed_ci": [
+          1.013752160561733,
+          1.0245588004464412
+        ],
+        "speed_ratio": 1.0186165192251198,
+        "token_ratio": null
+      },
+      "forced-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          0.10606060606060606,
+          0.17424242424242425
+        ],
+        "coverage_difference": 0.13636363636363635,
+        "gpu_ratio": 1.756870536380597,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 11,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 11
+        },
+        "quality": 11,
+        "speed_ci": [
+          1.0134586767387668,
+          1.024073982749052
+        ],
+        "speed_ratio": 1.0182729889483462,
+        "token_ratio": null
+      },
+      "gp-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.03030303030303029,
+          5.109549147422252e-18
+        ],
+        "coverage_difference": -0.015151515151515145,
+        "gpu_ratio": 0.34903723798869335,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 6,
+          "half_gpu": 11,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 2
+        },
+        "quality": 2,
+        "speed_ci": [
+          0.9950013905675843,
+          0.9986931462104427
+        ],
+        "speed_ratio": 0.9967071439386749,
+        "token_ratio": null
+      },
+      "gp-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.015151515151515148,
+          0.01515151515151515
+        ],
+        "coverage_difference": 2.523234146875356e-18,
+        "gpu_ratio": 0.6235265655360046,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 9,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 5
+        },
+        "quality": 5,
+        "speed_ci": [
+          0.9974456931251217,
+          1.002574427679698
+        ],
+        "speed_ratio": 0.9998402921508581,
+        "token_ratio": null
+      },
+      "minimal-16": {
+        "both_budgets": 11,
+        "coverage_ci": [
+          -0.015151515151515145,
+          0.022727272727272728
+        ],
+        "coverage_difference": 3.784851220313033e-18,
+        "gpu_ratio": 0.3545197970427503,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 9,
+          "half_gpu": 11,
+          "half_tokens": 11,
+          "pass": 4,
+          "speed": 4
+        },
+        "quality": 4,
+        "speed_ci": [
+          0.9965111571318327,
+          1.0004895446047157
+        ],
+        "speed_ratio": 0.9982814757163756,
+        "token_ratio": 0.40404040404040403
+      },
+      "minimal-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          0.045454545454545456,
+          0.10994318181818132
+        ],
+        "coverage_difference": 0.07575757575757576,
+        "gpu_ratio": 0.6331069756957021,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 11,
+          "half_gpu": 0,
+          "half_tokens": 11,
+          "pass": 0,
+          "speed": 11
+        },
+        "quality": 11,
+        "speed_ci": [
+          1.0046150870443042,
+          1.0128694126603557
+        ],
+        "speed_ratio": 1.008385445311776,
+        "token_ratio": 0.40404040404040403
+      },
+      "portfolio-16": {
+        "both_budgets": 11,
+        "coverage_ci": [
+          -0.022727272727272724,
+          0.01136363636363637
+        ],
+        "coverage_difference": -0.007575757575757569,
+        "gpu_ratio": 0.35262155288065933,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 7,
+          "half_gpu": 11,
+          "half_tokens": 11,
+          "pass": 3,
+          "speed": 3
+        },
+        "quality": 3,
+        "speed_ci": [
+          0.9954199186876993,
+          1.0005050064612713
+        ],
+        "speed_ratio": 0.9977727937157307,
+        "token_ratio": 0.09096234021293458
+      },
+      "portfolio-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.003787878787878777,
+          0.07575757575757575
+        ],
+        "coverage_difference": 0.03409090909090909,
+        "gpu_ratio": 0.6176163840496454,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 9,
+          "half_gpu": 0,
+          "half_tokens": 11,
+          "pass": 0,
+          "speed": 6
+        },
+        "quality": 6,
+        "speed_ci": [
+          1.0002989708495942,
+          1.007023651792011
+        ],
+        "speed_ratio": 1.0034281460596097,
+        "token_ratio": 0.14538245498100116
+      },
+      "scratch-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.011363636363636359,
+          0.026515151515151523
+        ],
+        "coverage_difference": 0.0075757575757575794,
+        "gpu_ratio": 0.34738713452922776,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 9,
+          "half_gpu": 11,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 5
+        },
+        "quality": 5,
+        "speed_ci": [
+          0.9975395960011156,
+          1.0016831236549957
+        ],
+        "speed_ratio": 0.9994607645963979,
+        "token_ratio": null
+      },
+      "scratch-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          0.02272727272727273,
+          0.07575757575757577
+        ],
+        "coverage_difference": 0.04924242424242425,
+        "gpu_ratio": 0.6136595450945601,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 11,
+          "half_gpu": 1,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 10
+        },
+        "quality": 10,
+        "speed_ci": [
+          1.0039436203847067,
+          1.011222269232737
+        ],
+        "speed_ratio": 1.0075244675600008,
+        "token_ratio": null
+      },
+      "specs-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.007575757575757564,
+          0.022727272727272728
+        ],
+        "coverage_difference": 0.007575757575757582,
+        "gpu_ratio": 0.9227211064675147,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 10,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 6
+        },
+        "quality": 6,
+        "speed_ci": [
+          0.9989482382765059,
+          1.0015201547277035
+        ],
+        "speed_ratio": 1.0002771667613584,
+        "token_ratio": null
+      },
+      "specs-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.01136363636363637,
+          0.01136363636363637
+        ],
+        "coverage_difference": 0.0,
+        "gpu_ratio": 1.02270112769549,
+        "joint_cold": 0,
+        "n": 11,
+        "outcomes": {
+          "coverage": 10,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 9
+        },
+        "quality": 9,
+        "speed_ci": [
+          0.9993258585281467,
+          1.0009387731901274
+        ],
+        "speed_ratio": 1.0000426358257986,
+        "token_ratio": null
+      }
+    },
+    "probe_delta": {
+      "ci": [
+        -0.043072070735179734,
+        -0.03146928780573092
+      ],
+      "improved": 11,
+      "mean": -0.03774674139958348
+    },
+    "seeds": [
+      50123,
+      90391,
+      81173,
+      28517,
+      98573,
+      18617,
+      99017,
+      20147,
+      90209,
+      10831,
+      40127
+    ],
+    "summary": {
+      "both_budgets": 11,
+      "coverage_ci": [
+        -0.015151515151515148,
+        0.026515151515151523
+      ],
+      "coverage_difference": 0.003787878787878796,
+      "gpu_ratio": 0.3605102794141098,
+      "joint_cold": 0,
+      "n": 11,
+      "outcomes": {
+        "coverage": 8,
+        "half_gpu": 11,
+        "half_tokens": 11,
+        "pass": 3,
+        "speed": 4
+      },
+      "quality": 3,
+      "speed_ci": [
+        0.996543692897166,
+        1.0023551121867784
+      ],
+      "speed_ratio": 0.9992601767628829,
+      "token_ratio": 0.08947029518419358
+    }
+  },
+  "lock": "f3d12f6e94eaa47565b27307495fec7abe26b911a1090d021b4f5ad806d3b1bf",
+  "mode": "post-freeze on-policy sensitivity",
+  "original_and_additional": {
+    "all_points": [
+      {
+        "accepted": 67,
+        "checkpoint": 4,
+        "coverage": 0.23263888888888887,
+        "failures": 5.5,
+        "gpu_seconds": 179.17673891252787,
+        "policy": "atlas",
+        "speed": 1.0298062469247624,
+        "tokens": 240.0
+      },
+      {
+        "accepted": 82,
+        "checkpoint": 8,
+        "coverage": 0.2847222222222222,
+        "failures": 6.25,
+        "gpu_seconds": 223.95624249685974,
+        "policy": "atlas",
+        "speed": 1.0345465882976441,
+        "tokens": 240.0
+      },
+      {
+        "accepted": 79,
+        "checkpoint": 16,
+        "coverage": 0.2743055555555555,
+        "failures": 6.25,
+        "gpu_seconds": 246.04423834313434,
+        "policy": "atlas",
+        "speed": 1.0340563197899717,
+        "tokens": 240.0
+      },
+      {
+        "accepted": 29,
+        "checkpoint": 4,
+        "coverage": 0.10069444444444443,
+        "failures": 2.0,
+        "gpu_seconds": 200.64553337854215,
+        "policy": "evolution",
+        "speed": 1.0085147915279513,
+        "tokens": 660.0
+      },
+      {
+        "accepted": 48,
+        "checkpoint": 8,
+        "coverage": 0.16666666666666666,
+        "failures": 5.083333333333333,
+        "gpu_seconds": 345.5647331343968,
+        "policy": "evolution",
+        "speed": 1.0175770734960097,
+        "tokens": 1677.1666666666667
+      },
+      {
+        "accepted": 81,
+        "checkpoint": 16,
+        "coverage": 0.28125,
+        "failures": 14.166666666666666,
+        "gpu_seconds": 627.8150836300101,
+        "policy": "evolution",
+        "speed": 1.0351934122537507,
+        "tokens": 2682.5
+      },
+      {
+        "accepted": 56,
+        "checkpoint": 4,
+        "coverage": 0.19444444444444445,
+        "failures": 3.5,
+        "gpu_seconds": 210.33639890961197,
+        "policy": "scratch",
+        "speed": 1.0201960743937648,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 68,
+        "checkpoint": 8,
+        "coverage": 0.23611111111111108,
+        "failures": 7.583333333333333,
+        "gpu_seconds": 367.3988057016915,
+        "policy": "scratch",
+        "speed": 1.0268561892802817,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 79,
+        "checkpoint": 16,
+        "coverage": 0.2743055555555555,
+        "failures": 17.333333333333332,
+        "gpu_seconds": 650.3363610318996,
+        "policy": "scratch",
+        "speed": 1.0345455599645452,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 42,
+        "checkpoint": 4,
+        "coverage": 0.14583333333333334,
+        "failures": 1.5,
+        "gpu_seconds": 113.28544572746847,
+        "policy": "forced",
+        "speed": 1.0163092523921722,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 43,
+        "checkpoint": 8,
+        "coverage": 0.14930555555555555,
+        "failures": 1.5,
+        "gpu_seconds": 129.5753062257752,
+        "policy": "forced",
+        "speed": 1.0165733706501596,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 40,
+        "checkpoint": 16,
+        "coverage": 0.1388888888888889,
+        "failures": 1.5,
+        "gpu_seconds": 145.84801556845323,
+        "policy": "forced",
+        "speed": 1.0160621642945673,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 76,
+        "checkpoint": 4,
+        "coverage": 0.2638888888888889,
+        "failures": 4.166666666666667,
+        "gpu_seconds": 233.10818393522035,
+        "policy": "fixed",
+        "speed": 1.0309182469799822,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 87,
+        "checkpoint": 8,
+        "coverage": 0.3020833333333333,
+        "failures": 7.166666666666667,
+        "gpu_seconds": 392.7436292861119,
+        "policy": "fixed",
+        "speed": 1.0367758965030123,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 85,
+        "checkpoint": 16,
+        "coverage": 0.2951388888888889,
+        "failures": 15.5,
+        "gpu_seconds": 677.3553595941814,
+        "policy": "fixed",
+        "speed": 1.0372799729348448,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 67,
+        "checkpoint": 4,
+        "coverage": 0.23263888888888887,
+        "failures": 3.4166666666666665,
+        "gpu_seconds": 214.56632328272386,
+        "policy": "autotune",
+        "speed": 1.0254953046323214,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 79,
+        "checkpoint": 8,
+        "coverage": 0.2743055555555555,
+        "failures": 6.916666666666667,
+        "gpu_seconds": 373.666177332484,
+        "policy": "autotune",
+        "speed": 1.0342568916619745,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 86,
+        "checkpoint": 16,
+        "coverage": 0.2986111111111111,
+        "failures": 14.583333333333334,
+        "gpu_seconds": 659.5622910377097,
+        "policy": "autotune",
+        "speed": 1.0377768111533585,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 55,
+        "checkpoint": 4,
+        "coverage": 0.1909722222222222,
+        "failures": 4.583333333333333,
+        "gpu_seconds": 210.9496654886982,
+        "policy": "gp",
+        "speed": 1.0227514538268512,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 81,
+        "checkpoint": 8,
+        "coverage": 0.28125,
+        "failures": 9.416666666666666,
+        "gpu_seconds": 360.9302183240357,
+        "policy": "gp",
+        "speed": 1.0340341576614211,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 86,
+        "checkpoint": 16,
+        "coverage": 0.2986111111111111,
+        "failures": 16.833333333333332,
+        "gpu_seconds": 648.2220152748566,
+        "policy": "gp",
+        "speed": 1.0377768111533585,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 26,
+        "checkpoint": 4,
+        "coverage": 0.09027777777777778,
+        "failures": 2.1666666666666665,
+        "gpu_seconds": 201.91772176259133,
+        "policy": "minimal",
+        "speed": 1.0102184364564633,
+        "tokens": 594.0
+      },
+      {
+        "accepted": 58,
+        "checkpoint": 8,
+        "coverage": 0.20138888888888887,
+        "failures": 5.916666666666667,
+        "gpu_seconds": 355.5210276685334,
+        "policy": "minimal",
+        "speed": 1.0246435907802252,
+        "tokens": 594.0
+      },
+      {
+        "accepted": 82,
+        "checkpoint": 16,
+        "coverage": 0.2847222222222222,
+        "failures": 17.25,
+        "gpu_seconds": 636.7325661517402,
+        "policy": "minimal",
+        "speed": 1.0361938609298464,
+        "tokens": 594.0
+      },
+      {
+        "accepted": 42,
+        "checkpoint": 4,
+        "coverage": 0.14583333333333334,
+        "failures": 4.25,
+        "gpu_seconds": 204.58350722797323,
+        "policy": "portfolio",
+        "speed": 1.016114888720456,
+        "tokens": 648.0
+      },
+      {
+        "accepted": 72,
+        "checkpoint": 8,
+        "coverage": 0.25,
+        "failures": 8.583333333333334,
+        "gpu_seconds": 364.532897904352,
+        "policy": "portfolio",
+        "speed": 1.0304986947600634,
+        "tokens": 1650.8333333333333
+      },
+      {
+        "accepted": 84,
+        "checkpoint": 16,
+        "coverage": 0.2916666666666667,
+        "failures": 18.583333333333332,
+        "gpu_seconds": 641.4949040066673,
+        "policy": "portfolio",
+        "speed": 1.0365270808173195,
+        "tokens": 2638.5833333333335
+      },
+      {
+        "accepted": 75,
+        "checkpoint": 4,
+        "coverage": 0.2604166666666667,
+        "failures": 4.75,
+        "gpu_seconds": 167.54263885578595,
+        "policy": "specs",
+        "speed": 1.0312407881436156,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 82,
+        "checkpoint": 8,
+        "coverage": 0.2847222222222222,
+        "failures": 6.083333333333333,
+        "gpu_seconds": 219.40983753546482,
+        "policy": "specs",
+        "speed": 1.0345061569305325,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 79,
+        "checkpoint": 16,
+        "coverage": 0.2743055555555555,
+        "failures": 6.083333333333333,
+        "gpu_seconds": 243.43989755936568,
+        "policy": "specs",
+        "speed": 1.034081143348024,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 73,
+        "checkpoint": 4,
+        "coverage": 0.2534722222222222,
+        "failures": 5.416666666666667,
+        "gpu_seconds": 181.9674344869883,
+        "policy": "atlas_no_model",
+        "speed": 1.0312797010891392,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 83,
+        "checkpoint": 8,
+        "coverage": 0.2881944444444445,
+        "failures": 6.333333333333333,
+        "gpu_seconds": 226.84066535680188,
+        "policy": "atlas_no_model",
+        "speed": 1.0349143667766145,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 80,
+        "checkpoint": 16,
+        "coverage": 0.2777777777777778,
+        "failures": 6.333333333333333,
+        "gpu_seconds": 249.33506292255345,
+        "policy": "atlas_no_model",
+        "speed": 1.0344024047660367,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 67,
+        "checkpoint": 4,
+        "coverage": 0.23263888888888887,
+        "failures": 6.833333333333333,
+        "gpu_seconds": 231.99558766344003,
+        "policy": "atlas_full",
+        "speed": 1.0298062469247624,
+        "tokens": 240.0
+      },
+      {
+        "accepted": 86,
+        "checkpoint": 8,
+        "coverage": 0.2986111111111111,
+        "failures": 9.75,
+        "gpu_seconds": 391.4640845200538,
+        "policy": "atlas_full",
+        "speed": 1.0364420271785681,
+        "tokens": 240.0
+      },
+      {
+        "accepted": 86,
+        "checkpoint": 16,
+        "coverage": 0.2986111111111111,
+        "failures": 16.25,
+        "gpu_seconds": 671.109512134625,
+        "policy": "atlas_full",
+        "speed": 1.0376665791559863,
+        "tokens": 240.0
+      },
+      {
+        "accepted": 73,
+        "checkpoint": 4,
+        "coverage": 0.2534722222222222,
+        "failures": 3.25,
+        "gpu_seconds": 164.02170055787772,
+        "policy": "atlas_sparse",
+        "speed": 1.03058787471127,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 77,
+        "checkpoint": 8,
+        "coverage": 0.2673611111111111,
+        "failures": 3.3333333333333335,
+        "gpu_seconds": 187.63242599340754,
+        "policy": "atlas_sparse",
+        "speed": 1.0319193815058247,
+        "tokens": 0.0
+      },
+      {
+        "accepted": 74,
+        "checkpoint": 16,
+        "coverage": 0.2569444444444445,
+        "failures": 3.3333333333333335,
+        "gpu_seconds": 206.62197742000845,
+        "policy": "atlas_sparse",
+        "speed": 1.0313003920329435,
+        "tokens": 0.0
+      }
+    ],
+    "comparisons": {
+      "atlas-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.0034722222222222147,
+          0.024305555555555563
+        ],
+        "coverage_difference": 0.010416666666666671,
+        "gpu_ratio": 0.9102275428393873,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 11,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 7
+        },
+        "quality": 7,
+        "speed_ci": [
+          0.9995654708674224,
+          1.0014281188953489
+        ],
+        "speed_ratio": 1.0004741216685102,
+        "token_ratio": 1.0
+      },
+      "atlas-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          0.0,
+          0.0
+        ],
+        "coverage_difference": 0.0,
+        "gpu_ratio": 1.0,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 12,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 12
+        },
+        "quality": 12,
+        "speed_ci": [
+          1.0,
+          1.0
+        ],
+        "speed_ratio": 1.0,
+        "token_ratio": 1.0
+      },
+      "atlas_full-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.027777777777777773,
+          2.3129646346357427e-18
+        ],
+        "coverage_difference": -0.013888888888888883,
+        "gpu_ratio": 0.3337104279516366,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 7,
+          "half_gpu": 12,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 2
+        },
+        "quality": 2,
+        "speed_ci": [
+          0.9953691690113452,
+          0.9987031875238498
+        ],
+        "speed_ratio": 0.9969932626519784,
+        "token_ratio": 1.0
+      },
+      "atlas_full-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.024305555555555563,
+          -0.0034722222222222238
+        ],
+        "coverage_difference": -0.01388888888888889,
+        "gpu_ratio": 0.5720990797187346,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 8,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 3
+        },
+        "quality": 3,
+        "speed_ci": [
+          0.9971219303389075,
+          0.9990939841987051
+        ],
+        "speed_ratio": 0.9981712060769247,
+        "token_ratio": 1.0
+      },
+      "atlas_no_model-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.006944444444444429,
+          0.02083333333333334
+        ],
+        "coverage_difference": 0.00694444444444445,
+        "gpu_ratio": 0.8982139931375127,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 11,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 6
+        },
+        "quality": 6,
+        "speed_ci": [
+          0.9989851955854422,
+          1.0012637292312594
+        ],
+        "speed_ratio": 1.0001393882409235,
+        "token_ratio": null
+      },
+      "atlas_no_model-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.010416666666666671,
+          0.0
+        ],
+        "coverage_difference": -0.0034722222222222238,
+        "gpu_ratio": 0.9872843660751692,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 11,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 10
+        },
+        "quality": 10,
+        "speed_ci": [
+          0.9991647598445433,
+          1.0
+        ],
+        "speed_ratio": 0.9996446290719532,
+        "token_ratio": null
+      },
+      "atlas_sparse-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          0.0069444444444444475,
+          0.048611111111111126
+        ],
+        "coverage_difference": 0.02777777777777778,
+        "gpu_ratio": 1.0838936171906595,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 11,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 8
+        },
+        "quality": 8,
+        "speed_ci": [
+          1.0008141666260968,
+          1.005476815910276
+        ],
+        "speed_ratio": 1.0031476728698818,
+        "token_ratio": null
+      },
+      "atlas_sparse-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.003472222222222226,
+          0.04166666666666666
+        ],
+        "coverage_difference": 0.017361111111111115,
+        "gpu_ratio": 1.1935902939544598,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 10,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 9
+        },
+        "quality": 9,
+        "speed_ci": [
+          1.0001623716956995,
+          1.0049150952702337
+        ],
+        "speed_ratio": 1.00254594190099,
+        "token_ratio": null
+      },
+      "autotune-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.027777777777777773,
+          2.3129646346357427e-18
+        ],
+        "coverage_difference": -0.013888888888888883,
+        "gpu_ratio": 0.3395528300208044,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 7,
+          "half_gpu": 12,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 2
+        },
+        "quality": 2,
+        "speed_ci": [
+          0.9951818512992764,
+          0.9986784867647673
+        ],
+        "speed_ratio": 0.9968873626573672,
+        "token_ratio": null
+      },
+      "autotune-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.010416666666666666,
+          0.03125
+        ],
+        "coverage_difference": 0.01041666666666667,
+        "gpu_ratio": 0.5993484454376666,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 9,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 7
+        },
+        "quality": 6,
+        "speed_ci": [
+          0.9984502987948749,
+          1.002202049536176
+        ],
+        "speed_ratio": 1.0002801012379081,
+        "token_ratio": null
+      },
+      "evolution-16": {
+        "both_budgets": 12,
+        "coverage_ci": [
+          -0.017361111111111095,
+          0.024305555555555563
+        ],
+        "coverage_difference": 0.0034722222222222294,
+        "gpu_ratio": 0.35672325870533517,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 9,
+          "half_gpu": 12,
+          "half_tokens": 12,
+          "pass": 4,
+          "speed": 5
+        },
+        "quality": 4,
+        "speed_ci": [
+          0.9967678963929112,
+          1.0021056907657004
+        ],
+        "speed_ratio": 0.9993751660815747,
+        "token_ratio": 0.08946877912395154
+      },
+      "evolution-8": {
+        "both_budgets": 1,
+        "coverage_ci": [
+          0.07291666666666667,
+          0.16666666666666666
+        ],
+        "coverage_difference": 0.11805555555555557,
+        "gpu_ratio": 0.6480876693217384,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 12,
+          "half_gpu": 1,
+          "half_tokens": 12,
+          "pass": 0,
+          "speed": 11
+        },
+        "quality": 11,
+        "speed_ci": [
+          1.0114811608537952,
+          1.0219315204521762
+        ],
+        "speed_ratio": 1.0166763926228541,
+        "token_ratio": 0.14309847957865449
+      },
+      "fixed-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.027777777777777762,
+          0.00694444444444445
+        ],
+        "coverage_difference": -0.01041666666666666,
+        "gpu_ratio": 0.33063330691151077,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 7,
+          "half_gpu": 12,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 2
+        },
+        "quality": 2,
+        "speed_ci": [
+          0.9960466850978139,
+          0.9989271853377202
+        ],
+        "speed_ratio": 0.9973648535510939,
+        "token_ratio": null
+      },
+      "fixed-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.03819444444444444,
+          9.309682654408548e-18
+        ],
+        "coverage_difference": -0.01736111111111111,
+        "gpu_ratio": 0.5702352012786148,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 6,
+          "half_gpu": 1,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 3
+        },
+        "quality": 3,
+        "speed_ci": [
+          0.9966962923849549,
+          0.9991690628269232
+        ],
+        "speed_ratio": 0.9978497684862393,
+        "token_ratio": null
+      },
+      "forced-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          0.11458333333333333,
+          0.18055555555555558
+        ],
+        "coverage_difference": 0.14583333333333334,
+        "gpu_ratio": 1.535545352632835,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 12,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 12
+        },
+        "quality": 12,
+        "speed_ci": [
+          1.0136557348091082,
+          1.0234591018737509
+        ],
+        "speed_ratio": 1.0181922176148643,
+        "token_ratio": null
+      },
+      "forced-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          0.1076388888888889,
+          0.17013888888888887
+        ],
+        "coverage_difference": 0.13541666666666666,
+        "gpu_ratio": 1.7283867506871478,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 12,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 12
+        },
+        "quality": 12,
+        "speed_ci": [
+          1.0131486385018416,
+          1.023029341352284
+        ],
+        "speed_ratio": 1.0176801971863472,
+        "token_ratio": null
+      },
+      "gp-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.027777777777777773,
+          2.3129646346357427e-18
+        ],
+        "coverage_difference": -0.013888888888888883,
+        "gpu_ratio": 0.3454931138090067,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 7,
+          "half_gpu": 12,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 2
+        },
+        "quality": 2,
+        "speed_ci": [
+          0.9951818512992764,
+          0.9986784867647673
+        ],
+        "speed_ratio": 0.9968873626573672,
+        "token_ratio": null
+      },
+      "gp-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.010416666666666664,
+          0.017361111111111115
+        ],
+        "coverage_difference": 0.003472222222222226,
+        "gpu_ratio": 0.6204973458215584,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 10,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 6
+        },
+        "quality": 6,
+        "speed_ci": [
+          0.9979668110685933,
+          1.0031546899244046
+        ],
+        "speed_ratio": 1.0004955645153752,
+        "token_ratio": null
+      },
+      "minimal-16": {
+        "both_budgets": 12,
+        "coverage_ci": [
+          -0.013888888888888883,
+          0.017361111111111115
+        ],
+        "coverage_difference": 3.469446951953614e-18,
+        "gpu_ratio": 0.3517273254144952,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 10,
+          "half_gpu": 12,
+          "half_tokens": 12,
+          "pass": 4,
+          "speed": 4
+        },
+        "quality": 4,
+        "speed_ci": [
+          0.9967509993250946,
+          1.0003901233311465
+        ],
+        "speed_ratio": 0.9984102659798388,
+        "token_ratio": 0.40404040404040403
+      },
+      "minimal-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          0.052083333333333336,
+          0.12152777777777779
+        ],
+        "coverage_difference": 0.08333333333333333,
+        "gpu_ratio": 0.6299381051116424,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 12,
+          "half_gpu": 0,
+          "half_tokens": 12,
+          "pass": 0,
+          "speed": 12
+        },
+        "quality": 12,
+        "speed_ci": [
+          1.0055026874433048,
+          1.0146267176714199
+        ],
+        "speed_ratio": 1.0096648216087296,
+        "token_ratio": 0.40404040404040403
+      },
+      "portfolio-16": {
+        "both_budgets": 12,
+        "coverage_ci": [
+          -0.020833333333333332,
+          0.01041666666666667
+        ],
+        "coverage_difference": -0.006944444444444438,
+        "gpu_ratio": 0.34911616771710485,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 8,
+          "half_gpu": 12,
+          "half_tokens": 12,
+          "pass": 4,
+          "speed": 4
+        },
+        "quality": 4,
+        "speed_ci": [
+          0.9957693552329285,
+          1.000587166885123
+        ],
+        "speed_ratio": 0.9980892997816191,
+        "token_ratio": 0.09095790038846603
+      },
+      "portfolio-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          0.0034722222222222238,
+          0.07291666666666667
+        ],
+        "coverage_difference": 0.03472222222222223,
+        "gpu_ratio": 0.6143649689351838,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 10,
+          "half_gpu": 0,
+          "half_tokens": 12,
+          "pass": 0,
+          "speed": 7
+        },
+        "quality": 7,
+        "speed_ci": [
+          1.0008993658010108,
+          1.0072628614318213
+        ],
+        "speed_ratio": 1.0039280918628657,
+        "token_ratio": 0.1453811206461383
+      },
+      "scratch-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.006944444444444443,
+          0.027777777777777787
+        ],
+        "coverage_difference": 0.010416666666666671,
+        "gpu_ratio": 0.3443698613768183,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 10,
+          "half_gpu": 12,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 6
+        },
+        "quality": 6,
+        "speed_ci": [
+          0.9980543809030971,
+          1.0021714130957462
+        ],
+        "speed_ratio": 1.0000009939949857,
+        "token_ratio": null
+      },
+      "scratch-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          0.024305555555555566,
+          0.07291666666666667
+        ],
+        "coverage_difference": 0.048611111111111126,
+        "gpu_ratio": 0.6095725925649862,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 12,
+          "half_gpu": 1,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 11
+        },
+        "quality": 11,
+        "speed_ci": [
+          1.0041716793451199,
+          1.010932285843127
+        ],
+        "speed_ratio": 1.007489265875441,
+        "token_ratio": null
+      },
+      "specs-16": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.0034722222222222147,
+          0.024305555555555563
+        ],
+        "coverage_difference": 0.010416666666666673,
+        "gpu_ratio": 0.919965234713613,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 11,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 7
+        },
+        "quality": 7,
+        "speed_ci": [
+          0.9992086492734952,
+          1.0016267385354136
+        ],
+        "speed_ratio": 1.00045010486132,
+        "token_ratio": null
+      },
+      "specs-8": {
+        "both_budgets": 0,
+        "coverage_ci": [
+          -0.010416666666666671,
+          0.010416666666666671
+        ],
+        "coverage_difference": 0.0,
+        "gpu_ratio": 1.0207210625214562,
+        "joint_cold": 0,
+        "n": 12,
+        "outcomes": {
+          "coverage": 11,
+          "half_gpu": 0,
+          "half_tokens": 0,
+          "pass": 0,
+          "speed": 10
+        },
+        "quality": 10,
+        "speed_ci": [
+          0.9993820196218033,
+          1.0008605084417788
+        ],
+        "speed_ratio": 1.000039082770886,
+        "token_ratio": null
+      }
+    },
+    "probe_delta": {
+      "ci": [
+        -0.04307904507950461,
+        -0.032503114685423336
+      ],
+      "improved": 12,
+      "mean": -0.03795244210413369
+    },
+    "seeds": [
+      1113056202,
+      50123,
+      90391,
+      81173,
+      28517,
+      98573,
+      18617,
+      99017,
+      20147,
+      90209,
+      10831,
+      40127
+    ],
+    "summary": {
+      "both_budgets": 12,
+      "coverage_ci": [
+        -0.017361111111111095,
+        0.024305555555555563
+      ],
+      "coverage_difference": 0.0034722222222222294,
+      "gpu_ratio": 0.35672325870533517,
+      "joint_cold": 0,
+      "n": 12,
+      "outcomes": {
+        "coverage": 9,
+        "half_gpu": 12,
+        "half_tokens": 12,
+        "pass": 4,
+        "speed": 5
+      },
+      "quality": 4,
+      "speed_ci": [
+        0.9967678963929112,
+        1.0021056907657004
+      ],
+      "speed_ratio": 0.9993751660815747,
+      "token_ratio": 0.08946877912395154
+    }
+  },
+  "seeds": [
+    {
+      "atlas_accepted": 7,
+      "atlas_gpu_seconds": 205.10658963760613,
+      "atlas_speed": 1.0312108046600519,
+      "atlas_tokens": 240,
+      "coverage": true,
+      "half_gpu": true,
+      "half_tokens": true,
+      "pass": true,
+      "probe_delta": -0.040215149854186026,
+      "reference_accepted": 7,
+      "reference_gpu_seconds": 648.0735436813661,
+      "reference_speed": 1.0305503020352993,
+      "reference_tokens": 2683,
+      "seed": 1113056202,
+      "speed": true
+    },
+    {
+      "atlas_accepted": 8,
+      "atlas_gpu_seconds": 219.41716000831522,
+      "atlas_speed": 1.0437060513740974,
+      "atlas_tokens": 240,
+      "coverage": false,
+      "half_gpu": true,
+      "half_tokens": true,
+      "pass": false,
+      "probe_delta": -0.05200041021389753,
+      "reference_accepted": 9,
+      "reference_gpu_seconds": 637.3183495377174,
+      "reference_speed": 1.0467750839536294,
+      "reference_tokens": 2674,
+      "seed": 50123,
+      "speed": false
+    },
+    {
+      "atlas_accepted": 4,
+      "atlas_gpu_seconds": 214.08105956146602,
+      "atlas_speed": 1.0142537319061689,
+      "atlas_tokens": 240,
+      "coverage": true,
+      "half_gpu": true,
+      "half_tokens": true,
+      "pass": true,
+      "probe_delta": -0.0146147624490849,
+      "reference_accepted": 2,
+      "reference_gpu_seconds": 586.4121163996149,
+      "reference_speed": 1.0067676620969779,
+      "reference_tokens": 2683,
+      "seed": 90391,
+      "speed": true
+    },
+    {
+      "atlas_accepted": 6,
+      "atlas_gpu_seconds": 242.13195842759345,
+      "atlas_speed": 1.0244801584182266,
+      "atlas_tokens": 240,
+      "coverage": true,
+      "half_gpu": true,
+      "half_tokens": true,
+      "pass": false,
+      "probe_delta": -0.04394347572957305,
+      "reference_accepted": 6,
+      "reference_gpu_seconds": 644.3350591999985,
+      "reference_speed": 1.0266682560497875,
+      "reference_tokens": 2683,
+      "seed": 81173,
+      "speed": false
+    },
+    {
+      "atlas_accepted": 4,
+      "atlas_gpu_seconds": 173.41725340765123,
+      "atlas_speed": 1.0244117982180585,
+      "atlas_tokens": 240,
+      "coverage": true,
+      "half_gpu": true,
+      "half_tokens": true,
+      "pass": false,
+      "probe_delta": -0.03103223090697349,
+      "reference_accepted": 4,
+      "reference_gpu_seconds": 584.6258490919738,
+      "reference_speed": 1.0288283359318624,
+      "reference_tokens": 2681,
+      "seed": 28517,
+      "speed": false
+    },
+    {
+      "atlas_accepted": 5,
+      "atlas_gpu_seconds": 263.5254005752554,
+      "atlas_speed": 1.0182603261286192,
+      "atlas_tokens": 240,
+      "coverage": true,
+      "half_gpu": true,
+      "half_tokens": true,
+      "pass": true,
+      "probe_delta": -0.037880430700548855,
+      "reference_accepted": 4,
+      "reference_gpu_seconds": 617.1324838842423,
+      "reference_speed": 1.0135834098061152,
+      "reference_tokens": 2685,
+      "seed": 98573,
+      "speed": true
+    },
+    {
+      "atlas_accepted": 10,
+      "atlas_gpu_seconds": 237.17160474506005,
+      "atlas_speed": 1.059742783203797,
+      "atlas_tokens": 240,
+      "coverage": false,
+      "half_gpu": true,
+      "half_tokens": true,
+      "pass": false,
+      "probe_delta": -0.04998276500468795,
+      "reference_accepted": 11,
+      "reference_gpu_seconds": 641.0541985747043,
+      "reference_speed": 1.0643286981095028,
+      "reference_tokens": 2684,
+      "seed": 18617,
+      "speed": false
+    },
+    {
+      "atlas_accepted": 7,
+      "atlas_gpu_seconds": 232.07734168686824,
+      "atlas_speed": 1.0361372358951337,
+      "atlas_tokens": 240,
+      "coverage": false,
+      "half_gpu": true,
+      "half_tokens": true,
+      "pass": false,
+      "probe_delta": -0.03903632247318585,
+      "reference_accepted": 8,
+      "reference_gpu_seconds": 626.5191557900532,
+      "reference_speed": 1.0323543174996657,
+      "reference_tokens": 2682,
+      "seed": 99017,
+      "speed": true
+    },
+    {
+      "atlas_accepted": 12,
+      "atlas_gpu_seconds": 255.09470966382872,
+      "atlas_speed": 1.055720395307575,
+      "atlas_tokens": 240,
+      "coverage": true,
+      "half_gpu": true,
+      "half_tokens": true,
+      "pass": false,
+      "probe_delta": -0.04176711773913502,
+      "reference_accepted": 12,
+      "reference_gpu_seconds": 660.0950972667248,
+      "reference_speed": 1.0603730947894714,
+      "reference_tokens": 2685,
+      "seed": 20147,
+      "speed": false
+    },
+    {
+      "atlas_accepted": 9,
+      "atlas_gpu_seconds": 225.71948175952585,
+      "atlas_speed": 1.049030492273884,
+      "atlas_tokens": 240,
+      "coverage": true,
+      "half_gpu": true,
+      "half_tokens": true,
+      "pass": false,
+      "probe_delta": -0.03099524201270665,
+      "reference_accepted": 9,
+      "reference_gpu_seconds": 611.3270360885385,
+      "reference_speed": 1.0587133127794088,
+      "reference_tokens": 2681,
+      "seed": 90209,
+      "speed": false
+    },
+    {
+      "atlas_accepted": 5,
+      "atlas_gpu_seconds": 208.6523776065715,
+      "atlas_speed": 1.0244241859426355,
+      "atlas_tokens": 240,
+      "coverage": true,
+      "half_gpu": true,
+      "half_tokens": true,
+      "pass": false,
+      "probe_delta": -0.03767028347093984,
+      "reference_accepted": 5,
+      "reference_gpu_seconds": 645.375605802153,
+      "reference_speed": 1.026351096652315,
+      "reference_tokens": 2682,
+      "seed": 10831,
+      "speed": false
+    },
+    {
+      "atlas_accepted": 5,
+      "atlas_gpu_seconds": 211.07997288257485,
+      "atlas_speed": 1.0343245220394965,
+      "atlas_tokens": 240,
+      "coverage": true,
+      "half_gpu": true,
+      "half_tokens": true,
+      "pass": true,
+      "probe_delta": -0.03629111469468513,
+      "reference_accepted": 4,
+      "reference_gpu_seconds": 631.5125082430347,
+      "reference_speed": 1.0288120585965033,
+      "reference_tokens": 2687,
+      "seed": 40127,
+      "speed": true
+    }
+  ]
+}

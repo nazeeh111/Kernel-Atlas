@@ -1,0 +1,25 @@
+{
+  "answer": "F",
+  "elapsed_s": 3.8657933329814114,
+  "key": "866375ee8667ea12f88417446fdd36d193776036855befd44b58711638dc7f90",
+  "meter_log": "common_perf_print:  sampling time =      68.01 ms\ncommon_perf_print:  samplers time =       0.51 ms /   165 tokens\ncommon_perf_print:  load time =    2387.79 ms\ncommon_perf_print:  prompt eval time =    2386.34 ms /   163 tokens (   14.64 ms per token,    68.31 tokens per second)\ncommon_perf_print:  eval time =      47.72 ms /     1 runs   (   47.72 ms per token,    20.96 tokens per second)\ncommon_perf_print:  total time =    2503.56 ms /   164 tokens\ncommon_perf_print:  unaccounted time =       1.50 ms /   0.1 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "H100",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"B\" | \"C\" | \"D\" | \"E\" | \"F\" | \"G\" | \"I\" | \"J\" | \"K\" | \"M\" | \"N\" | \"O\" | \"P\" | \"R\" | \"S\" | \"T\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "bias_relu",
+    "policy": "portfolio",
+    "prompt": "<|im_start|>user\nFP32 bias_relu on H100. Choose a lead for parallel trials. Consider adjacent memory accesses and occupancy. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. Trials (letter: median speed ratio, 0 failed): L:1.01 C:1.01 Q:0.96 U:0.92. Remaining schedules: B C D E F G I J K M N O P R S T. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 163,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 165
+  }
+}

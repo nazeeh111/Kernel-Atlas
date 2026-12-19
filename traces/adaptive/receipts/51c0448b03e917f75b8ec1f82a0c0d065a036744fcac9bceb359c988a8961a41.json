@@ -1,0 +1,25 @@
+{
+  "answer": "F",
+  "elapsed_s": 6.394208083016565,
+  "key": "51c0448b03e917f75b8ec1f82a0c0d065a036744fcac9bceb359c988a8961a41",
+  "meter_log": "common_perf_print:  sampling time =     198.64 ms\ncommon_perf_print:  samplers time =       1.21 ms /   169 tokens\ncommon_perf_print:  load time =    4115.88 ms\ncommon_perf_print:  prompt eval time =    4114.50 ms /   167 tokens (   24.64 ms per token,    40.59 tokens per second)\ncommon_perf_print:  eval time =     109.11 ms /     1 runs   (  109.11 ms per token,     9.17 tokens per second)\ncommon_perf_print:  total time =    4423.74 ms /   168 tokens\ncommon_perf_print:  unaccounted time =       1.50 ms /   0.0 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "H100",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"B\" | \"C\" | \"D\" | \"E\" | \"F\" | \"G\" | \"I\" | \"J\" | \"K\" | \"L\" | \"M\" | \"N\" | \"O\" | \"P\" | \"Q\" | \"R\" | \"S\" | \"T\" | \"U\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "silu_gate",
+    "policy": "portfolio",
+    "prompt": "<|im_start|>user\nFP32 silu_gate on H100. Choose a lead for parallel trials. Consider adjacent memory accesses and occupancy. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. Trials (letter: median speed ratio, 0 failed): U:1.09 H:0.94 A:0.89 O:0.87. Remaining schedules: B C D E F G I J K L M N O P Q R S T U. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 167,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 169
+  }
+}

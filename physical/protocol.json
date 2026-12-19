@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "status": "prospective only, blocked before development GPU trial",
+  "target": "Volta, Tesla V100, SM70",
+  "preconditions": [
+    "Fresh successful development comparison under physical.development on a non-reserved architecture. A speed miss may validate the measurement procedure.",
+    "Commit a compatible driver and framework identity, independently collected source measurements, controller, named baseline versions, allocation receipts, and inference meter before any test observation.",
+    "Separate allocation grants for development and held-out research. The reservation is a study exclusion, not a booking."
+  ],
+  "operator_split": "protocols/split.json",
+  "catalog": "21 reviewed FP32 variants per operator, six operators, four tasks each",
+  "candidate": {
+    "name": "budgeted",
+    "implementation": "challenge/chooser.py",
+    "checkpoints": [4, 8, 16],
+    "operating_point": 16,
+    "planning_seconds": 283,
+    "rank_weight": 0.35
+  },
+  "task_reference": "faster valid same-precision incumbent, vendor and compiled implementation, retimed in paired randomized rounds",
+  "controls": ["scratch", "gp", "forced", "fixed", "autotune", "kt_mls", "minimal", "portfolio", "evolution", "oe_database"],
+  "reference_selection": "For each competing model agent, lock cap 16. Rank on the distinct development suite by log speed plus admission fraction. Break ties by speed, lower measured worker time and stable name. Report the fastest observed and all four controls separately without mixing points.",
+  "search_caps": {
+    "attempts_per_task": [4, 8, 16],
+    "allocation_worker_seconds_per_suite": [768, 1536, 3072],
+    "model_tokens_per_family": [256, 512, 1024],
+    "probe_budget_if_applicable": 6,
+    "discovery_pairs": 7,
+    "archive_amortization": [1, 10, 13, 100]
+  },
+  "quality": {
+    "speed_margin": 0,
+    "coverage_margin": 0,
+    "minimum_kernel_ratio": 1.03,
+    "per_task_alpha": 0.05,
+    "fresh_builds_per_checkpoint": 2,
+    "paired_confirmations_per_build": 41,
+    "independent_scoring_pairs": 41,
+    "failure": "unchanged incumbent, speed 1, zero generated coverage",
+    "release": "correct, safe and at least 1.03 against every comparator under the per-task multiplicity adjustment across checkpoints, builds and comparators"
+  },
+  "cost": {
+    "max_worker_ratio": 0.5,
+    "max_token_ratio": 0.5,
+    "worker_basis": "sum actual allocation intervals for each worker, including discovery, builds, failed and abandoned starts, idle reservations, diagnostics, safety and confirmation. Attribute any shared reservation once per logical method. Keep separately reconciled physical totals.",
+    "token_basis": "all input, sampled including metered reasoning, failed and abandoned inference. Charge logical cache replays in full. Missing usage or unpriced work prevents claiming success.",
+    "boundaries": "Bill the full discovery prefix and checks before the first result. Report total first-use and marginal per-task costs including source acquisition separately from a warm archive."
+  },
+  "promotion": "No deployment decision from this manifest. The live callable must pass its own checks in the active process."
+}

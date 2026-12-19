@@ -1,0 +1,42 @@
+{
+  "additional_seeds": [
+    50123,
+    90391,
+    81173,
+    28517,
+    98573,
+    18617,
+    99017,
+    20147,
+    90209,
+    10831,
+    40127
+  ],
+  "checkpoints": [
+    {
+      "assembly_cases": 220,
+      "checkpoint": 4,
+      "checks": 672,
+      "full_size": 122,
+      "peak_error_fraction": 0.00629170938837,
+      "schedules": 55
+    },
+    {
+      "assembly_cases": 204,
+      "checkpoint": 8,
+      "checks": 621,
+      "full_size": 111,
+      "peak_error_fraction": 0.00571978042383,
+      "schedules": 51
+    },
+    {
+      "assembly_cases": 188,
+      "checkpoint": 16,
+      "checks": 556,
+      "full_size": 86,
+      "peak_error_fraction": 0.00530354424121,
+      "schedules": 47
+    }
+  ],
+  "traces": "63ab719f3d6a691594ebfb979619fa620ad6bed90b9ce1bf82761d325fa68e89"
+}

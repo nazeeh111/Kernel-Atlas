@@ -1,0 +1,61 @@
+{
+  "allocation_gpu_hours": null,
+  "code": "b256w4s",
+  "deployment": "keep",
+  "host_elapsed_s": 0.001954290986759588,
+  "inventory": {
+    "compiler": [
+      "Apple clang version 21.0.0 (clang-2100.4.1.1)"
+    ],
+    "cpu_arch": "arm64",
+    "metal": {
+      "default_device": false,
+      "device_count": 0,
+      "os_gpu": [
+        {
+          "chip": "Apple M4",
+          "cores": "10"
+        }
+      ]
+    },
+    "meters": {
+      "gpu_allocation_meter": "requires external allocation record",
+      "host_wall": "time.monotonic",
+      "model": "llama.cpp prompt and sampler counters when configured"
+    },
+    "nvidia_devices": [],
+    "os": "Darwin",
+    "os_version": "27.2.1",
+    "python": "3.14.7",
+    "tools": {
+      "clang++": true,
+      "compute-sanitizer": false,
+      "hipcc": false,
+      "modal": false,
+      "nvcc": false,
+      "nvidia-smi": false,
+      "rocm-smi": false,
+      "runpodctl": false,
+      "squeue": false
+    }
+  },
+  "model_tokens": 0,
+  "passed_margin": null,
+  "protocol": "794d8870a562a99959fd63e44c8e590a7b406461f362236b536b3741a6e61fac",
+  "reason": "missing compute-sanitizer",
+  "savings_verified": false,
+  "scope": "development only",
+  "source": "40474b8861863e20e76a41237c4084a003b5be5b5e63cdbee561375835b7e6e3",
+  "status": "unavailable",
+  "task": {
+    "category": "fused",
+    "cols": 1024,
+    "id": "bias_relu-512x1024x1-s1",
+    "inner": 1,
+    "op": "bias_relu",
+    "rows": 512,
+    "split": "familiar",
+    "stride": 1
+  },
+  "workers": []
+}

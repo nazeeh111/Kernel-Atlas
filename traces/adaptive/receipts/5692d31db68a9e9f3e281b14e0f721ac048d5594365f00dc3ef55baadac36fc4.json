@@ -1,0 +1,25 @@
+{
+  "answer": "F",
+  "elapsed_s": 106.03814633301226,
+  "key": "5692d31db68a9e9f3e281b14e0f721ac048d5594365f00dc3ef55baadac36fc4",
+  "meter_log": "common_perf_print:  sampling time =     203.04 ms\ncommon_perf_print:  samplers time =       1.88 ms /   164 tokens\ncommon_perf_print:  load time =   63111.29 ms\ncommon_perf_print:  prompt eval time =   63089.09 ms /   162 tokens (  389.44 ms per token,     2.57 tokens per second)\ncommon_perf_print:  eval time =   20441.13 ms /     1 runs   (20441.13 ms per token,     0.05 tokens per second)\ncommon_perf_print:  total time =   83759.68 ms /   163 tokens\ncommon_perf_print:  unaccounted time =      26.42 ms /   0.0 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "H100",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"B\" | \"C\" | \"D\" | \"E\" | \"F\" | \"G\" | \"I\" | \"J\" | \"K\" | \"M\" | \"N\" | \"P\" | \"R\" | \"S\" | \"T\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "gemm",
+    "policy": "portfolio",
+    "prompt": "<|im_start|>user\nFP32 gemm on H100. Choose a lead for parallel trials. Consider adjacent memory accesses and occupancy. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. Trials (letter: median speed ratio, 0 failed): F:0.64 P:0.64 Q:0.55 A:0.53. Remaining schedules: B C D E F G I J K M N P R S T. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 162,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 164
+  }
+}

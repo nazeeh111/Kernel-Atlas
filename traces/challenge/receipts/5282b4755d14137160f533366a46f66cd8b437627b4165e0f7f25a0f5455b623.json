@@ -1,0 +1,25 @@
+{
+  "answer": "I",
+  "elapsed_s": 4.201693625014741,
+  "key": "5282b4755d14137160f533366a46f66cd8b437627b4165e0f7f25a0f5455b623",
+  "meter_log": "common_perf_print:  sampling time =     119.08 ms\ncommon_perf_print:  samplers time =       0.56 ms /   170 tokens\ncommon_perf_print:  load time =    2641.51 ms\ncommon_perf_print:  prompt eval time =    2637.95 ms /   168 tokens (   15.70 ms per token,    63.69 tokens per second)\ncommon_perf_print:  eval time =      81.16 ms /     1 runs   (   81.16 ms per token,    12.32 tokens per second)\ncommon_perf_print:  total time =    2841.81 ms /   169 tokens\ncommon_perf_print:  unaccounted time =       3.62 ms /   0.1 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "B200",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"C\" | \"D\" | \"E\" | \"F\" | \"G\" | \"I\" | \"J\" | \"K\" | \"L\" | \"M\" | \"N\" | \"O\" | \"P\" | \"Q\" | \"R\" | \"S\" | \"T\" | \"U\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "silu_gate",
+    "policy": "evolution",
+    "prompt": "<|im_start|>user\nFP32 silu_gate on B200. Select a parent for mutation. Explore a different block or width if gains stall. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. Trials (letter: median speed ratio, 0 failed): I:1.03 C:1.01 B:1.00 A:0.93. Remaining schedules: C D E F G I J K L M N O P Q R S T U. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 168,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 170
+  }
+}

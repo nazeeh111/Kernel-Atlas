@@ -1,0 +1,52 @@
+{
+  "agents": {
+    "joint": 7,
+    "lower_speed_and_coverage": 4,
+    "primary": {
+      "cold_share": 0.0,
+      "draw": "H100 \u00b7 primary",
+      "gap": 0,
+      "joint": false,
+      "joint_share": 0.2725694444444444,
+      "lower": 0.9919472781225339,
+      "lower_n": 0,
+      "pool": "agents",
+      "ref_tokens": 594,
+      "reference": "minimal-16",
+      "replicates": 46656,
+      "reselections": "minimal-16:23506 oe_database-16:12318 portfolio-16:10832",
+      "seed": 1113056202,
+      "selected": "atlas-8",
+      "speed_ratio": 0.9998280559717433,
+      "time_ratio": 0.32111505434034254,
+      "tokens": 240,
+      "upper": 1.0017321021617192,
+      "upper_n": 0
+    }
+  },
+  "expanded": {
+    "joint": 6,
+    "lower_speed_and_coverage": 5,
+    "primary": {
+      "cold_share": 0.0,
+      "draw": "H100 \u00b7 primary",
+      "gap": 0,
+      "joint": false,
+      "joint_share": 0.21405606995884774,
+      "lower": 0.9919472781225339,
+      "lower_n": 0,
+      "pool": "expanded",
+      "ref_tokens": 0,
+      "reference": "kt_mls-16",
+      "replicates": 46656,
+      "reselections": "kt_mls-16:11340 minimal-16:14896 oe_database-16:12258 portfolio-16:8162",
+      "seed": 1113056202,
+      "selected": "atlas-8",
+      "speed_ratio": 0.9976313247660745,
+      "time_ratio": 0.30838640853574356,
+      "tokens": 240,
+      "upper": 1.0003839309328406,
+      "upper_n": 0
+    }
+  }
+}

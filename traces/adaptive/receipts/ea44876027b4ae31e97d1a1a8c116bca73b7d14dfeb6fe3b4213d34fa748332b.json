@@ -1,0 +1,25 @@
+{
+  "answer": "A",
+  "elapsed_s": 7.5135160829813685,
+  "key": "ea44876027b4ae31e97d1a1a8c116bca73b7d14dfeb6fe3b4213d34fa748332b",
+  "meter_log": "common_perf_print:  sampling time =     124.23 ms\ncommon_perf_print:  samplers time =       1.20 ms /   166 tokens\ncommon_perf_print:  load time =    4624.45 ms\ncommon_perf_print:  prompt eval time =    4622.65 ms /   164 tokens (   28.19 ms per token,    35.48 tokens per second)\ncommon_perf_print:  eval time =     402.96 ms /     1 runs   (  402.96 ms per token,     2.48 tokens per second)\ncommon_perf_print:  total time =    5151.74 ms /   165 tokens\ncommon_perf_print:  unaccounted time =       1.91 ms /   0.0 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "H100",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"A\" | \"B\" | \"C\" | \"D\" | \"E\" | \"G\" | \"I\" | \"J\" | \"K\" | \"L\" | \"M\" | \"N\" | \"O\" | \"P\" | \"Q\" | \"R\" | \"S\" | \"T\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "distance",
+    "policy": "portfolio",
+    "prompt": "<|im_start|>user\nFP32 distance on H100. Choose a lead for parallel trials. Consider adjacent memory accesses and occupancy. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. Trials (letter: median speed ratio, 0 failed): G:0.57 H:0.57 F:0.57 U:0.50. Remaining schedules: A B C D E G I J K L M N O P Q R S T. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 164,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 166
+  }
+}

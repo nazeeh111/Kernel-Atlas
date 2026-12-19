@@ -1,0 +1,13 @@
+{
+  "classification": "hardware unchanged",
+  "comparisons": 5015,
+  "confirmation_blocks": 17210,
+  "discovery_trials": 90170,
+  "draws": 23,
+  "episodes": 342,
+  "failed_trials": 4100,
+  "logical_tokens": 180748,
+  "points": 1026,
+  "priced_points": 5130,
+  "rank": 8
+}

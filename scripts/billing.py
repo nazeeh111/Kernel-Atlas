@@ -108,6 +108,18 @@ def episodes(all_studies):
                 if digest(run) != doc["digest"] or run["seed"] != seed or run["policy"] != name:
                     raise ValueError("changed follow-up cohort")
                 yield "ada", run, parent / "receipts"
+        from challenge.runs import MODES as FINAL_MODES
+        from challenge.runs import PAIRS, read_episode
+        from challenge.seal import check as final_check
+
+        parent = BASE / "challenge"
+        binding = final_check()["root"]
+        for device, seed in PAIRS:
+            for mode in FINAL_MODES:
+                run = read_episode(parent / device / str(seed) / f"{mode}.json.gz", binding)
+                if (run["device"], run["seed"], run["policy"]) != (device, seed, mode):
+                    raise ValueError("different terminal episode")
+                yield "challenge_" + device, run, parent / "receipts"
 
 
 def accounting(all_studies=True):
@@ -151,11 +163,16 @@ def accounting(all_studies=True):
             if entry["query"]["model_sha256"] != QWEN:
                 raise ValueError("model changed")
             unique[digest(entry)] = entry
-        final = stats(trial, 16)
+        prices = stats
+        if study.startswith("challenge_"):
+            from challenge.runs import stats as challenge_stats
+
+            prices = challenge_stats
+        final = prices(trial, 16)
         if calls["input"] + calls["sampled"] != final["tokens"] or len(ids) != final["model_calls"]:
             raise ValueError("usage does not balance")
         for cap in DESIGN["checkpoints"]:
-            p = stats(trial, cap)
+            p = prices(trial, cap)
             rows.append(
                 dict(
                     study=study,
@@ -236,6 +253,36 @@ def accounting(all_studies=True):
         info["followup_continuation_worker_s"] = math.fsum(
             e["diagnostics"]["audit_worker_s"] for e in ada["episodes"]
         )
+        terminal = read(ROOT / "results/challenge/study.json")
+        meter = terminal["billing"]
+        info["terminal_journal"] = meter["journal"]
+        info["optimizer_tokens_with_reserve"] += meter["journal"]["token_reserve"]
+        info["extra_development_checks_s"] = read(BASE / "preparation/continuations/summary.json")[
+            "extra_worker_s"
+        ]
+        cross = [r for r in charges if r["study"].startswith("challenge_")]
+        equivalent(math.fsum(e["workers_s"] for e in cross), meter["all_target_worker_s"])
+        equivalent(sum(e["tokens"] for e in cross), meter["logical_tokens"])
+        equivalent(sum(e["failures"] for e in cross), meter["failed_trials"])
+        info["terminal_selection"] = read(BASE / "challenge/development/selected.json")["worker_s"]
+        info["terminal_continuation_worker_s"] = meter["audit_worker_s"]
+        info["all_logical_policy_worker_s"] = math.fsum(e["workers_s"] for e in charges)
+        info["worker_s_with_archive_selection_and_diagnostics"] = math.fsum(
+            (
+                info["all_logical_policy_worker_s"],
+                info["shared_archive"]["worker_s"],
+                info["extra_fixed_program_stress"]["charge_s"],
+                info["common_block_retiming_s"],
+                info["additional_plan_selection"]["development_s"],
+                info["followup_continuation_worker_s"],
+                info["extra_development_checks_s"],
+                info["terminal_selection"],
+                info["terminal_continuation_worker_s"],
+            )
+        )
+        info["registered_model_calls_and_replays"] = sum(r["calls"] for r in charges)
+        info["registered_model_tokens_and_replays"] = sum(r["tokens"] for r in charges)
+        info["recorded_lookup_proxy"] = read(ROOT / "results/replication/report.json")["bill"]
     return info, charges, rows
 
 

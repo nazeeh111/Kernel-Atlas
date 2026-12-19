@@ -1,0 +1,25 @@
+{
+  "answer": "F",
+  "elapsed_s": 5.3911261670000385,
+  "key": "8e6de813bb121dc1c47d5a6342ea925cab45fa5f37470c6a1bfe4dd13f2f0db8",
+  "meter_log": "common_perf_print:  sampling time =     154.40 ms\ncommon_perf_print:  samplers time =       0.66 ms /   170 tokens\ncommon_perf_print:  load time =    3214.83 ms\ncommon_perf_print:  prompt eval time =    3201.33 ms /   168 tokens (   19.06 ms per token,    52.48 tokens per second)\ncommon_perf_print:  eval time =     385.34 ms /     1 runs   (  385.34 ms per token,     2.60 tokens per second)\ncommon_perf_print:  total time =    3754.69 ms /   169 tokens\ncommon_perf_print:  unaccounted time =      13.62 ms /   0.4 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "B200",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"B\" | \"C\" | \"D\" | \"E\" | \"F\" | \"G\" | \"H\" | \"I\" | \"J\" | \"K\" | \"L\" | \"M\" | \"N\" | \"O\" | \"P\" | \"Q\" | \"R\" | \"S\" | \"T\" | \"U\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "transpose",
+    "policy": "evolution",
+    "prompt": "<|im_start|>user\nFP32 transpose on B200. Select a parent for mutation. Explore a different block or width if gains stall. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. Trials (letter: median speed ratio, 0 failed): H:0.96 B:0.77 A:0.73 D:0.70. Remaining schedules: B C D E F G H I J K L M N O P Q R S T U. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 168,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 170
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "answer": "I",
+  "elapsed_s": 3.3407407499908004,
+  "key": "ae2f09e70888f77fb3f5a3f803806ba53b1185aacd97cffd1c891c632c2dedf7",
+  "meter_log": "common_perf_print:  sampling time =      52.17 ms\ncommon_perf_print:  samplers time =       0.49 ms /   173 tokens\ncommon_perf_print:  load time =    1979.54 ms\ncommon_perf_print:  prompt eval time =    1974.27 ms /   171 tokens (   11.55 ms per token,    86.61 tokens per second)\ncommon_perf_print:  eval time =      57.48 ms /     1 runs   (   57.48 ms per token,    17.40 tokens per second)\ncommon_perf_print:  total time =    2089.43 ms /   172 tokens\ncommon_perf_print:  unaccounted time =       5.52 ms /   0.3 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "RTXPRO6000SE",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"C\" | \"D\" | \"E\" | \"F\" | \"G\" | \"I\" | \"J\" | \"K\" | \"L\" | \"M\" | \"N\" | \"O\" | \"P\" | \"Q\" | \"R\" | \"S\" | \"T\" | \"U\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "bias_relu",
+    "policy": "evolution",
+    "prompt": "<|im_start|>user\nFP32 bias_relu on RTXPRO6000SE. Select a parent for mutation. Explore a different block or width if gains stall. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. Trials (letter: median speed ratio, 0 failed): C:0.94 O:0.93 B:0.90 I:0.88. Remaining schedules: C D E F G I J K L M N O P Q R S T U. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 171,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 173
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "answer": "L",
+  "elapsed_s": 5.473027375002857,
+  "key": "903726f2fdd368e6751a64494ae49663e3f7d52f2bcfd5fb6c4c007bd2b4e9e2",
+  "meter_log": "common_perf_print:  sampling time =      87.63 ms\ncommon_perf_print:  samplers time =       0.42 ms /   119 tokens\ncommon_perf_print:  load time =    3331.24 ms\ncommon_perf_print:  prompt eval time =    3297.25 ms /   117 tokens (   28.18 ms per token,    35.48 tokens per second)\ncommon_perf_print:  eval time =     175.46 ms /     1 runs   (  175.46 ms per token,     5.70 tokens per second)\ncommon_perf_print:  total time =    3570.58 ms /   118 tokens\ncommon_perf_print:  unaccounted time =      10.24 ms /   0.3 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "B200",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"L\" | \"N\" | \"J\" | \"E\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "transpose",
+    "policy": "atlas",
+    "prompt": "<|im_start|>user\nFP32 transpose on B200. Transfer to a new operator. Choose a promising schedule from the shortlist. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. Shortlist in predicted order: L N J E. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 117,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 119
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "answer": "B",
+  "elapsed_s": 7.534209291014122,
+  "key": "fbcb9788d50aefa036a1d99fbf1c2e5e7dd68c6dcbc6f0de8966d8635a0a5c25",
+  "meter_log": "common_perf_print:  sampling time =     231.85 ms\ncommon_perf_print:  samplers time =      31.94 ms /   169 tokens\ncommon_perf_print:  load time =    4992.88 ms\ncommon_perf_print:  prompt eval time =    4990.96 ms /   167 tokens (   29.89 ms per token,    33.46 tokens per second)\ncommon_perf_print:  eval time =     310.76 ms /     1 runs   (  310.76 ms per token,     3.22 tokens per second)\ncommon_perf_print:  total time =    5535.60 ms /   168 tokens\ncommon_perf_print:  unaccounted time =       2.03 ms /   0.0 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "B200",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"B\" | \"C\" | \"D\" | \"E\" | \"G\" | \"H\" | \"I\" | \"J\" | \"K\" | \"L\" | \"M\" | \"N\" | \"O\" | \"P\" | \"Q\" | \"R\" | \"S\" | \"T\" | \"U\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "distance",
+    "policy": "evolution",
+    "prompt": "<|im_start|>user\nFP32 distance on B200. Select a parent for mutation. Explore a different block or width if gains stall. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. Trials (letter: median speed ratio, 0 failed): I:0.84 E:0.83 K:0.82 M:0.80. Remaining schedules: B C D E G H I J K L M N O P Q R S T U. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 167,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 169
+  }
+}

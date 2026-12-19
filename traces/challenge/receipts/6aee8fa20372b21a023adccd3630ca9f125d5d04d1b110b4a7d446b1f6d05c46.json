@@ -1,0 +1,25 @@
+{
+  "answer": "S",
+  "elapsed_s": 2.1025220419978723,
+  "key": "6aee8fa20372b21a023adccd3630ca9f125d5d04d1b110b4a7d446b1f6d05c46",
+  "meter_log": "common_perf_print:  sampling time =      23.82 ms\ncommon_perf_print:  samplers time =       0.34 ms /   125 tokens\ncommon_perf_print:  load time =    1149.99 ms\ncommon_perf_print:  prompt eval time =    1149.29 ms /   123 tokens (    9.34 ms per token,   107.02 tokens per second)\ncommon_perf_print:  eval time =      30.81 ms /     1 runs   (   30.81 ms per token,    32.45 tokens per second)\ncommon_perf_print:  total time =    1204.67 ms /   124 tokens\ncommon_perf_print:  unaccounted time =       0.75 ms /   0.1 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "RTXPRO6000SE",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"S\" | \"Q\" | \"E\" | \"G\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "silu_gate",
+    "policy": "atlas",
+    "prompt": "<|im_start|>user\nFP32 silu_gate on RTXPRO6000SE. Transfer to a new operator. Choose a promising schedule from the shortlist. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. Shortlist in predicted order: S Q E G. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 123,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 125
+  }
+}

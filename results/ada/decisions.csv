@@ -1,0 +1,73 @@
+seed,accepted,attempts,category,checkpoint,discovery_pick,failures,gpu_seconds,offered,op,speed,split,stopped,task,winner
+1652843696,False,1,compute,8,b256w2p,0,1.7192437598910204,,gemm,1.0,familiar,discard,gemm-127x193x64-s1,incumbent
+1652843696,False,1,compute,8,b64w8s,0,5.418352546971289,,gemm,1.0,familiar,discard,gemm-256x256x128-s1,incumbent
+1652843696,False,1,compute,8,b64w2p,0,4.366799992798761,,gemm,1.0,familiar,discard,gemm-191x321x65-s2,incumbent
+1652843696,False,1,compute,8,b256w4s,0,1.4393599073125745,,gemm,1.0,familiar,discard,gemm-512x512x256-s1,incumbent
+1652843696,False,1,compute,8,b256w2p,0,6.7333050963036225,,distance,1.0,novel,discard,distance-127x193x64-s1,incumbent
+1652843696,False,1,compute,8,b64w1p,0,3.3541419888095936,,distance,1.0,novel,discard,distance-256x256x128-s1,incumbent
+1652843696,False,1,compute,8,b256w2s,0,1.5064649707177893,,distance,1.0,novel,discard,distance-191x321x65-s2,incumbent
+1652843696,False,1,compute,8,b128w4s,0,2.882286826872295,,distance,1.0,novel,discard,distance-512x512x256-s1,incumbent
+1652843696,True,8,memory,8,b128w1p,0,15.966694761064225,b128w1p,axpby,1.0951505108918893,familiar,,axpby-191x513x1-s1,b128w1p
+1652843696,False,8,memory,8,b64w4s,1,15.456222146408434,b64w4s,axpby,1.0,familiar,,axpby-512x1024x1-s1,incumbent
+1652843696,False,8,memory,8,b64w4s,0,17.10470256406905,b64w4s,axpby,1.0,familiar,,axpby-377x1031x1-s2,incumbent
+1652843696,False,6,memory,8,b64w4s,0,11.294073056499629,b64w4s,axpby,1.0,familiar,pooled allocation,axpby-1536x2048x1-s1,incumbent
+1652843696,False,7,memory,8,b128w1p,0,8.033354409780847,,transpose,1.0,novel,discard,transpose-191x513x1-s1,incumbent
+1652843696,False,2,memory,8,b64w2s,0,6.293107844198204,,transpose,1.0,novel,discard,transpose-512x1024x1-s1,incumbent
+1652843696,False,2,memory,8,b64w2s,0,2.9366017874137644,,transpose,1.0,novel,discard,transpose-377x1031x1-s2,incumbent
+1652843696,False,2,memory,8,b64w8s,0,3.0214708566997777,,transpose,1.0,novel,discard,transpose-1536x2048x1-s1,incumbent
+1652843696,True,8,fused,8,b128w1p,0,14.28084332106369,b128w1p,bias_relu,1.130775061609953,familiar,,bias_relu-191x513x1-s1,b128w1p
+1652843696,True,8,fused,8,b64w4s,0,21.05261557614041,b64w4s,bias_relu,1.1066328801053509,familiar,,bias_relu-512x1024x1-s1,b64w4s
+1652843696,True,8,fused,8,b64w4s,0,19.99977395498767,b64w4s,bias_relu,1.082503822173705,familiar,,bias_relu-377x1031x1-s2,b64w4s
+1652843696,True,8,fused,8,b64w4s,1,24.872423391396147,b64w4s,bias_relu,1.2105006509597613,familiar,,bias_relu-1536x2048x1-s1,b64w4s
+1652843696,True,8,fused,8,b64w1p,1,20.38937810822214,b64w1p,silu_gate,1.2298892116710547,novel,,silu_gate-191x513x1-s1,b64w1p
+1652843696,True,8,fused,8,b128w4s,0,20.280785404520355,b128w4s,silu_gate,1.2128909325873363,novel,,silu_gate-512x1024x1-s1,b128w4s
+1652843696,True,8,fused,8,b128w4s,0,15.198475491762425,b128w4s,silu_gate,1.1999657254742728,novel,,silu_gate-377x1031x1-s2,b128w4s
+1652843696,True,5,fused,8,b128w4s,0,10.424956618713162,b128w4s,silu_gate,1.3145108942042651,novel,pooled allocation,silu_gate-1536x2048x1-s1,b128w4s
+1486247482,False,1,compute,8,b256w2p,0,4.535525122993089,,gemm,1.0,familiar,discard,gemm-127x193x64-s1,incumbent
+1486247482,False,1,compute,8,b64w8s,0,2.94401546943962,,gemm,1.0,familiar,discard,gemm-256x256x128-s1,incumbent
+1486247482,False,1,compute,8,b64w2p,0,2.0606950079015216,,gemm,1.0,familiar,discard,gemm-191x321x65-s2,incumbent
+1486247482,False,1,compute,8,b256w4s,0,2.000440214994344,,gemm,1.0,familiar,discard,gemm-512x512x256-s1,incumbent
+1486247482,False,1,compute,8,b64w1p,0,2.911658690000894,,distance,1.0,novel,discard,distance-127x193x64-s1,incumbent
+1486247482,False,1,compute,8,b256w1p,0,3.5185439000605356,,distance,1.0,novel,discard,distance-256x256x128-s1,incumbent
+1486247482,False,1,compute,8,b64w1p,0,2.6076552852984083,,distance,1.0,novel,discard,distance-191x321x65-s2,incumbent
+1486247482,False,1,compute,8,b128w4s,0,1.5062368511136097,,distance,1.0,novel,discard,distance-512x512x256-s1,incumbent
+1486247482,True,6,memory,8,b128w1p,1,14.868460580418475,b128w1p,axpby,1.0856295255000263,familiar,pooled allocation,axpby-191x513x1-s1,b128w1p
+1486247482,False,8,memory,8,b128w4s,1,12.526066290129695,b128w4s,axpby,1.0,familiar,,axpby-512x1024x1-s1,incumbent
+1486247482,True,8,memory,8,b128w4s,1,10.784477108665364,b128w4s,axpby,1.047624346095745,familiar,,axpby-377x1031x1-s2,b128w4s
+1486247482,True,7,memory,8,b128w4s,0,23.713878488082514,b128w4s,axpby,1.1134046885434175,familiar,pooled allocation,axpby-1536x2048x1-s1,b128w4s
+1486247482,False,2,memory,8,b64w1p,0,9.499297974025824,,transpose,1.0,novel,discard,transpose-191x513x1-s1,incumbent
+1486247482,False,1,memory,8,b64w2s,0,4.541017829401566,,transpose,1.0,novel,discard,transpose-512x1024x1-s1,incumbent
+1486247482,False,1,memory,8,b256w1p,0,3.5524421394729337,,transpose,1.0,novel,discard,transpose-377x1031x1-s2,incumbent
+1486247482,False,2,memory,8,b64w8s,0,5.513761909302947,,transpose,1.0,novel,discard,transpose-1536x2048x1-s1,incumbent
+1486247482,True,8,fused,8,b128w1p,1,19.67076096973132,b128w1p,bias_relu,1.0635612938446537,familiar,,bias_relu-191x513x1-s1,b128w1p
+1486247482,False,8,fused,8,b128w4s,1,13.048697510791225,b128w4s,bias_relu,1.0,familiar,,bias_relu-512x1024x1-s1,incumbent
+1486247482,False,8,fused,8,b128w4s,1,17.462903991553343,b128w4s,bias_relu,1.0,familiar,,bias_relu-377x1031x1-s2,incumbent
+1486247482,True,8,fused,8,b128w8s,0,23.28378559879218,b128w8s,bias_relu,1.0915287541827727,familiar,,bias_relu-1536x2048x1-s1,b128w8s
+1486247482,True,8,fused,8,b64w1p,1,21.6612830118928,b64w1p,silu_gate,1.1833062525988718,novel,,silu_gate-191x513x1-s1,b64w1p
+1486247482,True,8,fused,8,b64w4s,0,27.461669829156577,b64w4s,silu_gate,1.1706334776773952,novel,,silu_gate-512x1024x1-s1,b64w4s
+1486247482,True,7,fused,8,b128w4s,0,16.01372375357097,b128w4s,silu_gate,1.2117044821235772,novel,pooled allocation,silu_gate-377x1031x1-s2,b128w4s
+1486247482,True,6,fused,8,b64w8s,0,13.536507012710944,b64w8s,silu_gate,1.4074795081283065,novel,pooled allocation,silu_gate-1536x2048x1-s1,b64w8s
+1377674375,False,1,compute,8,b256w2p,0,3.832268723270176,,gemm,1.0,familiar,discard,gemm-127x193x64-s1,incumbent
+1377674375,False,1,compute,8,b64w8s,0,4.048807399674018,,gemm,1.0,familiar,discard,gemm-256x256x128-s1,incumbent
+1377674375,False,1,compute,8,b64w2p,0,2.381353190851097,,gemm,1.0,familiar,discard,gemm-191x321x65-s2,incumbent
+1377674375,False,1,compute,8,b256w4s,0,1.7612336921248226,,gemm,1.0,familiar,discard,gemm-512x512x256-s1,incumbent
+1377674375,False,1,compute,8,b64w1p,0,4.2228904731369985,,distance,1.0,novel,discard,distance-127x193x64-s1,incumbent
+1377674375,False,1,compute,8,b256w1p,0,4.19442549748822,,distance,1.0,novel,discard,distance-256x256x128-s1,incumbent
+1377674375,False,1,compute,8,b64w1p,0,1.7917024842644305,,distance,1.0,novel,discard,distance-191x321x65-s2,incumbent
+1377674375,False,1,compute,8,b128w4s,0,4.381474270639312,,distance,1.0,novel,discard,distance-512x512x256-s1,incumbent
+1377674375,True,8,memory,8,b256w1p,1,16.723569577048195,b256w1p,axpby,1.069693115660641,familiar,,axpby-191x513x1-s1,b256w1p
+1377674375,True,7,memory,8,b64w4s,0,18.317545359709587,b64w4s,axpby,1.1149779799678547,familiar,pooled allocation,axpby-512x1024x1-s1,b64w4s
+1377674375,True,7,memory,8,b64w4s,0,19.014850813623752,b64w4s,axpby,1.1341967433899134,familiar,pooled allocation,axpby-377x1031x1-s2,b64w4s
+1377674375,True,6,memory,8,b64w4s,0,21.088866500251246,b64w4s,axpby,1.2196061897611632,familiar,pooled allocation,axpby-1536x2048x1-s1,b64w4s
+1377674375,False,2,memory,8,b64w1p,0,7.268935533284721,,transpose,1.0,novel,discard,transpose-191x513x1-s1,incumbent
+1377674375,False,1,memory,8,b64w2s,0,3.9947791398915173,,transpose,1.0,novel,discard,transpose-512x1024x1-s1,incumbent
+1377674375,False,1,memory,8,b256w1p,0,5.066057922699478,,transpose,1.0,novel,discard,transpose-377x1031x1-s2,incumbent
+1377674375,False,2,memory,8,b64w8s,0,5.071828164133554,,transpose,1.0,novel,discard,transpose-1536x2048x1-s1,incumbent
+1377674375,True,8,fused,8,b64w1p,0,16.924577599234468,b64w1p,bias_relu,1.10527608991579,familiar,,bias_relu-191x513x1-s1,b64w1p
+1377674375,False,8,fused,8,b64w4s,1,17.467689095463342,b64w4s,bias_relu,1.0,familiar,,bias_relu-512x1024x1-s1,incumbent
+1377674375,False,8,fused,8,b256w4s,0,23.23456025801587,b256w4s,bias_relu,1.0,familiar,,bias_relu-377x1031x1-s2,incumbent
+1377674375,True,8,fused,8,b256w4s,0,20.390519637273105,b256w4s,bias_relu,1.0640696737752777,familiar,,bias_relu-1536x2048x1-s1,b256w4s
+1377674375,True,8,fused,8,b128w1p,1,20.716787360044567,b128w1p,silu_gate,1.1747489302233762,novel,,silu_gate-191x513x1-s1,b128w1p
+1377674375,True,5,fused,8,b64w4s,0,15.349058116848868,b64w4s,silu_gate,1.2507672243653254,novel,pooled allocation,silu_gate-512x1024x1-s1,b64w4s
+1377674375,True,7,fused,8,b64w4s,1,15.403794768591437,b64w4s,silu_gate,1.287652868739693,novel,pooled allocation,silu_gate-377x1031x1-s2,b64w4s
+1377674375,True,7,fused,8,b64w4s,0,20.749982339506023,b64w4s,silu_gate,1.2568034113839253,novel,pooled allocation,silu_gate-1536x2048x1-s1,b64w4s
