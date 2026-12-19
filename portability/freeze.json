@@ -1,0 +1,32 @@
+{
+  "commit": "559f35250b7eda2ece6d9d8d9bf26164b70d1181",
+  "files": {
+    "atlas/core.py": "99a11239ad1105fe61650f257b26a42567fcf79700629ca207af7a55b66762f1",
+    "portability/__init__.py": "bbe6aa6a841b1a06c0fc89d8d0c5183a6d9e6799e93d48d3799376ac39806705",
+    "portability/analysis.py": "4a4f2a8150375d29edfd92ba90d4d27b4c812913c03bddea8c849a778c3e80a9",
+    "portability/archive.py": "cbb98aa2a96aba6d1aca878f84f0860957efe29cf573af700646f0dceee1a455",
+    "portability/design.md": "500d49538284d26cc368076f0c03084a5c68245398966ec96c3773bafe396134",
+    "portability/panel.json": "a40579a0c44c46c76e99b717081746522cb54a642a12fb4ebb2de3b6476b2411",
+    "portability/portfolio.py": "65543d94b182841cf2a9161b2a09c5f880f40ba823f6cf30fc461d42229f349a",
+    "portability/practice.py": "89ca5f1538dcd14a22a36f69b485d429a9df2987dfeedb99c865f2989b53cb51",
+    "portability/predict.py": "1862a31c781d702c094ddb0469137e5a6fa0384a12905982cb046757666a24d8",
+    "portability/reservation.json": "a76ba474f3ca6ca1d4de5694debeeb71c380556b90983625207ce05f51ee31f2",
+    "portability/selection.py": "b74655d27dd2dd1e589afb580bf3ce09613a57873b0ece6c109e3f9a2edf4642",
+    "portability/stress.py": "189b61b45f79c01dfceba30ca5df4134c8f8720556460c10a9f032d85b0de111",
+    "portability/study.py": "81cd8c62024cb8496bd8f8344ea84d95ec50cd359d41181da5843be80507bd6a",
+    "tests/test_portability.py": "d23da9e20ebad71952fd3dd16f1ccea797cfabe3af079bae727b073b00687ec2",
+    "traces/panels/convolution_A100.json.gz": "bf999a8e59d33fdef692a268479870d116335b554e919bda93be59da16033267",
+    "traces/panels/convolution_A4000.json.gz": "6de5237ba554152fb170498e677775fa32e16bcfdce0a949f2810030c9dfdad2",
+    "traces/panels/convolution_A6000.json.gz": "04d13189e77490170450fa8f83b13d4348110c47aeb9c6808e2e90d38138b5a7",
+    "traces/panels/convolution_MI250X.json.gz": "1a9ae4a191c2f765746d3c6b5fd8bbaae004cc6896dcecce2883a9ee1ce19af9",
+    "traces/panels/gemm_A100.json.gz": "1afed5c16cf92789c535d51a62ff39dc4fb116365bbec7b25d261df7130c0c71",
+    "traces/panels/gemm_A4000.json.gz": "ec398bddb7c4d9064f3fbb09a4a31f9c0ab5ac37c21cc909f44fe0ae51588de8",
+    "traces/panels/gemm_A6000.json.gz": "deac65fdf75906ae15276dc7d97c2da238cdea0f67c3ebe7815932143dee29c5",
+    "traces/panels/gemm_MI250X.json.gz": "54171ba576d3e3abf0d57dfbbad6f2b9332c4f2f0ef1e2892ad0228528b082de",
+    "traces/portability/LICENSE": "2428a9e2385cfd23b06d1d9433c85179ae20ac468bc9207ac551830d1151a6d0",
+    "traces/portability/source.json.gz": "0a27e8985f65e7f8ed5a86524ea208996be8885b28af976af681e1b449bcd0c1",
+    "traces/portability/training.json": "a8a1e7c7d55a7ec042fd58daa52235bb574e842f10b9f94afb2b0af7b66cb932"
+  },
+  "numpy": "2.3.5",
+  "root": "cf3b79ceed6b8ca7a7abc45e48b54b20b58d93e526fb3ff0bc01e4e0fdb006e7"
+}
