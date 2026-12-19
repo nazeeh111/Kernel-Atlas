@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "registered_utc": "2026-12-19T16:03:40+00:00",
+  "study": "Cross-vendor prediction and schedule selection on the CLBlast tuning archive",
+  "source": "CNugteren/CLBlast-database",
+  "revision": "6d5bdfa765fa44e42186bfe1f81b81494aeee0a5",
+  "path": "database.json.gz",
+  "blob": "3d6707ddae92397c3578e46e7b5a47961927eeaf",
+  "sha256": "0871847cd74f995b6ba1f74c3cfae9fa1a2291f7dca150d8f8b22b6a6b6588cd",
+  "license_blob": "75f63024390e39d6e6a5191e41389c20eef48276",
+  "access": "The compressed object was hashed and its schema, names, dimensions and configuration support inspected with numeric values discarded by the JSON parser. No durations or ordering by duration seen. Sources and labels are public and have no independent custodian.",
+  "exclude": "Volta and Hopper, CPUs, accelerators, non-FP32, identities shared across partitions, incomplete eight-kernel panels.",
+  "source_devices": "NVIDIA SM7.5, SM8.x and SM12.x, and AMD gfx10, gfx11 and gfx12 prefixes.",
+  "targets": [
+    "NVIDIA through SM6.x",
+    "other AMD",
+    "Intel",
+    "Apple",
+    "Arm",
+    "Qualcomm",
+    "Imagination Technologies"
+  ],
+  "calibration": [
+    "copy",
+    "xaxpy"
+  ],
+  "score": [
+    "transpose",
+    "pad",
+    "xger",
+    "xgemm",
+    "xgemm_direct",
+    "xgemv_fast"
+  ],
+  "rule": "Separate metadata and source extraction from calibration and test. Commit panel IDs, masks, algorithms, prices, uncertainty and hypotheses before reading target calibration. Commit predictions before extracting any scored timings. Use the full prespecified eligible cohort irrespective of outcome. No new profile draws of the earlier simulation.",
+  "scope": "Empirical replay conditional on configuration availability. No GPU allocation or dispatch, independent correctness, generated coverage, live speed or model saving can be inferred from these rows."
+}
