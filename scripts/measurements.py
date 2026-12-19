@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import gzip
 import json
 import math
 import statistics as st
@@ -43,6 +44,50 @@ def boolean(x):
     return x == "True"
 
 
+def raw_tables(sub):
+    root = ROOT / "traces" / sub
+
+    def get(name):
+        return json.loads(gzip.decompress((root / name).read_bytes()))
+
+    return get("predictions.json.gz"), get(
+        "observed.json.gz" if sub == "unseen" else "test.json.gz"
+    )["rows"]
+
+
+def bought(record, forecasts, durations, extra, mode, device, op, policy):
+    """Show only the released purchases at a cap, in the precommitted order."""
+    order = (
+        forecasts["portfolios"][device]["order"][policy][op]
+        if extra
+        else forecasts["portfolios"][mode][device][op]["order"][policy]
+    )
+    estimates = (
+        forecasts["predictions"][device]
+        if extra
+        else forecasts["forecasts"][mode][device]
+    )[policy][op]
+    times = durations[device][op]
+    incumbent = record[0][2]
+    paid = [incumbent, *order[: max(r[1] for r in record)]]
+    if len(paid) != len(set(paid)):
+        raise ValueError("duplicate measurement")
+    for gain, n, base, choice in record:
+        if base != incumbent or n >= len(paid):
+            raise ValueError("inconsistent prefix")
+        best = min(paid[: n + 1], key=times.__getitem__)
+        if times[base] / times[best] < 1.03:
+            best = base
+        if best != choice or not math.isclose(
+            times[base] / times[best], gain, rel_tol=1e-12
+        ):
+            raise ValueError("different selected configuration")
+    return [
+        [k, math.exp(estimates[k] - estimates[incumbent]), times[incumbent] / times[k]]
+        for k in paid
+    ]
+
+
 def read_panel(extra):
     sub = "unseen" if extra else "portability"
     root = SCORES / sub
@@ -51,6 +96,7 @@ def read_panel(extra):
     ids, op = ("id", "kernel") if extra else ("device", "op")
     tasks = config["operator_holdout"] if extra else config["score"]
     caps = [16] if extra else [12, 24, 48]
+    forecasts, durations = raw_tables(sub)
     errors = {}
     budgets = {}
     for r in records(root / "errors.csv"):
@@ -98,12 +144,14 @@ def read_panel(extra):
                 choices = []
                 for m in POLICIES:
                     k = (mode, i, op_name, m)
-                    choices.append(
-                        [*errors.pop(k), [budgets.pop((*k, b)) for b in caps]]
+                    decisions = [budgets.pop((*k, b)) for b in caps]
+                    paid = bought(
+                        decisions, forecasts, durations, extra, mode, i, op_name, m
                     )
+                    choices.append([*errors.pop(k), decisions, paid])
                 if any(
                     a[2] != b[2]
-                    for a, b in zip(choices[0][-1], choices[1][-1], strict=True)
+                    for a, b in zip(choices[0][2], choices[1][2], strict=True)
                 ):
                     raise ValueError("different incumbent")
                 paired.append(choices)
@@ -112,6 +160,10 @@ def read_panel(extra):
             )
         result[mode] = {
             "operators": [TITLES[f] for f in tasks],
+            "setting": [
+                [meta["catalogs"][f]["fields"], meta["catalogs"][f]["keys"]]
+                for f in tasks
+            ],
             "caps": caps,
             "devices": devices,
         }

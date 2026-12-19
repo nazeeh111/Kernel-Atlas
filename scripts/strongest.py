@@ -1,4 +1,4 @@
-"""Stress the fixed transfer points by giving controls their best checkpoint.
+"""Compare like checkpoints and stress the fixed transfer points against faster controls.
 
 This is a retrospective comparator-selection sensitivity. No new timings,
 policy training, or target decisions enter it. Costs remain paired with the
@@ -23,7 +23,11 @@ from scripts.report import table
 from scripts.reselect import compositions, percentile, score, vectors
 
 TUNERS = {"gp", "scratch", "autotune", "kt_mls"}
-POOLS = ("agents_16", "agents_any", "expanded_16", "expanded_any")
+POOLS = tuple(
+    f"{family}_{end}"
+    for family in ("agents", "expanded")
+    for end in ("matched", "16", "any", "both4", "both8", "both16")
+)
 
 
 def uses(a, b):
@@ -60,18 +64,25 @@ def analyze(study):
     idx = next(i for i, r in enumerate(points) if r["id"] == study["primary"])
     a = points[idx]
     scores = [(r["speed"], r["accepted"]) for r in points]
-    groups = {
-        p: [
+    by_cap = {r["cap"]: j for j, r in enumerate(points) if r["policy"] == a["policy"]}
+    if set(by_cap) != {4, 8, 16} or by_cap[a["cap"]] != idx:
+        raise ValueError("incomplete transfer checkpoints")
+    compared = {}
+    groups = {}
+    for pool in POOLS:
+        family, rule = pool.split("_")
+        at = by_cap[int(rule[4:])] if rule.startswith("both") else idx
+        compared[pool] = at
+        cap = 16 if rule == "16" else points[at]["cap"]
+        names = AGENTS if family == "agents" else AGENTS | TUNERS
+        group = [
             j
             for j, r in enumerate(points)
-            if (
-                r["policy"] in AGENTS
-                or (p.startswith("expanded") and r["policy"] in TUNERS)
-            )
-            and (r["cap"] == 16 or p.endswith("any"))
+            if r["policy"] in names and (rule == "any" or r["cap"] == cap)
         ]
-        for p in POOLS
-    }
+        if not group or at in group:
+            raise ValueError("no eligible comparator")
+        groups[pool] = group
     obs = {p: rank(scores, group, points) for p, group in groups.items()}
     if points[obs["agents_16"]]["id"] != study["fastest"]:
         raise ValueError("changed fixed comparison")
@@ -85,13 +96,17 @@ def analyze(study):
         for p, candidates in groups.items():
             j = rank(alt, candidates, points)
             b = points[j]
-            samples[p].append((alt[idx][0] / alt[j][0], n))
-            if all(condition(a, b, alt[idx], alt[j])):
+            at = compared[p]
+            samples[p].append((alt[at][0] / alt[j][0], n))
+            if all(condition(points[at], b, alt[at], alt[j])):
                 passed[p] += n
     out = []
     for name, j in obs.items():
-        b = points[j]
-        speed, coverage, worker, tokens = condition(a, b, scores[idx], scores[j])
+        at = compared[name]
+        a, b = points[at], points[j]
+        if ("matched" in name or "both" in name) and a["cap"] != b["cap"]:
+            raise ValueError("checkpoint mismatch")
+        speed, coverage, worker, tokens = condition(a, b, scores[at], scores[j])
         ok = speed and coverage and worker and tokens
         k = uses(a, b)
         required = k if ok else None
@@ -110,7 +125,13 @@ def analyze(study):
                 "pool": name,
                 "selected": a["id"],
                 "reference": b["id"],
-                "cap": b["cap"],
+                "selected_cap": a["cap"],
+                "reference_cap": b["cap"],
+                "matched_cap": a["cap"] == b["cap"],
+                "selected_speed": a["speed"],
+                "reference_speed": b["speed"],
+                "selected_count": a["accepted"],
+                "reference_count": b["accepted"],
                 "speed_ratio": a["speed"] / b["speed"],
                 "admission_gap": a["accepted"] - b["accepted"],
                 "first_worker_s": a["ready"],
@@ -126,6 +147,7 @@ def analyze(study):
                 "half_time": worker,
                 "half_tokens": tokens,
                 "joint": ok,
+                "joint_positive_token_saving": ok and b["tokens"] > 0,
                 "half_time_uses": k,
                 "joint_uses": required,
                 "resample_lower": percentile(samples[name], 0.025),
@@ -147,7 +169,14 @@ def summary(rows):
             raise ValueError("expected 23 draws")
         minimum = [r["joint_uses"] for r in records if r["joint_uses"] is not None]
         data[p] = {
-            "checkpoints": dict(Counter(str(r["cap"]) for r in records)),
+            "checkpoints": dict(Counter(str(r["reference_cap"]) for r in records)),
+            "matched_cap": sum(r["matched_cap"] for r in records),
+            "joint_at_matched_cap": sum(
+                r["joint"] and r["matched_cap"] for r in records
+            ),
+            "positive_token_saving_passes": sum(
+                r["joint_positive_token_saving"] for r in records
+            ),
             "zero_price_tokens": sum(r["reference_tokens"] == 0 for r in records),
             "joint_zero_price_tokens": sum(
                 r["joint"] and r["reference_tokens"] == 0 for r in records
@@ -183,4 +212,5 @@ def run(folder):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--out", type=Path, required=True)
-    print(run(p.parse_args().out))
+    for name, r in run(p.parse_args().out)["pools"].items():
+        print(name, r["met"], r["positive_token_saving_passes"])

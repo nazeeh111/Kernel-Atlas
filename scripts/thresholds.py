@@ -12,6 +12,7 @@ from xml.sax.saxutils import escape
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from atlas.core import ROOT
+from scripts import matched
 from scripts.figures import finish, picture, rule, text, write
 
 GROUPS = {"H100": 12, "RTX 4090": 3, "B200": 4, "RTX PRO 6000": 4}
@@ -28,27 +29,41 @@ FLAGS = ("speed", "coverage", "half_gpu", "half_tokens", "pass")
 
 
 def collect():
+    chosen = {}
+    for key, points in matched.rows(ROOT / "results/frontiers/points.csv").items():
+        (policy,) = [r for r in points.values() if r["chosen"]]
+        control = matched.strongest(
+            [
+                r
+                for r in points.values()
+                if r["policy"] in AGENTS and r["cap"] == policy["cap"]
+            ]
+        )
+        chosen[key] = matched.compare(policy, control)
     with (ROOT / "results/frontiers/comparisons.csv").open(newline="") as stream:
         data = [
             r
             for r in csv.DictReader(stream)
-            if r["fastest_agent"] == "True" and r["archive"] in ("available", "1")
+            if r["reference_cap"] == r["selected_cap"]
+            and r["reference"] == chosen[r["profile"], r["seed"]]["reference"]
+            and r["archive"] in ("available", "1")
         ]
     entries = {}
     for r in data:
         k = r["profile"], r["seed"]
         row = entries.setdefault(k, {})
-        if (
-            r["archive"] in row
-            or r["reference_cap"] != "16"
-            or r["metered_agent"] != "True"
-        ):
-            raise ValueError("not a unique full-cap reference")
+        if r["archive"] in row or int(r["reference_cap"]) != chosen[k]["selected_cap"]:
+            raise ValueError("not a unique matched reference")
         flags = [r[w] == "True" for w in FLAGS]
         if any(r[w] not in ("True", "False") for w in FLAGS) or flags[-1] != all(
             flags[:-1]
         ):
             raise ValueError("wrong conjunction")
+        if r["archive"] == "available" and flags != [
+            chosen[k][field]
+            for field in ("speed", "admissions", "half_time", "half_tokens", "joint")
+        ]:
+            raise ValueError("incorrect matched threshold")
         row[r["archive"]] = (r["reference"], r["selected"], flags)
     panel = {}
     for name, n in GROUPS.items():
@@ -115,9 +130,9 @@ BANNER = r"""\documentclass{article}
 \pagestyle{empty}
 \setlength\parindent{0pt}
 \begin{document}\sffamily\color{ink}
-{\large\bfseries Where the transfer policies met all four targets}\par
+{\large\bfseries Three of 23 draws met all four targets at equal trial caps}\par
 \vspace{2pt}
-{\fontsize{8}{9}\selectfont 23 simulated draws\enspace$\cdot$\enspace 24 tasks per draw\enspace$\cdot$\enspace Each column uses one agent's full cost and performance.}\par
+{\fontsize{8}{9}\selectfont 23 simulated draws\enspace$\cdot$\enspace 24 tasks per draw\enspace$\cdot$\enspace Trial caps of 8 on H100 and RTX 4090, 16 on B200 and PRO 6000.}\par
 \vspace{10pt}
 \input{scorecard.tex}\par
 \vspace{1pt}

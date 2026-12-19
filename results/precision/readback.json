@@ -1,0 +1,48 @@
+{
+  "assays": [
+    {
+      "below_both_controls": true,
+      "direct_replay": 0.3805606646126602,
+      "factor": 1.16539,
+      "regime": "familiar"
+    },
+    {
+      "below_both_controls": false,
+      "direct_replay": 0.3805609987067637,
+      "factor": 1.165391,
+      "regime": "familiar"
+    },
+    {
+      "below_both_controls": true,
+      "direct_replay": 0.41108494066464246,
+      "factor": 1.1379190000000001,
+      "regime": "withheld"
+    },
+    {
+      "below_both_controls": false,
+      "direct_replay": 0.41108501086796057,
+      "factor": 1.13792,
+      "regime": "withheld"
+    },
+    {
+      "below_both_controls": true,
+      "direct_replay": 0.21500861511733976,
+      "factor": 1.08713,
+      "regime": "dot"
+    },
+    {
+      "below_both_controls": false,
+      "direct_replay": 0.2150088583564932,
+      "factor": 1.087131,
+      "regime": "dot"
+    },
+    {
+      "below_both_controls": false,
+      "direct_replay": 0.4026587012409552,
+      "factor": 1.05,
+      "regime": "related"
+    }
+  ],
+  "corner_evaluations": 28736,
+  "scope": "direct deterministic forecast readback"
+}

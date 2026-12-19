@@ -62,6 +62,19 @@
   </div>
   <p class="small">Indices refer to the study’s configuration catalog. “Keep” preserves the starting configuration at 1×. The screening margin is 3%. The tables use one duration per setting for both selection and scoring.</p>
 </section>
+<section class="detail">
+  <div class="split">
+    <div><h2>Compare the purchased settings</h2><p id="history"></p></div>
+    <label>Task on this profile<select id="task"></select></label>
+  </div>
+  <p class="small">Both ratios use the starting setting for this task as 1×. An ordered trial can beat its forecast and still miss the 1.03× threshold. Green text marks the configuration kept by each strategy.</p>
+  <div class="scroll" tabindex="0" role="region" aria-label="Ordered local measurements">
+    <table class="purchases">
+      <thead><tr><th>Method</th><th>Trial</th><th>Index</th><th>Forecast</th><th>Recorded</th><th>Parameters</th></tr></thead>
+      <tbody id="purchased"></tbody>
+    </table>
+  </div>
+</section>
 <details>
   <summary>How to read the archive</summary>
   <p>Direct search uses compute-unit count, reported clock where available and a vendor indicator. Calibrated search adds three copy and three AXPY readings. Both pay for one incumbent per scored implementation. The remaining lookups fund local trials.</p>

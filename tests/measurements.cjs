@@ -91,7 +91,14 @@ test("select points and hidden overlaps in all seven views with a narrow chart",
         assert.equal(text[5],pair[0][2][b][0].toFixed(3)+"×");
         assert.equal(text[6],pair[1][2][b][0].toFixed(3)+"×");
       }
-      for(const id of ["chart","aggregate","operator","result","contrast"]) {
+      change("task",entry.operators.length-1);
+      const selected=device.pairs.at(-1);
+      const history=Array.from(get("purchased").querySelectorAll("tr"));
+      assert.equal(history.length,2+selected[0][2][b][1]+selected[1][2][b][1]);
+      assert.equal(history.filter(r=>r.className.includes("chosen")).length,2);
+      assert.equal(history[0].children[4].textContent.slice(0,6),"1.000×");
+      assert.equal(history.at(-1).children[2].textContent,"#"+selected[1][3][selected[1][2][b][1]][0]);
+      for(const id of ["chart","aggregate","operator","result","contrast","purchased"]) {
         assert.doesNotMatch(get(id).innerHTML,/NaN|undefined|Infinity/);
       }
     }

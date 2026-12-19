@@ -10,8 +10,10 @@
       "checkpoints": {
         "16": 23
       },
+      "joint_at_matched_cap": 3,
       "joint_zero_price_tokens": 0,
       "lower_at_least_one": 5,
+      "matched_cap": 8,
       "median_relative_speed": 0.9987968767140798,
       "met": {
         "coverage": 18,
@@ -20,6 +22,7 @@
         "joint": 7,
         "speed": 8
       },
+      "positive_token_saving_passes": 7,
       "uses_among_passes": [
         13,
         15,
@@ -42,8 +45,10 @@
         "16": 20,
         "8": 3
       },
+      "joint_at_matched_cap": 3,
       "joint_zero_price_tokens": 0,
       "lower_at_least_one": 1,
+      "matched_cap": 11,
       "median_relative_speed": 0.9987968767140798,
       "met": {
         "coverage": 18,
@@ -52,12 +57,129 @@
         "joint": 5,
         "speed": 7
       },
+      "positive_token_saving_passes": 5,
       "uses_among_passes": [
         23,
         25,
         32,
         38,
         42
+      ],
+      "zero_price_tokens": 0
+    },
+    "agents_both16": {
+      "by_reuses": {
+        "1": 0,
+        "10": 0,
+        "100": 5,
+        "13": 0
+      },
+      "checkpoints": {
+        "16": 23
+      },
+      "joint_at_matched_cap": 6,
+      "joint_zero_price_tokens": 0,
+      "lower_at_least_one": 7,
+      "matched_cap": 23,
+      "median_relative_speed": 0.9987968767140798,
+      "met": {
+        "coverage": 17,
+        "half_time": 20,
+        "half_tokens": 23,
+        "joint": 6,
+        "speed": 8
+      },
+      "positive_token_saving_passes": 6,
+      "uses_among_passes": [
+        18,
+        23,
+        32,
+        37,
+        38,
+        219
+      ],
+      "zero_price_tokens": 0
+    },
+    "agents_both4": {
+      "by_reuses": {
+        "1": 0,
+        "10": 0,
+        "100": 0,
+        "13": 0
+      },
+      "checkpoints": {
+        "4": 23
+      },
+      "joint_at_matched_cap": 0,
+      "joint_zero_price_tokens": 0,
+      "lower_at_least_one": 18,
+      "matched_cap": 23,
+      "median_relative_speed": 1.0096415520737783,
+      "met": {
+        "coverage": 23,
+        "half_time": 0,
+        "half_tokens": 23,
+        "joint": 0,
+        "speed": 23
+      },
+      "positive_token_saving_passes": 0,
+      "uses_among_passes": [],
+      "zero_price_tokens": 0
+    },
+    "agents_both8": {
+      "by_reuses": {
+        "1": 0,
+        "10": 0,
+        "100": 0,
+        "13": 0
+      },
+      "checkpoints": {
+        "8": 23
+      },
+      "joint_at_matched_cap": 0,
+      "joint_zero_price_tokens": 0,
+      "lower_at_least_one": 8,
+      "matched_cap": 23,
+      "median_relative_speed": 1.0020488859200551,
+      "met": {
+        "coverage": 20,
+        "half_time": 0,
+        "half_tokens": 23,
+        "joint": 0,
+        "speed": 15
+      },
+      "positive_token_saving_passes": 0,
+      "uses_among_passes": [],
+      "zero_price_tokens": 0
+    },
+    "agents_matched": {
+      "by_reuses": {
+        "1": 0,
+        "10": 0,
+        "100": 3,
+        "13": 0
+      },
+      "checkpoints": {
+        "16": 8,
+        "8": 15
+      },
+      "joint_at_matched_cap": 3,
+      "joint_zero_price_tokens": 0,
+      "lower_at_least_one": 8,
+      "matched_cap": 23,
+      "median_relative_speed": 1.0009730764460867,
+      "met": {
+        "coverage": 21,
+        "half_time": 7,
+        "half_tokens": 23,
+        "joint": 3,
+        "speed": 14
+      },
+      "positive_token_saving_passes": 3,
+      "uses_among_passes": [
+        23,
+        32,
+        38
       ],
       "zero_price_tokens": 0
     },
@@ -71,8 +193,10 @@
       "checkpoints": {
         "16": 23
       },
+      "joint_at_matched_cap": 4,
       "joint_zero_price_tokens": 3,
       "lower_at_least_one": 5,
+      "matched_cap": 8,
       "median_relative_speed": 0.9976313247660745,
       "met": {
         "coverage": 17,
@@ -81,6 +205,7 @@
         "joint": 6,
         "speed": 6
       },
+      "positive_token_saving_passes": 3,
       "uses_among_passes": [
         15,
         25,
@@ -102,8 +227,10 @@
         "16": 17,
         "8": 6
       },
+      "joint_at_matched_cap": 3,
       "joint_zero_price_tokens": 3,
       "lower_at_least_one": 0,
+      "matched_cap": 12,
       "median_relative_speed": 0.9976313247660745,
       "met": {
         "coverage": 16,
@@ -112,12 +239,131 @@
         "joint": 3,
         "speed": 5
       },
+      "positive_token_saving_passes": 0,
       "uses_among_passes": [
         25,
         33,
         58
       ],
       "zero_price_tokens": 15
+    },
+    "expanded_both16": {
+      "by_reuses": {
+        "1": 0,
+        "10": 0,
+        "100": 6,
+        "13": 0
+      },
+      "checkpoints": {
+        "16": 23
+      },
+      "joint_at_matched_cap": 7,
+      "joint_zero_price_tokens": 3,
+      "lower_at_least_one": 7,
+      "matched_cap": 23,
+      "median_relative_speed": 0.9981631624975846,
+      "met": {
+        "coverage": 16,
+        "half_time": 22,
+        "half_tokens": 18,
+        "joint": 7,
+        "speed": 7
+      },
+      "positive_token_saving_passes": 4,
+      "uses_among_passes": [
+        18,
+        25,
+        33,
+        37,
+        38,
+        58,
+        219
+      ],
+      "zero_price_tokens": 11
+    },
+    "expanded_both4": {
+      "by_reuses": {
+        "1": 0,
+        "10": 0,
+        "100": 0,
+        "13": 0
+      },
+      "checkpoints": {
+        "4": 23
+      },
+      "joint_at_matched_cap": 0,
+      "joint_zero_price_tokens": 0,
+      "lower_at_least_one": 6,
+      "matched_cap": 23,
+      "median_relative_speed": 1.0017900225952454,
+      "met": {
+        "coverage": 14,
+        "half_time": 0,
+        "half_tokens": 12,
+        "joint": 0,
+        "speed": 13
+      },
+      "positive_token_saving_passes": 0,
+      "uses_among_passes": [],
+      "zero_price_tokens": 19
+    },
+    "expanded_both8": {
+      "by_reuses": {
+        "1": 0,
+        "10": 0,
+        "100": 0,
+        "13": 0
+      },
+      "checkpoints": {
+        "8": 23
+      },
+      "joint_at_matched_cap": 0,
+      "joint_zero_price_tokens": 0,
+      "lower_at_least_one": 5,
+      "matched_cap": 23,
+      "median_relative_speed": 0.9993318040484503,
+      "met": {
+        "coverage": 17,
+        "half_time": 0,
+        "half_tokens": 12,
+        "joint": 0,
+        "speed": 9
+      },
+      "positive_token_saving_passes": 0,
+      "uses_among_passes": [],
+      "zero_price_tokens": 17
+    },
+    "expanded_matched": {
+      "by_reuses": {
+        "1": 0,
+        "10": 0,
+        "100": 4,
+        "13": 0
+      },
+      "checkpoints": {
+        "16": 8,
+        "8": 15
+      },
+      "joint_at_matched_cap": 4,
+      "joint_zero_price_tokens": 3,
+      "lower_at_least_one": 7,
+      "matched_cap": 23,
+      "median_relative_speed": 0.9989262828809333,
+      "met": {
+        "coverage": 18,
+        "half_time": 8,
+        "half_tokens": 12,
+        "joint": 4,
+        "speed": 9
+      },
+      "positive_token_saving_passes": 1,
+      "uses_among_passes": [
+        25,
+        33,
+        38,
+        58
+      ],
+      "zero_price_tokens": 18
     }
   },
   "resamples_per_draw": 46656,

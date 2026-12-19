@@ -43,6 +43,7 @@
       tr.appendChild(cell);
     });
     el(id).appendChild(tr);
+    return tr;
   }
 
   function statistics(devices, j) {
@@ -66,6 +67,7 @@
 
   function mode() {
     active = data[el("mode").value];
+    options("task",active.operators.map((name,j)=>[j,name]),0);
     const price = Number(el("cap").value);
     options("cap", active.caps.map(v => [v,v+" lookups"]), active.caps.includes(price) ? price : 24);
     el("cap").disabled = active.caps.length === 1;
@@ -117,7 +119,26 @@
       const chosen=t=>t[2]===t[3] ? "Keep" : "#"+t[3];
       row("operator",[active.operators[i],fmt(a[0]),fmt(b[0]),l[1],r[1],speed(l[0]),speed(r[0]),chosen(l),chosen(r)],direction(r[0]/l[0]));
     });
+    purchases();
     plot();
+  }
+
+  function purchases(){
+    const task = Number(el("task").value), profile=current.d;
+    const [fields,keys]=active.setting[task];
+    setText("history",profile.model+" · "+active.operators[task]);
+    empty(el("purchased"));
+    for(const [m,record] of profile.pairs[task].entries()){
+      const [,n,,choice]=record[2][budgetIndex];
+      const offered=record[3].slice(0,n+1);
+      for(const [j,[k,expected,observed]] of offered.entries()){
+        const values=keys[k].split(",");
+        const params=fields.map((f,i)=>f+"="+values[i]).join("  ·  ");
+        const tr=row("purchased",[m?"Probes":"Direct",j?"Trial "+j:"Start","#"+k,
+          speed(expected),speed(observed)+(k===choice?" ✓":""),params]);
+        tr.className=(j===0&&m?"begin ":"")+(k===choice?"chosen":"");
+      }
+    }
   }
 
   function plot() {
@@ -190,6 +211,7 @@
   el("cap").onchange=filter;
   el("mode").onchange=mode;
   el("device").onchange=inspect;
+  el("task").onchange=purchases;
   el("reset").onclick=reset;
   reset();
   if(typeof ResizeObserver!=="undefined") new ResizeObserver(plot).observe(el("chart"));

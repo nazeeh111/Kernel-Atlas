@@ -1,0 +1,254 @@
+{
+  "matched_by_profile": {
+    "B200": {
+      "admissions": 4,
+      "draws": 4,
+      "half_time": 3,
+      "half_tokens": 4,
+      "joint": 1,
+      "joint_with_positive_token_saving": 1,
+      "speed": 2
+    },
+    "H100": {
+      "admissions": 10,
+      "draws": 12,
+      "half_time": 0,
+      "half_tokens": 12,
+      "joint": 0,
+      "joint_with_positive_token_saving": 0,
+      "speed": 7
+    },
+    "RTX 4090": {
+      "admissions": 3,
+      "draws": 3,
+      "half_time": 0,
+      "half_tokens": 3,
+      "joint": 0,
+      "joint_with_positive_token_saving": 0,
+      "speed": 3
+    },
+    "RTX PRO 6000": {
+      "admissions": 4,
+      "draws": 4,
+      "half_time": 4,
+      "half_tokens": 4,
+      "joint": 2,
+      "joint_with_positive_token_saving": 2,
+      "speed": 2
+    }
+  },
+  "matched_by_reference": {
+    "autotune": {
+      "admissions": 20,
+      "draws": 23,
+      "half_time": 8,
+      "half_tokens": 11,
+      "joint": 5,
+      "joint_with_positive_token_saving": 0,
+      "speed": 15
+    },
+    "evolution": {
+      "admissions": 23,
+      "draws": 23,
+      "half_time": 8,
+      "half_tokens": 23,
+      "joint": 4,
+      "joint_with_positive_token_saving": 4,
+      "speed": 19
+    },
+    "fixed": {
+      "admissions": 17,
+      "draws": 23,
+      "half_time": 9,
+      "half_tokens": 11,
+      "joint": 4,
+      "joint_with_positive_token_saving": 0,
+      "speed": 10
+    },
+    "forced": {
+      "admissions": 23,
+      "draws": 23,
+      "half_time": 0,
+      "half_tokens": 11,
+      "joint": 0,
+      "joint_with_positive_token_saving": 0,
+      "speed": 22
+    },
+    "gp": {
+      "admissions": 21,
+      "draws": 23,
+      "half_time": 8,
+      "half_tokens": 11,
+      "joint": 4,
+      "joint_with_positive_token_saving": 0,
+      "speed": 12
+    },
+    "kt_mls": {
+      "admissions": 12,
+      "draws": 12,
+      "half_time": 8,
+      "half_tokens": 11,
+      "joint": 8,
+      "joint_with_positive_token_saving": 0,
+      "speed": 12
+    },
+    "minimal": {
+      "admissions": 23,
+      "draws": 23,
+      "half_time": 7,
+      "half_tokens": 23,
+      "joint": 4,
+      "joint_with_positive_token_saving": 4,
+      "speed": 20
+    },
+    "oe_database": {
+      "admissions": 12,
+      "draws": 12,
+      "half_time": 8,
+      "half_tokens": 12,
+      "joint": 7,
+      "joint_with_positive_token_saving": 7,
+      "speed": 11
+    },
+    "portfolio": {
+      "admissions": 21,
+      "draws": 23,
+      "half_time": 8,
+      "half_tokens": 23,
+      "joint": 5,
+      "joint_with_positive_token_saving": 5,
+      "speed": 15
+    },
+    "scratch": {
+      "admissions": 23,
+      "draws": 23,
+      "half_time": 9,
+      "half_tokens": 11,
+      "joint": 5,
+      "joint_with_positive_token_saving": 0,
+      "speed": 19
+    },
+    "specs": {
+      "admissions": 22,
+      "draws": 23,
+      "half_time": 0,
+      "half_tokens": 11,
+      "joint": 0,
+      "joint_with_positive_token_saving": 0,
+      "speed": 19
+    }
+  },
+  "pool_comparisons": 276,
+  "pools": {
+    "agents_16": {
+      "admissions": 18,
+      "draws": 23,
+      "half_time": 22,
+      "half_tokens": 23,
+      "joint": 7,
+      "joint_with_positive_token_saving": 7,
+      "speed": 8
+    },
+    "agents_any": {
+      "admissions": 18,
+      "draws": 23,
+      "half_time": 19,
+      "half_tokens": 23,
+      "joint": 5,
+      "joint_with_positive_token_saving": 5,
+      "speed": 7
+    },
+    "agents_both16": {
+      "admissions": 17,
+      "draws": 23,
+      "half_time": 20,
+      "half_tokens": 23,
+      "joint": 6,
+      "joint_with_positive_token_saving": 6,
+      "speed": 8
+    },
+    "agents_both4": {
+      "admissions": 23,
+      "draws": 23,
+      "half_time": 0,
+      "half_tokens": 23,
+      "joint": 0,
+      "joint_with_positive_token_saving": 0,
+      "speed": 23
+    },
+    "agents_both8": {
+      "admissions": 20,
+      "draws": 23,
+      "half_time": 0,
+      "half_tokens": 23,
+      "joint": 0,
+      "joint_with_positive_token_saving": 0,
+      "speed": 15
+    },
+    "agents_matched": {
+      "admissions": 21,
+      "draws": 23,
+      "half_time": 7,
+      "half_tokens": 23,
+      "joint": 3,
+      "joint_with_positive_token_saving": 3,
+      "speed": 14
+    },
+    "expanded_16": {
+      "admissions": 17,
+      "draws": 23,
+      "half_time": 23,
+      "half_tokens": 18,
+      "joint": 6,
+      "joint_with_positive_token_saving": 3,
+      "speed": 6
+    },
+    "expanded_any": {
+      "admissions": 16,
+      "draws": 23,
+      "half_time": 17,
+      "half_tokens": 15,
+      "joint": 3,
+      "joint_with_positive_token_saving": 0,
+      "speed": 5
+    },
+    "expanded_both16": {
+      "admissions": 16,
+      "draws": 23,
+      "half_time": 22,
+      "half_tokens": 18,
+      "joint": 7,
+      "joint_with_positive_token_saving": 4,
+      "speed": 7
+    },
+    "expanded_both4": {
+      "admissions": 14,
+      "draws": 23,
+      "half_time": 0,
+      "half_tokens": 12,
+      "joint": 0,
+      "joint_with_positive_token_saving": 0,
+      "speed": 13
+    },
+    "expanded_both8": {
+      "admissions": 17,
+      "draws": 23,
+      "half_time": 0,
+      "half_tokens": 12,
+      "joint": 0,
+      "joint_with_positive_token_saving": 0,
+      "speed": 9
+    },
+    "expanded_matched": {
+      "admissions": 18,
+      "draws": 23,
+      "half_time": 8,
+      "half_tokens": 12,
+      "joint": 4,
+      "joint_with_positive_token_saving": 1,
+      "speed": 9
+    }
+  },
+  "same_cap_comparisons": 693,
+  "scope": "retrospective selection on existing simulated draws, no physical claim"
+}

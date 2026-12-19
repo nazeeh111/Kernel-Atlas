@@ -1,0 +1,111 @@
+{
+  "perturbed": "six timings on each target with source, geometry, labels and control predictions fixed",
+  "results": {
+    "dot": {
+      "bracket": {
+        "adverse_loss": 0.21500885835596228,
+        "adverse_ppm": 87131,
+        "safe_loss": 0.2150086151188342,
+        "safe_ppm": 87130,
+        "status": "bracketed"
+      },
+      "methods": {
+        "hardware": 0.22093996197239926,
+        "source": 0.2150088388664124
+      },
+      "profiles": 63,
+      "settings": 8,
+      "strictest": "source",
+      "verified_corners": 63,
+      "worst_unrounded_mae": {
+        "1.0": 0.1948873531338519,
+        "1.01": 0.19703894869919947,
+        "1.03": 0.20158488115956302,
+        "1.05": 0.20620137129908728,
+        "1.1": 0.2182353275613895,
+        "1.25": 0.2588187428847377,
+        "1.5": 0.32387863394231414,
+        "2.0": 0.43581200721434216
+      }
+    },
+    "familiar": {
+      "bracket": {
+        "adverse_loss": 0.38056099870668286,
+        "adverse_ppm": 165391,
+        "safe_loss": 0.3805606646132097,
+        "safe_ppm": 165390,
+        "status": "bracketed"
+      },
+      "methods": {
+        "hardware": 0.3906207976384988,
+        "source": 0.3805608155126953
+      },
+      "profiles": 65,
+      "settings": 388,
+      "strictest": "source",
+      "verified_corners": 65,
+      "worst_unrounded_mae": {
+        "1.0": 0.3320940270195809,
+        "1.01": 0.3345269607542336,
+        "1.03": 0.3396265050915754,
+        "1.05": 0.34505671994487314,
+        "1.1": 0.35961657031284455,
+        "1.25": 0.409559196231143,
+        "1.5": 0.4958827001701347,
+        "2.0": 0.6495224452159118
+      }
+    },
+    "related": {
+      "bracket": {
+        "status": "no strict initial advantage"
+      },
+      "methods": {
+        "hardware": 0.3861330293442061,
+        "source": 0.38579461002319354
+      },
+      "profiles": 63,
+      "settings": 62,
+      "strictest": "source",
+      "verified_corners": 63,
+      "worst_unrounded_mae": {
+        "1.0": 0.396610135482143,
+        "1.01": 0.3977716123711768,
+        "1.03": 0.40016565991953357,
+        "1.05": 0.40265870124133446,
+        "1.1": 0.4090516120138284,
+        "1.25": 0.42984522106069867,
+        "1.5": 0.4669804041643188,
+        "2.0": 0.5381034788869441
+      }
+    },
+    "withheld": {
+      "bracket": {
+        "adverse_loss": 0.4110850108683218,
+        "adverse_ppm": 137920,
+        "safe_loss": 0.41108494066507045,
+        "safe_ppm": 137919,
+        "status": "bracketed"
+      },
+      "methods": {
+        "hardware": 0.413583677441453,
+        "source": 0.41108500134765785
+      },
+      "profiles": 65,
+      "settings": 388,
+      "strictest": "source",
+      "verified_corners": 65,
+      "worst_unrounded_mae": {
+        "1.0": 0.4019268253785384,
+        "1.01": 0.4025399539205319,
+        "1.03": 0.4038062645634716,
+        "1.05": 0.4051103809019131,
+        "1.1": 0.4084675651610593,
+        "1.25": 0.4190689589202757,
+        "1.5": 0.43704986972535737,
+        "2.0": 0.4716958070969283
+      }
+    }
+  },
+  "rounding_tolerance": 2e-10,
+  "scope": "post hoc sensitivity of archived MAE to a box of log calibration errors"
+}
