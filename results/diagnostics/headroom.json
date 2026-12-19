@@ -1,0 +1,359 @@
+{
+  "groups": {
+    "B200": {
+      "admitted": 12,
+      "admitted_below_margin": 0,
+      "missed": 10,
+      "n": 96,
+      "opportunities": {
+        "0.85": 1,
+        "1.0": 22,
+        "1.15": 61
+      },
+      "oracle": 1.02099989078481,
+      "possible_codes": {
+        "b128w4s": 6,
+        "b128w8s": 5,
+        "b256w1p": 2,
+        "b256w2s": 1,
+        "b256w4s": 5,
+        "b256w8s": 2,
+        "b64w4s": 1
+      },
+      "selected": 1.0136395623233019
+    },
+    "H100": {
+      "admitted": 82,
+      "admitted_below_margin": 0,
+      "missed": 32,
+      "n": 288,
+      "opportunities": {
+        "0.85": 11,
+        "1.0": 114,
+        "1.15": 155
+      },
+      "oracle": 1.0438335715098996,
+      "possible_codes": {
+        "b128w1p": 5,
+        "b128w2p": 2,
+        "b128w2s": 10,
+        "b128w4s": 15,
+        "b128w8s": 3,
+        "b256w1p": 8,
+        "b256w2s": 1,
+        "b256w4p": 1,
+        "b256w4s": 19,
+        "b256w8s": 9,
+        "b64w1p": 7,
+        "b64w2s": 10,
+        "b64w4s": 17,
+        "b64w8s": 7
+      },
+      "selected": 1.0344877679977664
+    },
+    "RTX4090": {
+      "admitted": 28,
+      "admitted_below_margin": 0,
+      "missed": 1,
+      "n": 72,
+      "opportunities": {
+        "0.85": 10,
+        "1.0": 29,
+        "1.15": 37
+      },
+      "oracle": 1.0636909835651729,
+      "possible_codes": {
+        "b128w1p": 4,
+        "b128w4s": 7,
+        "b128w8s": 1,
+        "b256w1p": 1,
+        "b256w4s": 1,
+        "b64w1p": 4,
+        "b64w4s": 10,
+        "b64w8s": 1
+      },
+      "selected": 1.060763214142121
+    },
+    "RTXPRO6000SE": {
+      "admitted": 30,
+      "admitted_below_margin": 0,
+      "missed": 4,
+      "n": 96,
+      "opportunities": {
+        "0.85": 1,
+        "1.0": 34,
+        "1.15": 48
+      },
+      "oracle": 1.0374397324799687,
+      "possible_codes": {
+        "b128w1p": 3,
+        "b128w4s": 13,
+        "b256w1p": 6,
+        "b256w4p": 1,
+        "b256w4s": 1,
+        "b256w8s": 3,
+        "b64w1p": 2,
+        "b64w4s": 4,
+        "b64w8s": 1
+      },
+      "selected": 1.0336912722980185
+    },
+    "axpby": {
+      "admitted": 35,
+      "admitted_below_margin": 0,
+      "missed": 15,
+      "n": 92,
+      "opportunities": {
+        "0.85": 2,
+        "1.0": 50,
+        "1.15": 92
+      },
+      "oracle": 1.0530692481614585,
+      "possible_codes": {
+        "b128w1p": 4,
+        "b128w2p": 1,
+        "b128w2s": 3,
+        "b128w4s": 9,
+        "b128w8s": 1,
+        "b256w1p": 4,
+        "b256w2s": 1,
+        "b256w4s": 5,
+        "b256w8s": 5,
+        "b64w1p": 3,
+        "b64w2s": 1,
+        "b64w4s": 9,
+        "b64w8s": 4
+      },
+      "selected": 1.036896555000814
+    },
+    "bias_relu": {
+      "admitted": 38,
+      "admitted_below_margin": 0,
+      "missed": 22,
+      "n": 92,
+      "opportunities": {
+        "0.85": 2,
+        "1.0": 60,
+        "1.15": 92
+      },
+      "oracle": 1.0553049788220734,
+      "possible_codes": {
+        "b128w1p": 3,
+        "b128w2p": 1,
+        "b128w2s": 1,
+        "b128w4s": 13,
+        "b128w8s": 4,
+        "b256w1p": 7,
+        "b256w4s": 7,
+        "b256w8s": 3,
+        "b64w1p": 4,
+        "b64w2s": 5,
+        "b64w4s": 8,
+        "b64w8s": 4
+      },
+      "selected": 1.039416621775282
+    },
+    "compute": {
+      "admitted": 0,
+      "admitted_below_margin": 0,
+      "missed": 0,
+      "n": 184,
+      "opportunities": {
+        "0.85": 0,
+        "1.0": 0,
+        "1.15": 8
+      },
+      "oracle": 1.0,
+      "possible_codes": {},
+      "selected": 1.0
+    },
+    "distance": {
+      "admitted": 0,
+      "admitted_below_margin": 0,
+      "missed": 0,
+      "n": 92,
+      "opportunities": {
+        "0.85": 0,
+        "1.0": 0,
+        "1.15": 4
+      },
+      "oracle": 1.0,
+      "possible_codes": {},
+      "selected": 1.0
+    },
+    "familiar": {
+      "admitted": 73,
+      "admitted_below_margin": 0,
+      "missed": 37,
+      "n": 276,
+      "opportunities": {
+        "0.85": 4,
+        "1.0": 110,
+        "1.15": 188
+      },
+      "oracle": 1.0358057222265624,
+      "possible_codes": {
+        "b128w1p": 7,
+        "b128w2p": 2,
+        "b128w2s": 4,
+        "b128w4s": 22,
+        "b128w8s": 5,
+        "b256w1p": 11,
+        "b256w2s": 1,
+        "b256w4s": 12,
+        "b256w8s": 8,
+        "b64w1p": 7,
+        "b64w2s": 6,
+        "b64w4s": 17,
+        "b64w8s": 8
+      },
+      "selected": 1.0252781364826193
+    },
+    "fused": {
+      "admitted": 117,
+      "admitted_below_margin": 0,
+      "missed": 32,
+      "n": 184,
+      "opportunities": {
+        "0.85": 21,
+        "1.0": 149,
+        "1.15": 184
+      },
+      "oracle": 1.100180737088344,
+      "possible_codes": {
+        "b128w1p": 8,
+        "b128w2p": 1,
+        "b128w2s": 7,
+        "b128w4s": 32,
+        "b128w8s": 8,
+        "b256w1p": 13,
+        "b256w2s": 1,
+        "b256w4p": 2,
+        "b256w4s": 21,
+        "b256w8s": 9,
+        "b64w1p": 10,
+        "b64w2s": 9,
+        "b64w4s": 23,
+        "b64w8s": 5
+      },
+      "selected": 1.0858834987360726
+    },
+    "gemm": {
+      "admitted": 0,
+      "admitted_below_margin": 0,
+      "missed": 0,
+      "n": 92,
+      "opportunities": {
+        "0.85": 0,
+        "1.0": 0,
+        "1.15": 4
+      },
+      "oracle": 1.0,
+      "possible_codes": {},
+      "selected": 1.0
+    },
+    "memory": {
+      "admitted": 35,
+      "admitted_below_margin": 0,
+      "missed": 15,
+      "n": 184,
+      "opportunities": {
+        "0.85": 2,
+        "1.0": 50,
+        "1.15": 109
+      },
+      "oracle": 1.0261916235096924,
+      "possible_codes": {
+        "b128w1p": 4,
+        "b128w2p": 1,
+        "b128w2s": 3,
+        "b128w4s": 9,
+        "b128w8s": 1,
+        "b256w1p": 4,
+        "b256w2s": 1,
+        "b256w4s": 5,
+        "b256w8s": 5,
+        "b64w1p": 3,
+        "b64w2s": 1,
+        "b64w4s": 9,
+        "b64w8s": 4
+      },
+      "selected": 1.0182811767880293
+    },
+    "novel": {
+      "admitted": 79,
+      "admitted_below_margin": 0,
+      "missed": 10,
+      "n": 276,
+      "opportunities": {
+        "0.85": 19,
+        "1.0": 89,
+        "1.15": 113
+      },
+      "oracle": 1.046767014412893,
+      "possible_codes": {
+        "b128w1p": 5,
+        "b128w2s": 6,
+        "b128w4s": 19,
+        "b128w8s": 4,
+        "b256w1p": 6,
+        "b256w2s": 1,
+        "b256w4p": 2,
+        "b256w4s": 14,
+        "b256w8s": 6,
+        "b64w1p": 6,
+        "b64w2s": 4,
+        "b64w4s": 15,
+        "b64w8s": 1
+      },
+      "selected": 1.0429390687330093
+    },
+    "silu_gate": {
+      "admitted": 79,
+      "admitted_below_margin": 0,
+      "missed": 10,
+      "n": 92,
+      "opportunities": {
+        "0.85": 19,
+        "1.0": 89,
+        "1.15": 92
+      },
+      "oracle": 1.1469647907956355,
+      "possible_codes": {
+        "b128w1p": 5,
+        "b128w2s": 6,
+        "b128w4s": 19,
+        "b128w8s": 4,
+        "b256w1p": 6,
+        "b256w2s": 1,
+        "b256w4p": 2,
+        "b256w4s": 14,
+        "b256w8s": 6,
+        "b64w1p": 6,
+        "b64w2s": 4,
+        "b64w4s": 15,
+        "b64w8s": 1
+      },
+      "selected": 1.1344276665629662
+    },
+    "transpose": {
+      "admitted": 0,
+      "admitted_below_margin": 0,
+      "missed": 0,
+      "n": 92,
+      "opportunities": {
+        "0.85": 0,
+        "1.0": 0,
+        "1.15": 17
+      },
+      "oracle": 1.0,
+      "possible_codes": {},
+      "selected": 1.0
+    }
+  },
+  "profiles": 23,
+  "program_pairs": 11592,
+  "scope": "post hoc latent opportunity, no search purchases or deployment",
+  "task_instances": 552,
+  "unavailable": 535
+}

@@ -1,0 +1,48 @@
+{
+  "criterion": "lowest equal-profile geometric mean archived duration",
+  "hardware_action": "keep",
+  "index": 71,
+  "operating_point": "post-study functional transfer",
+  "parameters": {
+    "GEMMK": 0,
+    "KREG": 1,
+    "KWG": 32,
+    "KWI": 2,
+    "MDIMA": 8,
+    "MDIMC": 8,
+    "MWG": 16,
+    "NDIMB": 8,
+    "NDIMC": 8,
+    "NWG": 32,
+    "SA": 0,
+    "SB": 0,
+    "STRM": 0,
+    "STRN": 0,
+    "VWM": 2,
+    "VWN": 4
+  },
+  "source_profiles": 52,
+  "source_sha256": "0a27e8985f65e7f8ed5a86524ea208996be8885b28af976af681e1b449bcd0c1",
+  "sources": {
+    "distance": "e3939363eb48a95318a28d6cfcc0ecbed388035f616f943130b01e62abbd0dc0",
+    "gemm": "5d73e5d6ded81f0779a0f983bc8d7824ca882bda7db3d065ac16d9ee2ba75f08"
+  },
+  "tile": {
+    "block": 64,
+    "k": 32,
+    "lanes_m": 8,
+    "lanes_n": 8,
+    "m": 16,
+    "n": 32,
+    "outputs_per_lane": 8
+  },
+  "time_transfer": false,
+  "transferred_fields": [
+    "MWG",
+    "NWG",
+    "KWG",
+    "MDIMC",
+    "NDIMC"
+  ],
+  "variants": 199
+}

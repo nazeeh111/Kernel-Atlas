@@ -1,0 +1,381 @@
+{
+  "baseline": "b64w8s",
+  "cases": [
+    {
+      "flat": {
+        "blocks": 1,
+        "extremes": false,
+        "max_error_fraction": 0.0010072473959276008,
+        "sectors_32b": 3,
+        "seed": 417311,
+        "task": "gemm-1x1x1-s3",
+        "thread_instructions": 8521,
+        "threads": 64,
+        "word_loads": 2,
+        "word_stores": 1
+      },
+      "tile": {
+        "blocks": 1,
+        "extremes": false,
+        "max_error_fraction": 0.0010072473959276008,
+        "sectors_32b": 3,
+        "seed": 417311,
+        "task": "gemm-1x1x1-s3",
+        "thread_instructions": 1994,
+        "threads": 64,
+        "word_loads": 2,
+        "word_stores": 1
+      }
+    },
+    {
+      "flat": {
+        "blocks": 1,
+        "extremes": true,
+        "max_error_fraction": 0.0019159585778184926,
+        "sectors_32b": 253,
+        "seed": 417312,
+        "task": "gemm-3x33x7-s2",
+        "thread_instructions": 20405,
+        "threads": 64,
+        "word_loads": 1386,
+        "word_stores": 99
+      },
+      "tile": {
+        "blocks": 2,
+        "extremes": true,
+        "max_error_fraction": 0.0019159585778184926,
+        "sectors_32b": 148,
+        "seed": 417312,
+        "task": "gemm-3x33x7-s2",
+        "thread_instructions": 16732,
+        "threads": 128,
+        "word_loads": 882,
+        "word_stores": 99
+      }
+    },
+    {
+      "flat": {
+        "blocks": 1,
+        "extremes": false,
+        "max_error_fraction": 0.009796081526128816,
+        "sectors_32b": 2704,
+        "seed": 417313,
+        "task": "gemm-16x32x33-s1",
+        "thread_instructions": 206592,
+        "threads": 64,
+        "word_loads": 33792,
+        "word_stores": 512
+      },
+      "tile": {
+        "blocks": 1,
+        "extremes": false,
+        "max_error_fraction": 0.009796081526128816,
+        "sectors_32b": 856,
+        "seed": 417313,
+        "task": "gemm-16x32x33-s1",
+        "thread_instructions": 133440,
+        "threads": 64,
+        "word_loads": 12672,
+        "word_stores": 512
+      }
+    },
+    {
+      "flat": {
+        "blocks": 2,
+        "extremes": true,
+        "max_error_fraction": 0.003292204235340434,
+        "sectors_32b": 2425,
+        "seed": 417314,
+        "task": "gemm-17x33x9-s3",
+        "thread_instructions": 81857,
+        "threads": 128,
+        "word_loads": 10098,
+        "word_stores": 561
+      },
+      "tile": {
+        "blocks": 4,
+        "extremes": true,
+        "max_error_fraction": 0.003292204235340434,
+        "sectors_32b": 858,
+        "seed": 417314,
+        "task": "gemm-17x33x9-s3",
+        "thread_instructions": 58298,
+        "threads": 256,
+        "word_loads": 4050,
+        "word_stores": 561
+      }
+    },
+    {
+      "flat": {
+        "blocks": 4,
+        "extremes": false,
+        "max_error_fraction": 0.028419781043095206,
+        "sectors_32b": 2816,
+        "seed": 417315,
+        "task": "gemm-32x64x8-s1",
+        "thread_instructions": 224768,
+        "threads": 256,
+        "word_loads": 32768,
+        "word_stores": 2048
+      },
+      "tile": {
+        "blocks": 4,
+        "extremes": false,
+        "max_error_fraction": 0.028419781043095206,
+        "sectors_32b": 1024,
+        "seed": 417315,
+        "task": "gemm-32x64x8-s1",
+        "thread_instructions": 158208,
+        "threads": 256,
+        "word_loads": 12288,
+        "word_stores": 2048
+      }
+    },
+    {
+      "flat": {
+        "blocks": 1,
+        "extremes": true,
+        "max_error_fraction": 0.004284327892317532,
+        "sectors_32b": 4837,
+        "seed": 417316,
+        "task": "gemm-9x27x65-s2",
+        "thread_instructions": 219825,
+        "threads": 64,
+        "word_loads": 31590,
+        "word_stores": 243
+      },
+      "tile": {
+        "blocks": 1,
+        "extremes": true,
+        "max_error_fraction": 0.004284327892317532,
+        "sectors_32b": 1906,
+        "seed": 417316,
+        "task": "gemm-9x27x65-s2",
+        "thread_instructions": 231598,
+        "threads": 64,
+        "word_loads": 18720,
+        "word_stores": 243
+      }
+    },
+    {
+      "flat": {
+        "blocks": 1,
+        "extremes": false,
+        "max_error_fraction": 0.0015852553354094795,
+        "sectors_32b": 71,
+        "seed": 417317,
+        "task": "gemm-8x31x1-s1",
+        "thread_instructions": 11112,
+        "threads": 64,
+        "word_loads": 496,
+        "word_stores": 248
+      },
+      "tile": {
+        "blocks": 1,
+        "extremes": false,
+        "max_error_fraction": 0.0015852553354094795,
+        "sectors_32b": 69,
+        "seed": 417317,
+        "task": "gemm-8x31x1-s1",
+        "thread_instructions": 11848,
+        "threads": 64,
+        "word_loads": 312,
+        "word_stores": 248
+      }
+    },
+    {
+      "flat": {
+        "blocks": 1,
+        "extremes": false,
+        "max_error_fraction": 6.073495599287883e-05,
+        "sectors_32b": 3,
+        "seed": 417311,
+        "task": "distance-1x1x1-s3",
+        "thread_instructions": 8522,
+        "threads": 64,
+        "word_loads": 2,
+        "word_stores": 1
+      },
+      "tile": {
+        "blocks": 1,
+        "extremes": false,
+        "max_error_fraction": 6.073495599287883e-05,
+        "sectors_32b": 3,
+        "seed": 417311,
+        "task": "distance-1x1x1-s3",
+        "thread_instructions": 2002,
+        "threads": 64,
+        "word_loads": 2,
+        "word_stores": 1
+      }
+    },
+    {
+      "flat": {
+        "blocks": 1,
+        "extremes": true,
+        "max_error_fraction": 0.00440324203665972,
+        "sectors_32b": 253,
+        "seed": 417312,
+        "task": "distance-3x33x7-s2",
+        "thread_instructions": 21098,
+        "threads": 64,
+        "word_loads": 1386,
+        "word_stores": 99
+      },
+      "tile": {
+        "blocks": 2,
+        "extremes": true,
+        "max_error_fraction": 0.00440324203665972,
+        "sectors_32b": 148,
+        "seed": 417312,
+        "task": "distance-3x33x7-s2",
+        "thread_instructions": 18244,
+        "threads": 128,
+        "word_loads": 882,
+        "word_stores": 99
+      }
+    },
+    {
+      "flat": {
+        "blocks": 1,
+        "extremes": false,
+        "max_error_fraction": 0.00916532158165071,
+        "sectors_32b": 2704,
+        "seed": 417313,
+        "task": "distance-16x32x33-s1",
+        "thread_instructions": 223488,
+        "threads": 64,
+        "word_loads": 33792,
+        "word_stores": 512
+      },
+      "tile": {
+        "blocks": 1,
+        "extremes": false,
+        "max_error_fraction": 0.00916532158165071,
+        "sectors_32b": 856,
+        "seed": 417313,
+        "task": "distance-16x32x33-s1",
+        "thread_instructions": 150336,
+        "threads": 64,
+        "word_loads": 12672,
+        "word_stores": 512
+      }
+    },
+    {
+      "flat": {
+        "blocks": 2,
+        "extremes": true,
+        "max_error_fraction": 0.0038564883977305416,
+        "sectors_32b": 2425,
+        "seed": 417314,
+        "task": "distance-17x33x9-s3",
+        "thread_instructions": 86906,
+        "threads": 128,
+        "word_loads": 10098,
+        "word_stores": 561
+      },
+      "tile": {
+        "blocks": 4,
+        "extremes": true,
+        "max_error_fraction": 0.0038564883977305416,
+        "sectors_32b": 858,
+        "seed": 417314,
+        "task": "distance-17x33x9-s3",
+        "thread_instructions": 64130,
+        "threads": 256,
+        "word_loads": 4050,
+        "word_stores": 561
+      }
+    },
+    {
+      "flat": {
+        "blocks": 4,
+        "extremes": false,
+        "max_error_fraction": 0.006350435254058681,
+        "sectors_32b": 2816,
+        "seed": 417315,
+        "task": "distance-32x64x8-s1",
+        "thread_instructions": 241152,
+        "threads": 256,
+        "word_loads": 32768,
+        "word_stores": 2048
+      },
+      "tile": {
+        "blocks": 4,
+        "extremes": false,
+        "max_error_fraction": 0.006350435254058681,
+        "sectors_32b": 1024,
+        "seed": 417315,
+        "task": "distance-32x64x8-s1",
+        "thread_instructions": 174592,
+        "threads": 256,
+        "word_loads": 12288,
+        "word_stores": 2048
+      }
+    },
+    {
+      "flat": {
+        "blocks": 1,
+        "extremes": true,
+        "max_error_fraction": 0.002413247834618808,
+        "sectors_32b": 4837,
+        "seed": 417316,
+        "task": "distance-9x27x65-s2",
+        "thread_instructions": 235620,
+        "threads": 64,
+        "word_loads": 31590,
+        "word_stores": 243
+      },
+      "tile": {
+        "blocks": 1,
+        "extremes": true,
+        "max_error_fraction": 0.002413247834618808,
+        "sectors_32b": 1906,
+        "seed": 417316,
+        "task": "distance-9x27x65-s2",
+        "thread_instructions": 264878,
+        "threads": 64,
+        "word_loads": 18720,
+        "word_stores": 243
+      }
+    },
+    {
+      "flat": {
+        "blocks": 1,
+        "extremes": false,
+        "max_error_fraction": 0.004714227321424982,
+        "sectors_32b": 71,
+        "seed": 417317,
+        "task": "distance-8x31x1-s1",
+        "thread_instructions": 11360,
+        "threads": 64,
+        "word_loads": 496,
+        "word_stores": 248
+      },
+      "tile": {
+        "blocks": 1,
+        "extremes": false,
+        "max_error_fraction": 0.004714227321424982,
+        "sectors_32b": 69,
+        "seed": 417317,
+        "task": "distance-8x31x1-s1",
+        "thread_instructions": 12360,
+        "threads": 64,
+        "word_loads": 312,
+        "word_stores": 248
+      }
+    }
+  ],
+  "hardware_action": "keep",
+  "ptx": {
+    "distance-flat.ptx": "5d364cc533bdc861ba4ca81856211a5c178fdba3d2fa10dd139075f5fe65a6f4",
+    "distance-tile.ptx": "69fe8e5c97c5d51079e59009bb1849a58e4b549c33c75933ce4c958c0d526e98",
+    "gemm-flat.ptx": "12592e77eee242eb507828c78241768ae919779cc672d5f8bba25f2907f97631",
+    "gemm-tile.ptx": "bac2cab3b21f7c15f25fbd724c9d18472d039d1a3e0ffbafba9eb2dcaab8de7a"
+  },
+  "scope": "functional SM80 PTX interpretation",
+  "sources": {
+    "distance": "e3939363eb48a95318a28d6cfcc0ecbed388035f616f943130b01e62abbd0dc0",
+    "gemm": "5d73e5d6ded81f0779a0f983bc8d7824ca882bda7db3d065ac16d9ee2ba75f08"
+  }
+}

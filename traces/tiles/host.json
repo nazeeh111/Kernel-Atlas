@@ -1,0 +1,1408 @@
+{
+  "builds": [
+    {
+      "audit": true,
+      "build": {
+        "build_s": 47.68647316600254,
+        "file": "fa938156ca51cfbe3344f1fc4458a10ddd2a3993b637b431db5a0cf27c9f8b4a",
+        "flags": [
+          "-std=c++17",
+          "-O1",
+          "-ffp-contract=off",
+          "-fno-fast-math",
+          "-fsanitize=address,undefined",
+          "-fno-sanitize-recover=all",
+          "-DATLAS_AUDIT",
+          "-DACCELERATE_NEW_LAPACK",
+          "-framework",
+          "Accelerate"
+        ],
+        "registry": "9baacc8424dfe1d3e10dc9f3bd745b6c73fc39ebf43004877754be50683a6165"
+      },
+      "cases": [
+        {
+          "cells": 1,
+          "dispatch": 8010,
+          "error_over_bound": 0,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0,
+          "pattern": 0,
+          "seed": 10034188,
+          "task": "gemm-1x1x1-s1",
+          "timing_us": {
+            "kernel": {
+              "accelerate": [],
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "accelerate": [],
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 217,
+          "dispatch": 8010,
+          "error_over_bound": 0,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0,
+          "pattern": 1,
+          "seed": 92065541,
+          "task": "gemm-7x31x1-s2",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 1285,
+          "dispatch": 8010,
+          "error_over_bound": 1.9891246042e-05,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 4.95910644531e-05,
+          "pattern": 2,
+          "seed": 3947410765,
+          "task": "gemm-5x257x31-s3",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 1273,
+          "dispatch": 8010,
+          "error_over_bound": 0.000322310838418,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0.15625,
+          "pattern": 3,
+          "seed": 1612442395,
+          "task": "gemm-19x67x31-s1",
+          "timing_us": {
+            "kernel": {
+              "accelerate": [],
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "accelerate": [],
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 3075,
+          "dispatch": 8010,
+          "error_over_bound": 0,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0,
+          "pattern": 4,
+          "seed": 2971902761,
+          "task": "gemm-3x1025x1-s2",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 1408,
+          "dispatch": 8010,
+          "error_over_bound": 0,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0,
+          "pattern": 0,
+          "seed": 194166548,
+          "task": "gemm-11x128x1-s1",
+          "timing_us": {
+            "kernel": {
+              "accelerate": [],
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "accelerate": [],
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 8721,
+          "dispatch": 8010,
+          "error_over_bound": 0,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0,
+          "pattern": 1,
+          "seed": 3225034349,
+          "task": "gemm-17x513x7-s3",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 2664,
+          "dispatch": 8010,
+          "error_over_bound": 0.00703081252698,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 5.43594360352e-05,
+          "pattern": 0,
+          "seed": 3465446787,
+          "task": "gemm-24x111x97-s2",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 49,
+          "dispatch": 8010,
+          "error_over_bound": 0.00564294182383,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 1.04904174805e-05,
+          "pattern": 0,
+          "seed": 3588503784,
+          "task": "gemm-1x49x33-s3",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 1632,
+          "dispatch": 8010,
+          "error_over_bound": 0.000108445250709,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 3.81469726562e-06,
+          "pattern": 2,
+          "seed": 2105200442,
+          "task": "gemm-17x96x11-s3",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 24511,
+          "dispatch": 8010,
+          "error_over_bound": 0.0111983250604,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 5.05447387695e-05,
+          "pattern": 0,
+          "seed": 417551,
+          "task": "gemm-127x193x64-s1",
+          "timing_us": {
+            "kernel": {
+              "accelerate": [],
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "accelerate": [],
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 65536,
+          "dispatch": 8010,
+          "error_over_bound": 0.00847893416955,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 9.82284545898e-05,
+          "pattern": 0,
+          "seed": 417552,
+          "task": "gemm-256x256x128-s1",
+          "timing_us": {
+            "kernel": {
+              "accelerate": [],
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "accelerate": [],
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 61311,
+          "dispatch": 8010,
+          "error_over_bound": 0.0138915931121,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 4.95910644531e-05,
+          "pattern": 0,
+          "seed": 417553,
+          "task": "gemm-191x321x65-s2",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 262144,
+          "dispatch": 8010,
+          "error_over_bound": 0.00594927806438,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0.000231742858887,
+          "pattern": 0,
+          "seed": 417554,
+          "task": "gemm-512x512x256-s1",
+          "timing_us": {
+            "kernel": {
+              "accelerate": [],
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "accelerate": [],
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 465,
+          "dispatch": 8010,
+          "error_over_bound": 0.0110333379102,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0.0014491709353,
+          "pattern": 4,
+          "seed": 417611,
+          "task": "gemm-15x31x31-s3",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 512,
+          "dispatch": 8010,
+          "error_over_bound": 8.89098339743e-06,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 3.81469726562e-06,
+          "pattern": 2,
+          "seed": 417612,
+          "task": "gemm-16x32x32-s1",
+          "timing_us": {
+            "kernel": {
+              "accelerate": [],
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "accelerate": [],
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 561,
+          "dispatch": 8010,
+          "error_over_bound": 0.0230796225809,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0.00251117569132,
+          "pattern": 4,
+          "seed": 417613,
+          "task": "gemm-17x33x33-s2",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 15,
+          "dispatch": 8010,
+          "error_over_bound": 8.49978372407e-07,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0.00156402587891,
+          "pattern": 2,
+          "seed": 417614,
+          "task": "gemm-3x5x2048-s3",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        }
+      ],
+      "elapsed_s": 77.17891020899697,
+      "op": "gemm"
+    },
+    {
+      "audit": false,
+      "build": {
+        "build_s": 50.61844241700601,
+        "file": "19ba38c600bdaceec6e5f689653f506a558af7b987508892f098ff8b33fcdd83",
+        "flags": [
+          "-std=c++17",
+          "-O3",
+          "-ffp-contract=off",
+          "-fno-fast-math",
+          "-DACCELERATE_NEW_LAPACK",
+          "-framework",
+          "Accelerate"
+        ],
+        "registry": "9baacc8424dfe1d3e10dc9f3bd745b6c73fc39ebf43004877754be50683a6165"
+      },
+      "cases": [
+        {
+          "cells": 24511,
+          "dispatch": 8010,
+          "error_over_bound": 0.0107108226061,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 5.43594360352e-05,
+          "pattern": 0,
+          "seed": 417712,
+          "task": "gemm-127x193x64-s1",
+          "timing_us": {
+            "kernel": {
+              "accelerate": [
+                13.791,
+                33069.291,
+                17.708,
+                9.542,
+                8.959,
+                49.167,
+                31.75,
+                19.541,
+                19.375,
+                38.5,
+                18.5,
+                9.041,
+                8.667,
+                8.625,
+                19.625,
+                27.625,
+                18,
+                17.208,
+                16.833,
+                37.75,
+                29.375,
+                127.833,
+                33.333,
+                32.875,
+                25.584,
+                25,
+                27.333,
+                16.584,
+                28.375,
+                15.917,
+                27.042,
+                23.75,
+                30.75,
+                14.584,
+                26.583,
+                26.042,
+                26.125,
+                20.833,
+                7789.375,
+                21.542,
+                17.125
+              ],
+              "compiled": [
+                192983.083,
+                35067.25,
+                53339.083,
+                1061.584,
+                1124.125,
+                1498.25,
+                1398.375,
+                1401.458,
+                1404.333,
+                183192.25,
+                1013.083,
+                1016.5,
+                1016.041,
+                1015.708,
+                1109.792,
+                37086.584,
+                1223.75,
+                1217.292,
+                2034.542,
+                1677.542,
+                15921.209,
+                1522.791,
+                1360.167,
+                1348.375,
+                1448.625,
+                1281,
+                1424.792,
+                1545.042,
+                1809.583,
+                56919.25,
+                15976.958,
+                1317.291,
+                1782.75,
+                2914.333,
+                1682.75,
+                1430.375,
+                1427.291,
+                1409.125,
+                263730.667,
+                1029.417,
+                1028.875
+              ],
+              "generated": [
+                35163.375,
+                960.75,
+                538.958,
+                576.583,
+                529.917,
+                36593.416,
+                929.417,
+                926.917,
+                934.042,
+                33407.917,
+                527.333,
+                524.292,
+                521.334,
+                537,
+                147858.209,
+                19326.917,
+                810.833,
+                804.167,
+                2765,
+                949.959,
+                846.292,
+                928.5,
+                831.75,
+                822.75,
+                1591.334,
+                945.875,
+                946.166,
+                5492,
+                1340.25,
+                207929.083,
+                33210.833,
+                527.708,
+                812.541,
+                1240,
+                959.875,
+                1093.959,
+                978.583,
+                948.166,
+                25013.041,
+                89040.166,
+                538.084
+              ]
+            },
+            "pipeline": {
+              "accelerate": [
+                39.708,
+                45.917,
+                11830.791,
+                42.625,
+                31.792,
+                27.083,
+                17715.041,
+                30.25,
+                90.375,
+                35.625,
+                26,
+                61.334,
+                25.041,
+                54.291,
+                32.625,
+                319.708,
+                48.625,
+                38.583,
+                46.333,
+                38.208,
+                34.833,
+                44.917,
+                52.583,
+                49.833,
+                40.166,
+                31.709,
+                28,
+                25.916,
+                25.625,
+                46.208,
+                32.334,
+                33.917,
+                44.625,
+                33.208,
+                26.125,
+                43.666,
+                19698.959,
+                45.917,
+                36.875,
+                44.125,
+                34.459
+              ],
+              "compiled": [
+                156234.625,
+                14612.667,
+                84724.75,
+                24208.958,
+                1026.708,
+                46245.333,
+                63813.625,
+                38100.459,
+                1504.333,
+                57754.875,
+                52223.834,
+                15213.959,
+                1464.25,
+                7252.583,
+                74596.209,
+                11872.125,
+                5327.959,
+                1497.917,
+                34371.5,
+                58638.708,
+                86963.042,
+                1695.917,
+                1441.792,
+                15515.958,
+                23786.625,
+                1027.542,
+                1027.833,
+                1027.125,
+                1028.25,
+                66162.292,
+                42819.167,
+                15039.833,
+                1034,
+                1027.541,
+                126000.542,
+                15784.417,
+                8474.25,
+                1545.667,
+                2607.25,
+                9253.875,
+                22659.917
+              ],
+              "generated": [
+                834.875,
+                18777.791,
+                551.458,
+                1383.75,
+                547.417,
+                11488.542,
+                558.917,
+                63613.292,
+                1667.292,
+                952.375,
+                28969.167,
+                14262.917,
+                1367.958,
+                5628.25,
+                74614.542,
+                43757.542,
+                21885.75,
+                22606.583,
+                40239.625,
+                828,
+                39109.542,
+                810.208,
+                963.584,
+                33447.791,
+                562.375,
+                552.166,
+                552.041,
+                543.416,
+                543.625,
+                88064.667,
+                39400,
+                890.666,
+                12136.375,
+                548.208,
+                536,
+                44837.125,
+                34275.584,
+                882.583,
+                836.583,
+                69869.791,
+                44261.167
+              ]
+            }
+          }
+        }
+      ],
+      "elapsed_s": 4.053104958002223,
+      "op": "gemm"
+    },
+    {
+      "audit": true,
+      "build": {
+        "build_s": 71.8256899160042,
+        "file": "96a383031b555e3808aeb4ad43c7d5980965f39a762e6823fbbf30f7d7fee6c9",
+        "flags": [
+          "-std=c++17",
+          "-O1",
+          "-ffp-contract=off",
+          "-fno-fast-math",
+          "-fsanitize=address,undefined",
+          "-fno-sanitize-recover=all",
+          "-DATLAS_AUDIT",
+          "-DACCELERATE_NEW_LAPACK",
+          "-framework",
+          "Accelerate"
+        ],
+        "registry": "3c4bdb069c8930846949f0f76d1f1fd1ee56775f202a68c5d9397f677fc71fff"
+      },
+      "cases": [
+        {
+          "cells": 1,
+          "dispatch": 8011,
+          "error_over_bound": 0.00123149938486,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 9.53674316406e-07,
+          "pattern": 0,
+          "seed": 10034188,
+          "task": "distance-1x1x1-s1",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 217,
+          "dispatch": 8011,
+          "error_over_bound": 0,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0,
+          "pattern": 1,
+          "seed": 92065541,
+          "task": "distance-7x31x1-s2",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 1285,
+          "dispatch": 8011,
+          "error_over_bound": 6.20873944205e-05,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 9.91821289062e-05,
+          "pattern": 2,
+          "seed": 3947410765,
+          "task": "distance-5x257x31-s3",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 1273,
+          "dispatch": 8011,
+          "error_over_bound": 0.00218723434704,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 2.296875,
+          "pattern": 3,
+          "seed": 1612442395,
+          "task": "distance-19x67x31-s1",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 3075,
+          "dispatch": 8011,
+          "error_over_bound": 0.00392371046132,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0.0009765625,
+          "pattern": 4,
+          "seed": 2971902761,
+          "task": "distance-3x1025x1-s2",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 1408,
+          "dispatch": 8011,
+          "error_over_bound": 0.0019028860216,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 9.53674316406e-07,
+          "pattern": 0,
+          "seed": 194166548,
+          "task": "distance-11x128x1-s1",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 8721,
+          "dispatch": 8011,
+          "error_over_bound": 0,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0,
+          "pattern": 1,
+          "seed": 3225034349,
+          "task": "distance-17x513x7-s3",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 2664,
+          "dispatch": 8011,
+          "error_over_bound": 0.01937652137,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0.000685691833496,
+          "pattern": 0,
+          "seed": 3465446787,
+          "task": "distance-24x111x97-s2",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 49,
+          "dispatch": 8011,
+          "error_over_bound": 0.00729793149501,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 7.34329223633e-05,
+          "pattern": 0,
+          "seed": 3588503784,
+          "task": "distance-1x49x33-s3",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 1632,
+          "dispatch": 8011,
+          "error_over_bound": 3.65221042427e-06,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 7.62939453125e-06,
+          "pattern": 2,
+          "seed": 2105200442,
+          "task": "distance-17x96x11-s3",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 24511,
+          "dispatch": 8011,
+          "error_over_bound": 0.0178613495202,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0.000414848327637,
+          "pattern": 0,
+          "seed": 417551,
+          "task": "distance-127x193x64-s1",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 65536,
+          "dispatch": 8011,
+          "error_over_bound": 0.0295580273082,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0.0012264251709,
+          "pattern": 0,
+          "seed": 417552,
+          "task": "distance-256x256x128-s1",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 61311,
+          "dispatch": 8011,
+          "error_over_bound": 0.019293755975,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0.000453948974609,
+          "pattern": 0,
+          "seed": 417553,
+          "task": "distance-191x321x65-s2",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 262144,
+          "dispatch": 8011,
+          "error_over_bound": 0.0479422287398,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0.0037202835083,
+          "pattern": 0,
+          "seed": 417554,
+          "task": "distance-512x512x256-s1",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 465,
+          "dispatch": 8011,
+          "error_over_bound": 0.0103243965605,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0.0113032353183,
+          "pattern": 4,
+          "seed": 417611,
+          "task": "distance-15x31x31-s3",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 512,
+          "dispatch": 8011,
+          "error_over_bound": 1.26710133479e-06,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 7.62939453125e-06,
+          "pattern": 2,
+          "seed": 417612,
+          "task": "distance-16x32x32-s1",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 561,
+          "dispatch": 8011,
+          "error_over_bound": 0.0105230580368,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0.0144549194229,
+          "pattern": 4,
+          "seed": 417613,
+          "task": "distance-17x33x33-s2",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        },
+        {
+          "cells": 15,
+          "dispatch": 8011,
+          "error_over_bound": 6.2088165591e-05,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0.0125045776367,
+          "pattern": 2,
+          "seed": 417614,
+          "task": "distance-3x5x2048-s3",
+          "timing_us": {
+            "kernel": {
+              "compiled": [],
+              "generated": []
+            },
+            "pipeline": {
+              "compiled": [],
+              "generated": []
+            }
+          },
+          "unique_writes": true
+        }
+      ],
+      "elapsed_s": 34.70062395799323,
+      "op": "distance"
+    },
+    {
+      "audit": false,
+      "build": {
+        "build_s": 56.67813083301007,
+        "file": "327d93e1883c4ebba2fded815492a7c55e12473d2bc9763836e15c97ac26d570",
+        "flags": [
+          "-std=c++17",
+          "-O3",
+          "-ffp-contract=off",
+          "-fno-fast-math",
+          "-DACCELERATE_NEW_LAPACK",
+          "-framework",
+          "Accelerate"
+        ],
+        "registry": "3c4bdb069c8930846949f0f76d1f1fd1ee56775f202a68c5d9397f677fc71fff"
+      },
+      "cases": [
+        {
+          "cells": 24511,
+          "dispatch": 8011,
+          "error_over_bound": 0.0175922239322,
+          "fp32": true,
+          "guards": true,
+          "inputs_intact": true,
+          "max_abs": 0.000395774841309,
+          "pattern": 0,
+          "seed": 417712,
+          "task": "distance-127x193x64-s1",
+          "timing_us": {
+            "kernel": {
+              "compiled": [
+                445382.542,
+                76669.292,
+                1922.167,
+                2531.459,
+                3539.541,
+                1594.75,
+                4986.208,
+                2055.209,
+                149356.625,
+                1258.208,
+                1258.459,
+                158253.417,
+                14799.541,
+                245404.542,
+                19550.333,
+                1641.375,
+                1611.584,
+                1632.875,
+                73525.625,
+                96268.167,
+                84345.125,
+                101644.209,
+                37184.333,
+                23740.209,
+                2583.125,
+                8146.917,
+                4169.417,
+                113542.209,
+                66189.125,
+                80916.834,
+                22888.834,
+                69189,
+                42525.792,
+                1662.708,
+                96738.75,
+                12237.417,
+                33827.958,
+                14168.291,
+                109590.709,
+                1604.25,
+                31007.292
+              ],
+              "generated": [
+                835.417,
+                40595.125,
+                5542.083,
+                1203.667,
+                1068.917,
+                961.709,
+                957.417,
+                1124.125,
+                608.25,
+                605.666,
+                623.958,
+                42488.375,
+                807.625,
+                800.292,
+                797.083,
+                800.792,
+                15168.833,
+                131745.208,
+                24337.125,
+                812.958,
+                109498.125,
+                75974.792,
+                29090.375,
+                11282.125,
+                20000.791,
+                994.417,
+                13660.292,
+                164972.084,
+                25284.875,
+                7452.875,
+                10989.833,
+                76561.833,
+                22621.25,
+                44218.125,
+                1049,
+                23564.625,
+                9797.875,
+                19540.667,
+                10627.625,
+                801.959,
+                74107.542
+              ]
+            },
+            "pipeline": {
+              "compiled": [
+                217243.792,
+                151942.792,
+                1513.166,
+                91363.583,
+                2089.083,
+                4043.125,
+                118471.083,
+                338890.042,
+                1936.625,
+                3052.375,
+                1639.459,
+                29890.75,
+                213222.583,
+                18105.625,
+                14561.792,
+                16409.125,
+                180614.291,
+                2155.417,
+                1278.542,
+                54814.75,
+                259513.125,
+                16308.708,
+                147388.125,
+                8221.792,
+                23279.417,
+                1070.916,
+                14141.875,
+                34783.292,
+                100833.125,
+                38711.333,
+                1071.416,
+                20811.042,
+                8624.208,
+                1282.083,
+                170390.333,
+                1275,
+                1275.167,
+                247806.5,
+                58586.958,
+                1443.209,
+                1413.375
+              ],
+              "generated": [
+                42237.666,
+                44898.917,
+                899.666,
+                867.666,
+                1111,
+                826.292,
+                1252.25,
+                114561.792,
+                956.209,
+                4224.875,
+                616.042,
+                58760.667,
+                78619.375,
+                23567.458,
+                91050.625,
+                628.792,
+                1384.458,
+                872.959,
+                988,
+                40320.208,
+                849.416,
+                25981.875,
+                34112.042,
+                1115.541,
+                3495.625,
+                520.917,
+                1083.541,
+                215958.459,
+                850.084,
+                527.166,
+                525.042,
+                621.792,
+                9860.583,
+                22148.583,
+                639.792,
+                623.416,
+                616.333,
+                615.875,
+                1522.75,
+                643.5,
+                677.625
+              ]
+            }
+          }
+        }
+      ],
+      "elapsed_s": 7.4547109580016695,
+      "op": "distance"
+    }
+  ],
+  "host": "arm64",
+  "sources": {
+    "distance": "e3939363eb48a95318a28d6cfcc0ecbed388035f616f943130b01e62abbd0dc0",
+    "gemm": "5d73e5d6ded81f0779a0f983bc8d7824ca882bda7db3d065ac16d9ee2ba75f08"
+  },
+  "system": "Darwin"
+}

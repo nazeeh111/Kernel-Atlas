@@ -1,0 +1,9 @@
+# Nearest-neighbor application
+
+This CPU application tests a complete decision from stored pixel values to predicted class. It compares the transferred CUDA squared-distance tile executed lane by lane on the host with a scalar feature loop, a compiler-vectorizable column loop and Apple Accelerate SGEMM plus norms on macOS. The output matrix and the nearest prototype index and label for every query must match an independent integer computation. Prototypes and their norms are resident and the same query matrix is reused. Host results cannot authorize GPU deployment.
+
+## Data credit and modifications
+
+E. Alpaydin and C. Kaynak (1998), [Optical Recognition of Handwritten Digits](https://doi.org/10.24432/C50P49), UCI Machine Learning Repository. The dataset is distributed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). The [included excerpt](inputs.csv) uses the [scikit-learn copy](https://github.com/scikit-learn/scikit-learn/blob/f1a7d9c526c9aef06718ec2269e55a8e10ea5c95/sklearn/datasets/data/digits.csv.gz) of the original test partition. We decompressed the CSV, selected the first 193 examples as prototypes and the last 127 examples as queries, and normalized line endings. The 64 pixel counts and class column are otherwise unmodified. This is a system workload. The split does not measure classifier generalization.
+
+Run `python3 -m tiles.digits --out scratch/digit-test` from a clean checkout with Clang and host sanitizers. A new run needs a separate output path. Use `python3 -m tiles.digits --recompute traces/digits/raw.json --out scratch/digit-reprice` for an offline readback. The benchmark charges local transfer, host compilation and acceptance checks on top of an available archive. It does not assign an acquisition price to the underlying OpenCL data.
