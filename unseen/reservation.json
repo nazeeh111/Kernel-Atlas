@@ -1,0 +1,29 @@
+{
+  "chronology": "Commit the protocol, split, source hashes, methods, controls, prices, margins, forecasts and proposal orders before any new timing is read. Report the result irrespective of direction. Do not open Volta or Hopper.",
+  "compressed_object": {
+    "blob": "3d6707ddae92397c3578e46e7b5a47961927eeaf",
+    "license_blob": "75f63024390e39d6e6a5191e41389c20eef48276",
+    "path": "database.json.gz",
+    "revision": "6d5bdfa765fa44e42186bfe1f81b81494aeee0a5",
+    "sha256": "0871847cd74f995b6ba1f74c3cfae9fa1a2291f7dca150d8f8b22b6a6b6588cd",
+    "source": "CNugteren/CLBlast-database"
+  },
+  "existing_panel": "a40579a0c44c46c76e99b717081746522cb54a642a12fb4ebb2de3b6476b2411",
+  "exposure": "Metadata, signatures, argument values and configuration support inspected with numeric timing tokens suppressed. Prior calibration and the first study outcomes are open. Do not decode any timings for these five implementations on source or target before posting predictions. Use only copy and AXPY for training and calibration. Do not adapt to labels for other operators.",
+  "hypothesis": "The previous six variance probes improve absolute log-gain error versus both the hardware-weighted predictor and equal weights, separately for the dot family and related implementations. Require four one-sided adjusted intervals and report adverse changes.",
+  "novel": "Xdot and XdotEpilogue are two stages of a reduction, a family absent from the original CLBlast prediction panel.",
+  "operator_holdout": [
+    "Xdot",
+    "XdotEpilogue",
+    "TransposePadMatrix",
+    "Xgemv",
+    "XgemvFastRot"
+  ],
+  "previous_lock": "cf3b79ceed6b8ca7a7abc45e48b54b20b58d93e526fb3ff0bc01e4e0fdb006e7",
+  "purchase": "A secondary counterfactual at 16 paid lookups per complete profile includes five incumbents. Probe methods reserve six and take one local trial per task. Direct methods take two local trials per task and allocate one extra trial using the source utility.",
+  "recorded_utc": "2026-12-19T17:52:58+00:00",
+  "related": "The other three implementations have related operators in the original panel.",
+  "schema": 1,
+  "scope": "A new operator test on previously examined CLBlast profiles. No new hardware or simulated profiles. No claims about GPU allocation, execution or independent device replication.",
+  "selection": "Take every previously unused FP32 kernel with an entry for at least 80% of the original 65 target descriptors. In the intersection of these five kernels use the first matching section per descriptor and all common, unique settings. Keep both dot stages in one family."
+}
