@@ -1,0 +1,161 @@
+{
+  "allocation_gpu_hours": null,
+  "gpu_action": "keep",
+  "metered_host_compilation_and_checks_s": 1892.839584165995,
+  "optimized_builds": 6,
+  "passing_builds": 0,
+  "reference_by_build": {
+    "accelerate": 3,
+    "compiled": 1,
+    "fused": 2
+  },
+  "scope": "three time series on a shared CPU host, no across-run pooling",
+  "series": [
+    {
+      "block5_interval": [
+        0.20236854420449626,
+        0.7010902994329474
+      ],
+      "builds": [
+        {
+          "generated_us": 52066.334,
+          "incumbent": "accelerate",
+          "incumbent_us": 16125.375,
+          "passes": false
+        },
+        {
+          "generated_us": 114693.084,
+          "incumbent": "accelerate",
+          "incumbent_us": 52077.209,
+          "passes": false
+        }
+      ],
+      "generated_us": 67664.8955,
+      "graph_payback": {
+        "calls": null,
+        "saving_us_per_call": -44198.7915,
+        "upfront_s": 370.6123891259922
+      },
+      "graph_qualified": false,
+      "graph_reference": "accelerate",
+      "graph_revision": "f16f913e4f87931b1b6c644bb82e7e667130b440",
+      "incumbent_us": 23466.104,
+      "positive_paired_rounds": 29,
+      "positive_resamples": 0,
+      "ratio": 0.34679879170137784,
+      "resamples": 2000,
+      "rounds": 82,
+      "transfer_kernel": false,
+      "transfer_payback": {
+        "calls": null,
+        "saving_us_per_call": -33958.126000000004,
+        "upfront_s": 295.34284287500486
+      },
+      "transfer_pipeline": false,
+      "transfer_revision": "2dc60f67261f5bc381741190406a1c587cccb5b7"
+    },
+    {
+      "block5_interval": [
+        0.24536524869047355,
+        0.7545471588234128
+      ],
+      "builds": [
+        {
+          "generated_us": 4128.666,
+          "incumbent": "accelerate",
+          "incumbent_us": 2106.708,
+          "passes": false
+        },
+        {
+          "generated_us": 10333.5,
+          "incumbent": "fused",
+          "incumbent_us": 3655.959,
+          "passes": false
+        }
+      ],
+      "generated_us": 5000.041499999999,
+      "graph_payback": {
+        "calls": null,
+        "saving_us_per_call": -2566.0619999999994,
+        "upfront_s": 160.09065383201232
+      },
+      "graph_qualified": false,
+      "graph_reference": "accelerate",
+      "graph_revision": "6536ce7b0776290bdc792dcebeda3c6d76a6b367",
+      "incumbent_us": 2433.9795,
+      "positive_paired_rounds": 26,
+      "positive_resamples": 2,
+      "ratio": 0.48679185962756516,
+      "resamples": 2000,
+      "rounds": 82,
+      "transfer_kernel": false,
+      "transfer_payback": {
+        "calls": null,
+        "saving_us_per_call": -13252.542,
+        "upfront_s": 348.4596605830011
+      },
+      "transfer_pipeline": false,
+      "transfer_revision": "6536ce7b0776290bdc792dcebeda3c6d76a6b367"
+    },
+    {
+      "block5_interval": [
+        0.2013514119959163,
+        1.0392611084461867
+      ],
+      "builds": [
+        {
+          "generated_us": 189808.459,
+          "incumbent": "compiled",
+          "incumbent_us": 47884.791,
+          "passes": false
+        },
+        {
+          "generated_us": 63235,
+          "incumbent": "fused",
+          "incumbent_us": 22340.75,
+          "passes": false
+        }
+      ],
+      "generated_us": 100047.5,
+      "graph_payback": {
+        "calls": null,
+        "saving_us_per_call": -52993.896,
+        "upfront_s": 395.8917268329824
+      },
+      "graph_qualified": false,
+      "graph_reference": "compiled",
+      "graph_revision": "35d0fee7ab8accfa19bf163fdeec8b7fd45fac63",
+      "incumbent_us": 47053.604,
+      "positive_paired_rounds": 32,
+      "positive_resamples": 64,
+      "ratio": 0.47031264149528973,
+      "resamples": 2000,
+      "rounds": 82,
+      "transfer_kernel": false,
+      "transfer_payback": {
+        "calls": null,
+        "saving_us_per_call": -3094.0,
+        "upfront_s": 322.44231091700203
+      },
+      "transfer_pipeline": false,
+      "transfer_revision": "35d0fee7ab8accfa19bf163fdeec8b7fd45fac63"
+    }
+  ],
+  "total_graph_rounds": 246,
+  "verified_program": {
+    "files": {
+      "application.cpp": "8853e18f89edcdfbb354ff5c7d892dd2a9a16ded0d2e52e142f191eb50a5f962",
+      "bias_relu.cu": "40474b8861863e20e76a41237c4084a003b5be5b5e63cdbee561375835b7e6e3",
+      "silu_gate.cu": "bf757847ac2c1f52f234d19d19ad19b6e73b178140e810001a8098ea69738153"
+    },
+    "projection": {
+      "calls": 347142299,
+      "saving_us_per_call": 0.5908429791817582,
+      "upfront_s": 205.10658963760613
+    },
+    "ptx": "7e96428f2c2baf64fa91de273f6bea576a8a22066cd40b0dc96418396f9a0810",
+    "schedule": "b256w4s",
+    "task": "bias_relu-512x1024x1-s1",
+    "transfer": "40474b8861863e20e76a41237c4084a003b5be5b5e63cdbee561375835b7e6e3"
+  }
+}

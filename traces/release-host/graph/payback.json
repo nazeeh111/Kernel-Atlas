@@ -1,0 +1,102 @@
+{
+  "both_builds_and_pool": false,
+  "clean_checkout": true,
+  "cpu_payback": {
+    "calls": null,
+    "saving_us_per_call": -52993.896,
+    "upfront_s": 395.8917268329824
+  },
+  "git_head": "35d0fee7ab8accfa19bf163fdeec8b7fd45fac63",
+  "gpu_action": "keep",
+  "host_payback_boundary": "CPU compilation and testing only",
+  "max_initial_error_fraction": 0.00529705969800875,
+  "pooled": {
+    "comparisons": {
+      "accelerate": {
+        "lower": 0.29694645915508205,
+        "median_us": 64405.729,
+        "passes": false,
+        "ratio": 0.5901063408640508
+      },
+      "compiled": {
+        "lower": 0.5683082829065912,
+        "median_us": 47053.604,
+        "passes": false,
+        "ratio": 0.8204262998290168
+      },
+      "fused": {
+        "lower": 0.5614745665291839,
+        "median_us": 69891.75,
+        "passes": false,
+        "ratio": 0.7426717747586973
+      }
+    },
+    "generated_us": 100047.5,
+    "incumbent": "compiled",
+    "incumbent_us": 47053.604,
+    "pairs": 82,
+    "passes": false
+  },
+  "replicates": [
+    {
+      "comparisons": {
+        "accelerate": {
+          "lower": 0.38470501105060256,
+          "median_us": 166530.75,
+          "passes": false,
+          "ratio": 0.8119958509196995
+        },
+        "compiled": {
+          "lower": 0.20720972207154653,
+          "median_us": 47884.791,
+          "passes": false,
+          "ratio": 0.7127275691882744
+        },
+        "fused": {
+          "lower": 0.5401542946320226,
+          "median_us": 153211.417,
+          "passes": false,
+          "ratio": 0.7259358388456478
+        }
+      },
+      "generated_us": 189808.459,
+      "incumbent": "compiled",
+      "incumbent_us": 47884.791,
+      "pairs": 41,
+      "passes": false
+    },
+    {
+      "comparisons": {
+        "accelerate": {
+          "lower": 0.16040704102825543,
+          "median_us": 29361.333,
+          "passes": false,
+          "ratio": 0.3444548941621287
+        },
+        "compiled": {
+          "lower": 0.6168780459533542,
+          "median_us": 41857.875,
+          "passes": false,
+          "ratio": 0.9480200330076909
+        },
+        "fused": {
+          "lower": 0.4133880100645201,
+          "median_us": 22340.75,
+          "passes": false,
+          "ratio": 0.7594077106717468
+        }
+      },
+      "generated_us": 63235,
+      "incumbent": "fused",
+      "incumbent_us": 22340.75,
+      "pairs": 41,
+      "passes": false
+    }
+  ],
+  "scope": "CPU timings with a separate four-launch simulation projection",
+  "simulated_target_payback": {
+    "calls": 347142299,
+    "saving_us_per_call": 0.5908429791817582,
+    "upfront_s": 205.10658963760613
+  }
+}
