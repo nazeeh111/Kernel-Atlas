@@ -44,7 +44,7 @@ The CUDA path needs an NVIDIA GPU, Python, compatible PyTorch and CuPy installat
 ```python
 import torch
 from atlas.core import Task
-from atlas.cuda import optimize
+from physical.runtime import optimize
 
 def current(x, y):
     return torch.relu(x + y)
@@ -58,6 +58,10 @@ if torch.cuda.is_available():
     z = decision.implementation(x, y)
     torch.testing.assert_close(z, current(x, y))
 ```
+
+The public [entry point](../physical/runtime.py) checks for the [held-out device families](holdouts.md) and compatible tools before invoking the frozen CUDA search. It then reconstructs the probes and local search path from individual times, checks the stop or cap, verifies all hidden-case identities, the four sanitizer summaries and both dispatches, and recalculates the margin against every comparator. Any missing prerequisite, stale result or failed check returns the original callable by identity. A returned kernel is scoped to this process, device, task and FP32 inference contract. There is no API to activate an archived result.
+
+The trace records the measured host wait for this invocation. The optional kernel-only break-even point equates one host second of search with one second of savings in repeated identical launches. It excludes archive acquisition, graph effects, device allocation and price differences. The allocation field stays unknown. Use the separate [development pair](../physical/README.md) to validate a new machine. The generic lower-level routine in the historical protocol omits the study exclusions. Use this guarded entry point when working on the study.
 
 The default source model uses simulated labels. Pass a mapping of `Device` objects to `Label` lists through `sources` to supply a measured prior, or an empty dictionary for a cold start. The live path does no external inference. It has a separate operating point from the simulated model-assisted experiment.
 

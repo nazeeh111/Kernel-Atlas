@@ -1,0 +1,125 @@
+{
+  "pools": {
+    "agents_16": {
+      "by_reuses": {
+        "1": 0,
+        "10": 0,
+        "100": 7,
+        "13": 1
+      },
+      "checkpoints": {
+        "16": 23
+      },
+      "joint_zero_price_tokens": 0,
+      "lower_at_least_one": 5,
+      "median_relative_speed": 0.9987968767140798,
+      "met": {
+        "coverage": 18,
+        "half_time": 22,
+        "half_tokens": 23,
+        "joint": 7,
+        "speed": 8
+      },
+      "uses_among_passes": [
+        13,
+        15,
+        23,
+        25,
+        32,
+        38,
+        42
+      ],
+      "zero_price_tokens": 0
+    },
+    "agents_any": {
+      "by_reuses": {
+        "1": 0,
+        "10": 0,
+        "100": 5,
+        "13": 0
+      },
+      "checkpoints": {
+        "16": 20,
+        "8": 3
+      },
+      "joint_zero_price_tokens": 0,
+      "lower_at_least_one": 1,
+      "median_relative_speed": 0.9987968767140798,
+      "met": {
+        "coverage": 18,
+        "half_time": 19,
+        "half_tokens": 23,
+        "joint": 5,
+        "speed": 7
+      },
+      "uses_among_passes": [
+        23,
+        25,
+        32,
+        38,
+        42
+      ],
+      "zero_price_tokens": 0
+    },
+    "expanded_16": {
+      "by_reuses": {
+        "1": 0,
+        "10": 0,
+        "100": 6,
+        "13": 0
+      },
+      "checkpoints": {
+        "16": 23
+      },
+      "joint_zero_price_tokens": 3,
+      "lower_at_least_one": 5,
+      "median_relative_speed": 0.9976313247660745,
+      "met": {
+        "coverage": 17,
+        "half_time": 23,
+        "half_tokens": 18,
+        "joint": 6,
+        "speed": 6
+      },
+      "uses_among_passes": [
+        15,
+        25,
+        25,
+        33,
+        38,
+        58
+      ],
+      "zero_price_tokens": 11
+    },
+    "expanded_any": {
+      "by_reuses": {
+        "1": 0,
+        "10": 0,
+        "100": 3,
+        "13": 0
+      },
+      "checkpoints": {
+        "16": 17,
+        "8": 6
+      },
+      "joint_zero_price_tokens": 3,
+      "lower_at_least_one": 0,
+      "median_relative_speed": 0.9976313247660745,
+      "met": {
+        "coverage": 16,
+        "half_time": 17,
+        "half_tokens": 15,
+        "joint": 3,
+        "speed": 5
+      },
+      "uses_among_passes": [
+        25,
+        33,
+        58
+      ],
+      "zero_price_tokens": 15
+    }
+  },
+  "resamples_per_draw": 46656,
+  "scope": "retrospective speed-first comparator stress on already opened simulation draws"
+}

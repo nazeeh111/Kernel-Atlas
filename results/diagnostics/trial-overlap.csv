@@ -1,0 +1,6 @@
+implementation,profiles,probe_trial_in_direct,wins,ties,losses,ratio
+TransposePadMatrix,63,63,0,59,4,0.9881200365080371
+Xdot,63,63,0,47,16,0.9724837938389332
+XdotEpilogue,63,63,0,51,12,0.9824054317549776
+Xgemv,63,63,0,7,56,0.5676855625548469
+XgemvFastRot,63,60,0,19,44,0.8085901712875777

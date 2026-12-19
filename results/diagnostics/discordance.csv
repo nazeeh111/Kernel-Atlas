@@ -1,0 +1,8 @@
+regime,cap,profiles,better_forecasts,win,tie,loss,better_then_win,better_then_tie,better_then_loss
+familiar,12,65,57,0,1,64,0,1,56
+familiar,24,65,57,18,0,47,15,0,42
+familiar,48,65,57,26,1,38,24,1,32
+withheld,12,65,58,0,6,59,0,5,53
+withheld,24,65,58,10,3,52,8,3,47
+withheld,48,65,58,17,6,42,15,6,37
+additional,16,63,46,0,0,63,0,0,46

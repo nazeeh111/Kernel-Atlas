@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Kernel Atlas · The cost of calibration</title>
+<style><!--CSS--></style>
+</head>
+<body>
+<header>
+<div class="wrap">
+  <b><svg width="25" height="25" viewBox="0 0 28 28" aria-hidden="true"><path d="M0 0h8v8H0zm10 0h8v8h-8zM0 10h8v8H0zM20 0h8v8h-8zM0 20h8v8H0z" fill="#a1c9c3"/><path d="M10 10h8v8h-8zm0 10h8v8h-8zM20 10h8v8h-8zm0 10h8v8h-8z" fill="#006862"/></svg>Kernel Atlas</b>
+  <span>GPU timing archive</span>
+  <button type="button" id="reset">Reset view</button>
+</div>
+</header>
+<main class="wrap">
+<h1>Did six probes earn their cost?</h1>
+<p class="intro">Compare spending six lookups on calibration against trying more settings on the tasks you need. Each dot represents a recorded GPU profile.</p>
+<div class="controls">
+  <label>Source information<select id="mode">
+    <option value="familiar">Familiar operators</option>
+    <option value="withheld">Source timings withheld</option>
+    <option value="additional">Five follow-up implementations</option>
+  </select></label>
+  <label>Hardware group<select id="group"></select></label>
+  <label>Total lookups per profile<select id="cap"></select></label>
+</div>
+<div class="grid">
+<section class="plot">
+  <h2>Change after buying probes</h2>
+  <p id="explain"></p>
+  <div class="legend"><span>● Faster</span><span>◆ Slower</span><span>■ Tie</span><span>◯ Selected</span></div>
+  <div id="chart" role="img" aria-label="Change in suite speed against the reduction in prediction error. All profiles can be selected from the menu below."></div>
+</section>
+<section class="stats" aria-live="polite">
+  <h2 id="summary"></h2>
+  <p id="status"></p>
+  <table>
+    <thead><tr><th>Measure</th><th>Direct</th><th>Probes</th></tr></thead>
+    <tbody id="aggregate"></tbody>
+  </table>
+  <p id="contrast" class="signal"></p>
+  <p class="small">Lower prediction error and higher speed are better. A harmful top choice is over 3% slower than the neutral setting, before local trials.</p>
+</section>
+</div>
+<section class="detail">
+  <div class="split">
+    <div><h2>Inspect one profile</h2><p id="selected"></p></div>
+    <label>GPU profile<select id="device"></select></label>
+  </div>
+  <p class="signal" id="result" aria-live="polite"></p>
+  <div class="scroll" tabindex="0" role="region" aria-label="Per-operator decisions">
+  <table class="decision">
+    <thead>
+    <tr><th>Recorded task</th><th colspan="2">Error</th><th colspan="2">Local trials</th><th colspan="2">Speed</th><th colspan="2">Chosen index</th></tr>
+    <tr><th>Implementation</th><th>Direct</th><th>Probes</th><th>Direct</th><th>Probes</th><th>Direct</th><th>Probes</th><th>Direct</th><th>Probes</th></tr>
+    </thead>
+    <tbody id="operator"></tbody>
+  </table>
+  </div>
+  <p class="small">Indices refer to the study’s configuration catalog. “Keep” preserves the starting configuration at 1×. The screening margin is 3%. The tables use one duration per setting for both selection and scoring.</p>
+</section>
+<details>
+  <summary>How to read the archive</summary>
+  <p>Direct search uses compute-unit count, reported clock where available and a vendor indicator. Calibrated search adds three copy and three AXPY readings. Both pay for one incumbent per scored implementation. The remaining lookups fund local trials.</p>
+  <p>Prediction error is mean absolute log-gain error against a neutral setting, averaged across non-neutral settings, implementations and profiles. The horizontal coordinate is direct error minus calibrated error. The vertical coordinate is the percentage change in geometric mean speed, using the same incumbent for both methods. Compare only within one source setting.</p>
+  <p>Familiar operators use the scored implementations’ source timings. Withheld timing predictions use only copy and AXPY source measurements. The five follow-up implementations reuse 63 devices and their calibration data. Their charts average all five tables equally. The paper’s statistical tests separate the two reduction stages from the three related implementations. The stages cannot be combined into a pipeline from these records.</p>
+  <p>Historical CLBlast tuning data reflect submitted configurations and may retain minima. Shared support excludes absent settings. No lookup proves a new kernel ran correctly or establishes GPU hours, generated coverage or future savings.</p>
+</details>
+<footer>CLBlast tuning database · Snapshot 6d5bdfa · Standalone report · All processing stays local</footer>
+</main>
+<script type="application/json" id="records"><!--DATA--></script>
+<script><!--JS--></script>
+</body>
+</html>
