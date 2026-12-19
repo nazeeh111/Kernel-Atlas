@@ -1,0 +1,1177 @@
+{
+  "available": {
+    "TransposePadMatrix": 64,
+    "TripleMatMul16Part1Lower": 46,
+    "XconvgemmNormal": 14,
+    "Xdot": 64,
+    "XdotEpilogue": 64,
+    "Xgemv": 65,
+    "XgemvFastRot": 65,
+    "gemm_kernel_selection": 50,
+    "trsv_routine": 45
+  },
+  "catalogs": {
+    "TransposePadMatrix": {
+      "args": {
+        "arg_alpha": "2.000000",
+        "arg_m": "1024",
+        "arg_n": "1024"
+      },
+      "family": "padtranspose",
+      "fields": [
+        "PADTRA_PAD",
+        "PADTRA_TILE",
+        "PADTRA_WPT"
+      ],
+      "keys": [
+        "0,8,2",
+        "1,8,1",
+        "0,16,1",
+        "1,8,2",
+        "1,16,1",
+        "0,8,1"
+      ]
+    },
+    "Xdot": {
+      "args": {
+        "arg_n": "2097152"
+      },
+      "family": "xdot",
+      "fields": [
+        "WGS1"
+      ],
+      "keys": [
+        "128",
+        "256",
+        "32",
+        "64"
+      ]
+    },
+    "XdotEpilogue": {
+      "args": {
+        "arg_n": "2097152"
+      },
+      "family": "xdot",
+      "fields": [
+        "WGS2"
+      ],
+      "keys": [
+        "128",
+        "256",
+        "32",
+        "64"
+      ]
+    },
+    "Xgemv": {
+      "args": {
+        "arg_alpha": "2.000000",
+        "arg_beta": "2.000000",
+        "arg_m": "2048",
+        "arg_n": "2048"
+      },
+      "family": "xgemv",
+      "fields": [
+        "WGS1",
+        "WPT1"
+      ],
+      "keys": [
+        "128,2",
+        "64,1",
+        "256,2",
+        "128,1",
+        "32,4",
+        "256,4",
+        "32,2",
+        "64,4",
+        "128,4",
+        "64,2",
+        "32,1",
+        "256,1"
+      ]
+    },
+    "XgemvFastRot": {
+      "args": {
+        "arg_alpha": "2.000000",
+        "arg_beta": "2.000000",
+        "arg_m": "2048",
+        "arg_n": "2048"
+      },
+      "family": "xgemv_fast_rot",
+      "fields": [
+        "VW3",
+        "WGS3",
+        "WPT3"
+      ],
+      "keys": [
+        "1,32,16",
+        "1,32,8",
+        "2,32,8",
+        "8,32,8",
+        "1,128,4",
+        "1,16,8",
+        "2,64,4",
+        "2,128,2",
+        "2,16,8",
+        "1,64,1",
+        "1,16,2",
+        "2,128,4",
+        "4,16,8",
+        "4,32,16",
+        "2,32,16",
+        "2,64,2",
+        "8,64,8",
+        "1,32,2",
+        "8,32,16",
+        "4,128,4",
+        "2,64,8",
+        "4,16,16",
+        "4,64,4",
+        "1,32,4",
+        "2,32,2",
+        "1,16,1",
+        "1,32,1",
+        "4,32,4",
+        "1,16,4",
+        "1,64,8",
+        "2,16,4",
+        "8,16,8",
+        "2,32,4",
+        "1,64,4",
+        "2,16,2",
+        "4,16,4",
+        "8,16,16",
+        "1,16,16",
+        "2,16,16",
+        "1,64,2",
+        "4,32,8",
+        "1,128,1",
+        "1,128,2",
+        "4,64,8"
+      ]
+    }
+  },
+  "devices": [
+    {
+      "arch": "Hawaii",
+      "cu": 40,
+      "group": "other AMD",
+      "id": "5a28e7c15f77",
+      "mhz": 824,
+      "model": "AMD FirePro W8100",
+      "sections": {
+        "TransposePadMatrix": 632,
+        "Xdot": 806,
+        "XdotEpilogue": 848,
+        "Xgemv": 971,
+        "XgemvFastRot": 1047
+      },
+      "vendor": "Amd"
+    },
+    {
+      "arch": "gfx906:sramecc+:xnack-",
+      "cu": 60,
+      "group": "other AMD",
+      "id": "39bb38cb819c",
+      "mhz": 1725,
+      "model": "AMD Instinct MI50/MI60",
+      "sections": {
+        "TransposePadMatrix": 646,
+        "Xdot": 820,
+        "XdotEpilogue": 862,
+        "Xgemv": 982,
+        "XgemvFastRot": 1058
+      },
+      "vendor": "Amd"
+    },
+    {
+      "arch": "Turks",
+      "cu": 6,
+      "group": "other AMD",
+      "id": "96e0b16b0044",
+      "mhz": 725,
+      "model": "AMD Radeon HD 6770M",
+      "sections": {
+        "TransposePadMatrix": 614,
+        "Xdot": 789,
+        "XdotEpilogue": 831,
+        "Xgemv": 954,
+        "XgemvFastRot": 1030
+      },
+      "vendor": "Amd"
+    },
+    {
+      "arch": "",
+      "cu": 36,
+      "group": "other AMD",
+      "id": "41f9e71e160e",
+      "mhz": 1200,
+      "model": "AMD Radeon Pro 580 Compute Engine",
+      "sections": {
+        "TransposePadMatrix": 618,
+        "Xdot": 793,
+        "XdotEpilogue": 835,
+        "Xgemv": 958,
+        "XgemvFastRot": 1034
+      },
+      "vendor": "Amd"
+    },
+    {
+      "arch": "Tonga",
+      "cu": 28,
+      "group": "other AMD",
+      "id": "a5400fbda396",
+      "mhz": 990,
+      "model": "AMD Radeon R9 380",
+      "sections": {
+        "TransposePadMatrix": 613,
+        "Xdot": 788,
+        "XdotEpilogue": 830,
+        "Xgemv": 953,
+        "XgemvFastRot": 1029
+      },
+      "vendor": "Amd"
+    },
+    {
+      "arch": "Fiji",
+      "cu": 64,
+      "group": "other AMD",
+      "id": "d8ad831a9eff",
+      "mhz": 1050,
+      "model": "AMD Radeon R9 Fury X",
+      "sections": {
+        "TransposePadMatrix": 617,
+        "Xdot": 792,
+        "XdotEpilogue": 834,
+        "Xgemv": 957,
+        "XgemvFastRot": 1033
+      },
+      "vendor": "Amd"
+    },
+    {
+      "arch": "Ellesmere",
+      "cu": 36,
+      "group": "other AMD",
+      "id": "a3c9a9265fa9",
+      "mhz": 1342,
+      "model": "AMD Radeon RX 480",
+      "sections": {
+        "TransposePadMatrix": 615,
+        "Xdot": 790,
+        "XdotEpilogue": 832,
+        "Xgemv": 955,
+        "XgemvFastRot": 1031
+      },
+      "vendor": "Amd"
+    },
+    {
+      "arch": "Ellesmere",
+      "cu": 32,
+      "group": "other AMD",
+      "id": "48361996a3ea",
+      "mhz": 1284,
+      "model": "AMD Radeon RX 580 2048SP",
+      "sections": {
+        "TransposePadMatrix": 628,
+        "Xdot": 802,
+        "XdotEpilogue": 844,
+        "Xgemv": 967,
+        "XgemvFastRot": 1043
+      },
+      "vendor": "Amd"
+    },
+    {
+      "arch": "",
+      "cu": 36,
+      "group": "other AMD",
+      "id": "b65e07d2291f",
+      "mhz": 1366,
+      "model": "AMD Radeon RX 590 GME (radeonsi, polaris10, ACO, DRM 3.64, 6.19.0-6-generic)",
+      "sections": {
+        "TransposePadMatrix": 649,
+        "Xdot": 823,
+        "XdotEpilogue": 865,
+        "Xgemv": 985,
+        "XgemvFastRot": 1061
+      },
+      "vendor": "Amd"
+    },
+    {
+      "arch": "gfx902",
+      "cu": 10,
+      "group": "other AMD",
+      "id": "396070d17324",
+      "mhz": 1400,
+      "model": "AMD Radeon(TM) RX Vega 10 Graphics",
+      "sections": {
+        "TransposePadMatrix": 635,
+        "Xdot": 809,
+        "XdotEpilogue": 851,
+        "Xgemv": 974,
+        "XgemvFastRot": 1050
+      },
+      "vendor": "Amd"
+    },
+    {
+      "arch": "gfx906:sramecc+:xnack-",
+      "cu": 60,
+      "group": "other AMD",
+      "id": "ca54483f4f3b",
+      "mhz": 1801,
+      "model": "AMD Radeon VII",
+      "sections": {
+        "TransposePadMatrix": 634,
+        "Xdot": 808,
+        "XdotEpilogue": 850,
+        "Xgemv": 973,
+        "XgemvFastRot": 1049
+      },
+      "vendor": "Amd"
+    },
+    {
+      "arch": "Vancouver",
+      "cu": 6,
+      "group": "other AMD",
+      "id": "fbcebc6c027b",
+      "mhz": 600,
+      "model": "ATI Radeon HD 6750M",
+      "sections": {
+        "TransposePadMatrix": 616,
+        "Xdot": 791,
+        "XdotEpilogue": 833,
+        "Xgemv": 956,
+        "XgemvFastRot": 1032
+      },
+      "vendor": "Amd"
+    },
+    {
+      "arch": "",
+      "cu": 8,
+      "group": "Apple",
+      "id": "0884d4721845",
+      "mhz": 1000,
+      "model": "Apple M1",
+      "sections": {
+        "TransposePadMatrix": 3320,
+        "Xdot": 3340,
+        "XdotEpilogue": 3343,
+        "Xgemv": 3356,
+        "XgemvFastRot": 3362
+      },
+      "vendor": "Apple"
+    },
+    {
+      "arch": "",
+      "cu": 38,
+      "group": "Apple",
+      "id": "d56cd69c6e07",
+      "mhz": 1000,
+      "model": "Apple M2 Max",
+      "sections": {
+        "TransposePadMatrix": 3321,
+        "Xdot": 3341,
+        "XdotEpilogue": 3344,
+        "Xgemv": 3357,
+        "XgemvFastRot": 3363
+      },
+      "vendor": "Apple"
+    },
+    {
+      "arch": "",
+      "cu": 10,
+      "group": "Apple",
+      "id": "33c07e764e6d",
+      "mhz": 1000,
+      "model": "Apple M5",
+      "sections": {
+        "TransposePadMatrix": 3322,
+        "Xdot": 3342,
+        "XdotEpilogue": 3345,
+        "Xgemv": 3358,
+        "XgemvFastRot": 3364
+      },
+      "vendor": "Apple"
+    },
+    {
+      "arch": "",
+      "cu": 6,
+      "group": "Arm",
+      "id": "f108d77c7073",
+      "mhz": 860,
+      "model": "Mali-G610 MC6 r0p0",
+      "sections": {
+        "TransposePadMatrix": 3091,
+        "Xdot": 3118,
+        "XdotEpilogue": 3125,
+        "Xgemv": 3147,
+        "XgemvFastRot": 3161
+      },
+      "vendor": "Arm"
+    },
+    {
+      "arch": "",
+      "cu": 5,
+      "group": "Arm",
+      "id": "23806608bc87",
+      "mhz": 1400,
+      "model": "Mali-G615 MC5 r1p3",
+      "sections": {
+        "TransposePadMatrix": 3089,
+        "Xdot": 3116,
+        "XdotEpilogue": 3123,
+        "Xgemv": 3144,
+        "XgemvFastRot": 3158
+      },
+      "vendor": "Arm"
+    },
+    {
+      "arch": "",
+      "cu": 6,
+      "group": "Arm",
+      "id": "6780352c961a",
+      "mhz": 1400,
+      "model": "Mali-G615 MC6 r1p3",
+      "sections": {
+        "TransposePadMatrix": 3090,
+        "Xdot": 3117,
+        "XdotEpilogue": 3124,
+        "Xgemv": 3146,
+        "XgemvFastRot": 3160
+      },
+      "vendor": "Arm"
+    },
+    {
+      "arch": "",
+      "cu": 16,
+      "group": "Arm",
+      "id": "0106c668e3b0",
+      "mhz": 5,
+      "model": "Mali-G76 r0p0",
+      "sections": {
+        "TransposePadMatrix": 3093,
+        "Xdot": 3120,
+        "XdotEpilogue": 3127,
+        "Xgemv": 3148,
+        "XgemvFastRot": 3162
+      },
+      "vendor": "Arm"
+    },
+    {
+      "arch": "",
+      "cu": 4,
+      "group": "Arm",
+      "id": "0f7286e5e69f",
+      "mhz": 543,
+      "model": "Mali-T628",
+      "sections": {
+        "TransposePadMatrix": 3088,
+        "Xdot": 3115,
+        "XdotEpilogue": 3122,
+        "Xgemv": 3143,
+        "XgemvFastRot": 3157
+      },
+      "vendor": "Arm"
+    },
+    {
+      "arch": "",
+      "cu": 4,
+      "group": "Arm",
+      "id": "6c6b69cdbe93",
+      "mhz": 200,
+      "model": "Mali-T760",
+      "sections": {
+        "TransposePadMatrix": 3087,
+        "Xdot": 3114,
+        "XdotEpilogue": 3121,
+        "Xgemv": 3142,
+        "XgemvFastRot": 3156
+      },
+      "vendor": "Arm"
+    },
+    {
+      "arch": "",
+      "cu": 1,
+      "group": "Imagination Technologies",
+      "id": "91b8a691c100",
+      "mhz": 594,
+      "model": "PowerVR B-Series BXE-4-32",
+      "sections": {
+        "TransposePadMatrix": 3451,
+        "Xdot": 3456,
+        "XdotEpilogue": 3457,
+        "Xgemv": 3460,
+        "XgemvFastRot": 3462
+      },
+      "vendor": "Imagination Technologies"
+    },
+    {
+      "arch": "",
+      "cu": 448,
+      "group": "Intel",
+      "id": "63ec881c8509",
+      "mhz": 2400,
+      "model": "Intel(R) Arc(TM) A750 Graphics",
+      "sections": {
+        "TransposePadMatrix": 4533,
+        "Xdot": 4625,
+        "XdotEpilogue": 4647,
+        "Xgemv": 4711,
+        "XgemvFastRot": 4753
+      },
+      "vendor": "Intel"
+    },
+    {
+      "arch": "",
+      "cu": 512,
+      "group": "Intel",
+      "id": "3d94ba2cf807",
+      "mhz": 2400,
+      "model": "Intel(R) Arc(TM) A770 Graphics",
+      "sections": {
+        "TransposePadMatrix": 4534,
+        "Xdot": 4626,
+        "XdotEpilogue": 4648,
+        "Xgemv": 4712,
+        "XgemvFastRot": 4754
+      },
+      "vendor": "Intel"
+    },
+    {
+      "arch": "",
+      "cu": 64,
+      "group": "Intel",
+      "id": "573bf156dcdb",
+      "mhz": 1850,
+      "model": "Intel(R) Graphics",
+      "sections": {
+        "TransposePadMatrix": 4536,
+        "Xdot": 4628,
+        "XdotEpilogue": 4650,
+        "Xgemv": 4714,
+        "XgemvFastRot": 4756
+      },
+      "vendor": "Intel"
+    },
+    {
+      "arch": "",
+      "cu": 48,
+      "group": "Intel",
+      "id": "44ece21f7a8d",
+      "mhz": 1000,
+      "model": "Intel(R) HD Graphics 6000 BroadWell U-Processor GT3",
+      "sections": {
+        "TransposePadMatrix": 4527,
+        "Xdot": 4619,
+        "XdotEpilogue": 4641,
+        "Xgemv": 4705,
+        "XgemvFastRot": 4747
+      },
+      "vendor": "Intel"
+    },
+    {
+      "arch": "",
+      "cu": 16,
+      "group": "Intel",
+      "id": "63c0828a53ee",
+      "mhz": 1000,
+      "model": "Intel(R) HD Graphics IvyBridge M GT2",
+      "sections": {
+        "TransposePadMatrix": 4525,
+        "Xdot": 4617,
+        "XdotEpilogue": 4639,
+        "Xgemv": 4704,
+        "XgemvFastRot": 4746
+      },
+      "vendor": "Intel"
+    },
+    {
+      "arch": "",
+      "cu": 24,
+      "group": "Intel",
+      "id": "3df472f8d53d",
+      "mhz": 1000,
+      "model": "Intel(R) HD Graphics Skylake ULT GT2",
+      "sections": {
+        "TransposePadMatrix": 4524,
+        "Xdot": 4616,
+        "XdotEpilogue": 4638,
+        "Xgemv": 4702,
+        "XgemvFastRot": 4744
+      },
+      "vendor": "Intel"
+    },
+    {
+      "arch": "",
+      "cu": 48,
+      "group": "Intel",
+      "id": "f290dc23716d",
+      "mhz": 1000,
+      "model": "Intel(R) Iris(R) Plus Graphics 640",
+      "sections": {
+        "TransposePadMatrix": 4538,
+        "Xdot": 4630,
+        "XdotEpilogue": 4652,
+        "Xgemv": 4716,
+        "XgemvFastRot": 4758
+      },
+      "vendor": "Intel"
+    },
+    {
+      "arch": "",
+      "cu": 80,
+      "group": "Intel",
+      "id": "b3eb1c8f2653",
+      "mhz": 1250,
+      "model": "Intel(R) Iris(R) Xe Graphics",
+      "sections": {
+        "TransposePadMatrix": 4541,
+        "Xdot": 4633,
+        "XdotEpilogue": 4655,
+        "Xgemv": 4719,
+        "XgemvFastRot": 4761
+      },
+      "vendor": "Intel"
+    },
+    {
+      "arch": "",
+      "cu": 32,
+      "group": "Intel",
+      "id": "f0f78e7d4fab",
+      "mhz": 1650,
+      "model": "Intel(R) RaptorLake-S Mobile Graphics Controller",
+      "sections": {
+        "TransposePadMatrix": 4532,
+        "Xdot": 4624,
+        "XdotEpilogue": 4646,
+        "Xgemv": 4710,
+        "XgemvFastRot": 4752
+      },
+      "vendor": "Intel"
+    },
+    {
+      "arch": "",
+      "cu": 24,
+      "group": "Intel",
+      "id": "671c613ca2cd",
+      "mhz": 1150,
+      "model": "Intel(R) UHD Graphics",
+      "sections": {
+        "TransposePadMatrix": 4539,
+        "Xdot": 4631,
+        "XdotEpilogue": 4653,
+        "Xgemv": 4717,
+        "XgemvFastRot": 4759
+      },
+      "vendor": "Intel"
+    },
+    {
+      "arch": "",
+      "cu": 24,
+      "group": "Intel",
+      "id": "0b0881ae438d",
+      "mhz": 1150,
+      "model": "Intel(R) UHD Graphics 620",
+      "sections": {
+        "TransposePadMatrix": 4530,
+        "Xdot": 4622,
+        "XdotEpilogue": 4644,
+        "Xgemv": 4708,
+        "XgemvFastRot": 4750
+      },
+      "vendor": "Intel"
+    },
+    {
+      "arch": "",
+      "cu": 32,
+      "group": "Intel",
+      "id": "bd9991a28b64",
+      "mhz": 1650,
+      "model": "Intel(R) UHD Graphics 770",
+      "sections": {
+        "TransposePadMatrix": 4529,
+        "Xdot": 4621,
+        "XdotEpilogue": 4643,
+        "Xgemv": 4707,
+        "XgemvFastRot": 4749
+      },
+      "vendor": "Intel"
+    },
+    {
+      "arch": "",
+      "cu": 40,
+      "group": "Intel",
+      "id": "0ffc2d3285a5",
+      "mhz": 1200,
+      "model": "Iris Pro",
+      "sections": {
+        "TransposePadMatrix": 4523,
+        "Xdot": 4615,
+        "XdotEpilogue": 4637,
+        "Xgemv": 4703,
+        "XgemvFastRot": 4745
+      },
+      "vendor": "Intel"
+    },
+    {
+      "arch": "SM3.5",
+      "cu": 2,
+      "group": "NVIDIA through SM6.x",
+      "id": "84b317d2cc44",
+      "mhz": 954,
+      "model": "GeForce 920A",
+      "sections": {
+        "TransposePadMatrix": 5620,
+        "Xdot": 5943,
+        "XdotEpilogue": 6026,
+        "Xgemv": 6267,
+        "XgemvFastRot": 6421
+      },
+      "vendor": "Nvidia"
+    },
+    {
+      "arch": "SM5.0",
+      "cu": 2,
+      "group": "NVIDIA through SM6.x",
+      "id": "9151d43119b1",
+      "mhz": 993,
+      "model": "GeForce 920MX",
+      "sections": {
+        "TransposePadMatrix": 5605,
+        "Xdot": 5928,
+        "XdotEpilogue": 6011,
+        "Xgemv": 6252,
+        "XgemvFastRot": 6406
+      },
+      "vendor": "Nvidia"
+    },
+    {
+      "arch": "SM6.1",
+      "cu": 6,
+      "group": "NVIDIA through SM6.x",
+      "id": "b62a9d120246",
+      "mhz": 1620,
+      "model": "GeForce GTX 1050 Ti",
+      "sections": {
+        "TransposePadMatrix": 5654,
+        "Xdot": 5978,
+        "XdotEpilogue": 6061,
+        "Xgemv": 6300,
+        "XgemvFastRot": 6454
+      },
+      "vendor": "Nvidia"
+    },
+    {
+      "arch": "SM6.1",
+      "cu": 19,
+      "group": "NVIDIA through SM6.x",
+      "id": "a7449eb3dafd",
+      "mhz": 1683,
+      "model": "GeForce GTX 1070 Ti",
+      "sections": {
+        "TransposePadMatrix": 5607,
+        "Xdot": 5930,
+        "XdotEpilogue": 6013,
+        "Xgemv": 6254,
+        "XgemvFastRot": 6408
+      },
+      "vendor": "Nvidia"
+    },
+    {
+      "arch": "SM6.1",
+      "cu": 20,
+      "group": "NVIDIA through SM6.x",
+      "id": "e40154bb795e",
+      "mhz": 1733,
+      "model": "GeForce GTX 1080",
+      "sections": {
+        "TransposePadMatrix": 5600,
+        "Xdot": 5922,
+        "XdotEpilogue": 6005,
+        "Xgemv": 6246,
+        "XgemvFastRot": 6400
+      },
+      "vendor": "Nvidia"
+    },
+    {
+      "arch": "SM6.1",
+      "cu": 28,
+      "group": "NVIDIA through SM6.x",
+      "id": "c98db50c3312",
+      "mhz": 1620,
+      "model": "GeForce GTX 1080 Ti",
+      "sections": {
+        "TransposePadMatrix": 5603,
+        "Xdot": 5926,
+        "XdotEpilogue": 6009,
+        "Xgemv": 6250,
+        "XgemvFastRot": 6404
+      },
+      "vendor": "Nvidia"
+    },
+    {
+      "arch": "SM2.0",
+      "cu": 16,
+      "group": "NVIDIA through SM6.x",
+      "id": "7ae661517572",
+      "mhz": 1566,
+      "model": "GeForce GTX 580",
+      "sections": {
+        "TransposePadMatrix": 5602,
+        "Xdot": 5925,
+        "XdotEpilogue": 6008,
+        "Xgemv": 6249,
+        "XgemvFastRot": 6403
+      },
+      "vendor": "Nvidia"
+    },
+    {
+      "arch": "SM5.0",
+      "cu": 5,
+      "group": "NVIDIA through SM6.x",
+      "id": "8ad450129c9d",
+      "mhz": 1137,
+      "model": "GeForce GTX 750 Ti",
+      "sections": {
+        "TransposePadMatrix": 5598,
+        "Xdot": 5920,
+        "XdotEpilogue": 6003,
+        "Xgemv": 6244,
+        "XgemvFastRot": 6398
+      },
+      "vendor": "Nvidia"
+    },
+    {
+      "arch": "SM3.0",
+      "cu": 7,
+      "group": "NVIDIA through SM6.x",
+      "id": "f81f7fdc31fd",
+      "mhz": 980,
+      "model": "GeForce GTX 760 Ti OEM",
+      "sections": {
+        "TransposePadMatrix": 5604,
+        "Xdot": 5927,
+        "XdotEpilogue": 6010,
+        "Xgemv": 6251,
+        "XgemvFastRot": 6405
+      },
+      "vendor": "Nvidia"
+    },
+    {
+      "arch": "SM5.2",
+      "cu": 13,
+      "group": "NVIDIA through SM6.x",
+      "id": "5c8936276b99",
+      "mhz": 1253,
+      "model": "GeForce GTX 970",
+      "sections": {
+        "TransposePadMatrix": 5606,
+        "Xdot": 5929,
+        "XdotEpilogue": 6012,
+        "Xgemv": 6253,
+        "XgemvFastRot": 6407
+      },
+      "vendor": "Nvidia"
+    },
+    {
+      "arch": "SM3.5",
+      "cu": 15,
+      "group": "NVIDIA through SM6.x",
+      "id": "84ec06a98f70",
+      "mhz": 980,
+      "model": "GeForce GTX TITAN Black",
+      "sections": {
+        "TransposePadMatrix": 5599,
+        "Xdot": 5921,
+        "XdotEpilogue": 6004,
+        "Xgemv": 6245,
+        "XgemvFastRot": 6399
+      },
+      "vendor": "Nvidia"
+    },
+    {
+      "arch": "SM3.5",
+      "cu": 2,
+      "group": "NVIDIA through SM6.x",
+      "id": "7dd2141e0949",
+      "mhz": 901,
+      "model": "NVIDIA GeForce GT 730",
+      "sections": {
+        "TransposePadMatrix": 5643,
+        "Xdot": 5966,
+        "XdotEpilogue": 6049,
+        "Xgemv": 6289,
+        "XgemvFastRot": 6443
+      },
+      "vendor": "Nvidia"
+    },
+    {
+      "arch": "SM6.1",
+      "cu": 10,
+      "group": "NVIDIA through SM6.x",
+      "id": "ec40cdf848b1",
+      "mhz": 1708,
+      "model": "NVIDIA GeForce GTX 1060 6GB",
+      "sections": {
+        "TransposePadMatrix": 5646,
+        "Xdot": 5969,
+        "XdotEpilogue": 6052,
+        "Xgemv": 6292,
+        "XgemvFastRot": 6446
+      },
+      "vendor": "Nvidia"
+    },
+    {
+      "arch": "SM6.1",
+      "cu": 3,
+      "group": "NVIDIA through SM6.x",
+      "id": "bd68e7b2aee7",
+      "mhz": 1531,
+      "model": "NVIDIA GeForce MX150",
+      "sections": {
+        "TransposePadMatrix": 5633,
+        "Xdot": 5956,
+        "XdotEpilogue": 6039,
+        "Xgemv": 6279,
+        "XgemvFastRot": 6433
+      },
+      "vendor": "Nvidia"
+    },
+    {
+      "arch": "SM5.0",
+      "cu": 5,
+      "group": "NVIDIA through SM6.x",
+      "id": "60bc9607a7a7",
+      "mhz": 1137,
+      "model": "Quadro M2000M",
+      "sections": {
+        "TransposePadMatrix": 5647,
+        "Xdot": 5970,
+        "XdotEpilogue": 6053,
+        "Xgemv": 6293,
+        "XgemvFastRot": 6447
+      },
+      "vendor": "Nvidia"
+    },
+    {
+      "arch": "SM6.0",
+      "cu": 56,
+      "group": "NVIDIA through SM6.x",
+      "id": "4787698fde89",
+      "mhz": 1328,
+      "model": "Tesla P100-PCIE-16GB",
+      "sections": {
+        "TransposePadMatrix": 5608,
+        "Xdot": 5931,
+        "XdotEpilogue": 6014,
+        "Xgemv": 6255,
+        "XgemvFastRot": 6409
+      },
+      "vendor": "Nvidia"
+    },
+    {
+      "arch": "SM6.1",
+      "cu": 20,
+      "group": "NVIDIA through SM6.x",
+      "id": "7a344cbab8a2",
+      "mhz": 1113,
+      "model": "Tesla P4",
+      "sections": {
+        "TransposePadMatrix": 5642,
+        "Xdot": 5965,
+        "XdotEpilogue": 6048,
+        "Xgemv": 6288,
+        "XgemvFastRot": 6442
+      },
+      "vendor": "Nvidia"
+    },
+    {
+      "arch": "SM6.1",
+      "cu": 28,
+      "group": "NVIDIA through SM6.x",
+      "id": "e7d7ac0a1ad4",
+      "mhz": 1531,
+      "model": "TITAN X (Pascal)",
+      "sections": {
+        "TransposePadMatrix": 5601,
+        "Xdot": 5923,
+        "XdotEpilogue": 6006,
+        "Xgemv": 6247,
+        "XgemvFastRot": 6401
+      },
+      "vendor": "Nvidia"
+    },
+    {
+      "arch": "OpenCL C 2.0 Adreno(TM) 640",
+      "cu": 2,
+      "group": "Qualcomm",
+      "id": "bc034f9cdbed",
+      "mhz": 1,
+      "model": "Adreno 640",
+      "sections": {
+        "TransposePadMatrix": 10469,
+        "Xdot": 10528,
+        "XdotEpilogue": 10543,
+        "Xgemv": 10589,
+        "XgemvFastRot": 10615
+      },
+      "vendor": "Qualcomm"
+    },
+    {
+      "arch": "OpenCL C 2.0 Adreno(TM) 650",
+      "cu": 3,
+      "group": "Qualcomm",
+      "id": "ee15ea21b658",
+      "mhz": 1,
+      "model": "Adreno 650",
+      "sections": {
+        "TransposePadMatrix": 10470,
+        "Xdot": 10529,
+        "XdotEpilogue": 10544,
+        "Xgemv": 10590,
+        "XgemvFastRot": 10616
+      },
+      "vendor": "Qualcomm"
+    },
+    {
+      "arch": "OpenCL C 2.0 Adreno(TM) 660",
+      "cu": 3,
+      "group": "Qualcomm",
+      "id": "0db6a1c5e904",
+      "mhz": 1,
+      "model": "Adreno 660",
+      "sections": {
+        "TransposePadMatrix": 10472,
+        "Xdot": 10531,
+        "XdotEpilogue": 10546,
+        "Xgemv": 10592,
+        "XgemvFastRot": 10618
+      },
+      "vendor": "Qualcomm"
+    },
+    {
+      "arch": "OpenCL C 3.0 Adreno(TM) 710",
+      "cu": 1,
+      "group": "Qualcomm",
+      "id": "4fd8c13771aa",
+      "mhz": 1,
+      "model": "Adreno 710",
+      "sections": {
+        "TransposePadMatrix": 10474,
+        "Xdot": 10533,
+        "XdotEpilogue": 10548,
+        "Xgemv": 10594,
+        "XgemvFastRot": 10620
+      },
+      "vendor": "Qualcomm"
+    },
+    {
+      "arch": "OpenCL C 3.0 Adreno(TM) 720",
+      "cu": 2,
+      "group": "Qualcomm",
+      "id": "0f75b81818a4",
+      "mhz": 1,
+      "model": "Adreno 720",
+      "sections": {
+        "TransposePadMatrix": 10477,
+        "Xdot": 10536,
+        "XdotEpilogue": 10551,
+        "Xgemv": 10597,
+        "XgemvFastRot": 10623
+      },
+      "vendor": "Qualcomm"
+    },
+    {
+      "arch": "OpenCL C 3.0 Adreno(TM) 735",
+      "cu": 3,
+      "group": "Qualcomm",
+      "id": "5054d4537b4b",
+      "mhz": 1,
+      "model": "Adreno 735",
+      "sections": {
+        "TransposePadMatrix": 10473,
+        "Xdot": 10532,
+        "XdotEpilogue": 10547,
+        "Xgemv": 10593,
+        "XgemvFastRot": 10619
+      },
+      "vendor": "Qualcomm"
+    },
+    {
+      "arch": "OpenCL C 3.0 Adreno(TM) 740",
+      "cu": 6,
+      "group": "Qualcomm",
+      "id": "96e77c5b9379",
+      "mhz": 1,
+      "model": "Adreno 740",
+      "sections": {
+        "TransposePadMatrix": 10468,
+        "Xdot": 10527,
+        "XdotEpilogue": 10542,
+        "Xgemv": 10588,
+        "XgemvFastRot": 10614
+      },
+      "vendor": "Qualcomm"
+    },
+    {
+      "arch": "OpenCL C 3.0 Adreno(TM) 750",
+      "cu": 6,
+      "group": "Qualcomm",
+      "id": "dcfb7fd5790c",
+      "mhz": 1,
+      "model": "Adreno 750",
+      "sections": {
+        "TransposePadMatrix": 10475,
+        "Xdot": 10534,
+        "XdotEpilogue": 10549,
+        "Xgemv": 10595,
+        "XgemvFastRot": 10621
+      },
+      "vendor": "Qualcomm"
+    },
+    {
+      "arch": "OpenCL C 3.0 Adreno(TM) 830",
+      "cu": 12,
+      "group": "Qualcomm",
+      "id": "f5181f3e20f3",
+      "mhz": 1,
+      "model": "Adreno 830",
+      "sections": {
+        "TransposePadMatrix": 10471,
+        "Xdot": 10530,
+        "XdotEpilogue": 10545,
+        "Xgemv": 10591,
+        "XgemvFastRot": 10617
+      },
+      "vendor": "Qualcomm"
+    },
+    {
+      "arch": "",
+      "cu": 4,
+      "group": "Qualcomm",
+      "id": "3e6111a753a9",
+      "mhz": 1,
+      "model": "QUALCOMM Adreno(TM)",
+      "sections": {
+        "TransposePadMatrix": 10465,
+        "Xdot": 10524,
+        "XdotEpilogue": 10540,
+        "Xgemv": 10585,
+        "XgemvFastRot": 10611
+      },
+      "vendor": "Qualcomm"
+    }
+  ],
+  "groups": {
+    "Apple": 3,
+    "Arm": 6,
+    "Imagination Technologies": 1,
+    "Intel": 13,
+    "NVIDIA through SM6.x": 18,
+    "Qualcomm": 10,
+    "other AMD": 12
+  },
+  "omitted": [
+    "0e5eb578de18",
+    "51a13277314c"
+  ],
+  "reservation": "d63edbbf3d2f6c6f2f7adb62dfa50da64cca3e3596b9dd27816b4d23c99f178b"
+}
