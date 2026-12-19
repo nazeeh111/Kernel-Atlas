@@ -1,0 +1,20 @@
+{
+  "design_revision": "862e87ead0e9b6502644c3103f5f6ef614a548e1",
+  "inputs": {
+    "portability/freeze.json": "e2912039962085dbfb38c14c3558b0d5afae2e1ea354017ae7573e92cc19cb12",
+    "tests/test_unseen.py": "fe7dfa30f809936442dc3234658b2dcae224aad871088d2d35813be3b6e01076",
+    "traces/portability/calibration.json.gz": "35928f797266925eaced29eea3b5d8983df2155ff7f8b78e27c4cb052b5a0674",
+    "unseen/__init__.py": "225bf8c384bc3449fa527185fb28ade0c3a79a575796ee85ee6a9501da4861a7",
+    "unseen/design.md": "d7cb4f991f11fa0b1e6a1432b473af637ba5dfa0c133b6a8d3ccfc09833704d1",
+    "unseen/forecast.py": "8e6e071f61b8c5205f7674335e1427dc6f826cf6f407b0535c5753a5626ab97c",
+    "unseen/panel.json": "0bd05a8126e23bdaf291fb1056f71e274a0c6f888b906789a7bdc934ecef5d66",
+    "unseen/panel.py": "cbb14f3b9da87fc0a091e690e61d0863712afee829469033b11b16e9dd96050c",
+    "unseen/reservation.json": "004756718b439ec212a0f71c445c92a87f5623a9ce0ffa9ba13f48a8cdc48be5",
+    "unseen/score.py": "139150cb0734707237c8b5c340fd2172fc307782136161593bd279016f9f5472",
+    "unseen/study.py": "181fb37719875c261a75096efe350370ac80b20c0844c57edb26ad69a674d219"
+  },
+  "lock": "7719cf4db6ffc2a9cceb0647678a6f8cb3694414c9b9f0bae36e4709ffd5f7f2",
+  "numpy": "2.3.5",
+  "object": "5acdc8be1e25aa91eae6b5f0764453a4ac2980ede61a17f7370a93334e36070f",
+  "offers": "69901e3159736dc2fda74ba42a9cf0f15196fb08e6002bff29a710d03b02d84e"
+}
