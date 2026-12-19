@@ -1,0 +1,320 @@
+{
+  "all_matched": true,
+  "allocation_gpu_hours": null,
+  "calls": 88,
+  "campaigns": [
+    {
+      "calls": 2,
+      "common": 2,
+      "current_queries": 2,
+      "points": [
+        {
+          "accepted": 12,
+          "checkpoint": 4,
+          "differences": {},
+          "modeled_worker_s": 194.9653963570007,
+          "speed": 1.1596400383549084,
+          "tokens": 242
+        },
+        {
+          "accepted": 12,
+          "checkpoint": 8,
+          "differences": {},
+          "modeled_worker_s": 257.6536765394154,
+          "speed": 1.1608067503289008,
+          "tokens": 242
+        },
+        {
+          "accepted": 12,
+          "checkpoint": 16,
+          "differences": {},
+          "modeled_worker_s": 300.5668499791331,
+          "speed": 1.1603915736096875,
+          "tokens": 242
+        }
+      ],
+      "policy": "atlas",
+      "previous_queries": 2,
+      "same_answers": 2,
+      "same_path": true,
+      "same_usage": 2,
+      "stage": "development"
+    },
+    {
+      "calls": 6,
+      "common": 6,
+      "current_queries": 6,
+      "points": [
+        {
+          "accepted": 6,
+          "checkpoint": 4,
+          "differences": {},
+          "modeled_worker_s": 214.74792244560865,
+          "speed": 1.0784992458522806,
+          "tokens": 600
+        },
+        {
+          "accepted": 9,
+          "checkpoint": 8,
+          "differences": {},
+          "modeled_worker_s": 384.47816210412805,
+          "speed": 1.11715821260916,
+          "tokens": 600
+        },
+        {
+          "accepted": 12,
+          "checkpoint": 16,
+          "differences": {},
+          "modeled_worker_s": 670.9678176303462,
+          "speed": 1.1577379047942986,
+          "tokens": 600
+        }
+      ],
+      "policy": "minimal",
+      "previous_queries": 6,
+      "same_answers": 6,
+      "same_path": true,
+      "same_usage": 6,
+      "stage": "development"
+    },
+    {
+      "calls": 18,
+      "common": 18,
+      "current_queries": 18,
+      "points": [
+        {
+          "accepted": 6,
+          "checkpoint": 4,
+          "differences": {},
+          "modeled_worker_s": 218.10101591687337,
+          "speed": 1.0734952527612567,
+          "tokens": 666
+        },
+        {
+          "accepted": 10,
+          "checkpoint": 8,
+          "differences": {},
+          "modeled_worker_s": 369.8041482555717,
+          "speed": 1.109808954974682,
+          "tokens": 1688
+        },
+        {
+          "accepted": 12,
+          "checkpoint": 16,
+          "differences": {},
+          "modeled_worker_s": 668.7863333732141,
+          "speed": 1.1609311264737179,
+          "tokens": 2700
+        }
+      ],
+      "policy": "evolution",
+      "previous_queries": 18,
+      "same_answers": 18,
+      "same_path": true,
+      "same_usage": 18,
+      "stage": "development"
+    },
+    {
+      "calls": 18,
+      "common": 18,
+      "current_queries": 18,
+      "points": [
+        {
+          "accepted": 12,
+          "checkpoint": 4,
+          "differences": {},
+          "modeled_worker_s": 241.52060010278817,
+          "speed": 1.1343266849618008,
+          "tokens": 654
+        },
+        {
+          "accepted": 12,
+          "checkpoint": 8,
+          "differences": {},
+          "modeled_worker_s": 393.14450947099306,
+          "speed": 1.1592834074814145,
+          "tokens": 1665
+        },
+        {
+          "accepted": 12,
+          "checkpoint": 16,
+          "differences": {},
+          "modeled_worker_s": 691.5120687001613,
+          "speed": 1.1603915736096875,
+          "tokens": 2659
+        }
+      ],
+      "policy": "portfolio",
+      "previous_queries": 18,
+      "same_answers": 18,
+      "same_path": true,
+      "same_usage": 18,
+      "stage": "development"
+    },
+    {
+      "calls": 2,
+      "common": 2,
+      "current_queries": 2,
+      "points": [
+        {
+          "accepted": 5,
+          "checkpoint": 4,
+          "differences": {},
+          "modeled_worker_s": 164.32961027562,
+          "speed": 1.026899933946742,
+          "tokens": 240
+        },
+        {
+          "accepted": 7,
+          "checkpoint": 8,
+          "differences": {},
+          "modeled_worker_s": 205.10658963760613,
+          "speed": 1.0312108046600519,
+          "tokens": 240
+        },
+        {
+          "accepted": 6,
+          "checkpoint": 16,
+          "differences": {},
+          "modeled_worker_s": 226.61384338943398,
+          "speed": 1.028788626310481,
+          "tokens": 240
+        }
+      ],
+      "policy": "atlas",
+      "previous_queries": 2,
+      "same_answers": 2,
+      "same_path": true,
+      "same_usage": 2,
+      "stage": "test"
+    },
+    {
+      "calls": 6,
+      "common": 6,
+      "current_queries": 6,
+      "points": [
+        {
+          "accepted": 0,
+          "checkpoint": 4,
+          "differences": {},
+          "modeled_worker_s": 202.7569601809718,
+          "speed": 1.0,
+          "tokens": 594
+        },
+        {
+          "accepted": 3,
+          "checkpoint": 8,
+          "differences": {},
+          "modeled_worker_s": 345.3220380591867,
+          "speed": 1.0071937205204204,
+          "tokens": 594
+        },
+        {
+          "accepted": 7,
+          "checkpoint": 16,
+          "differences": {},
+          "modeled_worker_s": 638.7324009425554,
+          "speed": 1.0313881456925185,
+          "tokens": 594
+        }
+      ],
+      "policy": "minimal",
+      "previous_queries": 6,
+      "same_answers": 6,
+      "same_path": true,
+      "same_usage": 6,
+      "stage": "test"
+    },
+    {
+      "calls": 18,
+      "common": 18,
+      "current_queries": 18,
+      "points": [
+        {
+          "accepted": 1,
+          "checkpoint": 4,
+          "differences": {},
+          "modeled_worker_s": 204.24679788444112,
+          "speed": 1.0025214261340936,
+          "tokens": 660
+        },
+        {
+          "accepted": 2,
+          "checkpoint": 8,
+          "differences": {},
+          "modeled_worker_s": 350.18070712032284,
+          "speed": 1.0054544260342124,
+          "tokens": 1679
+        },
+        {
+          "accepted": 7,
+          "checkpoint": 16,
+          "differences": {},
+          "modeled_worker_s": 648.0735436813661,
+          "speed": 1.0305503020352993,
+          "tokens": 2683
+        }
+      ],
+      "policy": "evolution",
+      "previous_queries": 18,
+      "same_answers": 18,
+      "same_path": true,
+      "same_usage": 18,
+      "stage": "test"
+    },
+    {
+      "calls": 18,
+      "common": 18,
+      "current_queries": 18,
+      "points": [
+        {
+          "accepted": 4,
+          "checkpoint": 4,
+          "differences": {},
+          "modeled_worker_s": 208.86376766504856,
+          "speed": 1.015916081235803,
+          "tokens": 648
+        },
+        {
+          "accepted": 6,
+          "checkpoint": 8,
+          "differences": {},
+          "modeled_worker_s": 355.12264342319133,
+          "speed": 1.021563199502577,
+          "tokens": 1651
+        },
+        {
+          "accepted": 7,
+          "checkpoint": 16,
+          "differences": {},
+          "modeled_worker_s": 658.1867397769751,
+          "speed": 1.0295866318531124,
+          "tokens": 2640
+        }
+      ],
+      "policy": "portfolio",
+      "previous_queries": 18,
+      "same_answers": 18,
+      "same_path": true,
+      "same_usage": 18,
+      "stage": "test"
+    }
+  ],
+  "gpu_action": "keep",
+  "journal": {
+    "cache_hits": 0,
+    "calls_replayed_after_restart": 0,
+    "completed_distinct": 88,
+    "exposure": [],
+    "failed_or_interrupted": 0,
+    "known_start_wall_s": 7802.866079087064,
+    "measured_tokens": 12358,
+    "missing_runtime": 0,
+    "recovery_events": 0,
+    "starts": 88,
+    "token_reserve": 0
+  },
+  "scope": "independent model rerun of existing simulation draws",
+  "tokens": 12358,
+  "worker_s_if_charged_again": 4503.439597473185
+}

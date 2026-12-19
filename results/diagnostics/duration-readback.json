@@ -1,0 +1,59 @@
+{
+  "allocation_gpu_hours": null,
+  "charged": 23856,
+  "comparisons": 453,
+  "distinct_values": 7579,
+  "quality_and_half_at_24": [
+    {
+      "direct_ticks": {
+        "pad": 4834,
+        "transpose": 3708,
+        "xgemm": 736917,
+        "xgemm_direct": 8877,
+        "xgemv_fast": 5137,
+        "xger": 4690
+      },
+      "id": "63c0828a53ee",
+      "max_extra_ticks_per_read_for_half": 6310,
+      "model": "Intel(R) HD Graphics IvyBridge M GT2",
+      "probe_ticks": {
+        "copy": 3072,
+        "pad": 3978,
+        "transpose": 2592,
+        "xaxpy": 10213,
+        "xgemm": 272825,
+        "xgemm_direct": 6779,
+        "xgemv_fast": 3851,
+        "xger": 3047
+      },
+      "regime": "familiar",
+      "ticks_to_spare_before_overhead": 151449
+    },
+    {
+      "direct_ticks": {
+        "pad": 5904,
+        "transpose": 10003,
+        "xgemm": 605691,
+        "xgemm_direct": 14582,
+        "xgemv_fast": 29061,
+        "xger": 9121
+      },
+      "id": "f108d77c7073",
+      "max_extra_ticks_per_read_for_half": 490,
+      "model": "Mali-G610 MC6 r0p0",
+      "probe_ticks": {
+        "copy": 3941,
+        "pad": 5427,
+        "transpose": 8466,
+        "xaxpy": 6860,
+        "xgemm": 271019,
+        "xgemm_direct": 11421,
+        "xgemv_fast": 18717,
+        "xger": 5442
+      },
+      "regime": "withheld",
+      "ticks_to_spare_before_overhead": 11776
+    }
+  ],
+  "source": "0871847cd74f995b6ba1f74c3cfae9fa1a2291f7dca150d8f8b22b6a6b6588cd"
+}

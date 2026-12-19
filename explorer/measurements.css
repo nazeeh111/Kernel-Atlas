@@ -67,3 +67,6 @@ footer{color:var(--sub);padding:22px 0 36px}
 .purchases .chosen td:nth-child(5){font-weight:650;color:var(--teal)}
 .purchases .chosen th{color:var(--teal)}
 .purchases .begin>*{border-top:2px solid var(--line)}
+.price .split>div{max-width:70ch}
+.price button{margin-top:12px;font-weight:600;color:var(--teal)}
+.price button[hidden]{display:none}

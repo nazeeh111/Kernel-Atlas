@@ -1,0 +1,28 @@
+{
+  "executable": "929f0038292c156ef823e9d8df2e5d43e46d018b819cb0ae4c0bfe411e5f201c",
+  "study": {
+    "engine": "llama.cpp b13407 CPU",
+    "journal": "aa54a2d826501a070840b74992e26494451865fdb9b5073c80db975bd569bf78",
+    "model": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "policies": [
+      "atlas",
+      "minimal",
+      "evolution",
+      "portfolio"
+    ],
+    "protocol": "794d8870a562a99959fd63e44c8e590a7b406461f362236b536b3741a6e61fac",
+    "scope": "independent model rerun of existing simulation draws",
+    "stages": [
+      [
+        "development",
+        "W6600",
+        46117
+      ],
+      [
+        "test",
+        "H100",
+        1113056202
+      ]
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "allocation_gpu_hours": null,
+  "audit": {
+    "charges": {
+      "input": 12182,
+      "output_including_eos": 176,
+      "reasoning": 0,
+      "total": 12358
+    },
+    "completed_cache_events": 0,
+    "development_tokens": 6201,
+    "executions": 88,
+    "failed_or_interrupted": 0,
+    "identical_except_cpu_clock": true,
+    "recorded_start_wall_s": 7802.866079087064,
+    "test_tokens": 6157,
+    "worker_s_if_logically_repriced": 4503.439597473185
+  },
+  "combined_successful_executions": {
+    "calls": 976,
+    "input": 153257,
+    "interruption_reserve": 282,
+    "output_including_eos": 1955,
+    "reasoning": 0,
+    "total": 155212,
+    "total_plus_reserve": 155494
+  },
+  "registered": {
+    "actual_including_pilots": {
+      "calls": 888,
+      "input": 141075,
+      "output_including_eos": 1779,
+      "reasoning": 0,
+      "total": 142854,
+      "wall_s_excluding_grammar": 56119.04762195448
+    },
+    "logical_calls": 1320,
+    "logical_tokens_including_replays": 187191,
+    "modeled_worker_s": 191098.7458022914,
+    "unmetered_initialization": "No model context on first attempt. No request evaluated. No token meter emitted."
+  },
+  "scope": "registered measurements plus the separate CPU inference audit",
+  "usage_scope": "optimizer-side inference only, excluding software and manuscript development",
+  "verified_physical_savings": null
+}

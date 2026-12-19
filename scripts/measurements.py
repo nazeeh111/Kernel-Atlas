@@ -24,7 +24,7 @@ TITLES = {
     "xger": "Rank-one update",
     "xgemm": "Matrix product",
     "xgemm_direct": "Direct matrix product",
-    "xgemv_fast": "Matrix–vector product",
+    "xgemv_fast": "Fast matrix–vector product",
     "Xdot": "Dot product",
     "XdotEpilogue": "Dot epilogue",
     "TransposePadMatrix": "Padded transpose",
@@ -278,6 +278,40 @@ def overlap():
     return out
 
 
+def attach_prices(data):
+    rows = records(SCORES / "diagnostics/duration.csv")
+    by_id = {(r["regime"], r["device"], int(r["cap"])): r for r in rows}
+    if len(by_id) != len(rows):
+        raise ValueError("duplicate duration")
+    for mode, view in data.items():
+        for d in view["devices"]:
+            d["prices"] = []
+            for j, cap in enumerate(view["caps"]):
+                r = by_id.pop((mode, d["id"], cap))
+                result = profile(d, j, cap)
+                if (
+                    not math.isclose(
+                        float(r["speed_ratio"]),
+                        result["probes_speed"] / result["hardware_speed"],
+                        rel_tol=1e-12,
+                    )
+                    or int(r["tasks"]) != len(d["pairs"])
+                    or int(r["admission_difference"])
+                    != result["probes_admissions"] - result["hardware_admissions"]
+                ):
+                    raise ValueError("unpaired price")
+                d["prices"].append(
+                    [
+                        int(r["direct_total"]),
+                        int(r["probe_total"]),
+                        int(r["incumbents"]),
+                        boolean(r["matches_both"]),
+                    ]
+                )
+    if by_id:
+        raise ValueError("unused price")
+
+
 def generate(html, tables):
     data = read_panel(False) | read_panel(True)
     rows, reports = check(data)
@@ -287,6 +321,7 @@ def generate(html, tables):
         table(tables / "discordance.csv", reports)
         table(tables / "trial-overlap.csv", overlap())
     if html:
+        attach_prices(data)
         source = ROOT / "explorer"
         doc = (source / "measurements.html").read_text()
         encoded = json.dumps(

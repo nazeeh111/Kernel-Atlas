@@ -35,10 +35,21 @@ test("read off primary summaries and change regimes, hardware and budgets",()=>{
   assert.match(body(),/0.39060.3321/);
   assert.match(body(),/1.288×1.256×/);
   assert.match(get("contrast").textContent,/42 of 57/);
+  assert.match(get("priceSummary").textContent,/0.799×.*3 of 65 halved.*1 of 65 also/);
+  get("priceCase").onclick();
+  assert.equal(get("device").value,"63c0828a53ee");
+  assert.match(get("profilePrice").textContent,/IvyBridge.*Meets all three/);
+  change("overhead",100);
+  assert.match(get("priceSummary").textContent,/0.912×.*0 of 65 halved/);
+  assert.equal(get("priceCase").hidden,true);
+  change("overhead",0);
   assert.equal(get("operator").querySelectorAll("tr").length,6);
   change("mode","withheld");
   assert.match(body(),/1.599×1.490×/);
   assert.match(get("contrast").textContent,/47 of 58/);
+  get("priceCase").onclick();
+  assert.equal(get("device").value,"f108d77c7073");
+  assert.match(get("profilePrice").textContent,/Mali.*Meets all three/);
   change("cap","12");
   assert.match(get("contrast").textContent,/53 of 58/);
   change("group","Imagination Technologies");
@@ -98,7 +109,7 @@ test("select points and hidden overlaps in all seven views with a narrow chart",
       assert.equal(history.filter(r=>r.className.includes("chosen")).length,2);
       assert.equal(history[0].children[4].textContent.slice(0,6),"1.000×");
       assert.equal(history.at(-1).children[2].textContent,"#"+selected[1][3][selected[1][2][b][1]][0]);
-      for(const id of ["chart","aggregate","operator","result","contrast","purchased"]) {
+      for(const id of ["chart","aggregate","operator","result","contrast","purchased","priceSummary","profilePrice"]) {
         assert.doesNotMatch(get(id).innerHTML,/NaN|undefined|Infinity/);
       }
     }

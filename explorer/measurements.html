@@ -75,6 +75,22 @@
     </table>
   </div>
 </section>
+<section class="detail price">
+  <div class="split">
+    <div><h2>What if slow trials cost more?</h2><p>Price the same choices by recorded duration. Add a fixed cost per lookup, scaled to each profile’s mean incumbent duration.</p></div>
+    <label>Overhead per lookup<select id="overhead">
+      <option value="0">None</option>
+      <option value="1">1% of mean duration</option>
+      <option value="10">10% of mean duration</option>
+      <option value="100">One mean duration</option>
+      <option value="1000">Ten mean durations</option>
+    </select></label>
+  </div>
+  <p id="priceSummary" class="signal" aria-live="polite"></p>
+  <p id="profilePrice"></p>
+  <button type="button" id="priceCase">Inspect a qualifying profile</button>
+  <p class="small">The half-price test also requires matching or improving speed and accepted settings. Both methods use zero model tokens. This scenario omits measured build and worker costs. It cannot establish GPU-hour savings.</p>
+</section>
 <details>
   <summary>How to read the archive</summary>
   <p>Direct search uses compute-unit count, reported clock where available and a vendor indicator. Calibrated search adds three copy and three AXPY readings. Both pay for one incumbent per scored implementation. The remaining lookups fund local trials.</p>

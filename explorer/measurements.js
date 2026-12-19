@@ -120,7 +120,38 @@
       row("operator",[active.operators[i],fmt(a[0]),fmt(b[0]),l[1],r[1],speed(l[0]),speed(r[0]),chosen(l),chosen(r)],direction(r[0]/l[0]));
     });
     purchases();
+    price();
     plot();
+  }
+
+  function price() {
+    const scale=Number(el("overhead").value);
+    const all=dots.map(p=>{
+      const [direct,probe,base,quality]=p.d.prices[budgetIndex];
+      const units=100*active.operators.length;
+      const extra=scale*base*active.caps[budgetIndex];
+      const a=units*probe+extra, b=units*direct+extra;
+      if(!Number.isSafeInteger(2*a)||!Number.isSafeInteger(b)) throw new Error("Price outside exact range");
+      return {p,ratio:a/b,half:2*a<=b,pass:quality&&2*a<=b};
+    });
+    const qualified=all.filter(r=>r.pass), n=all.length;
+    const ordered=all.map(r=>r.ratio).sort((a,b)=>a-b);
+    const median=(ordered[Math.floor(n/2)]+ordered[Math.floor((n-1)/2)])/2;
+    const selected=all.find(r=>r.p===current);
+    setText("priceSummary","Median price with probes was "+speed(median)+" the direct price. "+
+      all.filter(r=>r.half).length+" of "+n+" halved the price. "+
+      qualified.length+" of "+n+" also matched speed and accepted settings.");
+    setText("profilePrice",selected.p.d.model+" · "+speed(selected.ratio)+" the direct price · "+
+      (selected.pass?"Meets all three conditions.":selected.half?"Misses on quality.":"Misses on price."));
+    const btn=el("priceCase");
+    btn.hidden=qualified.length===0;
+    btn.textContent=selected.pass&&qualified.length>1?"Inspect next qualifying profile":"Inspect a qualifying profile";
+    btn.onclick=()=>{
+      if(!qualified.length)return;
+      const choice=qualified[(qualified.indexOf(selected)+1)%qualified.length];
+      el("device").value=choice.p.d.id;
+      inspect();
+    };
   }
 
   function purchases(){
@@ -203,6 +234,7 @@
   function reset() {
     options("group",[["all","All hardware groups"],...groups.map(v=>[v,v])],"all");
     el("mode").value="familiar";
+    el("overhead").value="0";
     empty(el("device"));
     empty(el("cap"));
     mode();
@@ -212,6 +244,7 @@
   el("mode").onchange=mode;
   el("device").onchange=inspect;
   el("task").onchange=purchases;
+  el("overhead").onchange=price;
   el("reset").onclick=reset;
   reset();
   if(typeof ResizeObserver!=="undefined") new ResizeObserver(plot).observe(el("chart"));

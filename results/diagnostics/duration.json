@@ -1,0 +1,213 @@
+{
+  "charged_readings_including_prefixes": 23856,
+  "groups": {
+    "additional-16": {
+      "anchor_cheaper_than_displaced": 45,
+      "matches_speed_and_admissions": 0,
+      "median_anchor_over_displaced": 0.6980728051391863,
+      "overhead_in_mean_incumbents": {
+        "0": {
+          "cheaper": 36,
+          "geomean_price_ratio": 0.959624785890474,
+          "half": 0,
+          "half_with_speed_and_admissions": 0,
+          "median_price_ratio": 0.9644688644688645
+        },
+        "1": {
+          "cheaper": 36,
+          "geomean_price_ratio": 0.9794543839215958,
+          "half": 0,
+          "half_with_speed_and_admissions": 0,
+          "median_price_ratio": 0.9816190404002122
+        },
+        "10": {
+          "cheaper": 36,
+          "geomean_price_ratio": 0.9958423813926476,
+          "half": 0,
+          "half_with_speed_and_admissions": 0,
+          "median_price_ratio": 0.9967415594462473
+        }
+      },
+      "profiles": 63
+    },
+    "familiar-12": {
+      "anchor_cheaper_than_displaced": 62,
+      "matches_speed_and_admissions": 1,
+      "median_anchor_over_displaced": 0.4853966459393254,
+      "overhead_in_mean_incumbents": {
+        "0": {
+          "cheaper": 62,
+          "geomean_price_ratio": 0.7546059972745919,
+          "half": 5,
+          "half_with_speed_and_admissions": 1,
+          "median_price_ratio": 0.7840991976659373
+        },
+        "1": {
+          "cheaper": 62,
+          "geomean_price_ratio": 0.8827122874588459,
+          "half": 1,
+          "half_with_speed_and_admissions": 0,
+          "median_price_ratio": 0.9019666566836378
+        },
+        "10": {
+          "cheaper": 62,
+          "geomean_price_ratio": 0.9787129323960266,
+          "half": 0,
+          "half_with_speed_and_admissions": 0,
+          "median_price_ratio": 0.98285045788118
+        }
+      },
+      "profiles": 65
+    },
+    "familiar-24": {
+      "anchor_cheaper_than_displaced": 63,
+      "matches_speed_and_admissions": 10,
+      "median_anchor_over_displaced": 0.3314436387607119,
+      "overhead_in_mean_incumbents": {
+        "0": {
+          "cheaper": 60,
+          "geomean_price_ratio": 0.8086652978828819,
+          "half": 3,
+          "half_with_speed_and_admissions": 1,
+          "median_price_ratio": 0.7990137740752797
+        },
+        "1": {
+          "cheaper": 60,
+          "geomean_price_ratio": 0.9146873241454477,
+          "half": 0,
+          "half_with_speed_and_admissions": 0,
+          "median_price_ratio": 0.9121504742485227
+        },
+        "10": {
+          "cheaper": 60,
+          "geomean_price_ratio": 0.9870935725801956,
+          "half": 0,
+          "half_with_speed_and_admissions": 0,
+          "median_price_ratio": 0.9852118485837167
+        }
+      },
+      "profiles": 65
+    },
+    "familiar-48": {
+      "anchor_cheaper_than_displaced": 63,
+      "matches_speed_and_admissions": 26,
+      "median_anchor_over_displaced": 0.35313741064336773,
+      "overhead_in_mean_incumbents": {
+        "0": {
+          "cheaper": 54,
+          "geomean_price_ratio": 0.9397762219578522,
+          "half": 1,
+          "half_with_speed_and_admissions": 1,
+          "median_price_ratio": 0.9433566433566434
+        },
+        "1": {
+          "cheaper": 54,
+          "geomean_price_ratio": 0.9746481527397345,
+          "half": 0,
+          "half_with_speed_and_admissions": 0,
+          "median_price_ratio": 0.9746608076466626
+        },
+        "10": {
+          "cheaper": 54,
+          "geomean_price_ratio": 0.997467746658149,
+          "half": 0,
+          "half_with_speed_and_admissions": 0,
+          "median_price_ratio": 0.9956516930500441
+        }
+      },
+      "profiles": 65
+    },
+    "withheld-12": {
+      "anchor_cheaper_than_displaced": 65,
+      "matches_speed_and_admissions": 6,
+      "median_anchor_over_displaced": 0.31603277999579743,
+      "overhead_in_mean_incumbents": {
+        "0": {
+          "cheaper": 65,
+          "geomean_price_ratio": 0.6197364299849185,
+          "half": 14,
+          "half_with_speed_and_admissions": 6,
+          "median_price_ratio": 0.7870094528788313
+        },
+        "1": {
+          "cheaper": 65,
+          "geomean_price_ratio": 0.7910371816067459,
+          "half": 5,
+          "half_with_speed_and_admissions": 2,
+          "median_price_ratio": 0.902771960552869
+        },
+        "10": {
+          "cheaper": 65,
+          "geomean_price_ratio": 0.9545878717210199,
+          "half": 0,
+          "half_with_speed_and_admissions": 0,
+          "median_price_ratio": 0.984041664578426
+        }
+      },
+      "profiles": 65
+    },
+    "withheld-24": {
+      "anchor_cheaper_than_displaced": 63,
+      "matches_speed_and_admissions": 8,
+      "median_anchor_over_displaced": 0.3101196953210011,
+      "overhead_in_mean_incumbents": {
+        "0": {
+          "cheaper": 53,
+          "geomean_price_ratio": 0.811898216474937,
+          "half": 3,
+          "half_with_speed_and_admissions": 1,
+          "median_price_ratio": 0.8170129046152772
+        },
+        "1": {
+          "cheaper": 53,
+          "geomean_price_ratio": 0.9114679254854918,
+          "half": 0,
+          "half_with_speed_and_admissions": 0,
+          "median_price_ratio": 0.9202493267800312
+        },
+        "10": {
+          "cheaper": 53,
+          "geomean_price_ratio": 0.983272973413394,
+          "half": 0,
+          "half_with_speed_and_admissions": 0,
+          "median_price_ratio": 0.9858179736443572
+        }
+      },
+      "profiles": 65
+    },
+    "withheld-48": {
+      "anchor_cheaper_than_displaced": 63,
+      "matches_speed_and_admissions": 20,
+      "median_anchor_over_displaced": 0.3568953568953569,
+      "overhead_in_mean_incumbents": {
+        "0": {
+          "cheaper": 25,
+          "geomean_price_ratio": 1.0240316440045687,
+          "half": 1,
+          "half_with_speed_and_admissions": 0,
+          "median_price_ratio": 1.0560176771518008
+        },
+        "1": {
+          "cheaper": 25,
+          "geomean_price_ratio": 1.010351651387189,
+          "half": 0,
+          "half_with_speed_and_admissions": 0,
+          "median_price_ratio": 1.0260156944605512
+        },
+        "10": {
+          "cheaper": 25,
+          "geomean_price_ratio": 1.00242065961138,
+          "half": 0,
+          "half_with_speed_and_admissions": 0,
+          "median_price_ratio": 1.0044367093197266
+        }
+      },
+      "profiles": 65
+    }
+  },
+  "model_token_saving": null,
+  "paired_scenarios": 453,
+  "scope": "post hoc duration prices on fixed portfolios",
+  "tick": "one thousandth of a database time unit",
+  "worker_hours": null
+}
