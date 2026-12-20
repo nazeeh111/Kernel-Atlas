@@ -132,3 +132,50 @@ footer{justify-content:space-between;padding:20px 0 28px;gap:16px;border-top:1px
 }
 
 .inspect .shortcut {grid-column:1/-1; color:var(--accent); padding:6px 10px; line-height:1.35; font-size:14px; min-height:36px;}
+.reference-controls{display:flex;gap:4px;grid-column:1/-1;flex-wrap:wrap}
+.reference-controls button,.switches button,.repeat-result button{font-size:13px;font-weight:600;color:var(--accent);padding:8px 10px}
+.reference-controls button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+#comparison-basis{font-size:13px;margin-top:-8px}
+.switches{display:flex;flex-wrap:wrap;gap:16px;align-items:end;margin:0 0 20px}
+.switches select{display:block;width:100%;margin-top:4px}
+.switches button{height:40px}
+.key-text{font-size:13px}.key-text b{color:var(--accent)}
+.frequency-head,#frequency button{display:grid;grid-template-columns:minmax(138px,1fr) 2fr 68px;align-items:center;gap:14px;padding:6px 8px;width:100%;text-align:start}
+.frequency-head{margin-top:12px;color:var(--muted);font-size:12px}
+.frequency-head span:nth-child(2){display:flex;justify-content:space-between}
+.frequency-head b{font-weight:500}
+.frequency-head span:last-child,#frequency button span:last-child{text-align:right}
+#frequency button{font-size:13px;border:0;border-radius:5px}
+#frequency button[aria-pressed=true]{background:var(--wash);color:var(--accent);font-weight:650}
+#frequency button span:last-child{font-family:var(--mono)}
+.bar-rail,.bar-rail i{display:block;height:10px}
+.bar-rail{position:relative;background:var(--soft)}
+.bar-rail:after{content:"";position:absolute;inset:-2px auto -2px var(--cutoff);border-left:1px solid var(--alert)}
+.bar-rail i{background:var(--accent)}
+.repeat-result{align-self:start}
+.repeat-result .verdict,.repeat-result h3,.repeat-result button{margin-top:20px}
+.repeat-result table{margin-top:12px}
+.repeat-result p{font-size:14px}
+.repeat-result table tr:nth-child(5)>td{border-top:1px solid var(--muted);font-weight:600}
+@media(max-width:1080px){
+  .bar{gap:20px}
+  nav{gap:15px}
+}
+@media(max-width:920px){
+  .bar{gap:0}
+  #repeat .main-grid{grid-template-columns:1fr}
+  .switches{gap:12px}
+  .switches label{flex:1;min-width:min(260px,100%)}
+  .repeat-result{width:100%;order:-1}
+  .repeat-result table{max-width:470px}
+}
+@media(max-width:540px){
+  nav{gap:8px;justify-content:space-between;font-size:13px}
+  .frequency-head,#frequency button{grid-template-columns:116px minmax(0,1fr) 53px;gap:7px;padding:7px 2px;font-size:11px}
+  .switches label,.switches button{width:100%}
+  .repeat-result table td,.repeat-result table th{padding:7px 0;font-size:13px}
+}
+@media(max-width:385px){
+  nav{font-size:12px;gap:5px;flex-wrap:wrap;height:auto;min-height:48px}
+  nav button{min-height:40px}
+}

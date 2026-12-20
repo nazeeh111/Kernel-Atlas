@@ -4,7 +4,9 @@
 \begin{document}
 \heading
 \begin{abstract}
-On an unfamiliar GPU, a calibration run competes for time with a local search trial. When does a better forecast repay that cost? We froze a cross-vendor prediction test before reading target durations. Across 25,220 historical measurements on 65 held-out profiles, six probes on two other operators reduced mean absolute log-gain error by 15.0\% relative to hardware weighting. With source timings for the scored operators withheld, the reduction was 2.8\%. At 24 lookups these probes cost less in recorded time than the six trials they displaced on 63 of 65 profiles in each regime. Suite speed fell by 2.5\% and 6.8\%, respectively. On five further implementations, probes helped forecast an unseen reduction family and worsened the average for three variants of familiar operations. Separately, we compared three successive transfer policies with the fastest metered agent in each of 23 simulated 24-task searches. At equal trial caps, transfer matched or exceeded suite speed and admission count while using at most half the modeled worker time and half the tokens on three draws with an existing archive and none from cold start. The three passes used no model calls. Giving the agents 16 trials or their best observed checkpoint, allowing unequal caps, yielded seven and five passes respectively. These retrospective comparisons use each agent's own prices and scores at a single point. We independently rebuilt selected programs and tested two host applications. Neither recovered its cost. These experiments establish no physical GPU speedup or allocation saving.
+On a new GPU, a calibration run displaces a local search trial. When does better prediction repay that cost? We froze forecasts before reading the scored durations in a historical archive of 25,220 measurements on 65 target profiles. Six probes on two other operators reduced mean absolute log-gain error by 15.0\% relative to hardware weighting. With source timings for the scored operators withheld, the reduction was 2.8\%. At 24 lookups the probes were cheaper than the trials they displaced on 63 of 65 profiles in each regime. Yet suite speed fell by 2.5\% and 6.8\%, respectively. On five further implementations the joint prediction test failed.
+
+Separately, we compared three successive transfer policies with the fastest metered agent at equal trial caps in 23 simulated searches of 24 tasks each. Transfer matched or exceeded speed and admission count at half or less of both modeled worker time and model tokens on three draws with an existing archive and none from cold start. Two wins were exact speed ties. Repeating confirmation 2,048 times per submission showed that no win met a 95\% repeatability criterion under all four timing and reference rules. The worker deficit persisted on 16 draws even when each final duration could halve or double. Independent host builds passed the functional checks. Neither application recovered its costs. These experiments establish no physical GPU speedup or allocation saving.
 \end{abstract}
 \input{introduction}
 \input{portability}
@@ -14,6 +16,7 @@ On an unfamiliar GPU, a calibration run competes for time with a local search tr
 \input{external}
 \input{extensions}
 \input{terminal}
+\input{repeatability}
 \input{applications}
 \input{appendix}
 \input{references}

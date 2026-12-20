@@ -13,6 +13,27 @@ const AtlasMath = (() => {
       tokens: a.tokens * 2 <= b.tokens,
     };
   }
+  function fastestAt(points, cap, exclude) {
+    const eligible = points.filter(p => p.cap === cap && p.id !== exclude &&
+      ["minimal", "portfolio", "evolution", "oe_database"].includes(p.policy));
+    if (!eligible.length || eligible.some(p=>!(p.tokens>0 && p.worker>0 && p.speed>0))) {
+      throw new Error("Missing metered agent");
+    }
+    return eligible.sort((a,b)=>b.speed-a.speed || b.accepted-a.accepted || a.worker-b.worker)[0];
+  }
+  function workerUses(a,b) {
+    if (b.setup !== 0 || a.setup < 0) throw new Error("Requires a reference with no archive fee");
+    const gap=b.worker-2*a.worker, setup=2*a.setup;
+    if (gap<0) return null;
+    if (setup<=0) return 1;
+    if (gap===0) return null;
+    // A boundary can round up by one. Re-evaluate the integer and its neighbor.
+    let k=Math.max(1,Math.ceil(setup/gap));
+    if (!Number.isSafeInteger(k)) return null;
+    if (k>1 && 2*billed(a,k-1)<=billed(b,k-1)) k--;
+    if (2*billed(a,k)>billed(b,k)) k++;
+    return k;
+  }
   function dominates(a, b, uses) {
     const diff = [a.speed - b.speed, a.accepted - b.accepted, billed(b, uses) - billed(a, uses), b.tokens - a.tokens];
     return diff.every(d => d >= 0) && diff.some(d => d > 0);
@@ -34,6 +55,6 @@ const AtlasMath = (() => {
     const logSum = rows.reduce((sum, r) => sum + Math.log(r[3]), 0);
     return { accepted: accepted.length, speed: Math.exp(logSum / rows.length) };
   }
-  return { billed, limits, dominates, frontier, breakEven, totals };
+  return { billed, limits, dominates, frontier, breakEven, totals, fastestAt, workerUses };
 })();
 if (typeof module !== "undefined") module.exports = AtlasMath;

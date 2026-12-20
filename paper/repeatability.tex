@@ -1,0 +1,58 @@
+\section{Would the same programs pass again?}
+\label{sec:repeats}
+
+Two of the three matched wins were exact speed ties. We tested how often the same searches would pass if identical submissions were timed separately.
+
+\paragraph{What stays fixed.}
+After inspecting the original outcomes, we \href{https://github.com/nazeeh111/Kernel-Atlas/commit/c9da685ae186d92f7a8430319e7df9cd62f790ca}{locked the repeat procedure} before drawing any new times. We included all 23 searches and every metered agent at the corresponding cap, giving 104 policy observations. They submitted 953 programs for final measurement, of which 561 passed and 392 failed. Counting identical submissions once per task and draw gives 517. We kept the source archive, discoveries, failures, caps, compilation charges, previous checkpoints and token bills fixed.
+
+We rebuilt the submissions separately at each cap. Both the sanitized host build and the host adaptation of freshly compiled device IR passed 1,820 cases each. These include full task sizes, hidden shapes and three strides at sizes one below, equal to and one above a block's output extent. An interpreter passed 348 further PTX cases. Section~\ref{sec:payback} describes the limits of those checks.
+
+\paragraph{What changes.}
+For each submission we drew 2,048 independent sets of two confirmation blocks and a disjoint score block. Every set contains 103 timing triplets, even after a failed gate. For nominal time $t_j$ of implementation $j$, the archived law is
+\begin{equation}
+ T_j=t_j\exp\{\sigma(Z_0+Z_j)\},\qquad
+ j\in\{v,c,g\},\qquad \sigma=0.015.
+ \label{eq:clock}
+\end{equation}
+The four $Z$'s are independent standard normals. Only $Z_0$ is common to the vendor, compiled and generated paths. Each triplet uses fresh draws. We applied two rules to the same data. Under shared timing, identical submissions use the first submitter's measurements in lexical order. Under separate timing, each uses its own measurements. Unique proposals are unchanged between rules. Each policy pays its full bill either way.
+
+Within each rule we compared with the originally fastest agent, then reselected the fastest at each repeat. Every comparison used one agent's speed, admissions, worker time and tokens together. We required all four inequalities of Eq.~\eqref{eq:joint}. For each of the $23\times2\times2$ comparisons we computed a one-sided exact binomial lower limit~\cite{clopper} with tail area $0.05/92$. To attain a lower limit of 95\% requires at least 1,977 passes in 2,048 repetitions. We required an original win to reach that limit in all four views. These bounds describe Monte Carlo uncertainty given the fixed histories and simulator.
+
+\paragraph{A check independent of resampling.}
+With 31 observations a gate tolerates at most seven ratios below 1.03 against each reference. The common shock cancels in both log ratios. The generated path's shock enters both with a minus sign, inducing correlation $1/2$. Let $p_{ij}$ be the probabilities of the vendor and compiled ratio failure indicators $i,j\in\{0,1\}$ for one triplet. We integrate their joint law by conditioning on $Z_g$. Define $P(z,w)=p_{00}+p_{10}z+p_{01}w+p_{11}zw$. The probability of passing both gates is
+\begin{equation}
+ q=\left(\sum_{a=0}^{7}\sum_{b=0}^{7}
+ [z^a w^b]\,P(z,w)^{31}\right)^2 .
+ \label{eq:repeat}
+\end{equation}
+Here brackets select a coefficient. A second calculation conditions on a log ratio and sums the multinomial probabilities directly. For a fixed reference, convolving Bernoulli counts with parameters $q$ yields the probability of matching or exceeding its admissions. Identical submissions cancel from the count difference only under shared timing.
+
+\begin{figure}[htbp]
+\centering
+\input{generated/repeat-chart}
+\caption{All three original matched wins. Bars show the percentage meeting the four warm conditions again, with counts out of 2,048 on the right. The two rows for each draw change only whether identical submissions use the same observations. Draws are numbered within simulated profile in the original order.}
+\label{fig:rechecks}
+\end{figure}
+
+\paragraph{A near miss and two ties.}
+None of the three wins met the repeatability requirement across all four comparisons (Figure~\ref{fig:rechecks}). The only original strict speed win, the second RTX PRO 6000 draw, came closest. Under separate timing it passed 2,009 times against the original leader. Reselecting the fastest agent changed the leader in 1,392 repetitions. The joint count fell to 1,946, or 95.02\%. The adjusted lower bound was 93.26\%. Even this high observed rate falls 31 passes short of the specified count.
+
+The fourth RTX PRO 6000 draw illustrates the effect of ties. Under shared timing the two sides returned identical programs and fallbacks in every repetition and all passed. Under separate timing with reselection they still returned identical choices in 1,581 repetitions, but only 565 of those met all four conditions. Overall, 704 passed. On the B200 draw with an original tie, the four criteria held 633 times under the same rule.
+
+\begin{table}[htbp]
+\centering
+\caption{Warm joint passes across the same 23 simulated draws. Mean and middle 95\% summarize the distribution of counts over 2,048 repetitions. Retained counts the mean number from the original three wins. Same plan is the fraction of joint passes with identical programs and fallbacks. Changed is the frequency of selecting a different agent over all 47,104 comparisons in the row.}
+\label{tab:repeats}
+\input{generated/repeat-counts}
+\end{table}
+
+The total number of passes can hide changes in which searches succeed (Table~\ref{tab:repeats}). With separate timing and reselection, 1.60 of the original three wins persisted on average and 0.72 came from previous misses. No cold comparison passed. Across all 953 submissions, separate timing gained 16.65 admissions and lost 12.16 on average. The mean count was 565.50 against 565.69 from Eq.~\eqref{eq:repeat}. The largest absolute difference between a simulated admission rate and its integral was 2.63 percentage points. For the probability of reaching or exceeding the original agent's admission count the largest difference was 1.92 points. These are descriptive maxima across many comparisons.
+
+\paragraph{Can launch timing rescue the budget?}
+As a separate sensitivity check we allowed each terminal duration to vary independently from half to twice its nominal value. Write $P$ for the bill including all compilations but excluding the last timing blocks and $M$ for their nominal total. Then $G$ lies in $[P+M/2,P+2M]$. A negative upper endpoint for $G_R-2G_A$ rules out halving the worker bill throughout this range. This range covers every duration in Eq.~\eqref{eq:clock} when all shocks have magnitude at most ten standard deviations, since $20\sigma=0.30<\log 2$. A union bound over 804,118,528 ideal Gaussian variates puts the probability of exceeding that shock limit below $1.3\times10^{-14}$.
+
+Against each original agent the worker condition was invariant, passing on seven draws and failing on 16. Even allowing any same-cap agent to lead, 14 warm draws and all 23 cold draws failed the condition for every agent. Two warm draws depended on the leader. Better final timing alone cannot close those 14 gaps under these assumptions. The bound says nothing about changing discovery costs or the accuracy of the simulator.
+
+\paragraph{Cost of the diagnostic.}
+We generated 201,029,632 triplets for 1,951,744 confirmations. Including the two compilation charges per submission on every repetition gives 5,277,147.14 additional modeled worker-seconds. Reusing the observations in other comparisons adds no further launches to this total. The original search bills are unchanged. The four actual host builds and checks took 1,814.72 seconds inside the measured stages. Timing generation and its in-process audit took 2,082.45 host seconds. No new model calls or GPU allocations were used for this calculation.

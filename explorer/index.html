@@ -13,6 +13,7 @@
   <div class="brand"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M0 0h8v8H0zm10 0h8v8h-8zM0 10h8v8H0zM20 0h8v8h-8zM0 20h8v8H0z" fill="#b1ceca"/><path d="M10 10h8v8h-8zm0 10h8v8h-8zM20 10h8v8h-8zm0 10h8v8h-8z" fill="currentColor"/></svg> Kernel Atlas</div>
   <nav aria-label="Views">
     <button aria-pressed="true" data-view="frontier">Frontier</button>
+    <button aria-pressed="false" data-view="repeat">Rechecks</button>
     <button aria-pressed="false" data-view="payback">Payback</button>
     <button aria-pressed="false" data-view="transfer">Transfer audit</button>
   </nav>
@@ -27,6 +28,9 @@
     <label class="inline">Source archive <select id="uses">
       <option value="0">Already available</option><option value="1">Build for one suite</option>
       <option value="10">Shared by 10 suites</option><option value="13">Shared by 13 suites</option>
+      <option value="15">Shared by 15 suites</option><option value="23">Shared by 23 suites</option>
+      <option value="25">Shared by 25 suites</option><option value="32">Shared by 32 suites</option>
+      <option value="38">Shared by 38 suites</option><option value="42">Shared by 42 suites</option>
       <option value="100">Shared by 100 suites</option>
     </select></label>
   </div>
@@ -47,7 +51,11 @@
       <div class="select-title"><h2>Compare policies</h2><button id="reset">Reset</button></div>
       <label>Selection <select id="pick"></select></label>
       <label>Reference <select id="ref"></select></label>
-      <button id="fastest" type="button" class="shortcut">Use fastest model agent at 16</button>
+      <div class="reference-controls" role="group" aria-label="Reference presets">
+        <button id="matched" type="button">Same cap</button><button id="fastest" type="button">Full cap</button>
+        <button id="preset" type="button" hidden>Original</button>
+      </div>
+      <p class="note" id="comparison-basis"></p>
       <table class="kpis"><thead><tr><th>Metric</th><th>Selection</th><th>Reference</th></tr></thead><tbody id="kpis"></tbody></table>
       <div class="verdict" aria-live="polite"><strong id="outcome"></strong><p id="interpret"></p></div>
     </aside>
@@ -62,6 +70,44 @@
     <div class="scroll"><table><thead><tr><th>Policy</th><th>Cap</th><th>Speed</th><th>Accepted</th><th>Worker s</th><th>Tokens</th><th>Frontier</th></tr></thead><tbody id="all-points"></tbody></table></div>
   </details>
   <p class="footnote" id="inference"></p>
+</section>
+<section id="repeat" hidden aria-labelledby="repeat-heading">
+  <div class="lead">
+    <div><h1 id="repeat-heading">Would the win repeat?</h1>
+      <p>Hold each search fixed. Rerun the final timing checks 2,048 times on the same simulated tasks.</p>
+    </div>
+  </div>
+  <div class="switches">
+    <label>When two methods offer identical code
+      <select id="clock-mode"><option value="shared">Use the same timing block</option><option value="separate">Measure each separately</option></select>
+    </label>
+    <label>Reference at the same trial cap
+      <select id="repeat-ref"><option value="reselected">Select the fastest each time</option><option value="fixed">Keep the original fastest agent</option></select>
+    </label>
+    <button id="next-win" type="button">Inspect next original win</button>
+  </div>
+  <div class="main-grid">
+    <article class="panel">
+      <h2>All four targets with an available archive</h2>
+      <p id="repeat-overall" aria-live="polite"></p>
+      <p class="key-text"><b>●</b> Original win &nbsp; · &nbsp; <span id="cutoff"></span> Select a row to inspect it.</p>
+      <div class="frequency-head" aria-hidden="true"><span>Simulation</span><span><b>0</b><b>50%</b><b>100%</b></span><span>Pass rate</span></div>
+      <div id="frequency" role="group" aria-label="Joint pass rate by simulation"></div>
+    </article>
+    <aside class="panel repeat-result" aria-live="polite">
+      <h2 id="repeat-label"></h2>
+      <p id="repeat-detail"></p>
+      <div class="verdict"><strong id="repeat-count"></strong><p id="repeat-lower"></p></div>
+      <table><thead><tr><th>Condition</th><th>Passes</th><th>Rate</th></tr></thead><tbody id="repeat-kpis"></tbody></table>
+      <h3>What changed?</h3>
+      <p id="repeat-identity"></p><p id="repeat-reference"></p>
+      <p id="repeat-interval"></p>
+      <h3>Can launch time change the budget?</h3>
+      <p id="repeat-budget"></p>
+      <button id="inspect-pair" type="button">See the original matched pair</button>
+    </aside>
+  </div>
+  <p class="footnote">The programs, submitted tasks and compilation charges stay fixed. Each repeat replaces both confirmation blocks and the separate scoring block, including for previously rejected proposals. Bounds account for all 92 comparisons. They describe Monte Carlo uncertainty on known simulations. A physical GPU would need its own measurements.</p>
 </section>
 <section id="payback" hidden aria-labelledby="payback-heading">
   <div class="lead"><div><h1 id="payback-heading">When does the graph pay back?</h1><p id="graph-label"></p></div></div>
@@ -87,7 +133,13 @@
     <p>Nominal simulated times before the optional graph-level compiler improvement.</p>
     <div class="scroll"><table><thead><tr><th>Stage</th><th>Chosen schedule</th><th>Before (µs)</th><th>After (µs)</th></tr></thead><tbody id="steps"></tbody></table></div>
   </article>
-  <p class="footnote" id="host"></p>
+  <article class="panel block">
+    <h2>Measured CPU runs</h2>
+    <p id="host"></p>
+    <div class="scroll"><table><thead><tr><th>Checkout</th><th>Fastest reference</th><th>Reference (ms)</th><th>Generated (ms)</th><th>Speed ratio</th><th>95% interval</th><th>Faster rounds</th></tr></thead>
+    <tbody id="host-runs"></tbody></table></div>
+    <p class="footnote">Each checkout ran the same graph in two optimized builds. Times are medians across 82 rounds. Ratios above one favor the generated path. Intervals resample five consecutive rounds within each build, selecting the fastest reference again each time. Host load varied across runs.</p>
+  </article>
 </section>
 <section id="transfer" hidden aria-labelledby="transfer-heading">
   <div class="lead"><div><h1 id="transfer-heading">The skipped convolution</h1><p>W7800 archive replay · A stop decision made entirely from another operator</p></div></div>
@@ -118,4 +170,5 @@
 <script type="application/json" id="record"><!--DATA--></script>
 <script><!--logic.js--></script>
 <script><!--screen.js--></script>
+<script><!--rechecks.js--></script>
 </body></html>

@@ -272,6 +272,107 @@ def duration_prices(data):
     yield r"\bottomrule\end{tabular*}\endgroup"
 
 
+def repeat_chart(rows):
+    """Show all four timing comparisons for each of the original joint passes."""
+    if len(rows) != 92:
+        raise ValueError("incomplete recheck report")
+    draws = {}
+    wins = {}
+    for row in rows:
+        profile = row["profile"]
+        seed = row["seed"]
+        order = draws.setdefault(profile, [])
+        if seed not in order:
+            order.append(seed)
+        if row["was_passed"] != "True":
+            continue
+        label = profile + r" \#" + str(order.index(seed) + 1)
+        group = wins.setdefault(label, {})
+        key = (row["clocks"], row["reference"])
+        if key in group or int(row["repeats"]) != 2048:
+            raise ValueError("unexpected timing block")
+        group[key] = int(row["joint"])
+    if len(wins) != 3 or any(len(v) != 4 for v in wins.values()):
+        raise ValueError("different original pass count")
+    yield picture(440, 131)
+    yield text(0, 124, r"\textbf{Simulation}")
+    yield text(90, 124, r"\textbf{Timing}")
+    for x, title in ((136, "Original reference"), (293, "Fastest on repeat")):
+        yield text(x, 124, r"\textbf{" + title + "}")
+        for pos in (0, 50, 100):
+            start = x + 1.13 * pos
+            yield text(start, 7, rf"{pos}\%", "c", "cool")
+            yield rule(start, 15, 0.45, 99)
+    for i, (label, group) in enumerate(wins.items()):
+        y = 99 - 33 * i
+        yield text(0, y, label)
+        for mode, color, adj in (("shared", "petrol", 6), ("separate", "rust", -6)):
+            yield text(90, y + adj, mode.capitalize(), "l", color)
+            for x, run in ((136, "fixed"), (293, "reselected")):
+                value = group[mode, run]
+                if not 0 <= value <= 2048:
+                    raise ValueError("rechecks outside sample")
+                if value:
+                    yield rule(x, y + adj - 3, 113 * value / 2048, 6, color)
+                yield text(x + 144, y + adj, f"{value:,}", "r")
+    yield finish()
+
+
+def repeat_counts(study):
+    yield r"\begingroup\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}\toprule"
+    yield r"Timing & Reference & Mean & Middle 95\% & Retained & Same plan & Changed \\"
+    yield r"\midrule"
+    for i, measure in enumerate(("shared", "separate")):
+        if i:
+            yield r"\addlinespace[3pt]"
+        for selection in ("fixed", "reselected"):
+            view = study["by_condition"][measure + "_" + selection]
+            equal = view["identical_on_pass"]
+            joint = view["joint"]
+            same = rf"{100 * equal / joint:.1f}\%" if joint else "---"
+            change = view["changed_reference"]
+            cells = [
+                measure.capitalize(),
+                "Original" if selection == "fixed" else "Reselected",
+                f"{view['mean_joint']:.2f}",
+                rf"\([{view['low']:g}, {view['high']:g}]\)",
+                f"{view['from_original_passes']:.2f}",
+                same,
+                "---" if selection == "fixed" else rf"{100 * change:.1f}\%",
+            ]
+            yield " & ".join(cells) + END
+    yield r"\bottomrule\end{tabular*}\endgroup"
+
+
+def host_comparison(history):
+    """Paired summaries for the same application and code in three clean builds."""
+    refs = {"accelerate": "Accelerate", "compiled": "Compiled", "fused": "Fused"}
+    if history["optimized_builds"] != 6 or history["gpu_action"] != "keep":
+        raise ValueError("incomplete host replication")
+    yield r"\begingroup\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}\toprule"
+    yield r"Revision & Fastest & Ref.\ (ms) & Gen.\ (ms) & Ratio & 95\% interval & Gains \\"
+    yield r"\midrule"
+    for run in history["series"]:
+        if run["rounds"] != 82 or run["resamples"] != 2000:
+            raise ValueError("missing host measurements")
+        lo, hi = run["block5_interval"]
+        yield (
+            " & ".join(
+                [
+                    r"\texttt{" + run["graph_revision"][:7] + "}",
+                    refs[run["graph_reference"]],
+                    f"{run['incumbent_us'] / 1000:.2f}",
+                    f"{run['generated_us'] / 1000:.2f}",
+                    f"{run['ratio']:.3f}",
+                    rf"\([{lo:.3f}, {hi:.3f}]\)",
+                    str(run["positive_resamples"]),
+                ]
+            )
+            + END
+        )
+    yield r"\bottomrule\end{tabular*}\endgroup"
+
+
 def main(folder):
     folder.mkdir(exist_ok=True, parents=True)
     root = ROOT / "results"
@@ -293,6 +394,13 @@ def main(folder):
         or newer["prediction"]["missing"]
     ):
         raise ValueError("unconfirmed operator study")
+    repeats = json.loads((root / "stability/summary.json").read_bytes())
+    with (root / "stability/comparisons.csv").open(newline="") as stream:
+        comparisons = list(csv.DictReader(stream))
+    write(folder / "repeat-chart.tex", repeat_chart(comparisons))
+    write(folder / "repeat-counts.tex", repeat_counts(repeats))
+    history = json.loads((root / "diagnostics/host-series.json").read_bytes())
+    write(folder / "host.tex", host_comparison(history))
     write(folder / "operators.tex", out_of_family(newer))
     audit = json.loads((root / "precision/calibration.json").read_bytes())
     write(folder / "precision.tex", sensitivity(audit))

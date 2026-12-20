@@ -20,7 +20,7 @@ python3 scripts/clean_check.py
 The first command proposes a probe at `b128w4s` and keeps the incumbent. The next two simulate a search and write a standalone CUDA candidate. The last checks a transferred program and recomputes the application bills from archived measurements. Add `--full` to interpret the paired register-tile assembly too. To check the whole release offline, run `python3 scripts/artifact.py --out scratch/verification.json` with a fresh report filename.
 
 - **One task.** Use [the runtime guide](docs/runtime.md) for measured feedback and the optional callable interface. The default CUDA ranking prior is simulated. A measured prior can be supplied separately.
-- **A batch.** Run `python3 scripts/batch.py --request examples/batch-one.json --out scratch/batch` to [choose the next task and program](docs/batch.md) from a recorded observation.
+- **A batch.** Run `python3 scripts/batch.py --request examples/batch-one.json --out scratch/batch` to [choose the next task and program](docs/batch.md) from a recorded observation. For a hard spending limit, run [the budget check](docs/budget.md) before issuing a program. Missing worker or token prices withhold the proposal.
 - **Archived GPU data.** With NumPy, `python3 scripts/portable_plan.py --request examples/portability.json --out scratch/proposals.json` converts six actual calibration readings into [the next 18 configuration measurements](docs/portable-plan.md). These are CLBlast settings, separate from the CUDA generator.
 
 ## Did calibration pay for itself?
@@ -50,9 +50,13 @@ At **equal trial caps**, the selected transfer policies met all four thresholds 
 
 These are retrospective comparisons of three successive policies. On 15 draws the selected cap was eight attempts per task and on eight it was sixteen. Giving every competitor 16 attempts produced seven joint point passes, including four at unequal caps. Letting each competitor choose its fastest checkpoint produced [five](results/diagnostics/checkpoints.json). Each test keeps the reference's speed, admissions, modeled worker time and tokens together. The study uses a bounded schedule language and cannot rank unrestricted coding agents on real hardware.
 
-[All equal-cap controls](results/diagnostics/matched-all.csv) · [Comparator selection and uncertainty](results/diagnostics/checkpoints.csv)
+**Would those three wins repeat?** We [froze a new timing check](stability/design.md) on the 953 original submissions, including 392 that had failed. Each received 2,048 simulated confirmations. With identical submissions timed separately and the fastest agent selected again, the mean was **2.33 passes per 23 draws**. The original wins passed again 633, 1,946 and 704 times. None met the 1,977-pass requirement in all four comparisons. The strongest case reached 95.02% in this view, with an adjusted lower bound of 93.26%.
 
-The [simulation explorer](docs/explorer.html) shows every point, accepted program, fallback and first-use price. Compare the frozen reference with another agent, adjust reuse and application assumptions, or replay a premature stop.
+Allowing each final launch to take anywhere from half to twice its nominal time left [all 16 original worker-budget misses](results/diagnostics/worker-bounds.csv) unchanged. Fourteen still missed against every eligible agent. All 23 cold starts missed every agent’s worker limit. These calculations hold discovery and compilation costs fixed.
+
+[All equal-cap controls](results/diagnostics/matched-all.csv) · [Comparator selection and uncertainty](results/diagnostics/checkpoints.csv) · [Reproduce the repeats](stability/README.md) · [All 92 comparisons](results/stability/comparisons.csv)
+
+The [simulation explorer](docs/explorer.html) shows every point, accepted program, fallback and first-use price. Start with the fastest agent at the same trial cap. Switch to the original development reference, inspect the effect of remeasuring the same code, change archive reuse and application assumptions, or replay a premature stop.
 
 | Original H100 simulation | Trial cap | Suite speed | Admissions | Modeled worker time | Model tokens |
 |---|---:|---:|---:|---:|---:|
@@ -73,8 +77,9 @@ All tasks contribute to geometric mean speed against the faster simulated vendor
 |---|---|
 | [Fresh model execution](traces/inference-check) | A second empty-cache CPU run reproduced all 88 choices and eight search paths on the original W6600 and H100 scenarios. It used [12,358 additional tokens](results/replication-costs.json) and 7,802.87 summed wall-seconds. |
 | [Generated catalog](examples/catalog) and [checkpoint checks](traces/rebuilds) | Thirty distinct emitted CUDA files cover the simulated selections. Host sanitizers, device-front-end compilation and functional PTX interpretation check execution semantics. |
+| [Finalist rebuilds](traces/stability/builds) and [timing replay](results/stability/readback.json) | The two trial caps passed 3,640 host and adapted device-IR checks and 348 interpreted PTX cases. A second reader regenerates 201,029,632 simulated timing triplets. |
 | [New register tiles](tiles/README.md) | Five blocking choices transferred from measured source GEMM settings to fresh CUDA matrix and distance kernels. In 14 paired PTX cases the tiles read 55.6% fewer operand words. Four cases executed more instructions. |
-| [Clean-checkout replication](traces/clean-rebuild) | The four-stage CPU graph took 5.00 ms versus 2.43 ms for its fastest incumbent. Its simulated counterpart would require 347,142,299 calls to recover the warm search cost. |
+| [Three clean checkouts](results/diagnostics/host-series.json) | All six timed CPU graph builds missed the speed gate. Across 246 rounds, the three speed ratios were 0.347×, 0.487× and 0.470×. There was no measured host payback. The separate simulation needs 347,142,299 calls to recover the warm search cost. |
 | [Digit classification](examples/digits/README.md) | The clean run checked 9,804,400 distances across 400 host calls. The transferred path lost to Accelerate. Neither host application had finite payback. |
 | [Historical HIP measurements](docs/forecasts.md) | An early stop on the W7800 missed a 1.181× convolution setting. Six probes slightly worsened familiar-operator prediction on the separate RTX 2080 Ti test. |
 | [KERNELDARWIN audit](docs/audit.md) | The upstream checks and 24 CPU traces informed the evaluator. No historical acceptance flag authorizes deployment. |

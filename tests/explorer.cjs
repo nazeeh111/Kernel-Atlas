@@ -58,3 +58,61 @@ test("the portable HTML contains every task and no external runtime dependency",
   assert.equal(json.evidence.replay.trials[4].i,51);
   assert.equal(json.evidence.replay.continuation.offered,51);
 });
+
+test("all operating points select a single matched benchmark and charge its own time",()=>{
+  const file=process.env.ATLAS_HTML||path.join(project,"docs/explorer.html");
+  const json=JSON.parse(fs.readFileSync(file,"utf8").match(/<script type="application\/json" id="record">(.+)<\/script>/)[1]);
+  const raw=fs.readFileSync(path.join(project,"results/diagnostics/checkpoints.csv"),"utf8").trimEnd().split("\n");
+  const ids=raw.shift().split(",");
+  const matches=raw.map(line=>Object.fromEntries(line.split(",").map((v,i)=>[ids[i],v])))
+    .filter(r=>r.pool==="agents_matched");
+  let warm=0,cold=0;
+  for (const s of json.studies) {
+    const selection=s.points.find(p=>p.id===s.primary);
+    const row=matches.find(r=>r.profile===s.label.split(" · ")[0]&&r.seed===String(s.seed));
+    const rival=math.fastestAt(s.points,selection.cap);
+    assert.equal(rival.id,row.reference);
+    assert.equal(rival.cap,selection.cap);
+    assert.equal(rival.tokens,Number(row.reference_tokens));
+    assert.equal(rival.worker,Number(row.reference_worker_s));
+    assert.equal(math.workerUses(selection,rival),row.half_time_uses?Number(row.half_time_uses):null);
+    assert.equal(math.fastestAt(s.points,16).id,s.fastest);
+    warm+=Object.values(math.limits(selection,rival,0)).every(Boolean);
+    cold+=Object.values(math.limits(selection,rival,1)).every(Boolean);
+    for (const cap of [4,8,16]){
+      const first=math.fastestAt(s.points,cap);
+      assert.notEqual(first.id,math.fastestAt(s.points,cap,first.id).id);
+    }
+  }
+  if(json.studies.length===23)assert.deepEqual([warm,cold],[3,0]);
+  assert.throws(()=>math.fastestAt([],16));
+  assert.throws(()=>math.workerUses(a,a));
+  assert.equal(math.workerUses(a,b),13);
+});
+
+test("each timing view retains the study cap, four targets and original policy",()=>{
+  const file=process.env.ATLAS_HTML||path.join(project,"docs/explorer.html");
+  const json=JSON.parse(fs.readFileSync(file,"utf8").match(/<script type="application\/json" id="record">(.+)<\/script>/)[1]);
+  const n=json.repeat.n;
+  assert.equal(n,2048);
+  for(const key of ["shared_fixed","shared_reselected","separate_fixed","separate_reselected"]){
+    let total=0;
+    for(const s of json.studies) {
+      const r=s.repeat[key],a=s.points.find(p=>p.id===s.primary);
+      const b=math.fastestAt(s.points,a.cap);
+      assert.equal(r.fixed,b.policy);
+      assert.equal(r.was_passed,Object.values(math.limits(a,b,0)).every(Boolean));
+      assert.ok(r.joint<=Math.min(r.speed,r.coverage,r.half_time,r.half_tokens));
+      assert.equal(r.at_least_95,r.lower>=.95);
+      assert.ok(r.cold<=r.joint);
+      assert.ok(r.identical_on_pass<=r.identical_choices && r.identical_on_pass<=r.joint);
+      assert.ok(r.speed_low<=r.speed_high);
+      if(key.endsWith("_fixed")){
+        assert.equal(r.changed_agent,0);
+        assert.ok(Number.isFinite(r.analytic_coverage));
+      }
+      total+=r.joint;
+    }
+    if(json.studies.length===23)assert.equal(total/n,json.repeat.views[key].mean_joint);
+  }
+});

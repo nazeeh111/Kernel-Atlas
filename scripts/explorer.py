@@ -79,19 +79,19 @@ def series(label, source, profile, folder, primary, wrapped=False, *, seed=None)
         for k in ("gpu_seconds", "tokens", "source_seconds", "attempts", "failed"):
             equivalent(check[k], p[k])
         records.append(
-            dict(
-                id=f"{key}-{cap}",
-                policy=key,
-                cap=cap,
-                speed=p["speed"],
-                accepted=p["accepted"],
-                worker=p["gpu_seconds"],
-                tokens=p["tokens"],
-                setup=p["source_seconds"],
-                attempts=p["attempts"],
-                failed=p["failed"],
-                ready=check["marginal_first_seconds"],
-                rows=[
+            {
+                "id": f"{key}-{cap}",
+                "policy": key,
+                "cap": cap,
+                "speed": p["speed"],
+                "accepted": p["accepted"],
+                "worker": p["gpu_seconds"],
+                "tokens": p["tokens"],
+                "setup": p["source_seconds"],
+                "attempts": p["attempts"],
+                "failed": p["failed"],
+                "ready": check["marginal_first_seconds"],
+                "rows": [
                     [
                         r[k]
                         for k in (
@@ -106,24 +106,25 @@ def series(label, source, profile, folder, primary, wrapped=False, *, seed=None)
                     ]
                     for r in rows
                 ],
-            )
+            }
         )
     if len({r["id"] for r in records}) != len(records) or len(records) != 3 * len(runs):
         raise ValueError("incomplete frontier")
     choices = [
         r
         for r in records
-        if r["cap"] == 16 and r["policy"] in ("evolution", "minimal", "portfolio", "oe_database")
+        if r["cap"] == 16
+        and r["policy"] in ("evolution", "minimal", "portfolio", "oe_database")
     ]
     fastest = max(choices, key=lambda r: (r["speed"], r["accepted"], -r["worker"]))
-    return dict(
-        label=label,
-        primary=primary,
-        points=records,
-        app=profile["application"],
-        seed=seed,
-        fastest=fastest["id"],
-    )
+    return {
+        "label": label,
+        "primary": primary,
+        "points": records,
+        "app": profile["application"],
+        "seed": seed,
+        "fastest": fastest["id"],
+    }
 
 
 def repetitions():
@@ -138,7 +139,7 @@ def repetitions():
     groups = {seed: [] for seed in seeds}
     with (folder / "points.csv").open(newline="") as stream:
         for record in csv.DictReader(stream):
-            row = dict(policy=record["policy"])
+            row = {"policy": record["policy"]}
             for k in ("checkpoint", "accepted", "tokens", "attempts", "failed"):
                 row[k] = int(record[k])
             for k in ("speed", "coverage", "gpu_seconds", "source_seconds"):
@@ -155,7 +156,7 @@ def repetitions():
         yield series(
             f"H100 · repeat {index}",
             groups[seed],
-            dict(application=app),
+            {"application": app},
             folder,
             "atlas-8",
             seed=seed,
@@ -166,7 +167,10 @@ def study_forecasts(simulation, archive):
     base = read(ROOT / "results/replication/report.json")
     audit = read(ROOT / "results/replication/readback.json")
     equivalent(audit["criterion"], base["criterion_met"])
-    data = {"H100 simulation": simulation["forecast"], "W7800 replay": archive["forecast"]}
+    data = {
+        "H100 simulation": simulation["forecast"],
+        "W7800 replay": archive["forecast"],
+    }
     for condition in ("familiar", "withheld"):
         sample = {
             x["method"]: x
@@ -179,12 +183,12 @@ def study_forecasts(simulation, archive):
             if q["condition"] == condition and q["control"] == "specs"
         )
         equivalent(sample["greedy"]["mae"] - sample["specs"]["mae"], comp["estimate"])
-        data["2080 Ti · " + condition] = dict(
-            source=sample["source"],
-            specs=sample["specs"],
-            probes=sample["greedy"],
-            probes_minus_specs=dict(delta=comp["estimate"], ci=comp["interval"]),
-        )
+        data["2080 Ti · " + condition] = {
+            "source": sample["source"],
+            "specs": sample["specs"],
+            "probes": sample["greedy"],
+            "probes_minus_specs": {"delta": comp["estimate"], "ci": comp["interval"]},
+        }
     return data
 
 
@@ -214,12 +218,19 @@ def pack(core=False):
     panel = read(ROOT / "results/test/archive.json")
     raw = load_panel(ROOT / "traces/replay/W7800.json.gz")
     conv = raw["episodes"]["convolution"]
-    short, full = [next(r for r in conv["runs"] if r["mode"] == m) for m in ("atlas", "atlas_full")]
-    apps = read(ROOT / "traces/application/payback.json")
+    short, full = [
+        next(r for r in conv["runs"] if r["mode"] == m) for m in ("atlas", "atlas_full")
+    ]
+    host = read(ROOT / "results/diagnostics/host-series.json")
+    if host["gpu_action"] != "keep" or len(host["series"]) != 3:
+        raise ValueError("missing host comparison")
     records = [
         series(
             "H100 · primary",
-            [*primary["all_points"], *read(ROOT / "results/supplement/points.json")["points"]],
+            [
+                *primary["all_points"],
+                *read(ROOT / "results/supplement/points.json")["points"],
+            ],
             primary,
             ROOT / "traces/test",
             "atlas-8",
@@ -244,33 +255,184 @@ def pack(core=False):
             )
         records.extend(terminal())
         records.extend(repetitions())
-    return dict(
-        policies=DISPLAY,
-        families=FAMILY,
-        studies=records,
-        evidence=dict(
-            cpu=apps["pooled"],
-            forecast=study_forecasts(primary, panel),
-            replay=dict(
-                policy=short["results"][1],
-                continuation=full["results"][1],
-                trials=full["trials"][:10],
-                reference_ms=conv["incumbent_score_ms"],
-            ),
-            paired=primary["paired"],
-        ),
-    )
+    return {
+        "policies": DISPLAY,
+        "families": FAMILY,
+        "studies": records,
+        "evidence": {
+            "host_series": host,
+            "forecast": study_forecasts(primary, panel),
+            "replay": {
+                "policy": short["results"][1],
+                "continuation": full["results"][1],
+                "trials": full["trials"][:10],
+                "reference_ms": conv["incumbent_score_ms"],
+            },
+            "paired": primary["paired"],
+        },
+    }
+
+
+def attach_repeats(payload, folder):
+    """Join by profile, seed, cap and method, never by display position."""
+    study = read(folder / "summary.json")
+    cross = read(folder / "readback.json")
+    if (
+        study["lock"] != cross["lock"]
+        or study["per_offer"] != 2048
+        or cross["regenerated_triplets"] != 953 * 2048 * 103
+        or study["gpu_action"] != "keep"
+    ):
+        raise ValueError("repeat verification missing")
+    with (folder / "comparisons.csv").open(newline="") as f:
+        rows = list(csv.DictReader(f))
+    required = {
+        m + "_" + k for m in ("shared", "separate") for k in ("fixed", "reselected")
+    }
+    if len(rows) != 92 or set(study["by_condition"]) != required:
+        raise ValueError("incomplete repeat audit")
+    seen = set()
+    for record in payload["studies"]:
+        profile = record["label"].split(" · ")[0]
+        a = next(q for q in record["points"] if q["id"] == record["primary"])
+        selected = [
+            q
+            for q in record["points"]
+            if q["policy"] in ("evolution", "minimal", "portfolio", "oe_database")
+            and q["cap"] == a["cap"]
+        ]
+        b = max(selected, key=lambda x: (x["speed"], x["accepted"], -x["worker"]))
+        passed = (
+            a["speed"] >= b["speed"]
+            and a["accepted"] >= b["accepted"]
+            and 2 * a["worker"] <= b["worker"]
+            and 2 * a["tokens"] <= b["tokens"]
+        )
+        entries = {}
+        for row in rows:
+            if (row["profile"], int(row["seed"])) != (profile, record["seed"]):
+                continue
+            key = row["clocks"] + "_" + row["reference"]
+            if (
+                int(row["cap"]) != a["cap"]
+                or row["choice"] != a["policy"]
+                or row["fixed"] != b["policy"]
+                or row["was_passed"] != str(passed)
+                or int(row["repeats"]) != study["per_offer"]
+                or key in entries
+            ):
+                raise ValueError("wrong matched point")
+            item = {"fixed": b["policy"], "was_passed": passed}
+            for name in (
+                "joint",
+                "cold",
+                "speed",
+                "coverage",
+                "half_time",
+                "half_tokens",
+                "changed_agent",
+                "identical_choices",
+                "identical_on_pass",
+            ):
+                item[name] = int(row[name])
+                if not 0 <= item[name] <= study["per_offer"]:
+                    raise ValueError("invalid counts")
+            for name in ("lower", "speed_low", "speed_high"):
+                item[name] = float(row[name])
+            item["at_least_95"] = item["joint"] >= cross["exact_pass_cutoff"]
+            item["analytic_coverage"] = (
+                float(row["analytic_coverage"]) if row["reference"] == "fixed" else None
+            )
+            if (
+                row["at_least_95"] != str(item["at_least_95"])
+                or item["cold"] > item["joint"]
+                or item["joint"]
+                > min(
+                    item[k] for k in ("speed", "coverage", "half_time", "half_tokens")
+                )
+            ):
+                raise ValueError("inconsistent outcomes")
+            entries[key] = item
+            seen.add((profile, record["seed"], key))
+        if set(entries) != required:
+            raise ValueError("missing timing comparison")
+        record["repeat"] = entries
+    if len(seen) != len(payload["studies"]) * 4:
+        raise ValueError("ambiguous scenario")
+    payload["repeat"] = {
+        "n": study["per_offer"],
+        "views": study["by_condition"],
+        "required": cross["exact_pass_cutoff"],
+    }
+
+
+def attach_limits(payload, path):
+    """Bind each post hoc timing range to a specific same-cap agent."""
+    with path.open(newline="") as stream:
+        records = list(csv.DictReader(stream))
+    if len(records) != 162:
+        raise ValueError("incomplete timing sensitivity")
+    for study in payload["studies"]:
+        profile = study["label"].split(" · ")[0]
+        a = next(q for q in study["points"] if q["id"] == study["primary"])
+        pool = {
+            p["policy"]: p
+            for p in study["points"]
+            if p["cap"] == a["cap"]
+            and p["policy"] in ("evolution", "minimal", "portfolio", "oe_database")
+        }
+        fixed = study["repeat"]["shared_fixed"]["fixed"]
+        bounds = {}
+        for row in records:
+            if (row["profile"], int(row["seed"]), row["archive"]) != (
+                profile,
+                study["seed"],
+                "warm",
+            ):
+                continue
+            agent = row["agent"]
+            if (
+                agent in bounds
+                or agent not in pool
+                or int(row["cap"]) != a["cap"]
+                or row["choice"] != a["policy"]
+                or row["original_fastest"] != str(agent == fixed)
+            ):
+                raise ValueError("time bounds on wrong reference")
+            lo, hi = (
+                int(row[edge + "_reference_minus_twice_policy_ns"]) / 2e9
+                for edge in ("min", "max")
+            )
+            if not lo <= pool[agent]["worker"] / 2 - a["worker"] <= hi:
+                raise ValueError("original timing outside sensitivity range")
+            bounds[agent] = (lo, hi)
+        if set(pool) != set(bounds):
+            raise ValueError("missing reference interval")
+        study["headroom_s"] = {
+            "fixed": bounds[fixed],
+            "reselected": [
+                min(v[0] for v in bounds.values()),
+                max(v[1] for v in bounds.values()),
+            ],
+        }
 
 
 def build(out, core=False):
     folder = ROOT / "explorer"
-    raw = json.dumps(pack(core), separators=(",", ":"), allow_nan=False).replace("<", r"\u003c")
+    payload = pack(core)
+    attach_repeats(payload, ROOT / "results/stability")
+    attach_limits(payload, ROOT / "results/diagnostics/worker-bounds.csv")
+    raw = json.dumps(payload, separators=(",", ":"), allow_nan=False).replace(
+        "<", r"\u003c"
+    )
     doc = (folder / "index.html").read_text()
-    for name in ("ui.css", "logic.js", "screen.js", "DATA"):
+    for name in ("ui.css", "logic.js", "screen.js", "rechecks.js", "DATA"):
         marker = "<!--" + name + "-->"
         if doc.count(marker) != 1:
             raise ValueError("invalid input " + name)
-        doc = doc.replace(marker, raw if name == "DATA" else (folder / name).read_text())
+        doc = doc.replace(
+            marker, raw if name == "DATA" else (folder / name).read_text()
+        )
     atomic(out, doc)
 
 

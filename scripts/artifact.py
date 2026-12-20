@@ -1,6 +1,7 @@
 """One offline readback of the release. No CUDA execution or model generation.
 
-Use --full to replay the prompted trajectories and register-tile PTX. The
+Use --full to replay the prompted trajectories and PTX. Add --regenerate
+for independent replay of all the conditional timing streams. The
 optional raw archives and PDF inspection are reported separately
 from this release's original experiments. Each stage leaves a checkpoint.
 """
@@ -21,7 +22,9 @@ from scripts import (
     clean_check,
     duration_cost,
     duration_readback,
+    explorer,
     forecast_audit,
+    host_series,
     matched,
     measurements,
     paper,
@@ -30,6 +33,7 @@ from scripts import (
     reinfer,
     robustness,
     unseen_audit,
+    worker_bounds,
 )
 
 PUBLIC = ROOT / "output"
@@ -69,7 +73,9 @@ def transfer(full):
     equivalent(bill, read(RESULTS / "diagnostics/clean.json"))
     if bill["verified_gpu_savings"] is not None or bill["gpu_action"] != "keep":
         raise ValueError("ineligible claim")
-    return bill
+    history = host_series.summarize()
+    equivalent(history, read(RESULTS / "diagnostics/host-series.json"))
+    return bill | {"host_series": history}
 
 
 def policies():
@@ -122,6 +128,49 @@ def model(full):
     return {"paths_replayed": full, "costs": bill}
 
 
+def confirmation(full, regenerate):
+    """Verify the frozen cohort and rebuild the repeatability estimates."""
+    from stability import summary, validate
+
+    directory = RESULTS / "stability"
+    traces = ROOT / "traces/stability"
+    check = validate.reader(traces, directory, regenerate=regenerate, assembly=full)
+    expected = read(directory / "readback.json")
+    if not regenerate:
+        expected["regenerated_triplets"] = None
+    if not full:
+        expected["ptx_cases_reexecuted"] = None
+    equivalent(check, expected)
+    report, rows, offers = summary.analyze(
+        traces / "panels", traces / "builds", check["lock"]
+    )
+    equivalent(report, read(directory / "summary.json"))
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+        out = Path(tmp)
+        summary.write(out, report, rows, offers)
+        for name in ("comparisons.csv", "offers.csv"):
+            if (directory / name).read_bytes() != (out / name).read_bytes():
+                raise ValueError("changed repeat table " + name)
+        bounds = worker_bounds.write(out, lock=check["lock"])
+        equivalent(bounds, read(RESULTS / "diagnostics/worker-bounds.json"))
+        if (out / "worker-bounds.csv").read_bytes() != (
+            RESULTS / "diagnostics/worker-bounds.csv"
+        ).read_bytes():
+            raise ValueError("different worker margins")
+        explorer.build(out / "explorer.html")
+        if (out / "explorer.html").read_bytes() != (
+            ROOT / "docs/explorer.html"
+        ).read_bytes():
+            raise ValueError("different frontier explorer")
+        return {
+            "independent": check,
+            "repeatable": report["repeatable_original_passes"],
+            "meter": report["cost"],
+            "worker_bounds": bounds["scenarios"],
+            "html_sha256": file_hash(out / "explorer.html"),
+        }
+
+
 def document(pdf):
     archive = PUBLIC / "Kernel-Atlas-arXiv.tar.gz"
     compiled = PUBLIC / "pdf/Kernel-Atlas.pdf"
@@ -155,6 +204,7 @@ def run(args):
         "measurements": purchases,
         "frontier": policies,
         "inference": lambda: model(args.full),
+        "confirmation": lambda: confirmation(args.full, args.regenerate),
         "paper": lambda: document(args.pdf),
     }
     for label, action in stages.items():
@@ -174,7 +224,7 @@ def run(args):
             save(args.out, record)
     record["complete"] = True
     save(args.out, record)
-    print("Verified all six stages. GPU action keep. Allocation savings unverified.")
+    print("Verified all seven stages. GPU action keep. Allocation savings unverified.")
 
 
 if __name__ == "__main__":
@@ -190,5 +240,10 @@ if __name__ == "__main__":
     p.add_argument("--pdf", action="store_true", help="check fonts and URLs with pypdf")
     p.add_argument(
         "--full", action="store_true", help="also replay PTX and model paths"
+    )
+    p.add_argument(
+        "--regenerate",
+        action="store_true",
+        help="regenerate every conditional confirmation triplet using NumPy 2.3.5",
     )
     run(p.parse_args())

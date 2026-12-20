@@ -1,8 +1,14 @@
 "use strict";
 const record = JSON.parse(document.getElementById("record").textContent);
-const { billed, limits, frontier, breakEven, totals } = AtlasMath;
+const { billed, limits, frontier, breakEven, totals, fastestAt, workerUses } = AtlasMath;
 const get = id => document.getElementById(id);
-const fmt = (v, digits = 0) => Number(v).toLocaleString("en-US", { maximumFractionDigits: digits, minimumFractionDigits: digits });
+const formats = new Map();
+function fmt(v,digits=0){
+  if(!formats.has(digits)) formats.set(digits,new Intl.NumberFormat("en-US", {
+    maximumFractionDigits:digits, minimumFractionDigits:digits
+  }));
+  return formats.get(digits).format(Number(v));
+}
 const ratio = v => fmt(v, 5) + "×";
 const nameOf = p => record.policies[p.policy] + " · " + p.cap;
 const ink = "#142d3d", gray = "#586f7b", teal = "#006862", green = "#e2f2ef", rust = "#993d1d", grid = "#d5dfe2";
@@ -15,6 +21,7 @@ const line = (x1, y1, x2, y2, color = grid, dash = "", stroke = 1) =>
 const rect = (x, y, w, h, color) =>
   '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" fill="' + color + '"/>';
 let current = record.studies[0], visible = "frontier", selectedTask = 0;
+let referenceMode="matched", previousTable, tableUses;
 function point(id) { return current.points.find(p => p.id === id); }
 
 function chart(id, bottom = 48) {
@@ -84,6 +91,17 @@ function renderFrontier() {
     };
     el.onpointerenter=show;
     el.onpointerleave=()=>{tip.hidden=true};
+    el.setAttribute("tabindex",p===a?"0":"-1");
+    el.onfocus=show;
+    el.onblur=()=>{tip.hidden=true};
+    el.onkeydown=event=>{
+      if(!["ArrowLeft","ArrowRight","ArrowUp","ArrowDown","Enter"," "].includes(event.key)) return;
+      event.preventDefault();
+      const offset=({ArrowLeft:-1,ArrowRight:1,ArrowUp:-1,ArrowDown:1})[event.key]||0;
+      const dest=ordered[(ordered.indexOf(p)+offset+ordered.length)%ordered.length];
+      choose(dest.id);
+      root.querySelector('[data-point="'+dest.id+'"]').focus();
+    };
     el.onclick=()=>choose(p.id);
   });
   get("chart-info").textContent = front.size+" non-dominated points across speed, admissions and both costs. Shading marks the speed and "+(money?"time":"token")+" thresholds only. Select a point or use the policy menu.";
@@ -94,7 +112,19 @@ function verdict(id, ok, text) {
   el.parentElement.classList.toggle("miss",!ok);
 }
 function comparison() {
-  const a=point(get("pick").value), b=point(get("ref").value), uses=Number(get("uses").value);
+  const a=point(get("pick").value), uses=Number(get("uses").value);
+  if (referenceMode==="matched" || referenceMode==="fastest") {
+    get("ref").value=fastestAt(current.points,referenceMode==="matched"?a.cap:16,a.id).id;
+  } else if(referenceMode==="preset") {
+    get("ref").value="evolution-16";
+  }
+  const b=point(get("ref").value);
+  for (const id of ["matched","fastest","preset"]) get(id).setAttribute("aria-pressed",String(id===referenceMode));
+  get("preset").hidden=current.primary!=="atlas-8";
+  const selection=referenceMode==="manual"?"Manual comparison":referenceMode==="preset"?"Original study pair":
+    "Fastest other metered agent at "+b.cap;
+  get("comparison-basis").textContent=selection+" · "+(a.cap===b.cap?"Equal trial caps":"Unequal trial caps");
+  get("matched").textContent="Same cap · "+a.cap;
   const state=limits(a,b,uses);
   const metric = (name,pass,u,v) => '<tr><td><span aria-label="' + (pass?"Met":"Missed") +
     '" class="'+(pass?"good":"bad")+'">'+(pass?"✓":"×")+"</span>"+name+"</td><td class='"+
@@ -105,27 +135,48 @@ function comparison() {
     metric("Worker s",state.workers,fmt(billed(a,uses),1),fmt(billed(b,uses),1))+
     metric("Tokens",state.tokens,fmt(a.tokens),fmt(b.tokens));
   const passes=Object.values(state).filter(Boolean).length;
-  verdict("outcome",passes===4,passes+" of 4 point targets met");
-  get("interpret").textContent = b.tokens === 0
-    ? "Only zero tokens can match a zero-token allowance. A percentage saving is undefined."
-    : "Match speed and admissions. Use at most half of each resource at this reference point.";
-  const front=frontier(current.points,uses);
-  const rows = [...current.points].sort((a,b)=> b.speed-a.speed || b.accepted-a.accepted || billed(a,uses)-billed(b,uses));
-  get("table-label").textContent="All "+rows.length+" operating points · sorted by suite speed";
-  get("all-points").innerHTML=rows.map(p=>'<tr class="'+(p===a?"choice":"")+'"><td><button data-id="'+p.id+'">'+record.policies[p.policy]+"</button></td><td>"+p.cap+
-    "</td><td>"+ratio(p.speed)+"</td><td>"+p.accepted+"/24</td><td>"+fmt(billed(p,uses),2)+"</td><td>"+fmt(p.tokens)+
-    "</td><td>"+(front.has(p.id)?"Yes":"—")+"</td></tr>").join("");
-  Array.from(get("all-points").querySelectorAll("button")).forEach(el=>{el.onclick=()=>{choose(el.dataset.id);get("pick").focus()}});
-  get("selected-detail").textContent = nameOf(a)+" · "+a.attempts+" trials including probes · "+a.failed+" failures · "+fmt(a.ready,2)+" worker s to first result with archive. A dash keeps the incumbent at 1×.";
-  const repeats=record.studies.filter(s=>s.primary===current.primary);
-  const comparisons = repeats.map(s=>{
+  verdict("outcome",a!==b&&passes===4,a===b?"Choose two different points":passes+" of 4 point targets met");
+  const detail=[];
+  if (a===b) detail.push("The selection and reference are identical.");
+  else {
+    if(!state.speed) detail.push("Slower by "+fmt((1-a.speed/b.speed)*100,3)+"%.");
+    if(!state.coverage) detail.push("Short by "+(b.accepted-a.accepted)+" accepted task"+(b.accepted-a.accepted===1?"":"s")+".");
+    if(!state.workers) {
+      const gap=billed(a,uses)-billed(b,uses)/2;
+      detail.push("Worker bill exceeds half by "+(gap<.01?"less than 0.01":fmt(gap,2))+" s.");
+    }
+    if(!state.tokens) detail.push("Token bill exceeds half by "+fmt(a.tokens-b.tokens/2,1)+".");
+    if(!b.tokens) detail.push("A zero-token reference has no percentage token saving.");
+    if(a.setup>0 && b.setup===0) {
+      const k=workerUses(a,b);
+      if(k!==null) detail.push("Halving worker time including setup needs "+fmt(k)+" suite"+(k===1?"":"s")+".");
+    }
+    if(!detail.length) detail.push("One reference supplies all four thresholds.");
+  }
+  get("interpret").textContent=detail.join(" ");
+  if(previousTable!==current||tableUses!==uses){
+    const front=frontier(current.points,uses);
+    const rows = [...current.points].sort((a,b)=> b.speed-a.speed || b.accepted-a.accepted || billed(a,uses)-billed(b,uses));
+    get("table-label").textContent="All "+rows.length+" operating points · sorted by suite speed";
+    get("all-points").innerHTML=rows.map(p=>'<tr><td><button data-id="'+p.id+'">'+record.policies[p.policy]+"</button></td><td>"+p.cap+
+      "</td><td>"+ratio(p.speed)+"</td><td>"+p.accepted+"/24</td><td>"+fmt(billed(p,uses),2)+"</td><td>"+fmt(p.tokens)+
+      "</td><td>"+(front.has(p.id)?"Yes":"—")+"</td></tr>").join("");
+    Array.from(get("all-points").querySelectorAll("button")).forEach(el=>{el.onclick=()=>{choose(el.dataset.id);get("pick").focus()}});
+    previousTable=current;
+    tableUses=uses;
+  }
+  for(const el of Array.from(get("all-points").querySelectorAll("button"))){
+    el.parentElement.parentElement.classList.toggle("choice",el.dataset.id===a.id);
+  }
+  const initial=a.ready+(uses?a.setup/uses:0);
+  get("selected-detail").textContent = nameOf(a)+" · "+a.attempts+" trials including probes · "+a.failed+" failures · "+fmt(initial,2)+" modeled s to first result at this archive price. A dash keeps the incumbent at 1×.";
+  const matched=record.studies.filter(s=>{
     const first=s.points.find(p=>p.id===s.primary);
-    const controls=s.primary==="atlas-8"?["evolution"]:["evolution","minimal","portfolio","oe_database"];
-    return controls.every(m=>Object.values(limits(first,s.points.find(p=>p.id===m+"-16"),uses)).every(Boolean));
+    const control=fastestAt(s.points,first.cap);
+    return Object.values(limits(first,control,uses)).every(Boolean);
   });
-  const scope = current.primary==="atlas-8"?"vs. evolution":"vs. all four agents";
-  get("cohort").textContent = current.points.length+" points · 24 tasks · "+
-    (repeats.length>1?"Preset passed "+comparisons.filter(Boolean).length+"/"+repeats.length+" draws "+scope+" at this archive setting":"Initial simulation with independent checks");
+  get("cohort").textContent="Study selections at equal caps · "+matched.length+" of "+record.studies.length+
+    " draws met all four targets at this archive price.";
   const ci=record.evidence.paired.speed_ci;
   get("inference").textContent = current===record.studies[0]
     ? "The locked comparison uses Kernel Atlas at eight attempts and evolution at sixteen. Their paired 95% speed-ratio interval is "+fmt(ci[0],4)+"–"+fmt(ci[1],4)+". The minimal-prompt agent at sixteen scored slightly higher. Six points come from two later strategy adapters. Other comparisons are exploratory."
@@ -167,6 +218,7 @@ function cell([op,task,win,v,n,f,stop]){
     "</dd></dl><p>Search ended with "+text+".</p>";
 }
 function choose(id){
+  if(referenceMode==="preset"&&id!==current.primary)referenceMode="manual";
   get("pick").value=id;
   const p=point(id);
   selectedTask=Math.max(0,p.rows.findIndex(r=>r[2]!=="incumbent"));
@@ -179,10 +231,11 @@ function profile() {
     return inside?'<optgroup label="'+label+'">'+inside+"</optgroup>":"";
   }).join("");
   get("pick").innerHTML=get("ref").innerHTML=choices;
-  get("ref").value="evolution-16";
+  referenceMode="matched";
   get("uses").value="0";
   choose(current.primary);
   if (visible==="payback") payment();
+  if (visible==="repeat") rechecks();
 }
 function payment() {
   const a=point(current.primary),app=current.app;
@@ -201,9 +254,15 @@ function payment() {
   get("steps").innerHTML=app.steps.map(e=>tableRow([record.families[e.task.split("-")[0]],
     e.selected==="incumbent"?"Existing implementation":e.selected,fmt(e.before_us,4),fmt(e.after_us,4)])).join("")+
     tableRow(["Total","",fmt(app.before_us,4),fmt(app.after_us,4)]);
-  const cpu=record.evidence.cpu;
-  get("host").textContent="Separate H100-study CPU check. Across "+cpu.pairs+" rounds, host lane execution took "+
-    fmt(cpu.generated_us/1000,2)+" ms versus "+fmt(cpu.incumbent_us/1000,2)+" ms for the best CPU path. Only the simulation enters the curve.";
+  const cpu=record.evidence.host_series;
+  get("host").textContent=fmt(cpu.passing_builds)+" of "+fmt(cpu.optimized_builds)+
+    " builds cleared the speed threshold across three checkouts. The curve above uses simulated times only.";
+  const reference={accelerate:"Accelerate",compiled:"Compiled",fused:"Fused"};
+  get("host-runs").innerHTML=cpu.series.map(r=>tableRow([
+    r.graph_revision.slice(0,7),reference[r.graph_reference],fmt(r.incumbent_us/1000,2),
+    fmt(r.generated_us/1000,2),fmt(r.ratio,3)+"×",
+    r.block5_interval.map(t=>fmt(t,3)).join(" – "),r.positive_paired_rounds+" / "+r.rounds
+  ])).join("");
   const {w,h,left,right,base,top,draw}=chart("curve",52);
   if(w<120)return;
   const maxCalls=res.count?Math.ceil(Math.max(1,res.count/1e8*1.5))*1e8:1e9;
@@ -261,7 +320,7 @@ function show(view){
   Array.from(document.querySelectorAll("main section")).forEach(el=>el.hidden=el.id!==view);
   Array.from(document.querySelectorAll("nav button")).forEach(el=>el.setAttribute("aria-pressed",String(el.dataset.view===view)));
   document.querySelector(".profile").hidden=view==="transfer";
-  if(view==="frontier")comparison();else if(view==="payback")payment();else audit();
+  if(view==="frontier")comparison();else if(view==="payback")payment();else if(view==="repeat")rechecks();else audit();
 }
 record.studies.forEach(d=>d.points.forEach(p=>{
   const check=totals(p.rows);
@@ -270,9 +329,19 @@ record.studies.forEach(d=>d.points.forEach(p=>{
 get("profile").innerHTML=record.studies.map((s,i)=>'<option value="'+i+'">'+s.label+"</option>").join("");
 get("pay-uses").innerHTML=get("uses").innerHTML;
 Array.from(document.querySelectorAll("nav button")).forEach(el=>el.onclick=()=>show(el.dataset.view));
-get("pick").onchange=()=>choose(get("pick").value);
-get("fastest").onclick=()=>{get("ref").value=current.fastest;comparison()};
-get("ref").onchange=get("axis").onchange=get("uses").onchange=comparison;
+get("pick").onchange=()=>{
+  if(referenceMode==="preset") referenceMode="manual";
+  choose(get("pick").value);
+};
+for(const name of ["matched","fastest","preset"]){
+  get(name).onclick=()=>{
+    referenceMode=name;
+    if(name==="preset") choose(current.primary);
+    else comparison();
+  };
+}
+get("ref").onchange=()=>{referenceMode="manual";comparison()};
+get("axis").onchange=get("uses").onchange=comparison;
 get("reset").onclick=()=>{get("axis").value="worker";profile()};
 get("profile").onchange=profile;
 get("pay-uses").onchange=get("fusion").oninput=get("price").oninput=payment;
@@ -281,5 +350,5 @@ get("look").oninput=audit;
 get("stop").onclick=()=>{get("look").value="6";audit()};
 get("extend").onclick=()=>{get("look").value="16";audit()};
 profile();
-const observer=new ResizeObserver(()=>{if(visible==="frontier")renderFrontier();else if(visible==="payback")payment();else audit()});
+const observer=new ResizeObserver(()=>{if(visible==="frontier")renderFrontier();else if(visible==="payback")payment();else if(visible==="transfer")audit()});
 ["plot","curve","bars"].forEach(id=>observer.observe(get(id)));

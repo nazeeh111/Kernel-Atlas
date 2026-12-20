@@ -1,6 +1,6 @@
 {
-  "archive_sha256": "4d0cb61fa227776e117f0127af156fcf0c3ddf2f76425a13209c235e5205253c",
-  "distinct_external_links": 54,
+  "archive_sha256": "3aff53ea497514383e4f8c2d5ae0915f73139c5ab897f60d9b9909ee428241d5",
+  "distinct_external_links": 60,
   "fonts": [
     "LCIRCLE10",
     "LMMathExtension10-Regular",
@@ -15,6 +15,7 @@
     "LMMathSymbols8-Regular",
     "LMMathSymbols9-Regular",
     "LMMono10-Regular",
+    "LMMono9-Regular",
     "LMRoman10-Bold",
     "LMRoman10-Italic",
     "LMRoman10-Regular",
@@ -30,8 +31,8 @@
     "LMSans8-Regular",
     "MSBM10"
   ],
-  "pages": 28,
-  "references": 30,
-  "sha256": "aa87a02f6a67fb3f367719c59338aaa5e47630d2a98651702b44811ad18cdd46",
+  "pages": 31,
+  "references": 31,
+  "sha256": "8e5827d0c3681b58a6779b88df54dd7d3af99369d3e014c15f96f08e0605a671",
   "title": "When Do GPU Kernel Probes Pay Off?"
 }

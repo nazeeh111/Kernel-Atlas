@@ -45,7 +45,7 @@ class Submission(unittest.TestCase):
         self.assertEqual(check["pdf_sha256"], summary["sha256"])
         self.assertEqual(check["bundle_sha256"], summary["archive_sha256"])
         self.assertEqual(check["inspected_fonts_and_links"], inspect_pdf)
-        self.assertEqual(summary["references"], 30)
+        self.assertEqual(summary["references"], 31)
         self.assertIn("GPU Kernel Probes", summary["title"])
 
     def test_bundle_exact_contents(self):
@@ -66,7 +66,7 @@ class Submission(unittest.TestCase):
             )
             self.assertIn("main.tex", files)
             self.assertEqual(
-                len(re.findall(rb"\\bibitem\{", files["references.tex"])), 30
+                len(re.findall(rb"\\bibitem\{", files["references.tex"])), 31
             )
             with tarfile.open(one) as t:
                 self.assertTrue(all(m.isfile() and m.mode == 0o644 for m in t))
