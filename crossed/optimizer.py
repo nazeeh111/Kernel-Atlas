@@ -47,7 +47,7 @@ def descriptor(raw):
     return d
 
 
-def simulate(spec, seed):
+def scenario(spec, seed):
     if type(seed) is not int or not 0 <= seed < 2**63:
         raise ValueError("use a nonnegative integer scenario seed")
     d = descriptor(spec)
@@ -62,7 +62,11 @@ def simulate(spec, seed):
             sc = Scenario(d.name, seed, calibration)
         finally:
             del DEVICES[d.name]
-    return runs.budgeted(sc, runs.chosen())
+    return sc
+
+
+def simulate(spec, seed):
+    return runs.budgeted(scenario(spec, seed), runs.chosen())
 
 
 def material(run, spec, seed, lock):

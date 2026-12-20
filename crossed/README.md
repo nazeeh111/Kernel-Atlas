@@ -44,6 +44,20 @@ tail boundaries in each of two compilations, plus four interpreted PTX
 cases. An unselected task instead returns a keep decision without issuing
 any program. This proof is for function and source identity only.
 
+## Reprice an application
+
+```sh
+python3 -B -m crossed.economics --campaign scratch/campaign --calls 500000000
+python3 -B -m crossed.economics --campaign scratch/campaign --uses 10 \
+  --incumbent-reduction 3 --calls 1000000000 --out scratch/repriced.json
+```
+
+The second example charges one tenth of source construction and reduces
+the incumbent graph time by 3%. Neither policy is retuned. A positive
+`net_worker_seconds` means the fixed simulated path has recovered its
+up-front cost at that call count. This calculation uses modeled timings.
+An unavailable or slower replacement gives no finite payback.
+
 ## Trace inventory
 
 | Records | Contents |

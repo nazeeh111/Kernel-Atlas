@@ -10,7 +10,7 @@ python3 -B scripts/check_demo.py
 ```
 
 This regenerates the search, verifies the emitted sources and host
-receipts, and interprets four PTX cases again. It does not launch GPU code.
+receipts, interprets four PTX cases again and recalculates the application cost. It does not launch GPU code.
 The example uses a simulated H100, one of the open research profiles.
 Changing the device parameters produces a new scenario.
 
@@ -55,3 +55,26 @@ guarded runtime, comparison agents, held-out protocols and paper. The files
 under `protocols/`, `traces/` and the supporting code retained in this small
 archive are inputs required to verify the frozen search. Use the full
 repository for research commands outside this example.
+
+
+## When does the application repay the search?
+
+The archive includes a real four-stage CPU graph measurement. The optimizer
+and earlier search chose the same two generated programs for this graph. The
+generated path was slower on the CPU. The check recomputes the medians and
+reports no host payback. It also recomputes the separate simulation projection
+of 495,119,331 calls with the archive on hand.
+
+```sh
+python3 -B -m crossed.economics --campaign example --calls 500000000
+python3 -B -m crossed.economics --campaign example --uses 10 \
+  --incumbent-reduction 3 --calls 1000000000
+```
+
+The first command holds the archive price at zero. The second spreads archive
+construction over ten deployments and asks what happens if a better incumbent
+cuts its own application time by 3%. The program choices stay fixed. At that
+price there is no recurring saving, even with a billion calls. Both projections
+use simulated worker-seconds. Each run accepts an optional new `--out` JSON
+path. To repeat the CPU timings use `python3 -B scripts/application.py --out
+new-graph` with a C++17 compiler and host sanitizer support.

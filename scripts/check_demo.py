@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from atlas.checks import equivalent
 from atlas.core import ROOT, digest, read
-from crossed import optimizer, rebuild
+from crossed import economics, optimizer, rebuild
 from stability import rebuild as base
 
 
@@ -51,6 +51,27 @@ def verify(campaign, folder):
     return current
 
 
+def graph_check(campaign):
+    from scripts.application import summarize
+
+    record = read(ROOT / "traces/host-replication/graph.json")
+    if record["clean_checkout"] is not True:
+        raise ValueError("expected a clean host record")
+    actual = summarize(record)
+    projected = economics.reprice(campaign, read(campaign / "summary.json"))
+    equivalent(record["identity"]["projection"]["steps"], projected["graph"]["steps"])
+    for step in projected["graph"]["steps"]:
+        if step["selected"] == "incumbent":
+            continue
+        op = step["task"].split("-")[0]
+        name = op + "_" + step["selected"] + ".cu"
+        if (campaign / "kernels" / name).read_bytes() != (
+            ROOT / "examples" / (op + ".cu")
+        ).read_bytes():
+            raise ValueError("changed program in measured graph")
+    return actual["cpu_payback"], projected["projection"]
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--campaign", type=Path, default=ROOT / "example")
@@ -65,4 +86,7 @@ if __name__ == "__main__":
         sum(x["ptx_cases"] for x in proof["tests"]),
         "PTX cases",
     )
+    cpu, modeled = graph_check(args.campaign)
+    print("Measured host graph", cpu)
+    print("Simulated break-even calls", modeled["break_even_calls"])
     print("Physical decision is keep")

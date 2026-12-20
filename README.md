@@ -13,6 +13,7 @@ From the repository root, use Python 3.11 or newer. The following commands use o
 ```sh
 python3 -B -m crossed --out scratch/campaign
 python3 -B -m crossed --verify scratch/campaign
+python3 -B -m crossed.economics --campaign scratch/campaign --calls 500000000
 python3 -B -m crossed.payback
 ```
 

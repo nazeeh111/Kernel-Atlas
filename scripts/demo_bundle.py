@@ -12,6 +12,7 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from atlas.archive import load_panel
 from atlas.core import ROOT, read
 from scripts import check_demo
 from scripts.release_check import BAD, EXCLUDE
@@ -26,6 +27,14 @@ SOURCES = (
     "scripts/import_panel.py",
     "scripts/recount.py",
     "scripts/check_demo.py",
+    "scripts/application.py",
+    "scripts/transfer.py",
+    "examples/application.cpp",
+    "examples/bias_relu.cu",
+    "examples/silu_gate.cu",
+    "traces/host-replication/graph.json",
+    "traces/test/atlas.json.gz",
+    "crossed/economics.py",
     "crossed/__init__.py",
     "crossed/__main__.py",
     "crossed/optimizer.py",
@@ -47,6 +56,12 @@ def files():
     for name in SOURCES[:4]:
         obj = read(ROOT / name)
         names.update(obj.get("design", obj.get("study", obj))["files"])
+    primary = load_panel(ROOT / "traces/test/atlas.json.gz")
+    for family in primary["families"]:
+        for q in family["requests"]:
+            if not re.fullmatch("[0-9a-f]{64}", q["key"]):
+                raise ValueError("invalid recorded query")
+            names.add("traces/test/receipts/" + q["key"] + ".json")
     return {name: ROOT / name for name in names}
 
 
@@ -54,6 +69,7 @@ def write(campaign, proof, output):
     if output.exists():
         raise FileExistsError("choose a fresh output filename")
     checked = check_demo.verify(campaign, proof)
+    check_demo.graph_check(campaign)
     if checked["task"] != "bias_relu-512x1024x1-s1":
         raise ValueError("the example guide describes the registered transfer")
     selected = files()
