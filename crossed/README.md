@@ -58,6 +58,8 @@ the incumbent graph time by 3%. Neither policy is retuned. A positive
 up-front cost at that call count. This calculation uses modeled timings.
 An unavailable or slower replacement gives no finite payback.
 
+For a single-task threshold, pass `--task` with an ID from the final checkpoint. The [four-shape example](../docs/demo.md#follow-one-schedule-across-four-shapes) reports the ratio of score medians, conditional variation and the distinct cost of the graph. This calculator reads a standard campaign from `python3 -m crossed`. The [hard spending simulator](deadline.md) has its own interrupted-run format.
+
 ## Trace inventory
 
 | Records | Contents |

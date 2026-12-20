@@ -105,6 +105,66 @@ archive are inputs required to verify the frozen search. Use the full
 repository for research commands outside this example.
 
 
+## Follow one schedule across four shapes
+
+This example uses one previously published RTX 4090 simulation. It was
+chosen after reading the results to illustrate three different decisions.
+The suite comparison includes all 23 draws.
+
+```sh
+python3 -B -m crossed --device examples/ada-device.json --seed 1486247482 --out shapes
+python3 -B -m crossed.economics --campaign shapes --task axpby-377x1031x1-s2 --calls 423848301
+python3 -B -m crossed.economics --campaign shapes --task axpby-512x1024x1-s1
+python3 -B -m crossed.economics --campaign shapes --calls 146175302
+```
+
+Atlas first tested a weighted sum with 128 threads per block and four
+outputs per thread in striped order. That configuration passed on the
+largest shape. Atlas then tried it on three more shapes. All four
+shapes also received further trials.
+
+| Rows × columns | Input stride | Initial discovery ratio | Final choice | Final score |
+|---|---:|---:|---|---:|
+| 1,536 × 2,048 | 1 | 1.1222× | Initial probe, `b128w4s` | 1.1204× |
+| 512 × 1,024 | 1 | 1.0073× | Keep the incumbent | 1× |
+| 377 × 1,031 | 2 | 1.0620× | Reuse `b128w4s` | 1.0629× |
+| 191 × 513 | 1 | 0.7728× | Retune to `b128w1p` | 1.0903× |
+
+The discovery ratio uses the smaller geometric mean of seven paired
+reference-to-candidate ratios. The final score uses the ratio of medians
+from 41 separate simulated triplets, after two independent gates.
+A fallback has no recurring saving.
+
+With `--task`, the chosen task must repay the entire suite search by
+itself. On the strided input it saves 0.632299 simulated microseconds per
+invocation, giving 423,848,301 calls with an existing archive. The central
+95% range is 370,367,814 to 481,992,316 calls. This range resamples the
+41 score triplets together 2,000 times, reselects the faster reference
+and holds the admission and up-front bill fixed. A nonpositive saving
+gives an infinite threshold.
+
+Without `--task`, the four-stage graph uses 512 by 1,024 tensors.
+It keeps the weighted sum there and saves time on the SiLU gate.
+Its separate threshold is 146,175,302 calls. These are alternative
+ways to charge the same search. A workload running both would need
+an explicit invocation mix.
+
+To exercise the reused schedule on actual arrays with a C++17 compiler
+and sanitizers, use the following command. The inputs contain 388,687
+logical values each. The host runner inserts stride padding and checks
+every result against FP64.
+
+```sh
+python3 -B -m crossed.arrays --campaign shapes --task axpby-377x1031x1-s2 --out reused.f32
+```
+
+To repeat the independent compiler and interpreter checks, set `LLC` to
+an LLVM compiler with NVPTX support and run the following command.
+
+```sh
+python3 -B -m crossed --verify shapes --task axpby-377x1031x1-s2 --proof reuse-check --llc "$LLC"
+```
+
 ## When does the application repay the search?
 
 The archive includes a real four-stage CPU graph measurement. The optimizer

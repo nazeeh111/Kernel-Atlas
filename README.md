@@ -43,6 +43,10 @@ To [run the emitted lane code on host arrays](docs/demo.md#run-on-your-own-array
 
 For [one independent build check](crossed/README.md#check-one-candidate), provide LLVM with NVPTX support. For a real device, use the [guarded callable](docs/runtime.md) or the [batch measurement interface](docs/batch.md). An offline score can never replace the callable.
 
+### See a transfer, a retune and a fallback
+
+In the [four-shape example](docs/demo.md#follow-one-schedule-across-four-shapes), Atlas carries a weighted-sum schedule to a strided input, changes it for a smaller input and keeps the incumbent on a third. Use `python3 -B -m crossed.economics --campaign shapes --task axpby-377x1031x1-s2` after creating the example campaign. The kernel-only calculation requires that one task repay the full search. Without `--task`, the command prices the separate four-stage application.
+
 ### Set a hard worker limit in simulation
 
 ```sh
