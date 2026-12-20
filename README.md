@@ -2,13 +2,33 @@
 
 Kernel Atlas chooses which GPU kernel settings to reuse, probe, retune or discard on an unfamiliar device. It combines a source performance model with a Gaussian process that learns from target measurements. It emits bounded FP32 CUDA programs. The [live optimizer](physical/runtime.py) returns the existing callable when it cannot verify the candidate.
 
-**Current decision — keep the existing GPU implementation.** No compatible development GPU or allocation meter was available. The physical speed, generated coverage and half-cost targets remain unverified.
+**Physical decision — keep the existing implementation.** The optimizer can run locally in simulation. The reported worker times are modeled, and the application measurements are from the host. This environment provided no compatible development GPU or allocation meter.
 
 [Paper](output/pdf/Kernel-Atlas.pdf) · [LaTeX source bundle](output/Kernel-Atlas-arXiv.tar.gz) · [Reproduction guide](docs/reproduction.md) · [Device inventory](physical/README.md) · [Kernel contract](kernels/README.md)
 
-## Try a decision
+## Run the fixed optimizer
 
-Run from the repository root with Python 3.11 or newer. These commands use only the standard library. No model, account or GPU is needed.
+From the repository root, use Python 3.11 or newer. The following commands use only the standard library. They require neither GPU access nor model weights.
+
+```sh
+python3 -B -m crossed --out scratch/campaign
+python3 -B -m crossed --verify scratch/campaign
+python3 -B -m crossed.payback
+```
+
+The [budgeted policy](crossed/README.md) chooses among 21 schedules across 24 tasks. It writes every purchased observation, three checkpoint bills, all fallbacks and standalone CUDA candidates. On the original H100 simulation the 16-trial checkpoint made 97 attempts, including five failures, and admitted seven replacements. The remaining 17 tasks kept their existing implementation. The modeled suite speed was **1.03213×** at 292.54 worker-seconds with the archive available and zero model tokens.
+
+To simulate a different descriptor, edit a copy of [this example](examples/ada-device.json). Bandwidth is in GB/s, single-precision throughput in TFLOP/s, and wave size in lanes. The following example reproduces an open RTX 4090 draw.
+
+```sh
+python3 -B -m crossed --device examples/ada-device.json --seed 1652843696 --out scratch/ada
+```
+
+For [one independent build check](crossed/README.md#check-one-candidate), provide LLVM with NVPTX support. For a real device, use the [guarded callable](docs/runtime.md) or the [batch measurement interface](docs/batch.md). An offline score can never replace the callable.
+
+## Inspect one task
+
+The original policy can also inspect or emit one schedule at a time.
 
 ```sh
 python3 -m atlas plan axpby 512 1024 --bandwidth 900 --fp32-tflops 31

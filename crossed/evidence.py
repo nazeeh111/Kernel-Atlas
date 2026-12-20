@@ -162,7 +162,10 @@ def audit_points(root):
         for r in previous.table(previous.POINTS)
         if r["archive"] == "available"
     }
+    from .comparison import same_decisions
+
     table = {}
+    raw = {}
     decisions = []
     applications = []
     for profile, seed in f.DRAWS:
@@ -192,6 +195,7 @@ def audit_points(root):
                             float(old[label]), point[field], "mismatch with parent " + label
                         )
                 table[key] = point
+                raw[key] = dict(point, **estimates[cap])
                 if cap == 16:
                     decisions.extend(
                         dict(profile=profile, seed=seed, policy=mode, **row)
@@ -205,6 +209,7 @@ def audit_points(root):
         print("Repriced", profile, seed, len(table), "points", flush=True)
     if historical or len(table) != 1173 or len(decisions) != 9384 or len(applications) != 115:
         raise ValueError("partial matrix")
+    same_decisions(table, raw)
     return table, decisions, applications
 
 

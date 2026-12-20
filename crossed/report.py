@@ -274,15 +274,34 @@ def reproduce(root, dest, *, full=False):
         root, points, report["uncertainty"]["draw"]
     )
     dest.mkdir(exist_ok=False, parents=True)
-    save(dest / "summary.json", dict(lock=root, **report))
     for name, records in files.items():
         table(dest / (name + ".csv"), records)
     save(dest / "application.json", apps)
     pack(dest / "decisions.json.gz", rows)
+    # Write the completion marker last. The reader verifies every file.
+    save(dest / "summary.json", dict(lock=root, **report))
     return report
 
 
+def complete_files(folder):
+    expected = {
+        "summary.json",
+        "decisions.json.gz",
+        "application.json",
+        "application.csv",
+        "groups.csv",
+        "points.csv",
+        "comparisons.csv",
+        "bridge.csv",
+        "stopping.csv",
+        "losses.csv",
+    }
+    if not folder.is_dir() or {p.name for p in folder.iterdir()} != expected:
+        raise ValueError("missing or surplus comparison outputs")
+
+
 def verify(folder=f.OUT, *, full=False):
+    complete_files(folder)
     root = f.check()
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         dest = Path(tmp) / "report"

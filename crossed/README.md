@@ -14,6 +14,36 @@ its forecast. The comparison charges the realized simulation cost. See
 [batch planning](../docs/batch.md) for a callable search with a measured prefix
 and [the live interface](../docs/runtime.md) for the physical fallback rules.
 
+## Check one candidate
+
+The [simulator](optimizer.py) accepts a hardware descriptor and integer seed.
+Use a new directory when changing either. The descriptor controls a latency
+model with simulated compiler failures. The candidates use CUDA even for
+a hypothetical description of another vendor. No hardware is opened by
+these commands.
+
+```sh
+python3 -B -m crossed --out scratch/campaign
+python3 -B -m crossed --verify scratch/campaign \
+  --task bias_relu-512x1024x1-s1 --llc "$LLC" --proof scratch/program-check
+```
+
+Set `LLC` to an LLVM compiler executable with NVPTX support. The second
+command also requires Clang with C++17, the CUDA front end and host address
+and undefined-behavior sanitizers. Omit all options following the campaign
+path to replay on a standard-library-only system. A replay reconstructs the
+whole search, charges the first result for shared work, compares all timing
+records and checks every emitted file. A changed file fails verification.
+
+The default campaign writes 72 decision rows in `decisions.csv`, the
+discovery and confirmation records in `trace.json.gz`, charges and action
+counts in `summary.json`, and sources under `kernels/`. The last checkpoint
+of the example contains 22 probes, two reuses and 73 retunes. A host check
+exercises the final selected task, ten hidden cases and nine layout and
+tail boundaries in each of two compilations, plus four interpreted PTX
+cases. An unselected task instead returns a keep decision without issuing
+any program. This proof is for function and source identity only.
+
 ## Trace inventory
 
 | Records | Contents |

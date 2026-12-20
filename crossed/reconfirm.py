@@ -21,7 +21,7 @@ from stability.inputs import ASSOCIATIONS, REPS, TASKS, pack, unpack
 
 from . import evidence, readback, rebuild
 from . import frame as f
-from .criteria import compare
+from .criteria import average, compare, winner
 
 PANELS = ROOT / "traces/reconfirmation"
 RESULTS = ROOT / "results/reconfirmation"
@@ -118,16 +118,50 @@ def prior_paths():
     return paths
 
 
-def prepare():
+def verify_selection(folder):
+    from . import report as paired
+
+    paired.complete_files(folder)
+    report = read(folder / "summary.json")
+    groups = {m: [] for m in f.AGENTS}
+    for row in inputs.table(folder / "points.csv"):
+        m = row["policy"]
+        if m in f.AGENTS and row["checkpoint"] == "16" and row["archive"] == "available":
+            groups[m].append(
+                dict(
+                    profile=row["profile"],
+                    seed=int(row["seed"]),
+                    speed=float(row["speed"]),
+                    accepted=int(row["accepted"]),
+                    gpu_seconds=float(row["gpu_seconds"]),
+                    tokens=int(row["tokens"]),
+                    source_seconds=float(row["source_seconds"]),
+                )
+            )
+    for rows in groups.values():
+        if [(r["profile"], r["seed"]) for r in rows] != list(f.DRAWS):
+            raise ValueError("incomplete fixed-agent pool")
+    champion = winner({m: average(rows) for m, rows in groups.items()})
+    if champion != report["uncertainty"]["draw"]["winner"]:
+        raise ValueError("cohort-wide ranking changed")
+    return champion
+
+
+def prepare(*, generating=False):
     root = f.check()
+    champion = verify_selection(f.OUT)
     report = read(f.OUT / "summary.json")
+    if generating:
+        # Recreate all published coordinates and formation of the cohort before the first draw.
+        from . import report as paired
+
+        rechecked = paired.verify()
+        if champion != rechecked["uncertainty"]["draw"]["winner"]:
+            raise ValueError("mismatch with the independently priced cohort")
     builds = read(rebuild.DEFAULT / "checks.json")
     if report["lock"] != root or report["checks"] != builds:
         raise ValueError("inconsistent rebuilds")
     equivalent(rebuild.review(root), builds)
-    champion = report["uncertainty"]["draw"]["winner"]
-    if champion not in f.AGENTS:
-        raise ValueError("unknown fixed control")
     earlier = prior_paths()
     paths = {
         f.HERE / name
@@ -139,11 +173,11 @@ def prepare():
             "rebuild.py",
             "report.py",
             "comparison.py",
+            "losses.py",
         )
     }
     paths |= {
-        f.OUT / "summary.json",
-        f.OUT / "points.csv",
+        *f.OUT.iterdir(),
         rebuild.DEFAULT / "checks.json",
         *earlier.values(),
     }
@@ -162,6 +196,17 @@ def prepare():
     return root, bound, digest(bound), earlier
 
 
+def decision_bits(points):
+    # The same comparator must supply all coordinates at each repetition.
+    chosen = summary.fastest(points, f.AGENTS)
+    return chosen, tuple(summary.price_check(points[f.CANDIDATE], points[m]) for m in f.AGENTS)
+
+
+def agree(left, right):
+    if decision_bits(left) != decision_bits(right):
+        raise ValueError("replay changed the reference or a strict decision")
+
+
 def check_panel(panel, case, *, full):
     validate.verify_dimensions(panel)
     recorded = panel["scenario"]
@@ -175,14 +220,13 @@ def check_panel(panel, case, *, full):
     ):
         raise ValueError("unknown panel")
     if full:
-        import numpy as np
-
         from stability import clock
 
         sc = evidence.scenario(case["profile"], case["seed"], f.CANDIDATE)
         equivalent(sc.noise, panel["sigma"])
     bits = {}
     raw = {}
+    first_each = {}
     for k, record in panel["offers"].items():
         q = case["offers"][k]
         original_sha = q["digest"]
@@ -202,15 +246,18 @@ def check_panel(panel, case, *, full):
             if rv["seed"] != seed or int(first[0]) != value & 1:
                 raise ValueError("wrong stream or first gate")
             bits[k, owner] = value
+            first_each[k, owner] = first
             if full:
                 raw[k, owner] = validate.replay(seed, mu, sc.noise, rv)
+    checked = REPS if full else 1
     for association in ASSOCIATIONS:
-        for m, row in recorded["points"].items():
+        reconstructed = [{} for _ in range(checked)]
+        for m, row in case["points"].items():
             result = panel["series"][association][m]
-            if full:
-                seconds = np.full(REPS, row["worker"] - row["terminal_launch"])
-                logs = np.zeros(REPS)
+            fixed = row["worker"] - row["terminal_launch"]
             masks = [0] * REPS
+            scores = []
+            seconds = [fixed] * checked
             for t, code in row["offered"].items():
                 k = inputs.offer_key(t, code)
                 owner = m if association == "separate" else min(panel["offers"][k]["owners"])
@@ -220,16 +267,30 @@ def check_panel(panel, case, *, full):
                     masks[(x & -x).bit_length() - 1] |= flag
                     x &= x - 1
                 if full:
-                    gain, fees = raw[k, owner]
-                    logs += np.log(gain)
-                    seconds += fees
+                    gain, fee = raw[k, owner]
+                    scores.append(gain.tolist())
+                    times = fee.tolist()
+                else:
+                    keep, gain, fee = first_each[k, owner]
+                    scores.append([gain if keep else 1.0])
+                    times = [fee]
+                seconds = [a + b for a, b in zip(seconds, times, strict=True)]
             if masks != result["mask"]:
                 raise ValueError("changed admission mask")
-            if full and any(
-                not np.allclose(result[label], expected, rtol=2.0e-12, atol=1.0e-12)
-                for label, expected in (("speed", np.exp(logs / 24)), ("worker", seconds))
-            ):
-                raise ValueError("inconsistent score or omitted worker charge")
+            for i in range(checked):
+                # Use the specified suite reduction, preserving exact shared ties.
+                speed = math.exp(math.fsum(math.log(col[i]) for col in scores) / len(TASKS))
+                validate.close(speed, result["speed"][i])
+                validate.close(seconds[i], result["worker"][i])
+                reconstructed[i][m] = (
+                    speed,
+                    masks[i].bit_count(),
+                    seconds[i],
+                    row["tokens"],
+                    row["source"],
+                )
+        for i, replay in enumerate(reconstructed):
+            agree(summary.points(panel, association, i), replay)
 
 
 def produce(directory, *, resume=False):
@@ -241,7 +302,7 @@ def produce(directory, *, resume=False):
 
     if np.__version__ != "2.3.5":
         raise ValueError("requires NumPy 2.3.5")
-    root, bound, lock, earlier = prepare()
+    root, bound, lock, earlier = prepare(generating=True)
     directory.mkdir(parents=True, exist_ok=resume)
     if (directory / "complete.json").exists():
         raise FileExistsError("completed, use the reader")

@@ -1,0 +1,7 @@
+{
+  "name": "RTX4090",
+  "vendor": "NVIDIA",
+  "bandwidth": 1008,
+  "fp32": 82.6,
+  "wave": 32
+}

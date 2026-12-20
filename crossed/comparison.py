@@ -6,9 +6,9 @@ import math
 import random
 import statistics as st
 from collections import Counter, defaultdict
+from fractions import Fraction
 
 from atlas.metrics import dominates, quantile
-from scripts.strongest import uses
 from stability import inputs as previous
 
 from . import frame as f
@@ -37,12 +37,67 @@ def validate_grid(points):
 
 
 def minimum(a, b):
-    if b["source_seconds"] != 0:
-        return None
-    return uses(
-        dict(worker=a["gpu_seconds"], setup=a["source_seconds"]),
-        dict(worker=b["gpu_seconds"], setup=0),
+    """Least positive n satisfying 2(Ga + Sa/n) <= Gb + Sb/n."""
+
+    def exact(x):
+        if type(x) not in (int, float) or not math.isfinite(x) or x < 0:
+            raise ValueError("invalid price")
+        return Fraction(str(x))
+
+    surplus = exact(b["gpu_seconds"]) - 2 * exact(a["gpu_seconds"])
+    needed = 2 * exact(a["source_seconds"]) - exact(b["source_seconds"])
+    if needed <= surplus:
+        return 1
+    return math.ceil(needed / surplus) if surplus > 0 else None
+
+
+def signature(group):
+    """Test decisions independently after repricing, even near a float tie."""
+    a = group[f.CANDIDATE]
+    return (
+        winner(group),
+        winner(group, f.EXTENDED),
+        tuple(
+            (m, minimum(a, b), [compare(a, b, n) for n in HORIZONS])
+            for m, b in sorted(group.items())
+        ),
     )
+
+
+def same_decisions(recorded, raw):
+    for p, s in f.DRAWS:
+        for c in f.CAPS:
+            if signature(draw_view(recorded, p, s, c)) != signature(draw_view(raw, p, s, c)):
+                raise ValueError("changed draw decision after independent repricing")
+        for n in HORIZONS:
+
+            def members(data):
+                points = [data[p, s, m, c] for m in f.MODES for c in f.CAPS]
+                priced = [dict(x, gpu_seconds=worker(x, n)) for x in points]
+                return [not any(dominates(other, row) for other in priced) for row in priced]
+
+            if members(recorded) != members(raw):
+                raise ValueError("changed frontier after independent repricing")
+    for equal in (False, True):
+
+        def aggregate(table):
+            return {
+                m: average([table[p, s, m, 16] for p, s in f.DRAWS], equal_profiles=equal)
+                for m in f.MODES
+            }
+
+        if signature(aggregate(recorded)) != signature(aggregate(raw)):
+            raise ValueError("changed pooled decision after independent repricing")
+    for rows in (recorded, raw):
+        bridge(rows)
+    p, s = f.DRAWS[0]
+    for n in HORIZONS:
+
+        def primary(table):
+            return compare(table[p, s, "atlas", 8], table[p, s, "evolution", 16], n)
+
+        if primary(recorded) != primary(raw):
+            raise ValueError("changed historical comparison")
 
 
 def paired(a, b, n):

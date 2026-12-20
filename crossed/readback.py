@@ -108,6 +108,8 @@ def price(run, parent):
     mode, device, seed = run["policy"], run["device"], run["seed"]
     archive = raw.source_price() if mode in ARCHIVE else 0.0
     close(run["source_s"], archive, "archive price mismatch")
+    if mode == "budgeted":
+        require(not run["probes"], "unexpected off-task probes in the budgeted policy")
     anchors = charge_probes(run["probes"], device, seed)
     nonlocal_calls = []
     paid = {}
