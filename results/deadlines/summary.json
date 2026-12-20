@@ -1,0 +1,166 @@
+{
+  "attempts": {
+    "complete": 115,
+    "interrupted": 1
+  },
+  "baseline": "portfolio",
+  "gpu_action": "keep",
+  "half_of_fixed_agent": {
+    "1": {
+      "accepted": 0,
+      "admissions_met": 0,
+      "after_checkpoint_ns": 0,
+      "cancelled_ns": 0,
+      "failed_ns": 0,
+      "failures": 0,
+      "half_time": 23,
+      "half_tokens": 23,
+      "joint": 0,
+      "mean_beyond_checkpoint_s": 0.0,
+      "mean_worker_s": 0.0,
+      "n": 23,
+      "operations": 0,
+      "paid_ns": 0,
+      "prefix_differences": 0,
+      "returned": {
+        "0": 23
+      },
+      "speed": 1.0,
+      "speed_met": 0,
+      "stops": {
+        "archive unavailable": 23
+      },
+      "tokens": 0,
+      "where": {
+        "archive": 23
+      }
+    },
+    "10": {
+      "accepted": 130,
+      "admissions_met": 12,
+      "after_checkpoint_ns": 982286189436,
+      "cancelled_ns": 25922969549,
+      "failed_ns": 94760679894,
+      "failures": 77,
+      "half_time": 23,
+      "half_tokens": 23,
+      "joint": 6,
+      "mean_beyond_checkpoint_s": 42.70809519286957,
+      "mean_worker_s": 321.3599155288696,
+      "n": 23,
+      "operations": 2923,
+      "paid_ns": 7391278057164,
+      "prefix_differences": 0,
+      "returned": {
+        "0": 2,
+        "4": 21
+      },
+      "speed": 1.0284277257698045,
+      "speed_met": 6,
+      "stops": {
+        "interrupted": 23
+      },
+      "tokens": 0,
+      "where": {
+        "confirmation": 5,
+        "search": 18
+      }
+    },
+    "100": {
+      "accepted": 156,
+      "admissions_met": 22,
+      "after_checkpoint_ns": 0,
+      "cancelled_ns": 0,
+      "failed_ns": 142672874269,
+      "failures": 120,
+      "half_time": 23,
+      "half_tokens": 23,
+      "joint": 16,
+      "mean_beyond_checkpoint_s": 0.0,
+      "mean_worker_s": 292.0085226411739,
+      "n": 23,
+      "operations": 4211,
+      "paid_ns": 6716196020747,
+      "prefix_differences": 0,
+      "returned": {
+        "16": 23
+      },
+      "speed": 1.0355211366139423,
+      "speed_met": 16,
+      "stops": {
+        "complete": 23
+      },
+      "tokens": 0,
+      "where": {
+        "complete": 23
+      }
+    },
+    "available": {
+      "accepted": 156,
+      "admissions_met": 22,
+      "after_checkpoint_ns": 0,
+      "cancelled_ns": 0,
+      "failed_ns": 142672874269,
+      "failures": 120,
+      "half_time": 23,
+      "half_tokens": 23,
+      "joint": 16,
+      "mean_beyond_checkpoint_s": 0.0,
+      "mean_worker_s": 277.66448886217387,
+      "n": 23,
+      "operations": 4211,
+      "paid_ns": 6386283243830,
+      "prefix_differences": 0,
+      "returned": {
+        "16": 23
+      },
+      "speed": 1.0355211366139423,
+      "speed_met": 16,
+      "stops": {
+        "complete": 23
+      },
+      "tokens": 0,
+      "where": {
+        "complete": 23
+      }
+    }
+  },
+  "known_cpu_wall_s": 4763.1387695430185,
+  "lock": "c96a8418108e4fd63a31b7b3062271ff5c16c688683cb3827c4d20db9af36884",
+  "modeled_worker_ns": 26837758197595,
+  "runs": 115,
+  "same_allowance": {
+    "accepted": 155,
+    "admissions_met": 20,
+    "after_checkpoint_ns": 519343058038,
+    "cancelled_ns": 15227048840,
+    "failed_ns": 142672874269,
+    "failures": 120,
+    "half_time": 23,
+    "half_tokens": 23,
+    "joint": 15,
+    "mean_beyond_checkpoint_s": 22.580132958173913,
+    "mean_worker_s": 275.82612503713045,
+    "n": 23,
+    "operations": 4198,
+    "paid_ns": 6344000875854,
+    "prefix_differences": 0,
+    "returned": {
+      "16": 14,
+      "8": 9
+    },
+    "speed": 1.0355118936802348,
+    "speed_met": 15,
+    "stops": {
+      "complete": 14,
+      "interrupted": 9
+    },
+    "tokens": 0,
+    "where": {
+      "complete": 14,
+      "confirmation": 9
+    }
+  },
+  "scope": "simulation, instantaneous cancellation, archive preflight",
+  "unknown_remainders": 1
+}

@@ -1,0 +1,26 @@
+{
+  "completed": 115,
+  "completed_worker_ns": 26837758197595,
+  "journal": "b7a68825443e4bb7fd9aff0b20381bbdff8f50eb2cdd4ddbcdea0162e6991928",
+  "known_host_wall_s": 4763.1387695430185,
+  "missing_host_remainders": 1,
+  "partial_attempts": [
+    {
+      "job": {
+        "index": 104,
+        "profile": "RTX PRO 6000",
+        "rule": "half_of_fixed_agent",
+        "seed": 214408595,
+        "uses": 100,
+        "worker_ns": 321971967106
+      },
+      "reserved_ns": 321971967106,
+      "state": "interrupted"
+    }
+  ],
+  "physical_gpu_hours": null,
+  "reserved_worker_ns": 321971967106,
+  "scope": "additional serial simulation, including the full ceiling for each unfinished attempt",
+  "tokens": 0,
+  "upper_worker_ns": 27159730164701
+}

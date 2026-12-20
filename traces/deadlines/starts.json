@@ -1,0 +1,1519 @@
+{
+  "bound": {
+    "baseline": "portfolio",
+    "comparison": "b32071d01ac97da5008c2abdcc17fe2cc2dc17ec356310d82112b4645aa6387f",
+    "inputs": {
+      "digest": "a2993e54c96f106cbd0d0cef0e2e5ee59578907008d1bd91386a831ae2577b9a",
+      "files": 52
+    }
+  },
+  "events": [
+    {
+      "hash": "f991fb336dfa5839d6870dc8fe9de0111b7cea01a6fb95bbb010b9e3c3339ae7",
+      "job": {
+        "index": 0,
+        "profile": "H100",
+        "rule": "same_allowance",
+        "seed": 1113056202,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 53.95696412500001
+    },
+    {
+      "hash": "a42a211a7911a7d85adf2f2718130e9de1cd34886db16f61754054c0ef938a23",
+      "job": {
+        "index": 1,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 1113056202,
+        "uses": null,
+        "worker_ns": 329093369888
+      },
+      "state": "complete",
+      "wall_s": 59.0036098749988
+    },
+    {
+      "hash": "56b855f57bf8de1b046ce38fa60e1bb494987b3c81f088780c7b29e521699b5f",
+      "job": {
+        "index": 2,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 1113056202,
+        "uses": 1,
+        "worker_ns": 329093369888
+      },
+      "state": "complete",
+      "wall_s": 0.06617358299990883
+    },
+    {
+      "hash": "379ca8e6e8cba76536314346a516229f49fbfaa135a2039cac07bde33b2f8b74",
+      "job": {
+        "index": 3,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 1113056202,
+        "uses": 10,
+        "worker_ns": 329093369888
+      },
+      "state": "complete",
+      "wall_s": 26.196229458000744
+    },
+    {
+      "hash": "e4a29bd9619643ac6911b6dcf717e0903f031909edad7abe436f411b6a638737",
+      "job": {
+        "index": 4,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 1113056202,
+        "uses": 100,
+        "worker_ns": 329093369888
+      },
+      "state": "complete",
+      "wall_s": 59.959129875000144
+    },
+    {
+      "hash": "6cc287ad45a449ca7de2a58944f1f83148d4eaa34435471c39f3872fc8b9e077",
+      "job": {
+        "index": 5,
+        "profile": "H100",
+        "rule": "same_allowance",
+        "seed": 50123,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 59.319025124999825
+    },
+    {
+      "hash": "00313a363b5bf9e4e9d6f1ff1a02f99ab4ee761444e6ffd843a1b3e3119aff69",
+      "job": {
+        "index": 6,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 50123,
+        "uses": null,
+        "worker_ns": 320522268839
+      },
+      "state": "complete",
+      "wall_s": 50.87101320799957
+    },
+    {
+      "hash": "5a6d65ac56648deb961ae5dbf0e31ecc2603fb09efd9e1856b14923887fdff62",
+      "job": {
+        "index": 7,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 50123,
+        "uses": 1,
+        "worker_ns": 320522268839
+      },
+      "state": "complete",
+      "wall_s": 0.0899228749985923
+    },
+    {
+      "hash": "df2c621f3adf88addd663f79d0348eee5ada679aafbe37307a9b2cae5cde9196",
+      "job": {
+        "index": 8,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 50123,
+        "uses": 10,
+        "worker_ns": 320522268839
+      },
+      "state": "complete",
+      "wall_s": 28.537277542000083
+    },
+    {
+      "hash": "cc47250be800b5b7f853c3a9abe011c3653aebcb911d716a380743f9e95ea43e",
+      "job": {
+        "index": 9,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 50123,
+        "uses": 100,
+        "worker_ns": 320522268839
+      },
+      "state": "complete",
+      "wall_s": 48.53086466700006
+    },
+    {
+      "hash": "a8bb1aa088bcc271edd4b3b412eda04eaf7c9cd488067417c060b976ca504809",
+      "job": {
+        "index": 10,
+        "profile": "H100",
+        "rule": "same_allowance",
+        "seed": 90391,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 68.41017479199945
+    },
+    {
+      "hash": "5faa88b28b9a055a2b65e6d69cf263ffc73f1462130e70847280070a0205c9bc",
+      "job": {
+        "index": 11,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 90391,
+        "uses": null,
+        "worker_ns": 312210646405
+      },
+      "state": "complete",
+      "wall_s": 76.10330054199949
+    },
+    {
+      "hash": "059a97930a2412ef1cbb0a8eada5e7fa5213128c92ac121851b5d5ee252477ae",
+      "job": {
+        "index": 12,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 90391,
+        "uses": 1,
+        "worker_ns": 312210646405
+      },
+      "state": "complete",
+      "wall_s": 0.296641124999951
+    },
+    {
+      "hash": "10e7fc6f99cd508b79927af710bd3f67b9c4fbf759271aa09b673ff64a342657",
+      "job": {
+        "index": 13,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 90391,
+        "uses": 10,
+        "worker_ns": 312210646405
+      },
+      "state": "complete",
+      "wall_s": 20.866326667000976
+    },
+    {
+      "hash": "d2b33e68f30f83a26428a1de16337fae00d165a86a191812740460350b93df94",
+      "job": {
+        "index": 14,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 90391,
+        "uses": 100,
+        "worker_ns": 312210646405
+      },
+      "state": "complete",
+      "wall_s": 69.32702166600029
+    },
+    {
+      "hash": "4b565929950b9b0d4b0adf420a2301e0b3222d8d52c36aa0fa495730619700bc",
+      "job": {
+        "index": 15,
+        "profile": "H100",
+        "rule": "same_allowance",
+        "seed": 81173,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 40.70940691600117
+    },
+    {
+      "hash": "62f7e44be324f942fa2a8fb74c9f3f2e610e30196686aa5af5f66961d90c23f6",
+      "job": {
+        "index": 16,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 81173,
+        "uses": null,
+        "worker_ns": 341081391240
+      },
+      "state": "complete",
+      "wall_s": 37.16082004200143
+    },
+    {
+      "hash": "1158667120b26cc87c39704874d94c12554e7e91295d7cb0d584958dc8d23248",
+      "job": {
+        "index": 17,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 81173,
+        "uses": 1,
+        "worker_ns": 341081391240
+      },
+      "state": "complete",
+      "wall_s": 0.6473418330006098
+    },
+    {
+      "hash": "e057b317ba04e3191248cd2b1241a836a7730b78be725da02f6854509199b77e",
+      "job": {
+        "index": 18,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 81173,
+        "uses": 10,
+        "worker_ns": 341081391240
+      },
+      "state": "complete",
+      "wall_s": 21.737114499999734
+    },
+    {
+      "hash": "d547185cc2a9373357cabf83e422128eafaa86e70bf6b18e9c0c8b9c05f69a08",
+      "job": {
+        "index": 19,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 81173,
+        "uses": 100,
+        "worker_ns": 341081391240
+      },
+      "state": "complete",
+      "wall_s": 40.305939040999874
+    },
+    {
+      "hash": "b54db8a96185f0a8e3dd34e7d89d661e8154aaba9cf01ce9a791484cb869d023",
+      "job": {
+        "index": 20,
+        "profile": "H100",
+        "rule": "same_allowance",
+        "seed": 28517,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 55.72107212500123
+    },
+    {
+      "hash": "032dcdcde25b6e8f600b51af237b84f7c700288eb045c58f382f1bb5cb8fba1f",
+      "job": {
+        "index": 21,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 28517,
+        "uses": null,
+        "worker_ns": 292163936165
+      },
+      "state": "complete",
+      "wall_s": 51.78465354200125
+    },
+    {
+      "hash": "736ee1d30b4af68173a75887ed4f38e05c0873e516c196ee22e03141ff2ca6d1",
+      "job": {
+        "index": 22,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 28517,
+        "uses": 1,
+        "worker_ns": 292163936165
+      },
+      "state": "complete",
+      "wall_s": 0.7618860000002314
+    },
+    {
+      "hash": "93f1ea9bc9fccf82c13154775edbaa43478b0a156f665e832b6cdbd8d58046fe",
+      "job": {
+        "index": 23,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 28517,
+        "uses": 10,
+        "worker_ns": 292163936165
+      },
+      "state": "complete",
+      "wall_s": 8.47930229099984
+    },
+    {
+      "hash": "e3c57314de2814a1873b0cf01df5765681b6be27e43dfd9048106862d50af7f1",
+      "job": {
+        "index": 24,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 28517,
+        "uses": 100,
+        "worker_ns": 292163936165
+      },
+      "state": "complete",
+      "wall_s": 62.26835033399948
+    },
+    {
+      "hash": "5bf2db3fb7209db08abe134871d5e790a309ed6bec372221eac0630befd098b1",
+      "job": {
+        "index": 25,
+        "profile": "H100",
+        "rule": "same_allowance",
+        "seed": 98573,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 37.643706750001
+    },
+    {
+      "hash": "1685a0e400b40dadc5db987ad40dbf2612001f8e23e4438108fa9f4767e4dda3",
+      "job": {
+        "index": 26,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 98573,
+        "uses": null,
+        "worker_ns": 310832295914
+      },
+      "state": "complete",
+      "wall_s": 47.040764249999484
+    },
+    {
+      "hash": "877255f4626822fedd3fc672d1f0c606ab024d7b9748bb6d2d6fecfd09be6f51",
+      "job": {
+        "index": 27,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 98573,
+        "uses": 1,
+        "worker_ns": 310832295914
+      },
+      "state": "complete",
+      "wall_s": 0.590159291999953
+    },
+    {
+      "hash": "9cef04407b5d985430fca993fe9e2f40cc264ee37cdbab923f2b3d633261c02d",
+      "job": {
+        "index": 28,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 98573,
+        "uses": 10,
+        "worker_ns": 310832295914
+      },
+      "state": "complete",
+      "wall_s": 18.297237499999028
+    },
+    {
+      "hash": "11ace4889f8ac0093676b288a114f19812bccbec6d5f781880d642d98e535f99",
+      "job": {
+        "index": 29,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 98573,
+        "uses": 100,
+        "worker_ns": 310832295914
+      },
+      "state": "complete",
+      "wall_s": 48.89060666600017
+    },
+    {
+      "hash": "066663c062dd8f1ea6d95e3e91af6b4fd7920d45b3ad08b8693654a7d8f750bb",
+      "job": {
+        "index": 30,
+        "profile": "H100",
+        "rule": "same_allowance",
+        "seed": 18617,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 48.22255716699874
+    },
+    {
+      "hash": "8d6707abaf8736823b4eea9790710c0dfda41ba0c821996a4453c7334d98b865",
+      "job": {
+        "index": 31,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 18617,
+        "uses": null,
+        "worker_ns": 332930075322
+      },
+      "state": "complete",
+      "wall_s": 39.132715499999904
+    },
+    {
+      "hash": "12f893a2ea634f357f060ef9afc559041b70015f3c49d54a917d4ef1586d5432",
+      "job": {
+        "index": 32,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 18617,
+        "uses": 1,
+        "worker_ns": 332930075322
+      },
+      "state": "complete",
+      "wall_s": 0.5253929160007829
+    },
+    {
+      "hash": "9afaa2054bc202c6af3fe728611bb7b6481d380067907c68a4a9293dfcdfb1bf",
+      "job": {
+        "index": 33,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 18617,
+        "uses": 10,
+        "worker_ns": 332930075322
+      },
+      "state": "complete",
+      "wall_s": 26.10534487500081
+    },
+    {
+      "hash": "f6dd2e25ab25239364dfdfe4127963c472ad73d9d8520dfbc8cf7887820f8018",
+      "job": {
+        "index": 34,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 18617,
+        "uses": 100,
+        "worker_ns": 332930075322
+      },
+      "state": "complete",
+      "wall_s": 40.47419191699919
+    },
+    {
+      "hash": "6d2fdabf45fc022f301aafa2ca6db4ed1b19a53b94963f4d6f6acdd54e43a38c",
+      "job": {
+        "index": 35,
+        "profile": "H100",
+        "rule": "same_allowance",
+        "seed": 99017,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 36.62920491699879
+    },
+    {
+      "hash": "1e0bd3783f78daca234f7999ef90197f0e6fad5166ce2c9653094a72190fa5fb",
+      "job": {
+        "index": 36,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 99017,
+        "uses": null,
+        "worker_ns": 325543793763
+      },
+      "state": "complete",
+      "wall_s": 50.15143341700059
+    },
+    {
+      "hash": "aa077d5b4658ab5e066f4d158b304091c6084495aa92a7a32790ccd037d49f62",
+      "job": {
+        "index": 37,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 99017,
+        "uses": 1,
+        "worker_ns": 325543793763
+      },
+      "state": "complete",
+      "wall_s": 1.4293036670005677
+    },
+    {
+      "hash": "ef15a45c46e5692a7d0233a0d9f0b8b9d8a0d720f7b3262aa0e5efb397a80722",
+      "job": {
+        "index": 38,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 99017,
+        "uses": 10,
+        "worker_ns": 325543793763
+      },
+      "state": "complete",
+      "wall_s": 21.053860083999098
+    },
+    {
+      "hash": "f87ac65b333f0b02d5ea81177835cd48df7278d356fedc1ea9f8d8f49727c318",
+      "job": {
+        "index": 39,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 99017,
+        "uses": 100,
+        "worker_ns": 325543793763
+      },
+      "state": "complete",
+      "wall_s": 34.79592204099936
+    },
+    {
+      "hash": "0d46eaf07f5c3b3797f90d393e1303f3b7c5ea932e68c454e37848ba6dd342df",
+      "job": {
+        "index": 40,
+        "profile": "H100",
+        "rule": "same_allowance",
+        "seed": 20147,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 37.42128733299978
+    },
+    {
+      "hash": "6400a43185b5de3d297dd965dced9ba17f03f962cbc684527b9d565ceeef48ad",
+      "job": {
+        "index": 41,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 20147,
+        "uses": null,
+        "worker_ns": 326723594394
+      },
+      "state": "complete",
+      "wall_s": 39.549630833000265
+    },
+    {
+      "hash": "d92a72d3dfa4d2834fddb6fe87bcb519df4d4d7302a73f34e6e466752f0920ed",
+      "job": {
+        "index": 42,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 20147,
+        "uses": 1,
+        "worker_ns": 326723594394
+      },
+      "state": "complete",
+      "wall_s": 0.1907784579998406
+    },
+    {
+      "hash": "27a556a3c3a9ccec15faee4f6e222de57605b67703c6fc35447a8796efd2edc4",
+      "job": {
+        "index": 43,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 20147,
+        "uses": 10,
+        "worker_ns": 326723594394
+      },
+      "state": "complete",
+      "wall_s": 22.847536458999457
+    },
+    {
+      "hash": "214e955483476d74cc5e5d810743ee4121703592a5fcdf22b8b07bd1e0e639b8",
+      "job": {
+        "index": 44,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 20147,
+        "uses": 100,
+        "worker_ns": 326723594394
+      },
+      "state": "complete",
+      "wall_s": 30.11066587499954
+    },
+    {
+      "hash": "0c6199616563b2679b51099803942cb02002273e128f88dbb7a298aa0ae8cb1a",
+      "job": {
+        "index": 45,
+        "profile": "H100",
+        "rule": "same_allowance",
+        "seed": 90209,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 57.01716091699927
+    },
+    {
+      "hash": "8589579caedfbd0dc0afb851a9e99bf4a30e346b3c55234bf44fc7b11e53baac",
+      "job": {
+        "index": 46,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 90209,
+        "uses": null,
+        "worker_ns": 316777971674
+      },
+      "state": "complete",
+      "wall_s": 56.83154829200066
+    },
+    {
+      "hash": "d2751665555df23d5586521d2c6287fdcbf61b8421904075a2b3aa77cd28292e",
+      "job": {
+        "index": 47,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 90209,
+        "uses": 1,
+        "worker_ns": 316777971674
+      },
+      "state": "complete",
+      "wall_s": 0.27631291699981375
+    },
+    {
+      "hash": "bab237bfc9805e3a47bdbe3bf8b7745b297e9d3f23b4bc32e04a19430ec0d853",
+      "job": {
+        "index": 48,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 90209,
+        "uses": 10,
+        "worker_ns": 316777971674
+      },
+      "state": "complete",
+      "wall_s": 23.656135082999754
+    },
+    {
+      "hash": "ebfc6fa733ce7e678ddbbbea209e7c40e874624dc33c9673f54f0c4c5e8ea202",
+      "job": {
+        "index": 49,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 90209,
+        "uses": 100,
+        "worker_ns": 316777971674
+      },
+      "state": "complete",
+      "wall_s": 61.33771320800042
+    },
+    {
+      "hash": "ac8e27dae3b3a62a445c3a2bdedba39b3e4df91b1b5578b8f3d57aa2f10d37d2",
+      "job": {
+        "index": 50,
+        "profile": "H100",
+        "rule": "same_allowance",
+        "seed": 10831,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 80.29680350000126
+    },
+    {
+      "hash": "bac309a10cd59e5e23e0459aefd225200eaf3779a46692d7d2a595258cf58862",
+      "job": {
+        "index": 51,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 10831,
+        "uses": null,
+        "worker_ns": 324587371066
+      },
+      "state": "complete",
+      "wall_s": 84.08629291699981
+    },
+    {
+      "hash": "534f00abb7917040171599ea4ab3c47ef30868cb738976e90f1119844b3cbfb7",
+      "job": {
+        "index": 52,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 10831,
+        "uses": 1,
+        "worker_ns": 324587371066
+      },
+      "state": "complete",
+      "wall_s": 0.06343600000036531
+    },
+    {
+      "hash": "cc4a6c394e6913ca6e2c0d569eadb0cfd9ddef055edf548fd1febd01c9029945",
+      "job": {
+        "index": 53,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 10831,
+        "uses": 10,
+        "worker_ns": 324587371066
+      },
+      "state": "complete",
+      "wall_s": 37.65538337500038
+    },
+    {
+      "hash": "0b7097d108be8e5929d7e072546b98387b797b942d965141bee7cd75d4abf971",
+      "job": {
+        "index": 54,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 10831,
+        "uses": 100,
+        "worker_ns": 324587371066
+      },
+      "state": "complete",
+      "wall_s": 79.15931137500047
+    },
+    {
+      "hash": "9cb7279b89a9bcd4ae519b2cc2ecc3e3d27438b5d8d754a6bb6cffc06b42f36e",
+      "job": {
+        "index": 55,
+        "profile": "H100",
+        "rule": "same_allowance",
+        "seed": 40127,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 81.13171829099883
+    },
+    {
+      "hash": "daf3ead1df5b1849b5b5cec2873ccde9649681c9dd01c73b2d398a153e957f38",
+      "job": {
+        "index": 56,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 40127,
+        "uses": null,
+        "worker_ns": 316502709364
+      },
+      "state": "complete",
+      "wall_s": 86.97136891599985
+    },
+    {
+      "hash": "2dd9feaecf49254d984326a3f3b13f2acd83649f1ff37e61d3d32be70b16d6d3",
+      "job": {
+        "index": 57,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 40127,
+        "uses": 1,
+        "worker_ns": 316502709364
+      },
+      "state": "complete",
+      "wall_s": 0.1407377079995058
+    },
+    {
+      "hash": "ca75ff5e67f93e7a2f5706e51b32684a67c9109fd08b87f0ead6d98da6320bf0",
+      "job": {
+        "index": 58,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 40127,
+        "uses": 10,
+        "worker_ns": 316502709364
+      },
+      "state": "complete",
+      "wall_s": 34.738148792001084
+    },
+    {
+      "hash": "2392761ecaceaf7228a935eeca83ceb9d6fd072bc295076521075853ced4dd8f",
+      "job": {
+        "index": 59,
+        "profile": "H100",
+        "rule": "half_of_fixed_agent",
+        "seed": 40127,
+        "uses": 100,
+        "worker_ns": 316502709364
+      },
+      "state": "complete",
+      "wall_s": 79.30353395800012
+    },
+    {
+      "hash": "27902b6d22233053e244d3ad5bfc4e1908be2e15cb804b80a5013eca5295ef11",
+      "job": {
+        "index": 60,
+        "profile": "RTX 4090",
+        "rule": "same_allowance",
+        "seed": 1652843696,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 65.78904458299985
+    },
+    {
+      "hash": "0bc14e7999f8e2be47c7ac22af57e2336a75f45195334560f0f8cfe8ff3229d0",
+      "job": {
+        "index": 61,
+        "profile": "RTX 4090",
+        "rule": "half_of_fixed_agent",
+        "seed": 1652843696,
+        "uses": null,
+        "worker_ns": 316778248456
+      },
+      "state": "complete",
+      "wall_s": 59.69441295800061
+    },
+    {
+      "hash": "a8e114e83984a62763e2142b5062be2044b102ac4979fcbab92a8443553eec8c",
+      "job": {
+        "index": 62,
+        "profile": "RTX 4090",
+        "rule": "half_of_fixed_agent",
+        "seed": 1652843696,
+        "uses": 1,
+        "worker_ns": 316778248456
+      },
+      "state": "complete",
+      "wall_s": 0.65696645800017
+    },
+    {
+      "hash": "d2a5127c1c119a51c35b520a9ee77ce64ae85d4dce1b201421e82fe1743e0a2a",
+      "job": {
+        "index": 63,
+        "profile": "RTX 4090",
+        "rule": "half_of_fixed_agent",
+        "seed": 1652843696,
+        "uses": 10,
+        "worker_ns": 316778248456
+      },
+      "state": "complete",
+      "wall_s": 17.330618750000212
+    },
+    {
+      "hash": "8a70aba73dcf3174e562ee291269e98a4eb2bb2b31624a7cbc48e5bc557d08ac",
+      "job": {
+        "index": 64,
+        "profile": "RTX 4090",
+        "rule": "half_of_fixed_agent",
+        "seed": 1652843696,
+        "uses": 100,
+        "worker_ns": 316778248456
+      },
+      "state": "complete",
+      "wall_s": 43.8145910839994
+    },
+    {
+      "hash": "fdb40d77d65698d05832f0ef2dd52b7808f9969c8ed274d879b759556996c1c1",
+      "job": {
+        "index": 65,
+        "profile": "RTX 4090",
+        "rule": "same_allowance",
+        "seed": 1486247482,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 42.74308866700085
+    },
+    {
+      "hash": "7d5899e637c4e09bf911ba4ab2789dfcfc825052f03c97df98f9cfa1b3b980a8",
+      "job": {
+        "index": 66,
+        "profile": "RTX 4090",
+        "rule": "half_of_fixed_agent",
+        "seed": 1486247482,
+        "uses": null,
+        "worker_ns": 336029903455
+      },
+      "state": "complete",
+      "wall_s": 42.097443582999404
+    },
+    {
+      "hash": "b605dc7d70613b958a52847f5351edb51c3f0aee6d02107004f76c54ddf9fc0a",
+      "job": {
+        "index": 67,
+        "profile": "RTX 4090",
+        "rule": "half_of_fixed_agent",
+        "seed": 1486247482,
+        "uses": 1,
+        "worker_ns": 336029903455
+      },
+      "state": "complete",
+      "wall_s": 0.06824150000102236
+    },
+    {
+      "hash": "b0260caeb794784e13de20cb96c869cb5b28c1cf8070fa344e91ed90529515d0",
+      "job": {
+        "index": 68,
+        "profile": "RTX 4090",
+        "rule": "half_of_fixed_agent",
+        "seed": 1486247482,
+        "uses": 10,
+        "worker_ns": 336029903455
+      },
+      "state": "complete",
+      "wall_s": 40.295377750000625
+    },
+    {
+      "hash": "c857d9b78de97d2e6a6bce17eff5e9b411dd7681eced466459a568930895e88d",
+      "job": {
+        "index": 69,
+        "profile": "RTX 4090",
+        "rule": "half_of_fixed_agent",
+        "seed": 1486247482,
+        "uses": 100,
+        "worker_ns": 336029903455
+      },
+      "state": "complete",
+      "wall_s": 55.99460991700107
+    },
+    {
+      "hash": "3cd2febdff2af96bd6312281ac2adce80d5c9059c41ba4e0847a3b27ee254fc2",
+      "job": {
+        "index": 70,
+        "profile": "RTX 4090",
+        "rule": "same_allowance",
+        "seed": 1377674375,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 35.11593766599981
+    },
+    {
+      "hash": "3cf6eb087959dd3f776463242223bdfe41fa4bb0af8f9d60a7827ac7d56e21b1",
+      "job": {
+        "index": 71,
+        "profile": "RTX 4090",
+        "rule": "half_of_fixed_agent",
+        "seed": 1377674375,
+        "uses": null,
+        "worker_ns": 334707324232
+      },
+      "state": "complete",
+      "wall_s": 44.89211733400225
+    },
+    {
+      "hash": "01a507e31f58c10b536e77f8259b0864a2578a12620bdae2f069cbbad4dbea00",
+      "job": {
+        "index": 72,
+        "profile": "RTX 4090",
+        "rule": "half_of_fixed_agent",
+        "seed": 1377674375,
+        "uses": 1,
+        "worker_ns": 334707324232
+      },
+      "state": "complete",
+      "wall_s": 0.04301900000064052
+    },
+    {
+      "hash": "0eacb32101e96f3607e40beda952afcee93e8a6948b9a23d62e62977ff8d6e88",
+      "job": {
+        "index": 73,
+        "profile": "RTX 4090",
+        "rule": "half_of_fixed_agent",
+        "seed": 1377674375,
+        "uses": 10,
+        "worker_ns": 334707324232
+      },
+      "state": "complete",
+      "wall_s": 38.89572404200226
+    },
+    {
+      "hash": "90475639d23d5d76e38d4ee817b6efb745ad6a54227576e7b8062a9d6cb0c389",
+      "job": {
+        "index": 74,
+        "profile": "RTX 4090",
+        "rule": "half_of_fixed_agent",
+        "seed": 1377674375,
+        "uses": 100,
+        "worker_ns": 334707324232
+      },
+      "state": "complete",
+      "wall_s": 65.25685741699999
+    },
+    {
+      "hash": "63f5a3eae85b42e8bc1c8d6a5710195aeaf6c4dbfbae0a33296478500936de13",
+      "job": {
+        "index": 75,
+        "profile": "B200",
+        "rule": "same_allowance",
+        "seed": 125995133,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 76.89979304200097
+    },
+    {
+      "hash": "2f9ee790b716eba7cb2bf754c5d74b720b1c67d6103f8a2d31b9407813191f57",
+      "job": {
+        "index": 76,
+        "profile": "B200",
+        "rule": "half_of_fixed_agent",
+        "seed": 125995133,
+        "uses": null,
+        "worker_ns": 307394718311
+      },
+      "state": "complete",
+      "wall_s": 76.8404330409976
+    },
+    {
+      "hash": "6d32246015fee94ebd1492a45b74b42ea044068cea95dcb7d08b65d0099d9fb2",
+      "job": {
+        "index": 77,
+        "profile": "B200",
+        "rule": "half_of_fixed_agent",
+        "seed": 125995133,
+        "uses": 1,
+        "worker_ns": 307394718311
+      },
+      "state": "complete",
+      "wall_s": 0.4471414999970875
+    },
+    {
+      "hash": "c2415b3e14dd245f27aaad24bb751e47006b6452eff994c4c64c02b9a18857a8",
+      "job": {
+        "index": 78,
+        "profile": "B200",
+        "rule": "half_of_fixed_agent",
+        "seed": 125995133,
+        "uses": 10,
+        "worker_ns": 307394718311
+      },
+      "state": "complete",
+      "wall_s": 34.94149574999756
+    },
+    {
+      "hash": "6f59558c951688545db4bf6c2ab2a3a20ddf055f5cc00712fdb3d2fc38132f1e",
+      "job": {
+        "index": 79,
+        "profile": "B200",
+        "rule": "half_of_fixed_agent",
+        "seed": 125995133,
+        "uses": 100,
+        "worker_ns": 307394718311
+      },
+      "state": "complete",
+      "wall_s": 73.95818641699952
+    },
+    {
+      "hash": "c3b1f4a570f984b54062b989885318b716e31f63ccce7f9ade93016ae96db206",
+      "job": {
+        "index": 80,
+        "profile": "B200",
+        "rule": "same_allowance",
+        "seed": 67863548,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 88.8742872920011
+    },
+    {
+      "hash": "0d2847bc3773f3e1cc14e9c8f5e9f0378b57cd2bd325fe9ebc9ac0af5defd95f",
+      "job": {
+        "index": 81,
+        "profile": "B200",
+        "rule": "half_of_fixed_agent",
+        "seed": 67863548,
+        "uses": null,
+        "worker_ns": 322623952071
+      },
+      "state": "complete",
+      "wall_s": 95.93062316699798
+    },
+    {
+      "hash": "2508c5815648f73ecb98ecdbd63d3beab937f12e13ce9500fa2dec1137f1cc27",
+      "job": {
+        "index": 82,
+        "profile": "B200",
+        "rule": "half_of_fixed_agent",
+        "seed": 67863548,
+        "uses": 1,
+        "worker_ns": 322623952071
+      },
+      "state": "complete",
+      "wall_s": 0.764331916001538
+    },
+    {
+      "hash": "d4f1fa4378862dad27420082894c2019ed9fb10651f63cc9665290c940541936",
+      "job": {
+        "index": 83,
+        "profile": "B200",
+        "rule": "half_of_fixed_agent",
+        "seed": 67863548,
+        "uses": 10,
+        "worker_ns": 322623952071
+      },
+      "state": "complete",
+      "wall_s": 37.42757491700104
+    },
+    {
+      "hash": "7dfb5e159b9a732dee4591755bf0ecf7c7201695d28d318747d29c82d7acf829",
+      "job": {
+        "index": 84,
+        "profile": "B200",
+        "rule": "half_of_fixed_agent",
+        "seed": 67863548,
+        "uses": 100,
+        "worker_ns": 322623952071
+      },
+      "state": "complete",
+      "wall_s": 113.65535116600222
+    },
+    {
+      "hash": "7f4b174a4f677abbd3aca9ea0784de702e198c733296457340daf81158506230",
+      "job": {
+        "index": 85,
+        "profile": "B200",
+        "rule": "same_allowance",
+        "seed": 77930403,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 140.01463741599946
+    },
+    {
+      "hash": "2a4f74c44517932fc104bbfff1042fbca9c3580ca2cf4e74d3f976f6a1ba59a3",
+      "job": {
+        "index": 86,
+        "profile": "B200",
+        "rule": "half_of_fixed_agent",
+        "seed": 77930403,
+        "uses": null,
+        "worker_ns": 310172941550
+      },
+      "state": "complete",
+      "wall_s": 143.95042141700105
+    },
+    {
+      "hash": "eb96b3bc78c7d279425cb655a0e34d130eb44563f3dfb86862e19fa49b8444b4",
+      "job": {
+        "index": 87,
+        "profile": "B200",
+        "rule": "half_of_fixed_agent",
+        "seed": 77930403,
+        "uses": 1,
+        "worker_ns": 310172941550
+      },
+      "state": "complete",
+      "wall_s": 1.4943920000005164
+    },
+    {
+      "hash": "41902e687e00b5642c6c8b90b8769ad47893a1f1ba002a9405afdd47bd3ac4e0",
+      "job": {
+        "index": 88,
+        "profile": "B200",
+        "rule": "half_of_fixed_agent",
+        "seed": 77930403,
+        "uses": 10,
+        "worker_ns": 310172941550
+      },
+      "state": "complete",
+      "wall_s": 27.72222633400088
+    },
+    {
+      "hash": "b8716aa24aa3e1eb1b4071fa4fed58556420528693d9dbe1bb3a0eb66c9761b7",
+      "job": {
+        "index": 89,
+        "profile": "B200",
+        "rule": "half_of_fixed_agent",
+        "seed": 77930403,
+        "uses": 100,
+        "worker_ns": 310172941550
+      },
+      "state": "complete",
+      "wall_s": 146.50879225000244
+    },
+    {
+      "hash": "49be1d5d31d90e6dc941ff89a72411c557906e2f34f5b49b2eede78f77fbeb89",
+      "job": {
+        "index": 90,
+        "profile": "B200",
+        "rule": "same_allowance",
+        "seed": 243043049,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 86.53412937500252
+    },
+    {
+      "hash": "532afd474fa1415d42584047df65fb802dd5d6fae37e28ed89f66b0cb3559fd7",
+      "job": {
+        "index": 91,
+        "profile": "B200",
+        "rule": "half_of_fixed_agent",
+        "seed": 243043049,
+        "uses": null,
+        "worker_ns": 324999660376
+      },
+      "state": "complete",
+      "wall_s": 79.6747099580025
+    },
+    {
+      "hash": "2750aec5193759e5847686b5720dbaba1fcc4a85774ebd4993033ba5cca9c07b",
+      "job": {
+        "index": 92,
+        "profile": "B200",
+        "rule": "half_of_fixed_agent",
+        "seed": 243043049,
+        "uses": 1,
+        "worker_ns": 324999660376
+      },
+      "state": "complete",
+      "wall_s": 1.0585010000031616
+    },
+    {
+      "hash": "4cf3e8dd54e5b029053a2155f9e826cd30c574b3f132f2f2c07a5fee7d6c8c79",
+      "job": {
+        "index": 93,
+        "profile": "B200",
+        "rule": "half_of_fixed_agent",
+        "seed": 243043049,
+        "uses": 10,
+        "worker_ns": 324999660376
+      },
+      "state": "complete",
+      "wall_s": 35.126520208999864
+    },
+    {
+      "hash": "af1d2d8a798d8632d0ebb8c7f046b57f98a833049a7705dbf561a9accaee59f7",
+      "job": {
+        "index": 94,
+        "profile": "B200",
+        "rule": "half_of_fixed_agent",
+        "seed": 243043049,
+        "uses": 100,
+        "worker_ns": 324999660376
+      },
+      "state": "complete",
+      "wall_s": 93.51552499999889
+    },
+    {
+      "hash": "82425fffeb42554a802ce304ac0f3954cdceba13a18b577958e58e3d4cf1f76b",
+      "job": {
+        "index": 95,
+        "profile": "RTX PRO 6000",
+        "rule": "same_allowance",
+        "seed": 247691859,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 108.08591841700036
+    },
+    {
+      "hash": "2fd90cf5111bf5966626648cf3bdd5e5d47bc3c632461386ea2d3663b4e131f0",
+      "job": {
+        "index": 96,
+        "profile": "RTX PRO 6000",
+        "rule": "half_of_fixed_agent",
+        "seed": 247691859,
+        "uses": null,
+        "worker_ns": 302744709056
+      },
+      "state": "complete",
+      "wall_s": 90.78416920799646
+    },
+    {
+      "hash": "3f79b4ec8f25d43b68c6e8292e6daf9700fe2e4b0cc0ccf68b844788e2509d77",
+      "job": {
+        "index": 97,
+        "profile": "RTX PRO 6000",
+        "rule": "half_of_fixed_agent",
+        "seed": 247691859,
+        "uses": 1,
+        "worker_ns": 302744709056
+      },
+      "state": "complete",
+      "wall_s": 0.05492837500059977
+    },
+    {
+      "hash": "684c18b052a5dbbb0da4f4ffcd2d7564f6026e36b6b80d561e7fb8458a095342",
+      "job": {
+        "index": 98,
+        "profile": "RTX PRO 6000",
+        "rule": "half_of_fixed_agent",
+        "seed": 247691859,
+        "uses": 10,
+        "worker_ns": 302744709056
+      },
+      "state": "complete",
+      "wall_s": 24.979955916001927
+    },
+    {
+      "hash": "5f09e389140ed4500c95ae37c699b13b59217d6ea63e7a87e479cd6edace6894",
+      "job": {
+        "index": 99,
+        "profile": "RTX PRO 6000",
+        "rule": "half_of_fixed_agent",
+        "seed": 247691859,
+        "uses": 100,
+        "worker_ns": 302744709056
+      },
+      "state": "complete",
+      "wall_s": 103.82298625000112
+    },
+    {
+      "hash": "f93c3238170ae4c97d60d110d26e4b918618b1a2ff441e94c8f1e8de6f9658bc",
+      "job": {
+        "index": 100,
+        "profile": "RTX PRO 6000",
+        "rule": "same_allowance",
+        "seed": 214408595,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 99.62857795799937
+    },
+    {
+      "hash": "60a18f49fd3dde3d2bd5fa1dc98d64595ca64707e932caf039e0e9a0dedc1d4f",
+      "job": {
+        "index": 101,
+        "profile": "RTX PRO 6000",
+        "rule": "half_of_fixed_agent",
+        "seed": 214408595,
+        "uses": null,
+        "worker_ns": 321971967106
+      },
+      "state": "complete",
+      "wall_s": 95.51862354200057
+    },
+    {
+      "hash": "ff1b3e20ecaadffe25ff4a88ff4e5b226015654fb07ac77860f8b7c50b2e65ff",
+      "job": {
+        "index": 102,
+        "profile": "RTX PRO 6000",
+        "rule": "half_of_fixed_agent",
+        "seed": 214408595,
+        "uses": 1,
+        "worker_ns": 321971967106
+      },
+      "state": "complete",
+      "wall_s": 0.08257162500012782
+    },
+    {
+      "hash": "4b8ec56290662af2af27921efa7fddabc0e23ab797806dac597adc0af4edf5c6",
+      "job": {
+        "index": 103,
+        "profile": "RTX PRO 6000",
+        "rule": "half_of_fixed_agent",
+        "seed": 214408595,
+        "uses": 10,
+        "worker_ns": 321971967106
+      },
+      "state": "complete",
+      "wall_s": 36.26113654100118
+    },
+    {
+      "job": {
+        "index": 104,
+        "profile": "RTX PRO 6000",
+        "rule": "half_of_fixed_agent",
+        "seed": 214408595,
+        "uses": 100,
+        "worker_ns": 321971967106
+      },
+      "state": "interrupted",
+      "wall_s": null
+    },
+    {
+      "hash": "0b65074c7e5b51fff3d6e80a4cce9d0e0efec2f6e6e198d8a01afb378ec76b8f",
+      "job": {
+        "index": 104,
+        "profile": "RTX PRO 6000",
+        "rule": "half_of_fixed_agent",
+        "seed": 214408595,
+        "uses": 100,
+        "worker_ns": 321971967106
+      },
+      "state": "complete",
+      "wall_s": 0.991905834000022
+    },
+    {
+      "hash": "f01af0ec078d76ba93500b42de48acd864e7633329ccd94514cd6581e0fb9a12",
+      "job": {
+        "index": 105,
+        "profile": "RTX PRO 6000",
+        "rule": "same_allowance",
+        "seed": 104345797,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 0.8272345830000063
+    },
+    {
+      "hash": "733611fb2cb77e66d65eb214690379b8c7ec5cb0b94f2c027808c51ad8e758a0",
+      "job": {
+        "index": 106,
+        "profile": "RTX PRO 6000",
+        "rule": "half_of_fixed_agent",
+        "seed": 104345797,
+        "uses": null,
+        "worker_ns": 341059864883
+      },
+      "state": "complete",
+      "wall_s": 1.0186850839999693
+    },
+    {
+      "hash": "160a545baf255500ac42f7c330feb94aa0145143129f8be6138b29f128922da6",
+      "job": {
+        "index": 107,
+        "profile": "RTX PRO 6000",
+        "rule": "half_of_fixed_agent",
+        "seed": 104345797,
+        "uses": 1,
+        "worker_ns": 341059864883
+      },
+      "state": "complete",
+      "wall_s": 0.012201791999984835
+    },
+    {
+      "hash": "a96d2ec0c2604eca5e21c8248315a6b50653e6b45a3342299febbc0f98e2fb25",
+      "job": {
+        "index": 108,
+        "profile": "RTX PRO 6000",
+        "rule": "half_of_fixed_agent",
+        "seed": 104345797,
+        "uses": 10,
+        "worker_ns": 341059864883
+      },
+      "state": "complete",
+      "wall_s": 0.6382192919999738
+    },
+    {
+      "hash": "8f7b6f8c8f3871079fdb652917971ce06b291890051c449509a50c41c4e57245",
+      "job": {
+        "index": 109,
+        "profile": "RTX PRO 6000",
+        "rule": "half_of_fixed_agent",
+        "seed": 104345797,
+        "uses": 100,
+        "worker_ns": 341059864883
+      },
+      "state": "complete",
+      "wall_s": 1.1860520419999716
+    },
+    {
+      "hash": "a38c2582cc6776b141bf86124be1e8deea623b88cdb650d36e7f9946f2d5b130",
+      "job": {
+        "index": 110,
+        "profile": "RTX PRO 6000",
+        "rule": "same_allowance",
+        "seed": 141964771,
+        "uses": null,
+        "worker_ns": 283000000000
+      },
+      "state": "complete",
+      "wall_s": 1.3260971670000004
+    },
+    {
+      "hash": "26f5df83af7030daa23e3af98672d876ff766adfb92ae494be0a14be35a61ff5",
+      "job": {
+        "index": 111,
+        "profile": "RTX PRO 6000",
+        "rule": "half_of_fixed_agent",
+        "seed": 141964771,
+        "uses": null,
+        "worker_ns": 323825343634
+      },
+      "state": "complete",
+      "wall_s": 1.561086624999973
+    },
+    {
+      "hash": "8ce251b5c8456b8fb73912e866ba6e02fd535f12bf07fde2a4f3cf84948c4457",
+      "job": {
+        "index": 112,
+        "profile": "RTX PRO 6000",
+        "rule": "half_of_fixed_agent",
+        "seed": 141964771,
+        "uses": 1,
+        "worker_ns": 323825343634
+      },
+      "state": "complete",
+      "wall_s": 0.014436499999987973
+    },
+    {
+      "hash": "5cdd07e7ff5a940ec1a0a6681ef81e5d2033e9071265df22f663988442040e9a",
+      "job": {
+        "index": 113,
+        "profile": "RTX PRO 6000",
+        "rule": "half_of_fixed_agent",
+        "seed": 141964771,
+        "uses": 10,
+        "worker_ns": 323825343634
+      },
+      "state": "complete",
+      "wall_s": 0.687068709000016
+    },
+    {
+      "hash": "4f9d63daf8b5ea4a9a6254361a5f71112199360dbd5a5081b39e6486ccb9cb11",
+      "job": {
+        "index": 114,
+        "profile": "RTX PRO 6000",
+        "rule": "half_of_fixed_agent",
+        "seed": 141964771,
+        "uses": 100,
+        "worker_ns": 323825343634
+      },
+      "state": "complete",
+      "wall_s": 2.7523232920000282
+    }
+  ]
+}
