@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Kernel Atlas · One policy across four profiles</title>
+<style><!--css--></style>
+</head>
+<body>
+<header>
+  <div class="page banner">
+    <b><svg width="25" height="25" viewBox="0 0 28 28" aria-hidden="true"><path d="M0 0h8v8H0zm10 0h8v8h-8zM0 10h8v8H0zM20 0h8v8h-8zM0 20h8v8H0z" fill="#a1c9c3"/><path d="M10 10h8v8h-8zm0 10h8v8h-8zM20 10h8v8h-8zm0 10h8v8h-8z" fill="#006862"/></svg>Kernel Atlas</b>
+    <span>Simulation results</span><button id="reset" type="button">Reset view</button>
+  </div>
+</header>
+<main class="page">
+  <h1>Did one policy meet all four targets?</h1>
+  <p class="intro">One transfer policy faces the same 16-trial limit as each search agent. Each draw covers 24 tasks. The policy must match speed and admissions while spending at most half the worker time and model tokens.</p>
+  <div class="controls">
+    <label>Reference agent<select id="agent"></select></label>
+    <label>Charge for the source archive
+      <select id="horizon">
+        <option value="available">Already available</option>
+        <option value="1">One deployment</option>
+        <option value="10">Shared across 10 deployments</option>
+        <option value="100">Shared across 100 deployments</option>
+      </select>
+    </label>
+    <label>Selected draw<select id="draw"></select></label>
+  </div>
+  <noscript>This self-contained view needs JavaScript. The repository also includes plain CSV results.</noscript>
+  <section aria-labelledby="headline">
+    <div class="row">
+      <h2 id="headline" aria-live="polite"></h2>
+      <div class="legend"><span><i class="yes">✓</i> Met</span><span><i class="no">×</i> Missed</span></div>
+    </div>
+    <p id="caption"></p>
+    <div class="scroll" role="region" aria-label="Choose a draw from the comparison matrix" tabindex="0">
+      <div id="matrix"></div>
+    </div>
+    <p class="note">Select a column to inspect one run. A draw is a simulated timing and failure scenario. Columns within a profile share its hardware description.</p>
+  </section>
+  <div class="detail">
+    <section aria-labelledby="selected">
+      <h2 id="selected"></h2>
+      <p id="verdict" class="verdict" aria-live="polite"></p>
+      <div class="scroll">
+        <table id="prices" aria-label="One paired comparison"></table>
+      </div>
+      <p class="note" id="charge"></p>
+      <p class="note" id="first"></p>
+      <p class="note" id="application"></p>
+    </section>
+    <section aria-labelledby="tasks">
+      <h2 id="tasks">Which kernel was selected?</h2>
+      <p id="counts"></p>
+      <label class="task">Task and outcome<select id="task"></select></label>
+      <p id="decision" class="verdict" aria-live="polite"></p>
+      <p id="why"></p>
+      <p id="launch" class="note"></p>
+      <div id="sourceBox" hidden>
+        <details><summary>Inspect CUDA source</summary><pre tabindex="0" id="code"></pre><p id="hash" class="note"></p></details>
+        <a id="save">Save CUDA candidate</a>
+      </div>
+      <p class="note">Physical decision &middot; keep the incumbent. A simulated admission and functional compiler checks cannot establish live GPU safety or speed.</p>
+    </section>
+  </div>
+  <section aria-labelledby="frontTitle" class="frontier">
+    <div class="row">
+      <h2 id="frontTitle">Which checkpoints are competitive?</h2>
+      <label>Show checkpoints
+        <select id="filter">
+          <option value="efficient">On the joint frontier</option>
+          <option value="within">Within both half-cost limits</option>
+          <option value="pass">Meeting all four targets</option>
+          <option value="all">All 51 checkpoints</option>
+        </select>
+      </label>
+    </div>
+    <p id="frontInfo" aria-live="polite"></p>
+    <div class="scroll" tabindex="0" role="region" aria-label="Checkpoint costs and quality">
+      <table id="frontRows" aria-label="Joint frontier for the selected draw"></table>
+    </div>
+    <p class="note">Each row is one policy at its 4, 8 or 16 trial cap. A point is on the frontier if no other point matches or improves all four measures and improves at least one. A pass compares one row with the selected 16-trial reference. Figures are rounded after comparison. The table shows saved checkpoints and leaves the optimizer’s choice unchanged.</p>
+  </section>
+  <details class="method">
+    <summary>How to read these results</summary>
+    <p>The budgeted policy uses measured discovery ratios from the simulation to decide which tasks receive further trials. It makes no model requests. The four reference agents use a local model to choose among 21 schedules. All comparisons use a single reference at the same checkpoint.</p>
+    <p>Suite speed is the geometric mean of task speeds against the faster of the modeled vendor and compiled implementations. Admission requires both independent builds to clear the 1.03 threshold against both references. Fallback contributes 1× and zero admissions. Displayed values are rounded after decisions.</p>
+    <p>Worker time includes preparation, failures, earlier confirmations and final score blocks. The archive price changes only the amount charged to the transfer policy. Tokens include every logical request, repeated prompts and end markers. These are arithmetic comparisons. Two historical interrupted requests have separate reserves. No statement of physical resource savings follows.</p>
+    <p>The H100 and RTX 4090 runs apply the final policy retrospectively. B200 and RTX PRO 6000 were originally reserved for this policy. The complete comparison reuses all four open simulation profiles.</p>
+    <p>The source download is an FP32 candidate with disjoint inputs and output. The repository documents the shape, stride and launch contract. Run independent hardware checks before changing a deployment.</p>
+  </details>
+</main>
+<footer class="page">Kernel Atlas &middot; Offline report &middot; Fixed policy, cap 16</footer>
+<script id="study" type="application/json"><!--data--></script>
+<script><!--js--></script>
+</body>
+</html>

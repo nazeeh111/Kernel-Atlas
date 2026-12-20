@@ -6,6 +6,8 @@ Kernel Atlas chooses which GPU kernel settings to reuse, probe, retune or discar
 
 [Paper](output/pdf/Kernel-Atlas.pdf) · [LaTeX source bundle](output/Kernel-Atlas-arXiv.tar.gz) · [Reproduction guide](docs/reproduction.md) · [Device inventory](physical/README.md) · [Kernel contract](kernels/README.md)
 
+**Simulation result.** The fixed policy used 43.2% of the portfolio agent's modeled worker time and zero model tokens. Its small speed and coverage advantage [did not survive every comparison](#did-one-policy-meet-both-quality-targets-at-half-of-both-costs).
+
 ## Run the fixed optimizer
 
 From the repository root, use Python 3.11 or newer. The following commands use only the standard library. They require neither GPU access nor model weights.
@@ -57,9 +59,37 @@ The first command proposes a probe at `b128w4s` and keeps the incumbent. The nex
 - **A batch.** Run `python3 scripts/batch.py --request examples/batch-one.json --out scratch/batch` to [choose the next task and program](docs/batch.md) from a recorded observation. For a hard spending limit, run [the budget check](docs/budget.md) before issuing a program. Missing worker or token prices withhold the proposal.
 - **Archived GPU data.** With NumPy, `python3 scripts/portable_plan.py --request examples/portability.json --out scratch/proposals.json` converts six actual calibration readings into [the next 18 configuration measurements](docs/portable-plan.md). These are CLBlast settings, separate from the CUDA generator.
 
-## Did calibration pay for itself?
+## Did one policy meet both quality targets at half of both costs?
 
-Download and open the [measurement explorer](docs/measurements.html) locally. Change the budget or hardware group, select a profile and inspect the decisions for each implementation. Both explorers are standalone HTML files and work offline.
+**At the aggregate point with an existing archive, yes in simulation.** On individual draws, Atlas passed 16 of 23 times against the strongest fixed metered agent. With a fresh archive it passed on none. The quality margins were small enough to change sign with a different mix of profiles.
+
+| At 16 trials per task | Suite speed | Admitted out of 552 | Mean worker-seconds | Mean tokens |
+|---|---:|---:|---:|---:|
+| Kernel Atlas | 1.03552× | 156 | 277.66 | 0 |
+| Portfolio agent | 1.03524× | 153 | 642.72 | 2,654.52 |
+| Ordered autotuning | 1.03607× | 156 | 659.26 | 0 |
+
+The [portfolio agent](docs/baselines.md) won among four metered search strategies, even when it could choose an earlier checkpoint. All four reference values come from that single point. The model strategies use recorded queries to a local model in a shared schedule space. Unrestricted coding agents are outside this comparison. The wider comparison including ordinary autotuning missed the speed target. When neither method spends tokens, there is no percentage token saving.
+
+![The fixed policy met the speed threshold 16 times, admissions 22 times and each half-cost threshold on all 23 draws. Charging for a new source archive erased all joint passes.](docs/fixed-card.png)
+
+- **Uncertainty.** The speed ratio to the portfolio was 1.00027 with a paired 95% interval of 0.99945–1.00115. The admission gain was 0.54 percentage points with an interval of −0.18 to 1.27. The worker ratio was 0.4320 with an interval of 0.4255–0.4387. Weighting the four profiles equally reduced the speed ratio to 0.99997.
+- **First use.** A shared search delayed the first result to 253.06 modeled seconds, compared with 65.80 for the portfolio. Across the batch the corresponding costs were 11.57 and 26.78 seconds per task. At mean prices, source construction has to be shared across at least 33 deployments to meet the half-time limit.
+- **Coverage.** The 396 fallbacks each contribute 1× to speed and count as zero admissions. Of 156 replacements, 80 came from source-unseen families, all on the SiLU gate. Neither compute family nor transpose had any admissions.
+- **Early stopping.** Continuing to 16 trials on every task cost another 9,025.89 modeled worker-seconds and added one admission. Of 55 initial transfers between related shapes, five failed and eight were more than 3% slower than the faster reference.
+- **Generalization.** The 23 draws share four device descriptions. Twelve represent the H100 profile. This [completed comparison](crossed/design.md) is retrospective. Only eight draws were originally held out for this policy. On each draw the same implementation and seed determine the simulated observations.
+
+[Explore the 51 checkpoints per draw offline](docs/fixed.html) · [See all 4,692 priced points](results/crossed/points.csv) · [Find the winning or missed schedules](results/crossed/losses.csv) · [Inspect the 29 CUDA sources](examples/crossed) · [Recompute expenses](results/crossed-costs) · [Check agent selection](results/operating)
+
+### Did a cheap target probe predict gains on unmeasured shapes?
+
+The first purchase in each family lowered log-gain error on 414 other task instances by 7.4% relative to equal-weight source results and 5.0% relative to hardware-weighted results. The latter comparison hid a split. Error rose 1.4% on familiar operators and fell 9.8% on families with no source measurements. A better error score did not yield a better first choice among valid schedules. The mean log distance from the best choice rose from 0.0934 to 0.1091.
+
+[Prediction design](crossed/prediction.md) · [Closed forecasts](traces/sibling-prediction) · [Errors and choices](results/sibling-prediction)
+
+## Did calibration pay for itself on archived GPU measurements?
+
+Download and open the [measurement explorer](docs/measurements.html) locally. Change the budget or hardware group, select a profile and inspect the decisions for each implementation. All three explorers are standalone HTML files and work offline.
 
 We committed the procedure and forecasts before reading the scored durations on **65 historical GPU profiles**. Six probes on copy and AXPY improved forecasts for six other implementations. At 24 lookups, direct search could also test one more setting per task. It won on overall speed in both regimes.
 
@@ -76,7 +106,7 @@ In a [second test](unseen/design.md) we withheld five more implementations on ev
 
 [Archive design](portability/design.md) · [Forecast results](results/portability/summary.json) · [Cost decomposition](results/attribution) · [Calibration sensitivity](docs/precision.md) · [Second test](results/unseen) · [Raw extractions](traces/portability) · [Access history](docs/holdouts.md)
 
-## Could transfer match the strongest search agent at half cost?
+## How did the earlier, changing policies compare?
 
 ![Equal trial caps on 23 simulated draws. Fourteen match speed, 21 match admissions, seven halve modeled worker time and all 23 halve tokens. Three pass jointly with an available archive. None pass from cold start.](docs/scorecard.png)
 
@@ -109,11 +139,13 @@ All tasks contribute to geometric mean speed against the faster simulated vendor
 
 | Evidence | What it establishes |
 |---|---|
+| [Complete matrix](results/replayed-search.json) and [checkpoint builds](traces/crossed/builds) | Replayed 391 searches without fresh inference. The 10,020 nominations and 223 stopping-study offers included 3,938 rejections. All 7,120 host and adapted-IR checks and 668 interpreted PTX cases passed. |
+| [Functional checks on standalone exports](traces/specializations) | All 62 source and target combinations matched their catalog entries on four PTX cases each. This tests the generated code on a host. |
 | [Fresh model execution](traces/inference-check) | A second empty-cache CPU run reproduced all 88 choices and eight search paths on the original W6600 and H100 scenarios. It used [12,358 additional tokens](results/replication-costs.json) and 7,802.87 summed wall-seconds. |
 | [Generated catalog](examples/catalog) and [checkpoint checks](traces/rebuilds) | Thirty distinct emitted CUDA files cover the simulated selections. Host sanitizers, device-front-end compilation and functional PTX interpretation check execution semantics. |
 | [Finalist rebuilds](traces/stability/builds) and [timing replay](results/stability/readback.json) | The two trial caps passed 3,640 host and adapted device-IR checks and 348 interpreted PTX cases. A second reader regenerates 201,029,632 simulated timing triplets. |
 | [New register tiles](tiles/README.md) | Five blocking choices transferred from measured source GEMM settings to fresh CUDA matrix and distance kernels. In 14 paired PTX cases the tiles read 55.6% fewer operand words. Four cases executed more instructions. |
-| [Three clean checkouts](results/diagnostics/host-series.json) | All six timed CPU graph builds missed the speed gate. Across 246 rounds, the three speed ratios were 0.347×, 0.487× and 0.470×. There was no measured host payback. The separate simulation needs 347,142,299 calls to recover the warm search cost. |
+| [Three clean checkouts](results/diagnostics/host-series.json) and [a fourth](results/host-replication.json) | All eight timed CPU graph builds missed the speed gate. Across 328 rounds, the four speed ratios were 0.347×, 0.487×, 0.470× and 0.236×. There was no measured host payback. The simulated application needs 347,142,299 calls with the original policy and 495,119,331 with the fixed policy on the same initial H100 draw. |
 | [Digit classification](examples/digits/README.md) | The clean run checked 9,804,400 distances across 400 host calls. The transferred path lost to Accelerate. Neither host application had finite payback. |
 | [Historical HIP measurements](docs/forecasts.md) | An early stop on the W7800 missed a 1.181× convolution setting. Six probes slightly worsened familiar-operator prediction on the separate RTX 2080 Ti test. |
 | [KERNELDARWIN audit](docs/audit.md) | The upstream checks and 24 CPU traces informed the evaluator. No historical acceptance flag authorizes deployment. |
