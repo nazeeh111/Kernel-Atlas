@@ -25,6 +25,8 @@ To simulate a different descriptor, edit a copy of [this example](examples/ada-d
 python3 -B -m crossed --device examples/ada-device.json --seed 1652843696 --out scratch/ada
 ```
 
+To [run the emitted lane code on host arrays](docs/demo.md#run-on-your-own-arrays), use `python3 -B -m crossed.arrays --campaign scratch/campaign --out scratch/result.f32`. A C++17 compiler with sanitizers is required.
+
 For [one independent build check](crossed/README.md#check-one-candidate), provide LLVM with NVPTX support. For a real device, use the [guarded callable](docs/runtime.md) or the [batch measurement interface](docs/batch.md). An offline score can never replace the callable.
 
 ## Inspect one task

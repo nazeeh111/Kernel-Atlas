@@ -78,3 +78,38 @@ price there is no recurring saving, even with a billion calls. Both projections
 use simulated worker-seconds. Each run accepts an optional new `--out` JSON
 path. To repeat the CPU timings use `python3 -B scripts/application.py --out
 new-graph` with a C++17 compiler and host sanitizer support.
+
+
+## Run on your own arrays
+
+The optional host runner uses a C++17 compiler with AddressSanitizer and
+UndefinedBehaviorSanitizer. It issues the same lane math used inside the
+CUDA kernel. It validates output ownership, padding, input integrity and
+accuracy against double precision before returning any result.
+
+```sh
+python3 -B -m crossed.arrays --campaign example --out result.f32
+```
+
+With no input files the runner uses deterministic example values. To try
+your own data, supply `--x left.f32 --y right.f32`. The default task takes
+a 512 by 1,024 input and a 1,024-element bias. Files contain only native
+endian FP32 words, in row-major order. The output has 524,288 elements.
+For a non-unit stride, supply packed logical inputs. The runner inserts the
+gaps and checks the untouched padding. A fallback does not write a result.
+Choose an unused output path outside the campaign.
+
+A program can call the same routine directly.
+
+```python
+from crossed.arrays import run
+
+values, receipt = run("example", "bias_relu-512x1024x1-s1",
+                     (0.25 for _ in range(512 * 1024)),
+                     (j / 1024 for j in range(1024)))
+assert values is not None and len(values) == 524288
+assert values[0] == 0.25 and values[1023] == 1.2490234375
+```
+
+The host result is a contiguous `array('f')`. Host validation cannot
+measure GPU throughput. No call changes your installed GPU implementation.
