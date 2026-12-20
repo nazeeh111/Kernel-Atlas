@@ -1,0 +1,483 @@
+{
+  "gpu_action": "keep",
+  "host": {
+    "digits": {
+      "checked_calls": 400,
+      "checked_distances": 9804400,
+      "correct_labels": 110,
+      "eligible": false,
+      "fresh_builds": [
+        {
+          "comparisons": {
+            "accelerate": {
+              "lower": 0.08574913875064905,
+              "median_us": 59.625,
+              "passes": false,
+              "ratio": 0.10797281390251105
+            },
+            "compiled": {
+              "lower": 0.4178909519732211,
+              "median_us": 294.292,
+              "passes": false,
+              "ratio": 0.5282879273865754
+            },
+            "scalar": {
+              "lower": 1.3553941782395236,
+              "median_us": 1039.166,
+              "passes": true,
+              "ratio": 1.7267569240273053
+            }
+          },
+          "generated_us": 547.5,
+          "incumbent": "accelerate",
+          "incumbent_us": 59.625,
+          "pairs": 41,
+          "passes": false
+        },
+        {
+          "comparisons": {
+            "accelerate": {
+              "lower": 0.06572586520947177,
+              "median_us": 72.333,
+              "passes": false,
+              "ratio": 0.1069423604757548
+            },
+            "compiled": {
+              "lower": 0.3935578809679529,
+              "median_us": 301.667,
+              "passes": false,
+              "ratio": 0.52516010978957
+            },
+            "scalar": {
+              "lower": 1.243810548977395,
+              "median_us": 1124.583,
+              "passes": true,
+              "ratio": 1.8609574074074076
+            }
+          },
+          "generated_us": 558.083,
+          "incumbent": "accelerate",
+          "incumbent_us": 72.333,
+          "pairs": 41,
+          "passes": false
+        }
+      ],
+      "gpu_action": "keep",
+      "gpu_hours": null,
+      "host_payback": {
+        "calls": null,
+        "saving_us_per_call": -482.6460000000001,
+        "upfront_s": 161.80575233400032
+      },
+      "kernel": "e3939363eb48a95318a28d6cfcc0ecbed388035f616f943130b01e62abbd0dc0",
+      "paired_block_interval": [
+        0.09407297467775093,
+        0.13235173030862493
+      ],
+      "pooled": {
+        "comparisons": {
+          "accelerate": {
+            "lower": 0.09224745104351989,
+            "median_us": 72.0205,
+            "passes": false,
+            "ratio": 0.10745758718913292
+          },
+          "compiled": {
+            "lower": 0.47384721766708293,
+            "median_us": 299.1875,
+            "passes": false,
+            "ratio": 0.52754285897764
+          },
+          "scalar": {
+            "lower": 1.4141961231470923,
+            "median_us": 1071.417,
+            "passes": true,
+            "ratio": 1.8511972611106886
+          }
+        },
+        "generated_us": 554.6665,
+        "incumbent": "accelerate",
+        "incumbent_us": 72.0205,
+        "pairs": 82,
+        "passes": false
+      },
+      "queries": 127,
+      "scope": "host nearest-neighbor diagnostic, existing source archive"
+    },
+    "graph": {
+      "both_builds_and_pool": false,
+      "clean_checkout": true,
+      "cpu_payback": {
+        "calls": null,
+        "saving_us_per_call": -21224.625,
+        "upfront_s": 218.70797412499996
+      },
+      "git_head": "c056cfe0bb75429d9c2bfb9c7f3d552b00121f29",
+      "gpu_action": "keep",
+      "host_payback_boundary": "CPU compilation and testing only",
+      "max_initial_error_fraction": 0.00529705969800875,
+      "pooled": {
+        "comparisons": {
+          "accelerate": {
+            "lower": 0.37733749623194046,
+            "median_us": 6560.6665,
+            "passes": false,
+            "ratio": 0.5691918010668593
+          },
+          "compiled": {
+            "lower": 0.4547816443127879,
+            "median_us": 7929.5419999999995,
+            "passes": false,
+            "ratio": 0.6743012599661826
+          },
+          "fused": {
+            "lower": 0.29882495837013606,
+            "median_us": 12965.9585,
+            "passes": false,
+            "ratio": 0.7908800948175299
+          }
+        },
+        "generated_us": 27785.2915,
+        "incumbent": "accelerate",
+        "incumbent_us": 6560.6665,
+        "pairs": 82,
+        "passes": false
+      },
+      "replicates": [
+        {
+          "comparisons": {
+            "accelerate": {
+              "lower": 0.27083924860631403,
+              "median_us": 8969.417,
+              "passes": false,
+              "ratio": 0.6371145742759682
+            },
+            "compiled": {
+              "lower": 0.23249287266536797,
+              "median_us": 7755.334,
+              "passes": false,
+              "ratio": 0.6524843112390316
+            },
+            "fused": {
+              "lower": 0.1978094076061474,
+              "median_us": 15184.667,
+              "passes": false,
+              "ratio": 0.8148345773963043
+            }
+          },
+          "generated_us": 33863.584,
+          "incumbent": "compiled",
+          "incumbent_us": 7755.334,
+          "pairs": 41,
+          "passes": false
+        },
+        {
+          "comparisons": {
+            "accelerate": {
+              "lower": 0.17143687955779488,
+              "median_us": 6285.708,
+              "passes": false,
+              "ratio": 0.5592245071929723
+            },
+            "compiled": {
+              "lower": 0.4547816443127879,
+              "median_us": 8103.75,
+              "passes": false,
+              "ratio": 0.7861049193713002
+            },
+            "fused": {
+              "lower": 0.14545647927928948,
+              "median_us": 9487.334,
+              "passes": false,
+              "ratio": 0.7895751409235794
+            }
+          },
+          "generated_us": 22115.625,
+          "incumbent": "accelerate",
+          "incumbent_us": 6285.708,
+          "pairs": 41,
+          "passes": false
+        }
+      ],
+      "scope": "CPU timings with a separate four-launch simulation projection",
+      "simulated_target_payback": {
+        "calls": 347142299,
+        "saving_us_per_call": 0.5908429791817582,
+        "upfront_s": 205.10658963760613
+      }
+    },
+    "ptx": "7e96428f2c2baf64fa91de273f6bea576a8a22066cd40b0dc96418396f9a0810",
+    "revision": "c056cfe0bb75429d9c2bfb9c7f3d552b00121f29",
+    "sources": {
+      "application.cpp": "8853e18f89edcdfbb354ff5c7d892dd2a9a16ded0d2e52e142f191eb50a5f962",
+      "bias_relu.cu": "40474b8861863e20e76a41237c4084a003b5be5b5e63cdbee561375835b7e6e3",
+      "silu_gate.cu": "bf757847ac2c1f52f234d19d19ad19b6e73b178140e810001a8098ea69738153"
+    },
+    "transfer": {
+      "clean_checkout": true,
+      "code": "b256w4s",
+      "git_head": "c056cfe0bb75429d9c2bfb9c7f3d552b00121f29",
+      "gpu_action": "keep",
+      "host_payback": {
+        "calls": null,
+        "saving_us_per_call": -1961.8759999999997,
+        "upfront_s": 143.861045333
+      },
+      "host_timing": {
+        "kernel": {
+          "comparisons": {
+            "accelerate": {
+              "lower": 0.0430783210646321,
+              "median_us": 202.458,
+              "passes": false,
+              "ratio": 0.1225164657976005
+            },
+            "compiled": {
+              "lower": 0.030331027410552675,
+              "median_us": 135.584,
+              "passes": false,
+              "ratio": 0.07210573585105198
+            }
+          },
+          "generated_us": 2809.209,
+          "incumbent": "compiled",
+          "incumbent_us": 135.584,
+          "pairs": 61,
+          "passes": false
+        },
+        "pipeline": {
+          "comparisons": {
+            "accelerate": {
+              "lower": 0.2573644940708041,
+              "median_us": 849.041,
+              "passes": false,
+              "ratio": 0.3087308430199752
+            },
+            "compiled": {
+              "lower": 0.27903163123675945,
+              "median_us": 784.916,
+              "passes": false,
+              "ratio": 0.29022277395327845
+            }
+          },
+          "generated_us": 2746.792,
+          "incumbent": "compiled",
+          "incumbent_us": 784.916,
+          "pairs": 61,
+          "passes": false
+        }
+      },
+      "modeled_application": {
+        "after_us": 20.66412148979886,
+        "before_us": 21.254964468980617,
+        "cold": {
+          "calls": 2774865786,
+          "saving_us_per_call": 0.5908429791817582,
+          "upfront_s": 1639.5099674519697
+        },
+        "minimum_cross_op_fusion_saving_to_erase_gain": 0.02779788129234617,
+        "projected_speed": 1.0285926977090913,
+        "steps": [
+          {
+            "after_us": 5.265083219819411,
+            "before_us": 5.265083219819411,
+            "selected": "incumbent",
+            "task": "gemm-512x1024x128-s1"
+          },
+          {
+            "after_us": 5.540851932550114,
+            "before_us": 5.540851932550114,
+            "selected": "incumbent",
+            "task": "axpby-512x1024x1-s1"
+          },
+          {
+            "after_us": 4.33625513861365,
+            "before_us": 4.650571423795631,
+            "selected": "b256w4s",
+            "task": "bias_relu-512x1024x1-s1"
+          },
+          {
+            "after_us": 5.5219311988156825,
+            "before_us": 5.7984578928154615,
+            "selected": "b256w8s",
+            "task": "silu_gate-512x1024x1-s1"
+          }
+        ],
+        "target": {
+          "calls": 347142299,
+          "saving_us_per_call": 0.5908429791817582,
+          "upfront_s": 205.10658963760613
+        }
+      },
+      "scope": "host transfer and modeled separate-kernel application",
+      "task": "bias_relu-512x1024x1-s1"
+    },
+    "uncertainty": {
+      "draws": 2000,
+      "gpu_action": "keep",
+      "observed": {
+        "after_us": 27785.2915,
+        "before_us": 6560.6665,
+        "incumbent": "accelerate",
+        "ratio": 0.2361201249229291,
+        "saving_us": -21224.625
+      },
+      "payback_calls": null,
+      "replicate_sizes": [
+        41,
+        41
+      ],
+      "scope": "post-selection circular block resampling of measured host rounds within each build",
+      "sensitivity": [
+        {
+          "block": 1,
+          "intervals": {
+            "ratio": [
+              0.08792700237857644,
+              0.7693711214563986
+            ],
+            "saving_us": [
+              -56582.860925,
+              -2467.4807375
+            ]
+          },
+          "positive_draws": 12,
+          "reference_counts": {
+            "accelerate": 1309,
+            "compiled": 560,
+            "fused": 131
+          }
+        },
+        {
+          "block": 5,
+          "intervals": {
+            "ratio": [
+              0.09063828640438096,
+              0.7045784283448353
+            ],
+            "saving_us": [
+              -55903.40245,
+              -3226.2712250000013
+            ]
+          },
+          "positive_draws": 5,
+          "reference_counts": {
+            "accelerate": 1403,
+            "compiled": 471,
+            "fused": 126
+          }
+        },
+        {
+          "block": 10,
+          "intervals": {
+            "ratio": [
+              0.12241665160062293,
+              0.6664914348072514
+            ],
+            "saving_us": [
+              -46432.874149999996,
+              -3522.7236125000013
+            ]
+          },
+          "positive_draws": 5,
+          "reference_counts": {
+            "accelerate": 1425,
+            "compiled": 444,
+            "fused": 131
+          }
+        }
+      ]
+    }
+  },
+  "profile": "H100",
+  "seed": 1113056202,
+  "simulation": {
+    "budgeted": {
+      "after_us": 20.66412148979886,
+      "before_us": 21.254964468980617,
+      "cold": {
+        "calls": 2922842818,
+        "saving_us_per_call": 0.5908429791817582,
+        "upfront_s": 1726.9411581003333
+      },
+      "minimum_cross_op_fusion_saving_to_erase_gain": 0.02779788129234617,
+      "projected_speed": 1.0285926977090913,
+      "steps": [
+        {
+          "after_us": 5.265083219819411,
+          "before_us": 5.265083219819411,
+          "selected": "incumbent",
+          "task": "gemm-512x1024x128-s1"
+        },
+        {
+          "after_us": 5.540851932550114,
+          "before_us": 5.540851932550114,
+          "selected": "incumbent",
+          "task": "axpby-512x1024x1-s1"
+        },
+        {
+          "after_us": 4.33625513861365,
+          "before_us": 4.650571423795631,
+          "selected": "b256w4s",
+          "task": "bias_relu-512x1024x1-s1"
+        },
+        {
+          "after_us": 5.5219311988156825,
+          "before_us": 5.7984578928154615,
+          "selected": "b256w8s",
+          "task": "silu_gate-512x1024x1-s1"
+        }
+      ],
+      "target": {
+        "calls": 495119331,
+        "saving_us_per_call": 0.5908429791817582,
+        "upfront_s": 292.53778028596963
+      }
+    },
+    "cap": 16,
+    "identical_stages": true,
+    "original": {
+      "after_us": 20.66412148979886,
+      "before_us": 21.254964468980617,
+      "cold": {
+        "calls": 2774865786,
+        "saving_us_per_call": 0.5908429791817582,
+        "upfront_s": 1639.5099674519697
+      },
+      "minimum_cross_op_fusion_saving_to_erase_gain": 0.02779788129234617,
+      "projected_speed": 1.0285926977090913,
+      "steps": [
+        {
+          "after_us": 5.265083219819411,
+          "before_us": 5.265083219819411,
+          "selected": "incumbent",
+          "task": "gemm-512x1024x128-s1"
+        },
+        {
+          "after_us": 5.540851932550114,
+          "before_us": 5.540851932550114,
+          "selected": "incumbent",
+          "task": "axpby-512x1024x1-s1"
+        },
+        {
+          "after_us": 4.33625513861365,
+          "before_us": 4.650571423795631,
+          "selected": "b256w4s",
+          "task": "bias_relu-512x1024x1-s1"
+        },
+        {
+          "after_us": 5.5219311988156825,
+          "before_us": 5.7984578928154615,
+          "selected": "b256w8s",
+          "task": "silu_gate-512x1024x1-s1"
+        }
+      ],
+      "target": {
+        "calls": 347142299,
+        "saving_us_per_call": 0.5908429791817582,
+        "upfront_s": 205.10658963760613
+      }
+    },
+    "policy": "budgeted"
+  }
+}

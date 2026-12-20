@@ -26,6 +26,23 @@ class Audit(unittest.TestCase):
         with self.assertRaises(ValueError):
             reconfirm.check_panel(wrong, case, full=False)
 
+    def test_source_export_uses_direct_attribution(self):
+        from atlas.archive import load_panel
+        from atlas.core import ROOT
+        from atlas.experiment import point
+        from challenge.runs import stats
+        from crossed import evidence, specialize
+
+        trace = evidence.episode((*f.DRAWS[-1], "budgeted"), read(f.LOCK)["root"])
+        receipt = load_panel(ROOT / "traces/challenge/rebuilds/checkpoint-16.json.gz")
+        direct = point(trace, 16)
+        charged = stats(trace, 16)
+        self.assertGreater(charged["marginal_first_seconds"], direct["marginal_first_seconds"])
+        files, choices = specialize.export_choices(trace, receipt["proof"])
+        self.assertEqual(sum(c["source"] is not None for c in choices), charged["accepted"])
+        self.assertEqual(set(files), {x["source"] for x in choices if x["source"]})
+        self.assertTrue(all(x["gpu_action"] == "keep" for x in choices))
+
     def test_missed_schedules_are_disjoint(self):
         a = dict(speed=1.0, offered=None, accepted=False, winner="incumbent")
         b = dict(speed=1.1, offered="a", winner="a", accepted=True)

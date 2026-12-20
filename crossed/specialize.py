@@ -18,7 +18,7 @@ from pathlib import Path
 from atlas.archive import load_panel, store_panel
 from atlas.checks import equivalent
 from atlas.core import ROOT, atomic, digest, emit, file_hash, read, save
-from atlas.experiment import flatten
+from atlas.experiment import flatten, point
 from atlas.ir import identifier
 from atlas.metrics import numeric
 from challenge.runs import stats
@@ -231,6 +231,19 @@ def build(root, folder, work, llc, resume):
         save(folder / "checks.json", verify(root, folder))
 
 
+def export_choices(run, proof):
+    """The earlier exporter expects direct task attribution, before shared-prefix pricing."""
+    direct = point(run, 16)
+    charged = stats(run, 16)
+    for k, value in direct.items():
+        if k not in ("marginal_first_seconds", "cold_first_seconds"):
+            equivalent(value, charged[k])
+    equivalent(charged["first_task_attributed_s"], direct["marginal_first_seconds"])
+    if charged["marginal_first_seconds"] + 1e-9 < charged["first_task_attributed_s"]:
+        raise ValueError("omitted first-task charge")
+    return export.selected(run, direct, dict(proof=proof), 16)
+
+
 def materialize(root, folder, destination, *, full=False):
     checked = verify(root, folder, full=full)
     equivalent(checked, read(folder / "checks.json"))
@@ -244,7 +257,7 @@ def materialize(root, folder, destination, *, full=False):
     decisions = []
     for p, s in f.DRAWS:
         run = evidence.episode((p, s, f.CANDIDATE), root)
-        programs, choices = export.selected(run, stats(run, 16), dict(proof=proof), 16)
+        programs, choices = export_choices(run, proof)
         files.update(programs)
         for row in choices:
             task = row["task"]

@@ -1,0 +1,501 @@
+{
+  "events": [
+    {
+      "id": 0,
+      "known_s": 12.828101790999426,
+      "receipt": "478ca84991fdc295228511cf0d6561d9629ac8bc6789ec1dd3c314148b96504a",
+      "retained": "f43a68f2c11892236c11b4f7df61e1c85fdff78475a2c8502b5e4f134a37ddf4",
+      "stage": "sm_100-axpby-b256w4s",
+      "state": "complete"
+    },
+    {
+      "id": 1,
+      "known_s": 6.375125749999825,
+      "receipt": "4232d2d83bb31bec25b2b1f0f04cddde47f9e01742b372dd7c4271641332d903",
+      "retained": "3d396e1828c9fac5bddacc6816d60171eda84e7b21ec9e65e1a24c3c4c7d790c",
+      "stage": "sm_100-axpby-b256w8s",
+      "state": "complete"
+    },
+    {
+      "id": 2,
+      "known_s": 4.900800916999287,
+      "receipt": "464e9e7373f0c69ee621fbebce91cfbdd0666c1b48939dfce36018be0620b337",
+      "retained": "374365de06a90af56dd433965c6fc181614280729504951f943c4a40bdd424c0",
+      "stage": "sm_100-bias_relu-b128w8s",
+      "state": "complete"
+    },
+    {
+      "id": 3,
+      "known_s": 8.418462917000397,
+      "receipt": "407c950e8fce7127b3743b615e7384906e64e0b668938ad0ae3f814b2a998be1",
+      "retained": "a1c8bb87922ac7ebec0759b20ce7f61e4216025c23b6ea29dc9ba2b2fc7424a4",
+      "stage": "sm_100-silu_gate-b128w4s",
+      "state": "complete"
+    },
+    {
+      "id": 4,
+      "known_s": 6.7893854160001865,
+      "receipt": "bbd65c46a4080a79be6600d3f0b21988aa276a304e8ea245f52048ab2e08c145",
+      "retained": "e71119d71273b6e93bcdb7583bc3ace530cfc0b539d6ceed054d7f7228fe474e",
+      "stage": "sm_100-silu_gate-b128w8s",
+      "state": "complete"
+    },
+    {
+      "id": 5,
+      "known_s": 5.270002166999802,
+      "receipt": "d7bc79c1fe71ceae0ed6b32aeea1a2dda02d6c2342ace83cbaf5e63f4ddb38ee",
+      "retained": "33fc3e2c26211a5e7f44b4c12a2ec1f375562675e6e03e0166ca6eb1cac72c77",
+      "stage": "sm_100-silu_gate-b256w2s",
+      "state": "complete"
+    },
+    {
+      "id": 6,
+      "known_s": 8.959312999999383,
+      "receipt": "b9635ab9c4bdbda3d439af7ba780e1387ab41119f7d8339ab87f761fabd6d516",
+      "retained": "b3f803e30cbd30bd1ee9baefe478c24e74bacebc1b33726d00b838b485b17287",
+      "stage": "sm_100-silu_gate-b256w8s",
+      "state": "complete"
+    },
+    {
+      "id": 7,
+      "known_s": 6.115440208000109,
+      "receipt": "baa4d0b88fd4b6aafa9af31afda45619923d60821ca17dacaf9c747790ddb04a",
+      "retained": "4c2aa24e15ebc9af8d900747e128d6fb286391a3a732ff814315b5579c2e1850",
+      "stage": "sm_120-axpby-b128w1p",
+      "state": "complete"
+    },
+    {
+      "id": 8,
+      "known_s": 3.1912993329997335,
+      "receipt": "4d7e5f948fc78848dd491dcf83ae081440565444206645dcac145385f41cad67",
+      "retained": "65ae1ec141a73de7b94e13cb3498eeba423dd6f97e3e4b0b4cd4d6840dd2aed5",
+      "stage": "sm_120-axpby-b128w4s",
+      "state": "complete"
+    },
+    {
+      "id": 9,
+      "known_s": 3.7030295829999886,
+      "receipt": "9f0b32abff48064cc41b8bd58bab5c22958f3010ef3f5ebef0bb111e36f0cc26",
+      "retained": "5b45366e39887064b8781986a0b8f79283e777feff4b170006db3df6e12fa6b4",
+      "stage": "sm_120-axpby-b256w4s",
+      "state": "complete"
+    },
+    {
+      "id": 10,
+      "known_s": 5.720352625000487,
+      "receipt": "c2aa2652b4beb2e9bb9d9abb6eb3ff3fabd0f8854b70aff07fcb8b825cbaf6a5",
+      "retained": "1c613d8f4b70f8e25f0fe3f97c4a2df1f58dfc0196874096b6590cb35b756935",
+      "stage": "sm_120-axpby-b64w8s",
+      "state": "complete"
+    },
+    {
+      "id": 11,
+      "known_s": 4.320563875000516,
+      "receipt": "f2b8fe1099e1c6b32ea8e5c476b3401f52ab31c86d34f73f28384b831ff3757d",
+      "retained": "65bf192f63bae6c1a799b5b09f56667a7f917401830a9bdda969c3286132243b",
+      "stage": "sm_120-bias_relu-b128w4s",
+      "state": "complete"
+    },
+    {
+      "id": 12,
+      "known_s": 3.9915742499997577,
+      "receipt": "656960884181686ab741188fff6403d444fcd57d4a910f30d64f369c7d3341bc",
+      "retained": "a5415ca5020d8071df72f5c911c74b71d9b2fbe233f8484d78df7c30fc6d9275",
+      "stage": "sm_120-bias_relu-b256w1p",
+      "state": "complete"
+    },
+    {
+      "id": 13,
+      "known_s": 3.0147931669998798,
+      "receipt": "55fd5b8131fcf661e1420de49b88ad987b536443f925ff42862b751ea5d90d93",
+      "retained": "725ddb9be9007b04c91143b2fb9244bf7889db37dca496c019a76b695d784773",
+      "stage": "sm_120-silu_gate-b128w1p",
+      "state": "complete"
+    },
+    {
+      "id": 14,
+      "known_s": 3.8355797499998516,
+      "receipt": "f274618d4e3598466d63cee9c9498a10eb9ee3bfd4c014c6946157e96a9f2050",
+      "retained": "b488e8c33452b77bc55801564f26c3437f8bfa2c19c07df812d6439cf986626e",
+      "stage": "sm_120-silu_gate-b128w4s",
+      "state": "complete"
+    },
+    {
+      "id": 15,
+      "known_s": 4.303640459000235,
+      "receipt": "7069e9c750d7ad938d56516c4856e8621458cad3764a20d8cfddc5ac8151fbdb",
+      "retained": "5c3aac19074e5c6c94fca49f7e5f0d3605818bba3f0793ab8c155b78a5de10a6",
+      "stage": "sm_120-silu_gate-b256w1p",
+      "state": "complete"
+    },
+    {
+      "id": 16,
+      "known_s": 3.7907113749997734,
+      "receipt": "17c858e85120fe1f566742e318acd56db8b1a8d1d106998ed1efaa21c564b2f2",
+      "retained": "27771061392a96006ef40ccd6e8afd567c17c8ae0975b5f1ae4a7f9a7c64f05d",
+      "stage": "sm_120-silu_gate-b256w4s",
+      "state": "complete"
+    },
+    {
+      "id": 17,
+      "known_s": 5.164691875000244,
+      "receipt": "6450a66f1115a293c021928d5143dd1b6974ebdf209267635adf97d75e262299",
+      "retained": "40535028f65c5e59188be0a3be818989f4f10fff1da85a18cbc93a4c15cb03b5",
+      "stage": "sm_120-silu_gate-b256w8s",
+      "state": "complete"
+    },
+    {
+      "id": 18,
+      "known_s": 4.067938500000309,
+      "receipt": "e30f1e471b03bf2bddc1c010c76e37ddeb594a2f136327855e82f5f0a8e9a7dc",
+      "retained": "acda59ad8893c34c9a6bb9e56c80898483395a93b5cbe07077d34deb053005a0",
+      "stage": "sm_120-silu_gate-b64w4s",
+      "state": "complete"
+    },
+    {
+      "id": 19,
+      "known_s": 2.781277666999813,
+      "receipt": "5c7162c57af3672a32902dca041ae28bbbb52dbaa158d21f0041dfae359021d6",
+      "retained": "892bdff7a8375946f58b7f9b1119beb038114c9378d7e17cf9147b4b191a248d",
+      "stage": "sm_120-silu_gate-b64w8s",
+      "state": "complete"
+    },
+    {
+      "id": 20,
+      "known_s": 4.445984625000165,
+      "receipt": "91db0f869526efbcf9ee2a94acecc8ca2eb54cf4c1df07def4b6d89eab01ca9d",
+      "retained": "01854f1980618bd29586d1c815b2e42fa4a2d83dbbf38c0d178e025f9bd114d2",
+      "stage": "sm_89-axpby-b128w1p",
+      "state": "complete"
+    },
+    {
+      "id": 21,
+      "known_s": 3.631140417000097,
+      "receipt": "a9ef70dee9a522ce2650903fb3345e8ba42a4ef9e895ccacd1bee0e04b754917",
+      "retained": "e08b0bf83ea27cfa835b7c95436d492f16b98b349a23284e21be4e2ba67adee4",
+      "stage": "sm_89-axpby-b128w4s",
+      "state": "complete"
+    },
+    {
+      "id": 22,
+      "known_s": 3.239871125000718,
+      "receipt": "c3edc15d4a636e3557ccc2bc1c8d464521645499857417ab075a825c4a3deaff",
+      "retained": "dc542b691ad6dfb7faebc4736a1e6b2ac00e541ce2094c406077805fb516929f",
+      "stage": "sm_89-axpby-b256w1p",
+      "state": "complete"
+    },
+    {
+      "id": 23,
+      "known_s": 2.8922169580000627,
+      "receipt": "3cb895f861364be580ca6b9dc31d4a2842d858faded0898d21436f4b3fb95118",
+      "retained": "4cad12d247b568ab4fdc3caa5198b2667eca67c92833f788be837992d372218b",
+      "stage": "sm_89-axpby-b64w4s",
+      "state": "complete"
+    },
+    {
+      "id": 24,
+      "known_s": 3.871426249999786,
+      "receipt": "776486bbb227eb33a4c9e2fb92b64c1b8771a310ad269abf7e65beca59ade0e7",
+      "retained": "f3cfcdb636336ec6c8f2495d518ad4778d0ec6ee4f43cecb6bbb008c672af902",
+      "stage": "sm_89-bias_relu-b128w1p",
+      "state": "complete"
+    },
+    {
+      "id": 25,
+      "known_s": 3.0391191670005355,
+      "receipt": "e10928794973561faca495c3e270c4b6353660b9bffc9182db7f0160475f7a3c",
+      "retained": "8db270609b4e44b04f38ee272d7581ee848087dac4f6d7556db5f3b90cd6ba59",
+      "stage": "sm_89-bias_relu-b128w4s",
+      "state": "complete"
+    },
+    {
+      "id": 26,
+      "known_s": 4.944063208000443,
+      "receipt": "5a1bad608114cf05fd8df17ecc73fe439b1f6e3b29981f0b44cf866af44e524f",
+      "retained": "cf924ad0633a23fe0544c1b0f622182b5ca1d561a2dc53356f8ce99954199984",
+      "stage": "sm_89-bias_relu-b128w8s",
+      "state": "complete"
+    },
+    {
+      "id": 27,
+      "known_s": 4.589470750000146,
+      "receipt": "6177008271f2aacf4e3b31e90413984cc05f4b6857fc04c51f424e6e76617186",
+      "retained": "6c72a1bef595b102732b6a04207097e9e4ad6d1c365767c3c3a83f42fb5890ea",
+      "stage": "sm_89-bias_relu-b256w4s",
+      "state": "complete"
+    },
+    {
+      "id": 28,
+      "known_s": 3.876943250000295,
+      "receipt": "99562eed5f541df22b57bb9e2ca4b4248461c703ae43e40285b91eaf9d56525d",
+      "retained": "39b746980557ccb33f774f194e87c6b38452e409f45b2b18b5b396d54f37a86b",
+      "stage": "sm_89-bias_relu-b64w4s",
+      "state": "complete"
+    },
+    {
+      "id": 29,
+      "known_s": 2.849385416999212,
+      "receipt": "2542700652bce427b6d58d2fb4d521bdbfda0f9e6f6b2fea8430692e0bd78e32",
+      "retained": "d390c69b39c2f3fadd32d33e4a83d23055df72f7978726f8afd110d35863b9a2",
+      "stage": "sm_89-silu_gate-b128w1p",
+      "state": "complete"
+    },
+    {
+      "id": 30,
+      "known_s": 3.3040163749992644,
+      "receipt": "fec425e9dece1f5423c992fa5c474a9f824b0136b3ccac972fe1269de4d0bd86",
+      "retained": "616dc8cec1a16a73ce1c0f863cba18bc80101254e19b30a4cffac69006cbedef",
+      "stage": "sm_89-silu_gate-b128w4s",
+      "state": "complete"
+    },
+    {
+      "id": 31,
+      "known_s": 3.5048887909997575,
+      "receipt": "14487218bd4a078e50d496951b030b854131e4e7918501b37bdccf90105cec9d",
+      "retained": "5a61582eb89ab0f1190cb99011f07b917cb23094ed4b6191a348ffe73252930e",
+      "stage": "sm_89-silu_gate-b256w1p",
+      "state": "complete"
+    },
+    {
+      "id": 32,
+      "known_s": 4.145161540999652,
+      "receipt": "c21cdfe4180184c673f7d5772204f226d79322f21adf7bf0c5380edda1ee6c33",
+      "retained": "07d5581900d07f22a4e49529cdb0ae74a32d1f2d0394e6d94cdd5f5f912b567b",
+      "stage": "sm_89-silu_gate-b64w1p",
+      "state": "complete"
+    },
+    {
+      "id": 33,
+      "known_s": 3.041384166000171,
+      "receipt": "8969b75e333c2e9c5e9eb903d4321b275469ac196127a1ab5ce185080aa3e815",
+      "retained": "171625a92ed7ca76b894be6d5ef8c1ad23f89ae313ffe8f98b8837ae4b4d332e",
+      "stage": "sm_89-silu_gate-b64w4s",
+      "state": "complete"
+    },
+    {
+      "id": 34,
+      "known_s": 1.7585199590002958,
+      "receipt": "6cdbe36163ef4f8ef7676a0b279cc7e38b5232f12c4996c726d3b2990aa0fcc0",
+      "retained": "a7f3c8b70a5a775667289fc604146ff58ee79ede10a391c827d9576c69d00b80",
+      "stage": "sm_89-silu_gate-b64w8s",
+      "state": "complete"
+    },
+    {
+      "id": 35,
+      "known_s": 3.2299954590007474,
+      "receipt": "3f7f339791d947a47c3b38d81f67048ad05ccfe2cbaf99d36d39f819c9cb10c7",
+      "retained": "70ce8984a8057c68f5562d220af4255eb760619f67c81c575d7f5925eada6078",
+      "stage": "sm_90-axpby-b128w1p",
+      "state": "complete"
+    },
+    {
+      "id": 36,
+      "known_s": 2.9107837080000536,
+      "receipt": "2289b45c5efaf956507bc94467966c738c81dea019bc023524b8046b3a5b57a9",
+      "retained": "b74511a231fab467a190eeeec093d053c42acad3ada5b00c59017664b8770e59",
+      "stage": "sm_90-axpby-b128w2s",
+      "state": "complete"
+    },
+    {
+      "id": 37,
+      "known_s": 3.3131190409994815,
+      "receipt": "4c2e183d7f583eaa2cdd916162cae3c8098394cfa13731a139e143fb1d967bd5",
+      "retained": "df7002c61aecda07134d43f2293c5fb5b82c74aed1927dc326d95c0ae5be2ed5",
+      "stage": "sm_90-axpby-b128w4s",
+      "state": "complete"
+    },
+    {
+      "id": 38,
+      "known_s": 1.942752042000393,
+      "receipt": "5325b51c5dbad4dd5f9a56582e33fa7a8b3eae471887fca1580f6bfe4d93e08c",
+      "retained": "5fbcd4f6f94bbeba5b0d8fe4f324662c2c45c94a0bc0e9f4b769ff4d09b947f7",
+      "stage": "sm_90-axpby-b256w1p",
+      "state": "complete"
+    },
+    {
+      "id": 39,
+      "known_s": 2.830097291999664,
+      "receipt": "45c062d4548a636169d9c3aeb00c94201c78811c71540ad7528809f0e4f82104",
+      "retained": "f4fd3eb560452b8a232ba82737e393848c196fd4696f659b66885ed6b4d3929c",
+      "stage": "sm_90-axpby-b256w4s",
+      "state": "complete"
+    },
+    {
+      "id": 40,
+      "known_s": 4.347412666999844,
+      "receipt": "9da774b48fc762983896c8de7ade3bede73837416f0144eb6c8e83df62cfff71",
+      "retained": "4c763d841427f2fc788324338a0f2a9027c3f90c782d4e3738ac08a9482dc075",
+      "stage": "sm_90-axpby-b256w8s",
+      "state": "complete"
+    },
+    {
+      "id": 41,
+      "known_s": 2.916427791999922,
+      "receipt": "c6b095f25b1ef7d0102e9320f3b7e8545f0399f890364c50490b4db685730e1a",
+      "retained": "6db182f11acb4c9b85c9491d16bd7d563af7585a4595f45f50a6c814ee6d716c",
+      "stage": "sm_90-axpby-b64w4s",
+      "state": "complete"
+    },
+    {
+      "id": 42,
+      "known_s": 2.871873291999691,
+      "receipt": "d5d0e62f64aa85955695d68199824fb22820d608fcdaae7529950a1b150abcec",
+      "retained": "d779cf74b8907623455aea957071821671a130126f840cd207caecc219a17235",
+      "stage": "sm_90-axpby-b64w8s",
+      "state": "complete"
+    },
+    {
+      "id": 43,
+      "known_s": 3.461745792000329,
+      "receipt": "054d4557a98eb4d8cf286c8b163b15038325f9ae6af0c08a12cd9303fee35ca0",
+      "retained": "cf6be19e9d32bf5b55f3179f5438ae1224a67400e957f5e61200e8c86b63c278",
+      "stage": "sm_90-bias_relu-b128w4s",
+      "state": "complete"
+    },
+    {
+      "id": 44,
+      "known_s": 2.8043740839993916,
+      "receipt": "e305f3730566074d92a3406053046f9619d88bf53807477917db65e72cfb1867",
+      "retained": "5f414f4b892310ba99a898f2fd6615b52cc9075729f18edc323e377d660429c6",
+      "stage": "sm_90-bias_relu-b128w8s",
+      "state": "complete"
+    },
+    {
+      "id": 45,
+      "known_s": 3.112094416999753,
+      "receipt": "89e02188f5939d9b1b8da89d33cc57dad15b23f0a509f5f9cb707722971a8fcc",
+      "retained": "bdd02fefa7fde076bb71ba7d63ad623f3e3a05e11341d8a0ad934e33230447cb",
+      "stage": "sm_90-bias_relu-b256w4s",
+      "state": "complete"
+    },
+    {
+      "id": 46,
+      "known_s": 3.6095147079995513,
+      "receipt": "2d859bbbe913bbdfac6012357dff66b75808e7eca5f0e56ed6d18fb048c0c175",
+      "retained": "acf2f4c0e1221bec0ae18dbcad691ba872d8c8591f9193a5fc266d9646bdfec7",
+      "stage": "sm_90-bias_relu-b256w8s",
+      "state": "complete"
+    },
+    {
+      "id": 47,
+      "known_s": 3.6538399589999244,
+      "receipt": "c8b6ce6bc9edaf68c6757fc0116dcdf4e4b295f66f99855e58b22767ac71239d",
+      "retained": "4533dad67620e8a6966ae12c4fd4469b7ea65400cfc0a2369fb02537592e719f",
+      "stage": "sm_90-bias_relu-b64w2s",
+      "state": "complete"
+    },
+    {
+      "id": 48,
+      "known_s": 3.1186361250001937,
+      "receipt": "dadf84076dcacd0a7a7b5ae50d092e869631e182143962107138d9e9b7a6c107",
+      "retained": "a8ffabdfe5a4e41f6d338c109d19c271ba8937b9e1b0364c6da0991fc124b4b0",
+      "stage": "sm_90-bias_relu-b64w4s",
+      "state": "complete"
+    },
+    {
+      "id": 49,
+      "known_s": 3.022777084000154,
+      "receipt": "198b21508154692b912f66fb27a55547ca9a027e474790a35bf953b6129bd259",
+      "retained": "6a26e695d104454a020233a96fe4ea1b2c7d3059096cb6977c710a4c8bffb39d",
+      "stage": "sm_90-bias_relu-b64w8s",
+      "state": "complete"
+    },
+    {
+      "id": 50,
+      "known_s": 2.999710416999733,
+      "receipt": "fd8a5508aaac27ba88ef1260139b84402dd437908329b1d727e9995d286c0076",
+      "retained": "0b73996db6109a1010d9c30795fa46af264c73b82e97f3c3af6155d212d48854",
+      "stage": "sm_90-silu_gate-b128w1p",
+      "state": "complete"
+    },
+    {
+      "id": 51,
+      "known_s": 2.7830889580000076,
+      "receipt": "163f8488a0bf9b28746ea06dba4700a133920401017ac05c5b822d4609314ff1",
+      "retained": "eef847dc2b053ad113adfde129ef8c07072482e096d4b8d283c084a9125e1208",
+      "stage": "sm_90-silu_gate-b128w2s",
+      "state": "complete"
+    },
+    {
+      "id": 52,
+      "known_s": 2.811719332999928,
+      "receipt": "c0a3caeacb8d3942dca57c20ca618fa57cd80fe1404355a42312852e40eae860",
+      "retained": "7fa5a0be67e9c4d85cee1b2b5cec9f94b103f383e8f872b59562ad90e1bb9109",
+      "stage": "sm_90-silu_gate-b128w4s",
+      "state": "complete"
+    },
+    {
+      "id": 53,
+      "known_s": 2.3985181250000096,
+      "receipt": "f618238b2a188897106a8e8f69dad8821a4e53025c032cce813c5feef9aacc56",
+      "retained": "9c373890a20ad23853a3db57c7e2fa882f3ade9b8f5fb1a8d9a8f5e6b3ec1239",
+      "stage": "sm_90-silu_gate-b128w8s",
+      "state": "complete"
+    },
+    {
+      "id": 54,
+      "known_s": 3.588906957999825,
+      "receipt": "8925faf44812882f04e8d6d6bb6ef6619df8a9d07d52e50b648003b678f2a6a9",
+      "retained": "a6b86c2613b0f87e95e037c345a184ab5afe1b825c404dae330ddb84f057b03c",
+      "stage": "sm_90-silu_gate-b256w1p",
+      "state": "complete"
+    },
+    {
+      "id": 55,
+      "known_s": 3.247115290999318,
+      "receipt": "df654fc6e08cb3af423ca3d1bd00298df08d61aa6bbb09a37de7b51d5d5049e1",
+      "retained": "98bf0d878e5ef1b8e4d2e931ff4e133c2623807da984d3e2738cbc9f0197ad90",
+      "stage": "sm_90-silu_gate-b256w2s",
+      "state": "complete"
+    },
+    {
+      "id": 56,
+      "known_s": 4.267656999999417,
+      "receipt": "24e08dd4d5370204831f0160b0a45b65df834ec6bc03bb895d53a66486b33374",
+      "retained": "9f0a7ae3e34b2c588878fcaccd3ee7a5aee8145ba8d2385f04cb674c9d513246",
+      "stage": "sm_90-silu_gate-b256w4s",
+      "state": "complete"
+    },
+    {
+      "id": 57,
+      "known_s": 2.9132009999993898,
+      "receipt": "2c3cfd34d38460735f69b77c9eaa753e9d3f70abcd6f88498d694318a79118ab",
+      "retained": "a870bf7982fbdb90a0e230df096baff8a9fac47482b597109e66ef65e1f4ee5c",
+      "stage": "sm_90-silu_gate-b256w8s",
+      "state": "complete"
+    },
+    {
+      "id": 58,
+      "known_s": 1.4520824999999604,
+      "receipt": "d36adcf57f916f27653e8283090d3d58fbfb9339390a17f30d9b2abd854e7a4f",
+      "retained": "420fdf449b74a0569562a109c969df62234036b574a3c536bc92ffcdec90ba01",
+      "stage": "sm_90-silu_gate-b64w1p",
+      "state": "complete"
+    },
+    {
+      "id": 59,
+      "known_s": 3.1606277499995485,
+      "receipt": "42662e41fdd0110444be7dc82c5c2f0435b65e26686d0455fa8b9989fe1d44d8",
+      "retained": "48d75773c84b577a90cf9b8fa7ee54878a16cbe8493d92e0bfc6a257c8fe16c4",
+      "stage": "sm_90-silu_gate-b64w2s",
+      "state": "complete"
+    },
+    {
+      "id": 60,
+      "known_s": 4.554672917000062,
+      "receipt": "7a4f104fa6df127cf6ef868b60c7b42e0da0385844eacafd6516a86099562bed",
+      "retained": "37cb100a6e0b8df6d922878c9ddd37d73d6a2633c31afa60de2a0368bb1e7893",
+      "stage": "sm_90-silu_gate-b64w4s",
+      "state": "complete"
+    },
+    {
+      "id": 61,
+      "known_s": 2.9545417909994285,
+      "receipt": "53e721ccfdffaca41c39be485d392c0e98ac4e8b9a9c25eff922df4de6550f68",
+      "retained": "f07f33d3118f19089bdd768c9318641165c17703519f27b455c43902fe8047aa",
+      "stage": "sm_90-silu_gate-b64w8s",
+      "state": "complete"
+    }
+  ],
+  "lock": "b32071d01ac97da5008c2abdcc17fe2cc2dc17ec356310d82112b4645aa6387f"
+}
