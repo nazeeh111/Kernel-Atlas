@@ -1,0 +1,25 @@
+{
+  "answer": "H",
+  "elapsed_s": 100.36575304100006,
+  "key": "db1a8dad2031dde6ea4d7d09402fc563541ead8ad778111f19890c14a7c2595e",
+  "meter_log": "common_perf_print:  sampling time =     598.07 ms\ncommon_perf_print:  samplers time =      25.46 ms /   170 tokens\ncommon_perf_print:  load time =   58048.82 ms\ncommon_perf_print:  prompt eval time =   58028.81 ms /   168 tokens (  345.41 ms per token,     2.90 tokens per second)\ncommon_perf_print:  eval time =   21410.39 ms /     1 runs   (21410.39 ms per token,     0.05 tokens per second)\ncommon_perf_print:  total time =   80382.49 ms /   169 tokens\ncommon_perf_print:  unaccounted time =     345.22 ms /   0.4 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "H100",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"C\" | \"D\" | \"E\" | \"F\" | \"G\" | \"H\" | \"I\" | \"J\" | \"K\" | \"L\" | \"M\" | \"N\" | \"O\" | \"P\" | \"Q\" | \"R\" | \"S\" | \"T\" | \"U\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "gemm",
+    "policy": "evolution",
+    "prompt": "<|im_start|>user\nFP32 gemm on H100. Select a parent for mutation. Explore a different block or width if gains stall. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. Trials (letter: median speed ratio, 0 failed): D:0.69 H:0.50 A:0.48 B:0.44. Remaining schedules: C D E F G H I J K L M N O P Q R S T U. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 168,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 170
+  }
+}

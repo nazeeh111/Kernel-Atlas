@@ -1,0 +1,25 @@
+{
+  "answer": "I",
+  "elapsed_s": 115.38436404200002,
+  "key": "43f5b930d372d29191046626b6e2182122e68407640dac206fd1731bd46a9031",
+  "meter_log": "common_perf_print:  sampling time =    1306.03 ms\ncommon_perf_print:  samplers time =       8.54 ms /   167 tokens\ncommon_perf_print:  load time =   63546.27 ms\ncommon_perf_print:  prompt eval time =   63533.18 ms /   165 tokens (  385.05 ms per token,     2.60 tokens per second)\ncommon_perf_print:  eval time =   25941.35 ms /     1 runs   (25941.35 ms per token,     0.04 tokens per second)\ncommon_perf_print:  total time =   90807.36 ms /   166 tokens\ncommon_perf_print:  unaccounted time =      26.80 ms /   0.0 %      (total - sampling - prompt eval - eval) / (total)\ncommon_perf_print:  graphs reused =          0\ncommon_perf_print:  graph reallocs =          0    /     0        (same size) / (changed size)",
+  "query": {
+    "device": "H100",
+    "engine": "llama.cpp b13407 CPU",
+    "grammar": "root ::= \"C\" | \"E\" | \"G\" | \"H\" | \"I\" | \"J\" | \"K\" | \"L\" | \"M\" | \"N\" | \"O\" | \"P\" | \"Q\" | \"R\" | \"S\" | \"T\" | \"U\"",
+    "model_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+    "operator": "transpose",
+    "policy": "evolution",
+    "prompt": "<|im_start|>user\nFP32 transpose on H100. Select a parent for mutation. Explore a different block or width if gains stall. Threads 64=A-G,128=H-N,256=O-U. Each group uses outputs/lane 1,2p,2s,4p,4s,8p,8s. p=consecutive per lane, s=consecutive across lanes. Trials (letter: median speed ratio, 0 failed): P:0.85 B:0.69 R:0.66 D:0.60. Remaining schedules: C E G H I J K L M N O P Q R S T U. One letter. /no_think<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "seed": 119,
+    "temperature": 0
+  },
+  "returncode": 0,
+  "status": "ok",
+  "usage": {
+    "input": 165,
+    "output_including_eos": 2,
+    "reasoning": 0,
+    "total": 167
+  }
+}

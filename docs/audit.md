@@ -25,6 +25,12 @@ A local quantized Qwen3 0.6B model was present. The Ollama loopback service coul
 
 ## Recheck on resumption
 
-On 19 December 2026 the upstream head still resolved to 9288445276fb477fef4d3f75b35c09cc5f5793d6. The upstream validator and 47 tests passed again. The 24 old records and 72 observations remain useful CPU fixtures. All 20 historical winners still failed the current acceptance rule. We found no registered runner for either repository and no completed upstream GPU validation to reuse. The [device inventory](../physical/README.md) and [development receipt](../traces/physical/development.json) preserve the live limitation. The [physical exclusions](holdouts.md) still apply.
+On 19 and 20 December 2026 the upstream head still resolved to 9288445276fb477fef4d3f75b35c09cc5f5793d6. The upstream validator and 47 tests passed again. The 24 old records and 72 observations remain useful CPU fixtures. All 20 historical winners still failed the current acceptance rule. We found no registered runner for either repository and no completed upstream GPU validation to reuse. The [device inventory](../physical/README.md) and [development receipt](../traces/physical/development.json) preserve the live limitation. The [physical exclusions](holdouts.md) still apply.
 
 The resumed model check uses the local GGUF directly through the recorded llama.cpp CPU engine. It requires no online inference service. Host wall time and sampler counters have separate meanings from accelerator allocation.
+
+On 20 December the clean upstream checkout passed its evidence reader
+and 47 tests under Python 3.12.16 with NumPy 2.3.5. The current control
+smoke check passed. All 20 historical winners still failed promotion.
+The upstream source, saved model, evaluation and duplicate records matched
+their historical evidence. The Git working tree remained clean.
