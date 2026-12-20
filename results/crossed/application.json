@@ -1,0 +1,5292 @@
+[
+  {
+    "additional": true,
+    "after_us": 20.66412148979886,
+    "before_us": 21.254964468980617,
+    "cold": {
+      "calls": 2922842818,
+      "saving_us_per_call": 0.5908429791817582,
+      "upfront_s": 1726.9411581003333
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.02779788129234617,
+    "policy": "budgeted",
+    "profile": "H100",
+    "projected_speed": 1.0285926977090913,
+    "seed": 1113056202,
+    "steps": [
+      {
+        "after_us": 5.265083219819411,
+        "before_us": 5.265083219819411,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.540851932550114,
+        "before_us": 5.540851932550114,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.33625513861365,
+        "before_us": 4.650571423795631,
+        "selected": "b256w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.5219311988156825,
+        "before_us": 5.7984578928154615,
+        "selected": "b256w8s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 495119331,
+      "saving_us_per_call": 0.5908429791817582,
+      "upfront_s": 292.53778028596963
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 20.519440827395428,
+    "before_us": 21.254964468980617,
+    "cold": {
+      "calls": 868404991,
+      "saving_us_per_call": 0.7355236415851891,
+      "upfront_s": 638.7324009425554
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.034604792807751306,
+    "policy": "minimal",
+    "profile": "H100",
+    "projected_speed": 1.0358452088325523,
+    "seed": 1113056202,
+    "steps": [
+      {
+        "after_us": 5.265083219819411,
+        "before_us": 5.265083219819411,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.540851932550114,
+        "before_us": 5.540851932550114,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.33625513861365,
+        "before_us": 4.650571423795631,
+        "selected": "b256w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.377250536412252,
+        "before_us": 5.7984578928154615,
+        "selected": "b256w4p",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 868404991,
+      "saving_us_per_call": 0.7355236415851891,
+      "upfront_s": 638.7324009425554
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 20.519440827395428,
+    "before_us": 21.254964468980617,
+    "cold": {
+      "calls": 881104981,
+      "saving_us_per_call": 0.7355236415851891,
+      "upfront_s": 648.0735436813661
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.034604792807751306,
+    "policy": "evolution",
+    "profile": "H100",
+    "projected_speed": 1.0358452088325523,
+    "seed": 1113056202,
+    "steps": [
+      {
+        "after_us": 5.265083219819411,
+        "before_us": 5.265083219819411,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.540851932550114,
+        "before_us": 5.540851932550114,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.33625513861365,
+        "before_us": 4.650571423795631,
+        "selected": "b256w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.377250536412252,
+        "before_us": 5.7984578928154615,
+        "selected": "b256w4p",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 881104981,
+      "saving_us_per_call": 0.7355236415851891,
+      "upfront_s": 648.0735436813661
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 20.66412148979886,
+    "before_us": 21.254964468980617,
+    "cold": {
+      "calls": 1113979117,
+      "saving_us_per_call": 0.5908429791817582,
+      "upfront_s": 658.1867397769751
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.02779788129234617,
+    "policy": "portfolio",
+    "profile": "H100",
+    "projected_speed": 1.0285926977090913,
+    "seed": 1113056202,
+    "steps": [
+      {
+        "after_us": 5.265083219819411,
+        "before_us": 5.265083219819411,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.540851932550114,
+        "before_us": 5.540851932550114,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.33625513861365,
+        "before_us": 4.650571423795631,
+        "selected": "b256w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.5219311988156825,
+        "before_us": 5.7984578928154615,
+        "selected": "b256w8s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 1113979117,
+      "saving_us_per_call": 0.5908429791817582,
+      "upfront_s": 658.1867397769751
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 20.519440827395428,
+    "before_us": 21.254964468980617,
+    "cold": {
+      "calls": 846402456,
+      "saving_us_per_call": 0.7355236415851891,
+      "upfront_s": 622.5490161205806
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.034604792807751306,
+    "policy": "oe_database",
+    "profile": "H100",
+    "projected_speed": 1.0358452088325523,
+    "seed": 1113056202,
+    "steps": [
+      {
+        "after_us": 5.265083219819411,
+        "before_us": 5.265083219819411,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.540851932550114,
+        "before_us": 5.540851932550114,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.33625513861365,
+        "before_us": 4.650571423795631,
+        "selected": "b256w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.377250536412252,
+        "before_us": 5.7984578928154615,
+        "selected": "b256w4p",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 846402456,
+      "saving_us_per_call": 0.7355236415851891,
+      "upfront_s": 622.5490161205806
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 21.48973164160629,
+    "before_us": 22.764943033568258,
+    "cold": {
+      "calls": 1340448022,
+      "saving_us_per_call": 1.2752113919619674,
+      "upfront_s": 1709.354587477245
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.05601645433865543,
+    "policy": "budgeted",
+    "profile": "H100",
+    "projected_speed": 1.0593404986730048,
+    "seed": 50123,
+    "steps": [
+      {
+        "after_us": 5.7738726277620955,
+        "before_us": 5.7738726277620955,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.473538602059476,
+        "before_us": 5.871589626292245,
+        "selected": "b128w2s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.91554005355074,
+        "before_us": 4.91554005355074,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.32678035823398,
+        "before_us": 6.203940725963176,
+        "selected": "b256w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 215612260,
+      "saving_us_per_call": 1.2752113919619674,
+      "upfront_s": 274.95120966288135
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 21.51373145652366,
+    "before_us": 22.764943033568258,
+    "cold": {
+      "calls": 507668655,
+      "saving_us_per_call": 1.2512115770445966,
+      "upfront_s": 635.2008984144571
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.05496220988559519,
+    "policy": "minimal",
+    "profile": "H100",
+    "projected_speed": 1.0581587429206842,
+    "seed": 50123,
+    "steps": [
+      {
+        "after_us": 5.7738726277620955,
+        "before_us": 5.7738726277620955,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.548379942207012,
+        "before_us": 5.871589626292245,
+        "selected": "b64w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.91554005355074,
+        "before_us": 4.91554005355074,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.275938833003815,
+        "before_us": 6.203940725963176,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 507668655,
+      "saving_us_per_call": 1.2512115770445966,
+      "upfront_s": 635.2008984144571
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 21.51373145652366,
+    "before_us": 22.764943033568258,
+    "cold": {
+      "calls": 509360976,
+      "saving_us_per_call": 1.2512115770445966,
+      "upfront_s": 637.3183495377174
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.05496220988559519,
+    "policy": "evolution",
+    "profile": "H100",
+    "projected_speed": 1.0581587429206842,
+    "seed": 50123,
+    "steps": [
+      {
+        "after_us": 5.7738726277620955,
+        "before_us": 5.7738726277620955,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.548379942207012,
+        "before_us": 5.871589626292245,
+        "selected": "b64w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.91554005355074,
+        "before_us": 4.91554005355074,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.275938833003815,
+        "before_us": 6.203940725963176,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 509360976,
+      "saving_us_per_call": 1.2512115770445966,
+      "upfront_s": 637.3183495377174
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 21.564572981753827,
+    "before_us": 22.764943033568258,
+    "cold": {
+      "calls": 534039097,
+      "saving_us_per_call": 1.2003700518144313,
+      "upfront_s": 641.0445376793757
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.05272888449773028,
+    "policy": "portfolio",
+    "profile": "H100",
+    "projected_speed": 1.0556639842963775,
+    "seed": 50123,
+    "steps": [
+      {
+        "after_us": 5.7738726277620955,
+        "before_us": 5.7738726277620955,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.548379942207012,
+        "before_us": 5.871589626292245,
+        "selected": "b64w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.91554005355074,
+        "before_us": 4.91554005355074,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.32678035823398,
+        "before_us": 6.203940725963176,
+        "selected": "b256w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 534039097,
+      "saving_us_per_call": 1.2003700518144313,
+      "upfront_s": 641.0445376793757
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 21.51373145652366,
+    "before_us": 22.764943033568258,
+    "cold": {
+      "calls": 501708072,
+      "saving_us_per_call": 1.2512115770445966,
+      "upfront_s": 627.7429475090969
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.05496220988559519,
+    "policy": "oe_database",
+    "profile": "H100",
+    "projected_speed": 1.0581587429206842,
+    "seed": 50123,
+    "steps": [
+      {
+        "after_us": 5.7738726277620955,
+        "before_us": 5.7738726277620955,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.548379942207012,
+        "before_us": 5.871589626292245,
+        "selected": "b64w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.91554005355074,
+        "before_us": 4.91554005355074,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.275938833003815,
+        "before_us": 6.203940725963176,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 501708072,
+      "saving_us_per_call": 1.2512115770445966,
+      "upfront_s": 627.7429475090969
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 20.84717358336773,
+    "before_us": 21.19629649259376,
+    "cold": {
+      "calls": 4945565661,
+      "saving_us_per_call": 0.34912290922602907,
+      "upfront_s": 1726.6102712240781
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.016470939125993844,
+    "policy": "budgeted",
+    "profile": "H100",
+    "projected_speed": 1.0167467742248075,
+    "seed": 90391,
+    "steps": [
+      {
+        "after_us": 5.386173594615142,
+        "before_us": 5.386173594615142,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.31116202476359,
+        "before_us": 5.31116202476359,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.682058203558089,
+        "before_us": 4.682058203558089,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.46777976043091,
+        "before_us": 5.8169026696569395,
+        "selected": "b128w8s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 836974274,
+      "saving_us_per_call": 0.34912290922602907,
+      "upfront_s": 292.2068934097144
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 20.84717358336773,
+    "before_us": 21.19629649259376,
+    "cold": {
+      "calls": 1713020882,
+      "saving_us_per_call": 0.34912290922602907,
+      "upfront_s": 598.0548335401697
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.016470939125993844,
+    "policy": "minimal",
+    "profile": "H100",
+    "projected_speed": 1.0167467742248075,
+    "seed": 90391,
+    "steps": [
+      {
+        "after_us": 5.386173594615142,
+        "before_us": 5.386173594615142,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.31116202476359,
+        "before_us": 5.31116202476359,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.682058203558089,
+        "before_us": 4.682058203558089,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.46777976043091,
+        "before_us": 5.8169026696569395,
+        "selected": "b128w8s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 1713020882,
+      "saving_us_per_call": 0.34912290922602907,
+      "upfront_s": 598.0548335401697
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 20.85637794234998,
+    "before_us": 21.19629649259376,
+    "cold": {
+      "calls": 1725154794,
+      "saving_us_per_call": 0.33991855024378026,
+      "upfront_s": 586.4121163996149
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.016036695389807898,
+    "policy": "evolution",
+    "profile": "H100",
+    "projected_speed": 1.0162980624528077,
+    "seed": 90391,
+    "steps": [
+      {
+        "after_us": 5.386173594615142,
+        "before_us": 5.386173594615142,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.31116202476359,
+        "before_us": 5.31116202476359,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.682058203558089,
+        "before_us": 4.682058203558089,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.4769841194131565,
+        "before_us": 5.8169026696569395,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 1725154794,
+      "saving_us_per_call": 0.33991855024378026,
+      "upfront_s": 586.4121163996149
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 20.84717358336773,
+    "before_us": 21.19629649259376,
+    "cold": {
+      "calls": 1788542878,
+      "saving_us_per_call": 0.34912290922602907,
+      "upfront_s": 624.4212928118056
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.016470939125993844,
+    "policy": "portfolio",
+    "profile": "H100",
+    "projected_speed": 1.0167467742248075,
+    "seed": 90391,
+    "steps": [
+      {
+        "after_us": 5.386173594615142,
+        "before_us": 5.386173594615142,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.31116202476359,
+        "before_us": 5.31116202476359,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.682058203558089,
+        "before_us": 4.682058203558089,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.46777976043091,
+        "before_us": 5.8169026696569395,
+        "selected": "b128w8s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 1788542878,
+      "saving_us_per_call": 0.34912290922602907,
+      "upfront_s": 624.4212928118056
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 20.9457116650765,
+    "before_us": 21.19629649259376,
+    "cold": {
+      "calls": 2368276277,
+      "saving_us_per_call": 0.2505848275172582,
+      "upfront_s": 593.4541023472893
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.011822104281510426,
+    "policy": "oe_database",
+    "profile": "H100",
+    "projected_speed": 1.0119635384810088,
+    "seed": 90391,
+    "steps": [
+      {
+        "after_us": 5.386173594615142,
+        "before_us": 5.386173594615142,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.31116202476359,
+        "before_us": 5.31116202476359,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.682058203558089,
+        "before_us": 4.682058203558089,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.566317842139682,
+        "before_us": 5.8169026696569395,
+        "selected": "b256w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 2368276277,
+      "saving_us_per_call": 0.2505848275172582,
+      "upfront_s": 593.4541023472893
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 23.655962557197526,
+    "before_us": 24.430968454521068,
+    "cold": {
+      "calls": 2204415998,
+      "saving_us_per_call": 0.7750058973235419,
+      "upfront_s": 1708.4353983833903
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.03172227489738022,
+    "policy": "budgeted",
+    "profile": "H100",
+    "projected_speed": 1.0327615456547017,
+    "seed": 81173,
+    "steps": [
+      {
+        "after_us": 6.1370171408569565,
+        "before_us": 6.1370171408569565,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 6.182910288995308,
+        "before_us": 6.182910288995308,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.242304474618978,
+        "before_us": 5.545978498029909,
+        "selected": "b128w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 6.0937306527262844,
+        "before_us": 6.565062526638894,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 353587014,
+      "saving_us_per_call": 0.7750058973235419,
+      "upfront_s": 274.0320205690266
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 23.984456001003153,
+    "before_us": 24.430968454521068,
+    "cold": {
+      "calls": 1469569413,
+      "saving_us_per_call": 0.446512453517915,
+      "upfront_s": 656.1810438721452
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.018276494210579974,
+    "policy": "minimal",
+    "profile": "H100",
+    "projected_speed": 1.0186167430063555,
+    "seed": 81173,
+    "steps": [
+      {
+        "after_us": 6.1370171408569565,
+        "before_us": 6.1370171408569565,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 6.182910288995308,
+        "before_us": 6.182910288995308,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.545978498029909,
+        "before_us": 5.545978498029909,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 6.1185500731209785,
+        "before_us": 6.565062526638894,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 1469569413,
+      "saving_us_per_call": 0.446512453517915,
+      "upfront_s": 656.1810438721452
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 23.984456001003153,
+    "before_us": 24.430968454521068,
+    "cold": {
+      "calls": 1443039392,
+      "saving_us_per_call": 0.446512453517915,
+      "upfront_s": 644.3350591999985
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.018276494210579974,
+    "policy": "evolution",
+    "profile": "H100",
+    "projected_speed": 1.0186167430063555,
+    "seed": 81173,
+    "steps": [
+      {
+        "after_us": 6.1370171408569565,
+        "before_us": 6.1370171408569565,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 6.182910288995308,
+        "before_us": 6.182910288995308,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.545978498029909,
+        "before_us": 5.545978498029909,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 6.1185500731209785,
+        "before_us": 6.565062526638894,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 1443039392,
+      "saving_us_per_call": 0.446512453517915,
+      "upfront_s": 644.3350591999985
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 23.984456001003153,
+    "before_us": 24.430968454521068,
+    "cold": {
+      "calls": 1527757574,
+      "saving_us_per_call": 0.446512453517915,
+      "upfront_s": 682.1627824808329
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.018276494210579974,
+    "policy": "portfolio",
+    "profile": "H100",
+    "projected_speed": 1.0186167430063555,
+    "seed": 81173,
+    "steps": [
+      {
+        "after_us": 6.1370171408569565,
+        "before_us": 6.1370171408569565,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 6.182910288995308,
+        "before_us": 6.182910288995308,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.545978498029909,
+        "before_us": 5.545978498029909,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 6.1185500731209785,
+        "before_us": 6.565062526638894,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 1527757574,
+      "saving_us_per_call": 0.446512453517915,
+      "upfront_s": 682.1627824808329
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 23.984456001003153,
+    "before_us": 24.430968454521068,
+    "cold": {
+      "calls": 1435760044,
+      "saving_us_per_call": 0.446512453517915,
+      "upfront_s": 641.0847396820989
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.018276494210579974,
+    "policy": "oe_database",
+    "profile": "H100",
+    "projected_speed": 1.0186167430063555,
+    "seed": 81173,
+    "steps": [
+      {
+        "after_us": 6.1370171408569565,
+        "before_us": 6.1370171408569565,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 6.182910288995308,
+        "before_us": 6.182910288995308,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.545978498029909,
+        "before_us": 5.545978498029909,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 6.1185500731209785,
+        "before_us": 6.565062526638894,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 1435760044,
+      "saving_us_per_call": 0.446512453517915,
+      "upfront_s": 641.0847396820989
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 18.7521858541554,
+    "before_us": 19.519354843387234,
+    "cold": {
+      "calls": 2206457878,
+      "saving_us_per_call": 0.7671689892318341,
+      "upfront_s": 1692.726059391499
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.03930298902741325,
+    "policy": "budgeted",
+    "profile": "H100",
+    "projected_speed": 1.0409109100772822,
+    "seed": 28517,
+    "steps": [
+      {
+        "after_us": 4.923825062369698,
+        "before_us": 4.923825062369698,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.859802822237996,
+        "before_us": 4.859802822237996,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.137642628956122,
+        "before_us": 4.137642628956122,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.830915340591584,
+        "before_us": 5.598084329823418,
+        "selected": "b64w2s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 336722007,
+      "saving_us_per_call": 0.7671689892318341,
+      "upfront_s": 258.3226815771352
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 18.7521858541554,
+    "before_us": 19.519354843387234,
+    "cold": {
+      "calls": 776274500,
+      "saving_us_per_call": 0.7671689892318341,
+      "upfront_s": 595.5337234685464
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.03930298902741325,
+    "policy": "minimal",
+    "profile": "H100",
+    "projected_speed": 1.0409109100772822,
+    "seed": 28517,
+    "steps": [
+      {
+        "after_us": 4.923825062369698,
+        "before_us": 4.923825062369698,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.859802822237996,
+        "before_us": 4.859802822237996,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.137642628956122,
+        "before_us": 4.137642628956122,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.830915340591584,
+        "before_us": 5.598084329823418,
+        "selected": "b64w2s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 776274500,
+      "saving_us_per_call": 0.7671689892318341,
+      "upfront_s": 595.5337234685464
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 18.7521858541554,
+    "before_us": 19.519354843387234,
+    "cold": {
+      "calls": 762056154,
+      "saving_us_per_call": 0.7671689892318341,
+      "upfront_s": 584.6258490919738
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.03930298902741325,
+    "policy": "evolution",
+    "profile": "H100",
+    "projected_speed": 1.0409109100772822,
+    "seed": 28517,
+    "steps": [
+      {
+        "after_us": 4.923825062369698,
+        "before_us": 4.923825062369698,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.859802822237996,
+        "before_us": 4.859802822237996,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.137642628956122,
+        "before_us": 4.137642628956122,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.830915340591584,
+        "before_us": 5.598084329823418,
+        "selected": "b64w2s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 762056154,
+      "saving_us_per_call": 0.7671689892318341,
+      "upfront_s": 584.6258490919738
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 18.7521858541554,
+    "before_us": 19.519354843387234,
+    "cold": {
+      "calls": 761667743,
+      "saving_us_per_call": 0.7671689892318341,
+      "upfront_s": 584.3278723306371
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.03930298902741325,
+    "policy": "portfolio",
+    "profile": "H100",
+    "projected_speed": 1.0409109100772822,
+    "seed": 28517,
+    "steps": [
+      {
+        "after_us": 4.923825062369698,
+        "before_us": 4.923825062369698,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.859802822237996,
+        "before_us": 4.859802822237996,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.137642628956122,
+        "before_us": 4.137642628956122,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.830915340591584,
+        "before_us": 5.598084329823418,
+        "selected": "b64w2s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 761667743,
+      "saving_us_per_call": 0.7671689892318341,
+      "upfront_s": 584.3278723306371
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 18.7521858541554,
+    "before_us": 19.519354843387234,
+    "cold": {
+      "calls": 783831359,
+      "saving_us_per_call": 0.7671689892318341,
+      "upfront_s": 601.3311107822117
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.03930298902741325,
+    "policy": "oe_database",
+    "profile": "H100",
+    "projected_speed": 1.0409109100772822,
+    "seed": 28517,
+    "steps": [
+      {
+        "after_us": 4.923825062369698,
+        "before_us": 4.923825062369698,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.859802822237996,
+        "before_us": 4.859802822237996,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.137642628956122,
+        "before_us": 4.137642628956122,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.830915340591584,
+        "before_us": 5.598084329823418,
+        "selected": "b64w2s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 783831359,
+      "saving_us_per_call": 0.7671689892318341,
+      "upfront_s": 601.3311107822117
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 21.035911427176586,
+    "before_us": 21.303423729858107,
+    "cold": {
+      "calls": 6412317906,
+      "saving_us_per_call": 0.2675123026815207,
+      "upfront_s": 1715.373928485837
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.012557244604142426,
+    "policy": "budgeted",
+    "profile": "H100",
+    "projected_speed": 1.0127169342582378,
+    "seed": 98573,
+    "steps": [
+      {
+        "after_us": 5.612228140735603,
+        "before_us": 5.612228140735603,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.466828634858597,
+        "before_us": 5.466828634858597,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.67619115376981,
+        "before_us": 4.67619115376981,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.280663497812575,
+        "before_us": 5.548175800494096,
+        "selected": "b256w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 1050308894,
+      "saving_us_per_call": 0.2675123026815207,
+      "upfront_s": 280.97055067147323
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 21.035911427176586,
+    "before_us": 21.303423729858107,
+    "cold": {
+      "calls": 2402669119,
+      "saving_us_per_call": 0.2675123026815207,
+      "upfront_s": 642.7435484932445
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.012557244604142426,
+    "policy": "minimal",
+    "profile": "H100",
+    "projected_speed": 1.0127169342582378,
+    "seed": 98573,
+    "steps": [
+      {
+        "after_us": 5.612228140735603,
+        "before_us": 5.612228140735603,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.466828634858597,
+        "before_us": 5.466828634858597,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.67619115376981,
+        "before_us": 4.67619115376981,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.280663497812575,
+        "before_us": 5.548175800494096,
+        "selected": "b256w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 2402669119,
+      "saving_us_per_call": 0.2675123026815207,
+      "upfront_s": 642.7435484932445
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 21.035911427176586,
+    "before_us": 21.303423729858107,
+    "cold": {
+      "calls": 2306931225,
+      "saving_us_per_call": 0.2675123026815207,
+      "upfront_s": 617.1324838842423
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.012557244604142426,
+    "policy": "evolution",
+    "profile": "H100",
+    "projected_speed": 1.0127169342582378,
+    "seed": 98573,
+    "steps": [
+      {
+        "after_us": 5.612228140735603,
+        "before_us": 5.612228140735603,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.466828634858597,
+        "before_us": 5.466828634858597,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.67619115376981,
+        "before_us": 4.67619115376981,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.280663497812575,
+        "before_us": 5.548175800494096,
+        "selected": "b256w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 2306931225,
+      "saving_us_per_call": 0.2675123026815207,
+      "upfront_s": 617.1324838842423
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 21.303423729858107,
+    "before_us": 21.303423729858107,
+    "cold": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 621.6645918286592
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.0,
+    "policy": "portfolio",
+    "profile": "H100",
+    "projected_speed": 1.0,
+    "seed": 98573,
+    "steps": [
+      {
+        "after_us": 5.612228140735603,
+        "before_us": 5.612228140735603,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.466828634858597,
+        "before_us": 5.466828634858597,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.67619115376981,
+        "before_us": 4.67619115376981,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.548175800494096,
+        "before_us": 5.548175800494096,
+        "selected": "incumbent",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 621.6645918286592
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 21.035911427176586,
+    "before_us": 21.303423729858107,
+    "cold": {
+      "calls": 2259863457,
+      "saving_us_per_call": 0.2675123026815207,
+      "upfront_s": 604.5412770883827
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.012557244604142426,
+    "policy": "oe_database",
+    "profile": "H100",
+    "projected_speed": 1.0127169342582378,
+    "seed": 98573,
+    "steps": [
+      {
+        "after_us": 5.612228140735603,
+        "before_us": 5.612228140735603,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.466828634858597,
+        "before_us": 5.466828634858597,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.67619115376981,
+        "before_us": 4.67619115376981,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.280663497812575,
+        "before_us": 5.548175800494096,
+        "selected": "b256w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 2259863457,
+      "saving_us_per_call": 0.2675123026815207,
+      "upfront_s": 604.5412770883827
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 19.080098720763875,
+    "before_us": 20.76784088356149,
+    "cold": {
+      "calls": 1019940779,
+      "saving_us_per_call": 1.6877421627976155,
+      "upfront_s": 1721.3970559816594
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.08126709811868438,
+    "policy": "budgeted",
+    "profile": "H100",
+    "projected_speed": 1.0884556305235955,
+    "seed": 18617,
+    "steps": [
+      {
+        "after_us": 5.1754067958376915,
+        "before_us": 5.1754067958376915,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.890972012835301,
+        "before_us": 5.498785050979495,
+        "selected": "b256w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.1813334396964414,
+        "before_us": 4.42616692613592,
+        "selected": "b64w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.83238647239444,
+        "before_us": 5.6674821106083835,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 170045926,
+      "saving_us_per_call": 1.6877421627976155,
+      "upfront_s": 286.99367816729574
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 19.080098720763875,
+    "before_us": 20.76784088356149,
+    "cold": {
+      "calls": 392149486,
+      "saving_us_per_call": 1.6877421627976155,
+      "upfront_s": 661.8472208131664
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.08126709811868438,
+    "policy": "minimal",
+    "profile": "H100",
+    "projected_speed": 1.0884556305235955,
+    "seed": 18617,
+    "steps": [
+      {
+        "after_us": 5.1754067958376915,
+        "before_us": 5.1754067958376915,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.890972012835301,
+        "before_us": 5.498785050979495,
+        "selected": "b256w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.1813334396964414,
+        "before_us": 4.42616692613592,
+        "selected": "b64w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.83238647239444,
+        "before_us": 5.6674821106083835,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 392149486,
+      "saving_us_per_call": 1.6877421627976155,
+      "upfront_s": 661.8472208131664
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 19.080098720763875,
+    "before_us": 20.76784088356149,
+    "cold": {
+      "calls": 379829463,
+      "saving_us_per_call": 1.6877421627976155,
+      "upfront_s": 641.0541985747043
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.08126709811868438,
+    "policy": "evolution",
+    "profile": "H100",
+    "projected_speed": 1.0884556305235955,
+    "seed": 18617,
+    "steps": [
+      {
+        "after_us": 5.1754067958376915,
+        "before_us": 5.1754067958376915,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.890972012835301,
+        "before_us": 5.498785050979495,
+        "selected": "b256w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.1813334396964414,
+        "before_us": 4.42616692613592,
+        "selected": "b64w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.83238647239444,
+        "before_us": 5.6674821106083835,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 379829463,
+      "saving_us_per_call": 1.6877421627976155,
+      "upfront_s": 641.0541985747043
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 19.080098720763875,
+    "before_us": 20.76784088356149,
+    "cold": {
+      "calls": 394527177,
+      "saving_us_per_call": 1.6877421627976155,
+      "upfront_s": 665.8601506455457
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.08126709811868438,
+    "policy": "portfolio",
+    "profile": "H100",
+    "projected_speed": 1.0884556305235955,
+    "seed": 18617,
+    "steps": [
+      {
+        "after_us": 5.1754067958376915,
+        "before_us": 5.1754067958376915,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.890972012835301,
+        "before_us": 5.498785050979495,
+        "selected": "b256w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.1813334396964414,
+        "before_us": 4.42616692613592,
+        "selected": "b64w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.83238647239444,
+        "before_us": 5.6674821106083835,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 394527177,
+      "saving_us_per_call": 1.6877421627976155,
+      "upfront_s": 665.8601506455457
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 19.265237856211307,
+    "before_us": 20.76784088356149,
+    "cold": {
+      "calls": 445838640,
+      "saving_us_per_call": 1.5026030273501831,
+      "upfront_s": 669.9184897053747
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.07235239502145596,
+    "policy": "oe_database",
+    "profile": "H100",
+    "projected_speed": 1.0779955606343956,
+    "seed": 18617,
+    "steps": [
+      {
+        "after_us": 5.1754067958376915,
+        "before_us": 5.1754067958376915,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.971260944322189,
+        "before_us": 5.498785050979495,
+        "selected": "b256w8s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.1813334396964414,
+        "before_us": 4.42616692613592,
+        "selected": "b64w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.937236676354987,
+        "before_us": 5.6674821106083835,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 445838640,
+      "saving_us_per_call": 1.5026030273501831,
+      "upfront_s": 669.9184897053747
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 21.665325100163024,
+    "before_us": 22.747060359623035,
+    "cold": {
+      "calls": 1588823107,
+      "saving_us_per_call": 1.081735259460011,
+      "upfront_s": 1718.685975337939
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.047554947424333416,
+    "policy": "budgeted",
+    "profile": "H100",
+    "projected_speed": 1.0499293342914975,
+    "seed": 99017,
+    "steps": [
+      {
+        "after_us": 5.785255969306261,
+        "before_us": 5.785255969306261,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.540299212991426,
+        "before_us": 5.96875812943683,
+        "selected": "b128w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.978682192055773,
+        "before_us": 4.978682192055773,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.361087725809563,
+        "before_us": 6.014364068824172,
+        "selected": "b256w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 262802378,
+      "saving_us_per_call": 1.081735259460011,
+      "upfront_s": 284.28259752357525
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 21.665325100163024,
+    "before_us": 22.747060359623035,
+    "cold": {
+      "calls": 584315387,
+      "saving_us_per_call": 1.081735259460011,
+      "upfront_s": 632.0745564079601
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.047554947424333416,
+    "policy": "minimal",
+    "profile": "H100",
+    "projected_speed": 1.0499293342914975,
+    "seed": 99017,
+    "steps": [
+      {
+        "after_us": 5.785255969306261,
+        "before_us": 5.785255969306261,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.540299212991426,
+        "before_us": 5.96875812943683,
+        "selected": "b128w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.978682192055773,
+        "before_us": 4.978682192055773,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.361087725809563,
+        "before_us": 6.014364068824172,
+        "selected": "b256w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 584315387,
+      "saving_us_per_call": 1.081735259460011,
+      "upfront_s": 632.0745564079601
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 21.665325100163024,
+    "before_us": 22.747060359623035,
+    "cold": {
+      "calls": 579179749,
+      "saving_us_per_call": 1.081735259460011,
+      "upfront_s": 626.5191557900532
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.047554947424333416,
+    "policy": "evolution",
+    "profile": "H100",
+    "projected_speed": 1.0499293342914975,
+    "seed": 99017,
+    "steps": [
+      {
+        "after_us": 5.785255969306261,
+        "before_us": 5.785255969306261,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.540299212991426,
+        "before_us": 5.96875812943683,
+        "selected": "b128w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.978682192055773,
+        "before_us": 4.978682192055773,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.361087725809563,
+        "before_us": 6.014364068824172,
+        "selected": "b256w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 579179749,
+      "saving_us_per_call": 1.081735259460011,
+      "upfront_s": 626.5191557900532
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 21.665325100163024,
+    "before_us": 22.747060359623035,
+    "cold": {
+      "calls": 601891805,
+      "saving_us_per_call": 1.081735259460011,
+      "upfront_s": 651.0875875268295
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.047554947424333416,
+    "policy": "portfolio",
+    "profile": "H100",
+    "projected_speed": 1.0499293342914975,
+    "seed": 99017,
+    "steps": [
+      {
+        "after_us": 5.785255969306261,
+        "before_us": 5.785255969306261,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.540299212991426,
+        "before_us": 5.96875812943683,
+        "selected": "b128w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.978682192055773,
+        "before_us": 4.978682192055773,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.361087725809563,
+        "before_us": 6.014364068824172,
+        "selected": "b256w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 601891805,
+      "saving_us_per_call": 1.081735259460011,
+      "upfront_s": 651.0875875268295
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 21.97479682674551,
+    "before_us": 22.747060359623035,
+    "cold": {
+      "calls": 814645250,
+      "saving_us_per_call": 0.772263532877524,
+      "upfront_s": 629.1208187107762
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.03395003664949703,
+    "policy": "oe_database",
+    "profile": "H100",
+    "projected_speed": 1.0351431478054716,
+    "seed": 99017,
+    "steps": [
+      {
+        "after_us": 5.785255969306261,
+        "before_us": 5.785255969306261,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.540299212991426,
+        "before_us": 5.96875812943683,
+        "selected": "b128w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.978682192055773,
+        "before_us": 4.978682192055773,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.670559452392052,
+        "before_us": 6.014364068824172,
+        "selected": "b256w2p",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 814645250,
+      "saving_us_per_call": 0.772263532877524,
+      "upfront_s": 629.1208187107762
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 20.282607673641028,
+    "before_us": 21.703214844562602,
+    "cold": {
+      "calls": 1213126737,
+      "saving_us_per_call": 1.4206071709215742,
+      "upfront_s": 1723.3765405904178
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.06545607095980455,
+    "policy": "budgeted",
+    "profile": "H100",
+    "projected_speed": 1.0700406571866878,
+    "seed": 20147,
+    "steps": [
+      {
+        "after_us": 5.436927058429475,
+        "before_us": 5.436927058429475,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.225023286854359,
+        "before_us": 5.6343198605821545,
+        "selected": "b128w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.4383080477099925,
+        "before_us": 4.75232078948692,
+        "selected": "b64w2s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.1823492806472,
+        "before_us": 5.879647136064053,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 203415250,
+      "saving_us_per_call": 1.4206071709215742,
+      "upfront_s": 288.9731627760542
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 20.186580921308845,
+    "before_us": 21.703214844562602,
+    "cold": {
+      "calls": 436923789,
+      "saving_us_per_call": 1.5166339232537567,
+      "upfront_s": 662.6534391251587
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.069880611426271,
+    "policy": "minimal",
+    "profile": "H100",
+    "projected_speed": 1.075130797491952,
+    "seed": 20147,
+    "steps": [
+      {
+        "after_us": 5.436927058429475,
+        "before_us": 5.436927058429475,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.128996534522179,
+        "before_us": 5.6343198605821545,
+        "selected": "b64w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.4383080477099925,
+        "before_us": 4.75232078948692,
+        "selected": "b64w2s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.1823492806472,
+        "before_us": 5.879647136064053,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 436923789,
+      "saving_us_per_call": 1.5166339232537567,
+      "upfront_s": 662.6534391251587
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 20.301324952968898,
+    "before_us": 21.703214844562602,
+    "cold": {
+      "calls": 470860873,
+      "saving_us_per_call": 1.4018898915937044,
+      "upfront_s": 660.0950972667248
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.06459365129239947,
+    "policy": "evolution",
+    "profile": "H100",
+    "projected_speed": 1.0690541082831488,
+    "seed": 20147,
+    "steps": [
+      {
+        "after_us": 5.436927058429475,
+        "before_us": 5.436927058429475,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.243740566182231,
+        "before_us": 5.6343198605821545,
+        "selected": "b128w2s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.4383080477099925,
+        "before_us": 4.75232078948692,
+        "selected": "b64w2s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.1823492806472,
+        "before_us": 5.879647136064053,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 470860873,
+      "saving_us_per_call": 1.4018898915937044,
+      "upfront_s": 660.0950972667248
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 20.186580921308845,
+    "before_us": 21.703214844562602,
+    "cold": {
+      "calls": 430853603,
+      "saving_us_per_call": 1.5166339232537567,
+      "upfront_s": 653.4471887893723
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.069880611426271,
+    "policy": "portfolio",
+    "profile": "H100",
+    "projected_speed": 1.075130797491952,
+    "seed": 20147,
+    "steps": [
+      {
+        "after_us": 5.436927058429475,
+        "before_us": 5.436927058429475,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.128996534522179,
+        "before_us": 5.6343198605821545,
+        "selected": "b64w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.4383080477099925,
+        "before_us": 4.75232078948692,
+        "selected": "b64w2s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.1823492806472,
+        "before_us": 5.879647136064053,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 430853603,
+      "saving_us_per_call": 1.5166339232537567,
+      "upfront_s": 653.4471887893723
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 20.186580921308845,
+    "before_us": 21.703214844562602,
+    "cold": {
+      "calls": 438417285,
+      "saving_us_per_call": 1.5166339232537567,
+      "upfront_s": 664.9185264718096
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.069880611426271,
+    "policy": "oe_database",
+    "profile": "H100",
+    "projected_speed": 1.075130797491952,
+    "seed": 20147,
+    "steps": [
+      {
+        "after_us": 5.436927058429475,
+        "before_us": 5.436927058429475,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.128996534522179,
+        "before_us": 5.6343198605821545,
+        "selected": "b64w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.4383080477099925,
+        "before_us": 4.75232078948692,
+        "selected": "b64w2s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.1823492806472,
+        "before_us": 5.879647136064053,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 438417285,
+      "saving_us_per_call": 1.5166339232537567,
+      "upfront_s": 664.9185264718096
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 18.761664354053956,
+    "before_us": 20.28933309717472,
+    "cold": {
+      "calls": 1125499882,
+      "saving_us_per_call": 1.5276687431207634,
+      "upfront_s": 1719.390989841792
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.07529418220914763,
+    "policy": "budgeted",
+    "profile": "H100",
+    "projected_speed": 1.0814250118908384,
+    "seed": 90209,
+    "steps": [
+      {
+        "after_us": 4.9958836841879695,
+        "before_us": 4.9958836841879695,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.798545858576716,
+        "before_us": 5.110884402908008,
+        "selected": "b64w8s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.1187416767494,
+        "before_us": 4.541901095531419,
+        "selected": "b64w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.84849313453987,
+        "before_us": 5.640663914547323,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 186550660,
+      "saving_us_per_call": 1.5276687431207634,
+      "upfront_s": 284.9876120274283
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 18.761664354053956,
+    "before_us": 20.28933309717472,
+    "cold": {
+      "calls": 416855206,
+      "saving_us_per_call": 1.5276687431207634,
+      "upfront_s": 636.8166677605129
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.07529418220914763,
+    "policy": "minimal",
+    "profile": "H100",
+    "projected_speed": 1.0814250118908384,
+    "seed": 90209,
+    "steps": [
+      {
+        "after_us": 4.9958836841879695,
+        "before_us": 4.9958836841879695,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.798545858576716,
+        "before_us": 5.110884402908008,
+        "selected": "b64w8s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.1187416767494,
+        "before_us": 4.541901095531419,
+        "selected": "b64w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.84849313453987,
+        "before_us": 5.640663914547323,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 416855206,
+      "saving_us_per_call": 1.5276687431207634,
+      "upfront_s": 636.8166677605129
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 18.761664354053956,
+    "before_us": 20.28933309717472,
+    "cold": {
+      "calls": 400169893,
+      "saving_us_per_call": 1.5276687431207634,
+      "upfront_s": 611.3270360885385
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.07529418220914763,
+    "policy": "evolution",
+    "profile": "H100",
+    "projected_speed": 1.0814250118908384,
+    "seed": 90209,
+    "steps": [
+      {
+        "after_us": 4.9958836841879695,
+        "before_us": 4.9958836841879695,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.798545858576716,
+        "before_us": 5.110884402908008,
+        "selected": "b64w8s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.1187416767494,
+        "before_us": 4.541901095531419,
+        "selected": "b64w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.84849313453987,
+        "before_us": 5.640663914547323,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 400169893,
+      "saving_us_per_call": 1.5276687431207634,
+      "upfront_s": 611.3270360885385
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 18.761664354053956,
+    "before_us": 20.28933309717472,
+    "cold": {
+      "calls": 414720761,
+      "saving_us_per_call": 1.5276687431207634,
+      "upfront_s": 633.5559433484607
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.07529418220914763,
+    "policy": "portfolio",
+    "profile": "H100",
+    "projected_speed": 1.0814250118908384,
+    "seed": 90209,
+    "steps": [
+      {
+        "after_us": 4.9958836841879695,
+        "before_us": 4.9958836841879695,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.798545858576716,
+        "before_us": 5.110884402908008,
+        "selected": "b64w8s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.1187416767494,
+        "before_us": 4.541901095531419,
+        "selected": "b64w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.84849313453987,
+        "before_us": 5.640663914547323,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 414720761,
+      "saving_us_per_call": 1.5276687431207634,
+      "upfront_s": 633.5559433484607
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 19.074002898385245,
+    "before_us": 20.28933309717472,
+    "cold": {
+      "calls": 502734121,
+      "saving_us_per_call": 1.2153301987894736,
+      "upfront_s": 610.9879591746572
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.05989995792216096,
+    "policy": "oe_database",
+    "profile": "H100",
+    "projected_speed": 1.063716578280082,
+    "seed": 90209,
+    "steps": [
+      {
+        "after_us": 4.9958836841879695,
+        "before_us": 4.9958836841879695,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.110884402908008,
+        "before_us": 5.110884402908008,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.1187416767494,
+        "before_us": 4.541901095531419,
+        "selected": "b64w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.84849313453987,
+        "before_us": 5.640663914547323,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 502734121,
+      "saving_us_per_call": 1.2153301987894736,
+      "upfront_s": 610.9879591746572
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 19.494730479225773,
+    "before_us": 20.16921660566318,
+    "cold": {
+      "calls": 2533141857,
+      "saving_us_per_call": 0.674486126437408,
+      "upfront_s": 1708.5690386675858
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.03344136461145564,
+    "policy": "budgeted",
+    "profile": "H100",
+    "projected_speed": 1.034598381709158,
+    "seed": 10831,
+    "steps": [
+      {
+        "after_us": 5.205281400899631,
+        "before_us": 5.205281400899631,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.060860720616681,
+        "before_us": 5.060860720616681,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.3496476360053675,
+        "before_us": 4.3496476360053675,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.878940721704094,
+        "before_us": 5.5534268481415,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 406480801,
+      "saving_us_per_call": 0.674486126437408,
+      "upfront_s": 274.1656608532221
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 19.55830192196487,
+    "before_us": 20.16921660566318,
+    "cold": {
+      "calls": 1042723255,
+      "saving_us_per_call": 0.6109146836983115,
+      "upfront_s": 637.0149474065136
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.030289460202771457,
+    "policy": "minimal",
+    "profile": "H100",
+    "projected_speed": 1.0312355687183776,
+    "seed": 10831,
+    "steps": [
+      {
+        "after_us": 5.205281400899631,
+        "before_us": 5.205281400899631,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.060860720616681,
+        "before_us": 5.060860720616681,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.3496476360053675,
+        "before_us": 4.3496476360053675,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.942512164443191,
+        "before_us": 5.5534268481415,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 1042723255,
+      "saving_us_per_call": 0.6109146836983115,
+      "upfront_s": 637.0149474065136
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 19.55830192196487,
+    "before_us": 20.16921660566318,
+    "cold": {
+      "calls": 1056408732,
+      "saving_us_per_call": 0.6109146836983115,
+      "upfront_s": 645.375605802153
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.030289460202771457,
+    "policy": "evolution",
+    "profile": "H100",
+    "projected_speed": 1.0312355687183776,
+    "seed": 10831,
+    "steps": [
+      {
+        "after_us": 5.205281400899631,
+        "before_us": 5.205281400899631,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.060860720616681,
+        "before_us": 5.060860720616681,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.3496476360053675,
+        "before_us": 4.3496476360053675,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.942512164443191,
+        "before_us": 5.5534268481415,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 1056408732,
+      "saving_us_per_call": 0.6109146836983115,
+      "upfront_s": 645.375605802153
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 19.55830192196487,
+    "before_us": 20.16921660566318,
+    "cold": {
+      "calls": 1062627499,
+      "saving_us_per_call": 0.6109146836983115,
+      "upfront_s": 649.1747421327007
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.030289460202771457,
+    "policy": "portfolio",
+    "profile": "H100",
+    "projected_speed": 1.0312355687183776,
+    "seed": 10831,
+    "steps": [
+      {
+        "after_us": 5.205281400899631,
+        "before_us": 5.205281400899631,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.060860720616681,
+        "before_us": 5.060860720616681,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.3496476360053675,
+        "before_us": 4.3496476360053675,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.942512164443191,
+        "before_us": 5.5534268481415,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 1062627499,
+      "saving_us_per_call": 0.6109146836983115,
+      "upfront_s": 649.1747421327007
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 19.494730479225773,
+    "before_us": 20.16921660566318,
+    "cold": {
+      "calls": 945972646,
+      "saving_us_per_call": 0.674486126437408,
+      "upfront_s": 638.0454250907922
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.03344136461145564,
+    "policy": "oe_database",
+    "profile": "H100",
+    "projected_speed": 1.034598381709158,
+    "seed": 10831,
+    "steps": [
+      {
+        "after_us": 5.205281400899631,
+        "before_us": 5.205281400899631,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.060860720616681,
+        "before_us": 5.060860720616681,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.3496476360053675,
+        "before_us": 4.3496476360053675,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.878940721704094,
+        "before_us": 5.5534268481415,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 945972646,
+      "saving_us_per_call": 0.674486126437408,
+      "upfront_s": 638.0454250907922
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 20.890623936597642,
+    "before_us": 21.782900270858043,
+    "cold": {
+      "calls": 1918391621,
+      "saving_us_per_call": 0.8922763342604014,
+      "upfront_s": 1711.7354430797163
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.04096223749663497,
+    "policy": "budgeted",
+    "profile": "H100",
+    "projected_speed": 1.0427118087505873,
+    "seed": 40127,
+    "steps": [
+      {
+        "after_us": 5.534157228287359,
+        "before_us": 5.534157228287359,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.392332924487195,
+        "before_us": 5.392332924487195,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.700504483226832,
+        "before_us": 4.700504483226832,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.263629300596255,
+        "before_us": 6.155905634856658,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 310814100,
+      "saving_us_per_call": 0.8922763342604014,
+      "upfront_s": 277.3320652653526
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 20.890623936597642,
+    "before_us": 21.782900270858043,
+    "cold": {
+      "calls": 721679472,
+      "saving_us_per_call": 0.8922763342604014,
+      "upfront_s": 643.9375135764527
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.04096223749663497,
+    "policy": "minimal",
+    "profile": "H100",
+    "projected_speed": 1.0427118087505873,
+    "seed": 40127,
+    "steps": [
+      {
+        "after_us": 5.534157228287359,
+        "before_us": 5.534157228287359,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.392332924487195,
+        "before_us": 5.392332924487195,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.700504483226832,
+        "before_us": 4.700504483226832,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.263629300596255,
+        "before_us": 6.155905634856658,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 721679472,
+      "saving_us_per_call": 0.8922763342604014,
+      "upfront_s": 643.9375135764527
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 20.890623936597642,
+    "before_us": 21.782900270858043,
+    "cold": {
+      "calls": 707754408,
+      "saving_us_per_call": 0.8922763342604014,
+      "upfront_s": 631.5125082430347
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.04096223749663497,
+    "policy": "evolution",
+    "profile": "H100",
+    "projected_speed": 1.0427118087505873,
+    "seed": 40127,
+    "steps": [
+      {
+        "after_us": 5.534157228287359,
+        "before_us": 5.534157228287359,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.392332924487195,
+        "before_us": 5.392332924487195,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.700504483226832,
+        "before_us": 4.700504483226832,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.263629300596255,
+        "before_us": 6.155905634856658,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 707754408,
+      "saving_us_per_call": 0.8922763342604014,
+      "upfront_s": 631.5125082430347
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 20.890623936597642,
+    "before_us": 21.782900270858043,
+    "cold": {
+      "calls": 709427556,
+      "saving_us_per_call": 0.8922763342604014,
+      "upfront_s": 633.0054187288125
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.04096223749663497,
+    "policy": "portfolio",
+    "profile": "H100",
+    "projected_speed": 1.0427118087505873,
+    "seed": 40127,
+    "steps": [
+      {
+        "after_us": 5.534157228287359,
+        "before_us": 5.534157228287359,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.392332924487195,
+        "before_us": 5.392332924487195,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.700504483226832,
+        "before_us": 4.700504483226832,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.263629300596255,
+        "before_us": 6.155905634856658,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 709427556,
+      "saving_us_per_call": 0.8922763342604014,
+      "upfront_s": 633.0054187288125
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 20.890623936597642,
+    "before_us": 21.782900270858043,
+    "cold": {
+      "calls": 728135726,
+      "saving_us_per_call": 0.8922763342604014,
+      "upfront_s": 649.6982760757788
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.04096223749663497,
+    "policy": "oe_database",
+    "profile": "H100",
+    "projected_speed": 1.0427118087505873,
+    "seed": 40127,
+    "steps": [
+      {
+        "after_us": 5.534157228287359,
+        "before_us": 5.534157228287359,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 5.392332924487195,
+        "before_us": 5.392332924487195,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.700504483226832,
+        "before_us": 4.700504483226832,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.263629300596255,
+        "before_us": 6.155905634856658,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 728135726,
+      "saving_us_per_call": 0.8922763342604014,
+      "upfront_s": 649.6982760757788
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 34.53748697998727,
+    "before_us": 37.58153154463419,
+    "cold": {
+      "calls": 560142547,
+      "saving_us_per_call": 3.044044564646917,
+      "upfront_s": 1705.098874850689
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.08099841702916277,
+    "policy": "budgeted",
+    "profile": "RTX 4090",
+    "projected_speed": 1.0881374075192787,
+    "seed": 1652843696,
+    "steps": [
+      {
+        "after_us": 6.429324777393793,
+        "before_us": 6.429324777393793,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 10.184601305646746,
+        "before_us": 10.184601305646746,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 7.6060433606443905,
+        "before_us": 8.401524064849188,
+        "selected": "b64w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 10.31751753630234,
+        "before_us": 12.566081396744458,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 88926260,
+      "saving_us_per_call": 3.044044564646917,
+      "upfront_s": 270.6954970363254
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 34.53748697998727,
+    "before_us": 37.58153154463419,
+    "cold": {
+      "calls": 213585794,
+      "saving_us_per_call": 3.044044564646917,
+      "upfront_s": 650.1646736123707
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.08099841702916277,
+    "policy": "minimal",
+    "profile": "RTX 4090",
+    "projected_speed": 1.0881374075192787,
+    "seed": 1652843696,
+    "steps": [
+      {
+        "after_us": 6.429324777393793,
+        "before_us": 6.429324777393793,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 10.184601305646746,
+        "before_us": 10.184601305646746,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 7.6060433606443905,
+        "before_us": 8.401524064849188,
+        "selected": "b64w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 10.31751753630234,
+        "before_us": 12.566081396744458,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 213585794,
+      "saving_us_per_call": 3.044044564646917,
+      "upfront_s": 650.1646736123707
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 34.53748697998727,
+    "before_us": 37.58153154463419,
+    "cold": {
+      "calls": 210961378,
+      "saving_us_per_call": 3.044044564646917,
+      "upfront_s": 642.1758350360608
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.08099841702916277,
+    "policy": "evolution",
+    "profile": "RTX 4090",
+    "projected_speed": 1.0881374075192787,
+    "seed": 1652843696,
+    "steps": [
+      {
+        "after_us": 6.429324777393793,
+        "before_us": 6.429324777393793,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 10.184601305646746,
+        "before_us": 10.184601305646746,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 7.6060433606443905,
+        "before_us": 8.401524064849188,
+        "selected": "b64w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 10.31751753630234,
+        "before_us": 12.566081396744458,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 210961378,
+      "saving_us_per_call": 3.044044564646917,
+      "upfront_s": 642.1758350360608
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 34.53748697998727,
+    "before_us": 37.58153154463419,
+    "cold": {
+      "calls": 208129837,
+      "saving_us_per_call": 3.044044564646917,
+      "upfront_s": 633.556496913106
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.08099841702916277,
+    "policy": "portfolio",
+    "profile": "RTX 4090",
+    "projected_speed": 1.0881374075192787,
+    "seed": 1652843696,
+    "steps": [
+      {
+        "after_us": 6.429324777393793,
+        "before_us": 6.429324777393793,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 10.184601305646746,
+        "before_us": 10.184601305646746,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 7.6060433606443905,
+        "before_us": 8.401524064849188,
+        "selected": "b64w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 10.31751753630234,
+        "before_us": 12.566081396744458,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 208129837,
+      "saving_us_per_call": 3.044044564646917,
+      "upfront_s": 633.556496913106
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 34.742014487397476,
+    "before_us": 37.58153154463419,
+    "cold": {
+      "calls": 224209459,
+      "saving_us_per_call": 2.839517057236712,
+      "upfront_s": 636.6465813911129
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.07555618253248464,
+    "policy": "oe_database",
+    "profile": "RTX 4090",
+    "projected_speed": 1.0817315028829642,
+    "seed": 1652843696,
+    "steps": [
+      {
+        "after_us": 6.429324777393793,
+        "before_us": 6.429324777393793,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 10.184601305646746,
+        "before_us": 10.184601305646746,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 7.6060433606443905,
+        "before_us": 8.401524064849188,
+        "selected": "b64w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 10.522045043712545,
+        "before_us": 12.566081396744458,
+        "selected": "b64w4p",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 224209459,
+      "saving_us_per_call": 2.839517057236712,
+      "upfront_s": 636.6465813911129
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 36.03334911903301,
+    "before_us": 37.86675534115871,
+    "cold": {
+      "calls": 928546039,
+      "saving_us_per_call": 1.8334062221256957,
+      "upfront_s": 1702.4020844625393
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.048417304456315535,
+    "policy": "budgeted",
+    "profile": "RTX 4090",
+    "projected_speed": 1.050880816436718,
+    "seed": 1486247482,
+    "steps": [
+      {
+        "after_us": 6.013036317354458,
+        "before_us": 6.013036317354458,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 10.608129386049068,
+        "before_us": 10.608129386049068,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.479964187890406,
+        "before_us": 8.479964187890406,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 10.932219227739083,
+        "before_us": 12.765625449864775,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 146175302,
+      "saving_us_per_call": 1.8334062221256957,
+      "upfront_s": 267.99870664817564
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 36.03334911903301,
+    "before_us": 37.86675534115871,
+    "cold": {
+      "calls": 343034937,
+      "saving_us_per_call": 1.8334062221256957,
+      "upfront_s": 628.9223867942187
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.048417304456315535,
+    "policy": "minimal",
+    "profile": "RTX 4090",
+    "projected_speed": 1.050880816436718,
+    "seed": 1486247482,
+    "steps": [
+      {
+        "after_us": 6.013036317354458,
+        "before_us": 6.013036317354458,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 10.608129386049068,
+        "before_us": 10.608129386049068,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.479964187890406,
+        "before_us": 8.479964187890406,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 10.932219227739083,
+        "before_us": 12.765625449864775,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 343034937,
+      "saving_us_per_call": 1.8334062221256957,
+      "upfront_s": 628.9223867942187
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 36.03334911903301,
+    "before_us": 37.86675534115871,
+    "cold": {
+      "calls": 344155902,
+      "saving_us_per_call": 1.8334062221256957,
+      "upfront_s": 630.9775715106875
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.048417304456315535,
+    "policy": "evolution",
+    "profile": "RTX 4090",
+    "projected_speed": 1.050880816436718,
+    "seed": 1486247482,
+    "steps": [
+      {
+        "after_us": 6.013036317354458,
+        "before_us": 6.013036317354458,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 10.608129386049068,
+        "before_us": 10.608129386049068,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.479964187890406,
+        "before_us": 8.479964187890406,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 10.932219227739083,
+        "before_us": 12.765625449864775,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 344155902,
+      "saving_us_per_call": 1.8334062221256957,
+      "upfront_s": 630.9775715106875
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 36.03334911903301,
+    "before_us": 37.86675534115871,
+    "cold": {
+      "calls": 366563503,
+      "saving_us_per_call": 1.8334062221256957,
+      "upfront_s": 672.0598069119318
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.048417304456315535,
+    "policy": "portfolio",
+    "profile": "RTX 4090",
+    "projected_speed": 1.050880816436718,
+    "seed": 1486247482,
+    "steps": [
+      {
+        "after_us": 6.013036317354458,
+        "before_us": 6.013036317354458,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 10.608129386049068,
+        "before_us": 10.608129386049068,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.479964187890406,
+        "before_us": 8.479964187890406,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 10.932219227739083,
+        "before_us": 12.765625449864775,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 366563503,
+      "saving_us_per_call": 1.8334062221256957,
+      "upfront_s": 672.0598069119318
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 36.544001049282414,
+    "before_us": 37.86675534115871,
+    "cold": {
+      "calls": 472368074,
+      "saving_us_per_call": 1.3227542918762936,
+      "upfront_s": 624.8268969624046
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.034931809709044304,
+    "policy": "oe_database",
+    "profile": "RTX 4090",
+    "projected_speed": 1.0361962087865655,
+    "seed": 1486247482,
+    "steps": [
+      {
+        "after_us": 6.013036317354458,
+        "before_us": 6.013036317354458,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 10.608129386049068,
+        "before_us": 10.608129386049068,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.479964187890406,
+        "before_us": 8.479964187890406,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 11.442871157988483,
+        "before_us": 12.765625449864775,
+        "selected": "b256w4p",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 472368074,
+      "saving_us_per_call": 1.3227542918762936,
+      "upfront_s": 624.8268969624046
+    }
+  },
+  {
+    "additional": true,
+    "after_us": 33.297519973567326,
+    "before_us": 36.810010273341234,
+    "cold": {
+      "calls": 486687238,
+      "saving_us_per_call": 3.5124902997739085,
+      "upfront_s": 1709.4842001363913
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.09542214940151061,
+    "policy": "budgeted",
+    "profile": "RTX 4090",
+    "projected_speed": 1.1054880454328804,
+    "seed": 1377674375,
+    "steps": [
+      {
+        "after_us": 6.053936219225977,
+        "before_us": 6.053936219225977,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 9.402004274775411,
+        "before_us": 10.534319961101575,
+        "selected": "b64w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.085493384927055,
+        "before_us": 8.085493384927055,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 9.756086094638881,
+        "before_us": 12.136260708086628,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 78315042,
+      "saving_us_per_call": 3.5124902997739085,
+      "upfront_s": 275.0808223220277
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 33.297519973567326,
+    "before_us": 36.810010273341234,
+    "cold": {
+      "calls": 194763501,
+      "saving_us_per_call": 3.5124902997739085,
+      "upfront_s": 684.1049060668958
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.09542214940151061,
+    "policy": "minimal",
+    "profile": "RTX 4090",
+    "projected_speed": 1.1054880454328804,
+    "seed": 1377674375,
+    "steps": [
+      {
+        "after_us": 6.053936219225977,
+        "before_us": 6.053936219225977,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 9.402004274775411,
+        "before_us": 10.534319961101575,
+        "selected": "b64w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.085493384927055,
+        "before_us": 8.085493384927055,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 9.756086094638881,
+        "before_us": 12.136260708086628,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 194763501,
+      "saving_us_per_call": 3.5124902997739085,
+      "upfront_s": 684.1049060668958
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 33.297519973567326,
+    "before_us": 36.810010273341234,
+    "cold": {
+      "calls": 187637599,
+      "saving_us_per_call": 3.5124902997739085,
+      "upfront_s": 659.0752444919385
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.09542214940151061,
+    "policy": "evolution",
+    "profile": "RTX 4090",
+    "projected_speed": 1.1054880454328804,
+    "seed": 1377674375,
+    "steps": [
+      {
+        "after_us": 6.053936219225977,
+        "before_us": 6.053936219225977,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 9.402004274775411,
+        "before_us": 10.534319961101575,
+        "selected": "b64w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.085493384927055,
+        "before_us": 8.085493384927055,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 9.756086094638881,
+        "before_us": 12.136260708086628,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 187637599,
+      "saving_us_per_call": 3.5124902997739085,
+      "upfront_s": 659.0752444919385
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 33.297519973567326,
+    "before_us": 36.810010273341234,
+    "cold": {
+      "calls": 190581210,
+      "saving_us_per_call": 3.5124902997739085,
+      "upfront_s": 669.4146484643057
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.09542214940151061,
+    "policy": "portfolio",
+    "profile": "RTX 4090",
+    "projected_speed": 1.1054880454328804,
+    "seed": 1377674375,
+    "steps": [
+      {
+        "after_us": 6.053936219225977,
+        "before_us": 6.053936219225977,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 9.402004274775411,
+        "before_us": 10.534319961101575,
+        "selected": "b64w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.085493384927055,
+        "before_us": 8.085493384927055,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 9.756086094638881,
+        "before_us": 12.136260708086628,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 190581210,
+      "saving_us_per_call": 3.5124902997739085,
+      "upfront_s": 669.4146484643057
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 33.91825435637583,
+    "before_us": 36.810010273341234,
+    "cold": {
+      "calls": 226219129,
+      "saving_us_per_call": 2.8917559169654012,
+      "upfront_s": 654.1705027181707
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.07855895435757831,
+    "policy": "oe_database",
+    "profile": "RTX 4090",
+    "projected_speed": 1.085256625726725,
+    "seed": 1377674375,
+    "steps": [
+      {
+        "after_us": 6.053936219225977,
+        "before_us": 6.053936219225977,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 9.755044752752465,
+        "before_us": 10.534319961101575,
+        "selected": "b128w4s",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.085493384927055,
+        "before_us": 8.085493384927055,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 10.023779999470337,
+        "before_us": 12.136260708086628,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 226219129,
+      "saving_us_per_call": 2.8917559169654012,
+      "upfront_s": 654.1705027181707
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 16.867664742677604,
+    "before_us": 16.867664742677604,
+    "cold": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 1726.0702557637023
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.0,
+    "policy": "budgeted",
+    "profile": "B200",
+    "projected_speed": 1.0,
+    "seed": 125995133,
+    "steps": [
+      {
+        "after_us": 5.040841401663845,
+        "before_us": 5.040841401663845,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.028104345964536,
+        "before_us": 4.028104345964536,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 3.7215554835816027,
+        "before_us": 3.7215554835816027,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.077163511467622,
+        "before_us": 4.077163511467622,
+        "selected": "incumbent",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 291.6668779493387
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 16.867664742677604,
+    "before_us": 16.867664742677604,
+    "cold": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 582.8076881189066
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.0,
+    "policy": "minimal",
+    "profile": "B200",
+    "projected_speed": 1.0,
+    "seed": 125995133,
+    "steps": [
+      {
+        "after_us": 5.040841401663845,
+        "before_us": 5.040841401663845,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.028104345964536,
+        "before_us": 4.028104345964536,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 3.7215554835816027,
+        "before_us": 3.7215554835816027,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.077163511467622,
+        "before_us": 4.077163511467622,
+        "selected": "incumbent",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 582.8076881189066
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 16.867664742677604,
+    "before_us": 16.867664742677604,
+    "cold": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 581.3075718600155
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.0,
+    "policy": "evolution",
+    "profile": "B200",
+    "projected_speed": 1.0,
+    "seed": 125995133,
+    "steps": [
+      {
+        "after_us": 5.040841401663845,
+        "before_us": 5.040841401663845,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.028104345964536,
+        "before_us": 4.028104345964536,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 3.7215554835816027,
+        "before_us": 3.7215554835816027,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.077163511467622,
+        "before_us": 4.077163511467622,
+        "selected": "incumbent",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 581.3075718600155
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 16.867664742677604,
+    "before_us": 16.867664742677604,
+    "cold": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 614.7894366222696
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.0,
+    "policy": "portfolio",
+    "profile": "B200",
+    "projected_speed": 1.0,
+    "seed": 125995133,
+    "steps": [
+      {
+        "after_us": 5.040841401663845,
+        "before_us": 5.040841401663845,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.028104345964536,
+        "before_us": 4.028104345964536,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 3.7215554835816027,
+        "before_us": 3.7215554835816027,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.077163511467622,
+        "before_us": 4.077163511467622,
+        "selected": "incumbent",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 614.7894366222696
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 16.867664742677604,
+    "before_us": 16.867664742677604,
+    "cold": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 592.2160925259393
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.0,
+    "policy": "oe_database",
+    "profile": "B200",
+    "projected_speed": 1.0,
+    "seed": 125995133,
+    "steps": [
+      {
+        "after_us": 5.040841401663845,
+        "before_us": 5.040841401663845,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.028104345964536,
+        "before_us": 4.028104345964536,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 3.7215554835816027,
+        "before_us": 3.7215554835816027,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.077163511467622,
+        "before_us": 4.077163511467622,
+        "selected": "incumbent",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 592.2160925259393
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 18.1085238645546,
+    "before_us": 18.379697372451986,
+    "cold": {
+      "calls": 6338764779,
+      "saving_us_per_call": 0.27117350789738737,
+      "upfront_s": 1718.9050807509102
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.014753970231513702,
+    "policy": "budgeted",
+    "profile": "B200",
+    "projected_speed": 1.0149749096020013,
+    "seed": 67863548,
+    "steps": [
+      {
+        "after_us": 5.431159962395728,
+        "before_us": 5.431159962395728,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.338261370577603,
+        "before_us": 4.338261370577603,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.018397084132422,
+        "before_us": 4.018397084132422,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.3207054474488436,
+        "before_us": 4.591878955346233,
+        "selected": "b256w2s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 1049150064,
+      "saving_us_per_call": 0.27117350789738737,
+      "upfront_s": 284.50170293654656
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 18.150504137525175,
+    "before_us": 18.379697372451986,
+    "cold": {
+      "calls": 2682488714,
+      "saving_us_per_call": 0.22919323492681087,
+      "upfront_s": 614.8082660101489
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.012469913420355416,
+    "policy": "minimal",
+    "profile": "B200",
+    "projected_speed": 1.0126273757020867,
+    "seed": 67863548,
+    "steps": [
+      {
+        "after_us": 5.431159962395728,
+        "before_us": 5.431159962395728,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.338261370577603,
+        "before_us": 4.338261370577603,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.018397084132422,
+        "before_us": 4.018397084132422,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.362685720419421,
+        "before_us": 4.591878955346233,
+        "selected": "b256w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 2682488714,
+      "saving_us_per_call": 0.22919323492681087,
+      "upfront_s": 614.8082660101489
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 18.1085238645546,
+    "before_us": 18.379697372451986,
+    "cold": {
+      "calls": 2341186513,
+      "saving_us_per_call": 0.27117350789738737,
+      "upfront_s": 634.8677591841517
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.014753970231513702,
+    "policy": "evolution",
+    "profile": "B200",
+    "projected_speed": 1.0149749096020013,
+    "seed": 67863548,
+    "steps": [
+      {
+        "after_us": 5.431159962395728,
+        "before_us": 5.431159962395728,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.338261370577603,
+        "before_us": 4.338261370577603,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.018397084132422,
+        "before_us": 4.018397084132422,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.3207054474488436,
+        "before_us": 4.591878955346233,
+        "selected": "b256w2s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 2341186513,
+      "saving_us_per_call": 0.27117350789738737,
+      "upfront_s": 634.8677591841517
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 18.1085238645546,
+    "before_us": 18.379697372451986,
+    "cold": {
+      "calls": 2379465123,
+      "saving_us_per_call": 0.27117350789738737,
+      "upfront_s": 645.2479041437277
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.014753970231513702,
+    "policy": "portfolio",
+    "profile": "B200",
+    "projected_speed": 1.0149749096020013,
+    "seed": 67863548,
+    "steps": [
+      {
+        "after_us": 5.431159962395728,
+        "before_us": 5.431159962395728,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.338261370577603,
+        "before_us": 4.338261370577603,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.018397084132422,
+        "before_us": 4.018397084132422,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.3207054474488436,
+        "before_us": 4.591878955346233,
+        "selected": "b256w2s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 2379465123,
+      "saving_us_per_call": 0.27117350789738737,
+      "upfront_s": 645.2479041437277
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 18.379697372451986,
+    "before_us": 18.379697372451986,
+    "cold": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 628.9796538804255
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.0,
+    "policy": "oe_database",
+    "profile": "B200",
+    "projected_speed": 1.0,
+    "seed": 67863548,
+    "steps": [
+      {
+        "after_us": 5.431159962395728,
+        "before_us": 5.431159962395728,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.338261370577603,
+        "before_us": 4.338261370577603,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.018397084132422,
+        "before_us": 4.018397084132422,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.591878955346233,
+        "before_us": 4.591878955346233,
+        "selected": "incumbent",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 628.9796538804255
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 17.791760086286253,
+    "before_us": 17.791760086286253,
+    "cold": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 1713.0471139241854
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.0,
+    "policy": "budgeted",
+    "profile": "B200",
+    "projected_speed": 1.0,
+    "seed": 77930403,
+    "steps": [
+      {
+        "after_us": 5.3220975134175035,
+        "before_us": 5.3220975134175035,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.199844523812506,
+        "before_us": 4.199844523812506,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 3.916710139320796,
+        "before_us": 3.916710139320796,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.353107909735449,
+        "before_us": 4.353107909735449,
+        "selected": "incumbent",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 278.6437361098217
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 17.791760086286253,
+    "before_us": 17.791760086286253,
+    "cold": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 603.4855654149064
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.0,
+    "policy": "minimal",
+    "profile": "B200",
+    "projected_speed": 1.0,
+    "seed": 77930403,
+    "steps": [
+      {
+        "after_us": 5.3220975134175035,
+        "before_us": 5.3220975134175035,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.199844523812506,
+        "before_us": 4.199844523812506,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 3.916710139320796,
+        "before_us": 3.916710139320796,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.353107909735449,
+        "before_us": 4.353107909735449,
+        "selected": "incumbent",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 603.4855654149064
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 17.791760086286253,
+    "before_us": 17.791760086286253,
+    "cold": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 629.2614082672529
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.0,
+    "policy": "evolution",
+    "profile": "B200",
+    "projected_speed": 1.0,
+    "seed": 77930403,
+    "steps": [
+      {
+        "after_us": 5.3220975134175035,
+        "before_us": 5.3220975134175035,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.199844523812506,
+        "before_us": 4.199844523812506,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 3.916710139320796,
+        "before_us": 3.916710139320796,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.353107909735449,
+        "before_us": 4.353107909735449,
+        "selected": "incumbent",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 629.2614082672529
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 17.791760086286253,
+    "before_us": 17.791760086286253,
+    "cold": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 620.3458831007326
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.0,
+    "policy": "portfolio",
+    "profile": "B200",
+    "projected_speed": 1.0,
+    "seed": 77930403,
+    "steps": [
+      {
+        "after_us": 5.3220975134175035,
+        "before_us": 5.3220975134175035,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.199844523812506,
+        "before_us": 4.199844523812506,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 3.916710139320796,
+        "before_us": 3.916710139320796,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.353107909735449,
+        "before_us": 4.353107909735449,
+        "selected": "incumbent",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 620.3458831007326
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 17.791760086286253,
+    "before_us": 17.791760086286253,
+    "cold": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 614.293127029278
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.0,
+    "policy": "oe_database",
+    "profile": "B200",
+    "projected_speed": 1.0,
+    "seed": 77930403,
+    "steps": [
+      {
+        "after_us": 5.3220975134175035,
+        "before_us": 5.3220975134175035,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.199844523812506,
+        "before_us": 4.199844523812506,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 3.916710139320796,
+        "before_us": 3.916710139320796,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.353107909735449,
+        "before_us": 4.353107909735449,
+        "selected": "incumbent",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 614.293127029278
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 19.051850789187363,
+    "before_us": 19.426277030522186,
+    "cold": {
+      "calls": 4566738394,
+      "saving_us_per_call": 0.37442624133482383,
+      "upfront_s": 1709.906691715694
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.019274215061719335,
+    "policy": "budgeted",
+    "profile": "B200",
+    "projected_speed": 1.0196530114306441,
+    "seed": 243043049,
+    "steps": [
+      {
+        "after_us": 5.754338642123371,
+        "before_us": 5.754338642123371,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.517213961976835,
+        "before_us": 4.517213961976835,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.318026441625678,
+        "before_us": 4.318026441625678,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.462271743461478,
+        "before_us": 4.836697984796303,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 735801297,
+      "saving_us_per_call": 0.37442624133482383,
+      "upfront_s": 275.50331390133033
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 19.051850789187363,
+    "before_us": 19.426277030522186,
+    "cold": {
+      "calls": 1771656592,
+      "saving_us_per_call": 0.37442624133482383,
+      "upfront_s": 663.3547185464361
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.019274215061719335,
+    "policy": "minimal",
+    "profile": "B200",
+    "projected_speed": 1.0196530114306441,
+    "seed": 243043049,
+    "steps": [
+      {
+        "after_us": 5.754338642123371,
+        "before_us": 5.754338642123371,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.517213961976835,
+        "before_us": 4.517213961976835,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.318026441625678,
+        "before_us": 4.318026441625678,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.462271743461478,
+        "before_us": 4.836697984796303,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 1771656592,
+      "saving_us_per_call": 0.37442624133482383,
+      "upfront_s": 663.3547185464361
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 19.426277030522186,
+    "before_us": 19.426277030522186,
+    "cold": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 656.7801168572429
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.0,
+    "policy": "evolution",
+    "profile": "B200",
+    "projected_speed": 1.0,
+    "seed": 243043049,
+    "steps": [
+      {
+        "after_us": 5.754338642123371,
+        "before_us": 5.754338642123371,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.517213961976835,
+        "before_us": 4.517213961976835,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.318026441625678,
+        "before_us": 4.318026441625678,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.836697984796303,
+        "before_us": 4.836697984796303,
+        "selected": "incumbent",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 656.7801168572429
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 19.051850789187363,
+    "before_us": 19.426277030522186,
+    "cold": {
+      "calls": 1735987624,
+      "saving_us_per_call": 0.37442624133482383,
+      "upfront_s": 649.9993207529653
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.019274215061719335,
+    "policy": "portfolio",
+    "profile": "B200",
+    "projected_speed": 1.0196530114306441,
+    "seed": 243043049,
+    "steps": [
+      {
+        "after_us": 5.754338642123371,
+        "before_us": 5.754338642123371,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.517213961976835,
+        "before_us": 4.517213961976835,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.318026441625678,
+        "before_us": 4.318026441625678,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.462271743461478,
+        "before_us": 4.836697984796303,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 1735987624,
+      "saving_us_per_call": 0.37442624133482383,
+      "upfront_s": 649.9993207529653
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 19.426277030522186,
+    "before_us": 19.426277030522186,
+    "cold": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 634.4264115543436
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.0,
+    "policy": "oe_database",
+    "profile": "B200",
+    "projected_speed": 1.0,
+    "seed": 243043049,
+    "steps": [
+      {
+        "after_us": 5.754338642123371,
+        "before_us": 5.754338642123371,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 4.517213961976835,
+        "before_us": 4.517213961976835,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.318026441625678,
+        "before_us": 4.318026441625678,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 4.836697984796303,
+        "before_us": 4.836697984796303,
+        "selected": "incumbent",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 634.4264115543436
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 30.660562800839983,
+    "before_us": 31.385242576335234,
+    "cold": {
+      "calls": 2349741562,
+      "saving_us_per_call": 0.7246797754952503,
+      "upfront_s": 1702.8101876149385
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.023089825536083852,
+    "policy": "budgeted",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.0236355666463957,
+    "seed": 247691859,
+    "steps": [
+      {
+        "after_us": 5.774745621529963,
+        "before_us": 5.774745621529963,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 8.834513862555077,
+        "before_us": 8.834513862555077,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 7.152412205405633,
+        "before_us": 7.152412205405633,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.898891111349311,
+        "before_us": 9.623570886844561,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 370379883,
+      "saving_us_per_call": 0.7246797754952503,
+      "upfront_s": 268.40680980057493
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 30.660562800839983,
+    "before_us": 31.385242576335234,
+    "cold": {
+      "calls": 870854588,
+      "saving_us_per_call": 0.7246797754952503,
+      "upfront_s": 631.0907071182196
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.023089825536083852,
+    "policy": "minimal",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.0236355666463957,
+    "seed": 247691859,
+    "steps": [
+      {
+        "after_us": 5.774745621529963,
+        "before_us": 5.774745621529963,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 8.834513862555077,
+        "before_us": 8.834513862555077,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 7.152412205405633,
+        "before_us": 7.152412205405633,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.898891111349311,
+        "before_us": 9.623570886844561,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 870854588,
+      "saving_us_per_call": 0.7246797754952503,
+      "upfront_s": 631.0907071182196
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 30.660562800839983,
+    "before_us": 31.385242576335234,
+    "cold": {
+      "calls": 838420722,
+      "saving_us_per_call": 0.7246797754952503,
+      "upfront_s": 607.586539913424
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.023089825536083852,
+    "policy": "evolution",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.0236355666463957,
+    "seed": 247691859,
+    "steps": [
+      {
+        "after_us": 5.774745621529963,
+        "before_us": 5.774745621529963,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 8.834513862555077,
+        "before_us": 8.834513862555077,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 7.152412205405633,
+        "before_us": 7.152412205405633,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.898891111349311,
+        "before_us": 9.623570886844561,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 838420722,
+      "saving_us_per_call": 0.7246797754952503,
+      "upfront_s": 607.586539913424
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 30.660562800839983,
+    "before_us": 31.385242576335234,
+    "cold": {
+      "calls": 835526862,
+      "saving_us_per_call": 0.7246797754952503,
+      "upfront_s": 605.4894181135269
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.023089825536083852,
+    "policy": "portfolio",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.0236355666463957,
+    "seed": 247691859,
+    "steps": [
+      {
+        "after_us": 5.774745621529963,
+        "before_us": 5.774745621529963,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 8.834513862555077,
+        "before_us": 8.834513862555077,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 7.152412205405633,
+        "before_us": 7.152412205405633,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.898891111349311,
+        "before_us": 9.623570886844561,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 835526862,
+      "saving_us_per_call": 0.7246797754952503,
+      "upfront_s": 605.4894181135269
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 30.72866661871239,
+    "before_us": 31.385242576335234,
+    "cold": {
+      "calls": 924600250,
+      "saving_us_per_call": 0.6565759576228452,
+      "upfront_s": 607.0702941922184
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.02091989431102592,
+    "policy": "oe_database",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.0213668873358475,
+    "seed": 247691859,
+    "steps": [
+      {
+        "after_us": 5.774745621529963,
+        "before_us": 5.774745621529963,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 8.834513862555077,
+        "before_us": 8.834513862555077,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 7.152412205405633,
+        "before_us": 7.152412205405633,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.966994929221716,
+        "before_us": 9.623570886844561,
+        "selected": "b256w4p",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 924600250,
+      "saving_us_per_call": 0.6565759576228452,
+      "upfront_s": 607.0702941922184
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 25.45130710919117,
+    "before_us": 26.392761602479737,
+    "cold": {
+      "calls": 1805510455,
+      "saving_us_per_call": 0.9414544932885676,
+      "upfront_s": 1699.805930224249
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.03567093536737409,
+    "policy": "budgeted",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.036990418183614,
+    "seed": 214408595,
+    "steps": [
+      {
+        "after_us": 4.885733293341621,
+        "before_us": 4.885733293341621,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 7.446352290703139,
+        "before_us": 7.446352290703139,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.5520276046920625,
+        "before_us": 5.983213645558732,
+        "selected": "b128w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 7.567193920454349,
+        "before_us": 8.077462372876244,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 281906937,
+      "saving_us_per_call": 0.9414544932885676,
+      "upfront_s": 265.4025524098855
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 25.961575561613067,
+    "before_us": 26.392761602479737,
+    "cold": {
+      "calls": 1442463092,
+      "saving_us_per_call": 0.43118604086667034,
+      "upfront_s": 621.9699494286356
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.016337283962969518,
+    "policy": "minimal",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.0166086237656633,
+    "seed": 214408595,
+    "steps": [
+      {
+        "after_us": 4.885733293341621,
+        "before_us": 4.885733293341621,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 7.446352290703139,
+        "before_us": 7.446352290703139,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.5520276046920625,
+        "before_us": 5.983213645558732,
+        "selected": "b128w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.077462372876244,
+        "before_us": 8.077462372876244,
+        "selected": "incumbent",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 1442463092,
+      "saving_us_per_call": 0.43118604086667034,
+      "upfront_s": 621.9699494286356
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 25.961575561613067,
+    "before_us": 26.392761602479737,
+    "cold": {
+      "calls": 1468420876,
+      "saving_us_per_call": 0.43118604086667034,
+      "upfront_s": 633.1625835122215
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.016337283962969518,
+    "policy": "evolution",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.0166086237656633,
+    "seed": 214408595,
+    "steps": [
+      {
+        "after_us": 4.885733293341621,
+        "before_us": 4.885733293341621,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 7.446352290703139,
+        "before_us": 7.446352290703139,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.5520276046920625,
+        "before_us": 5.983213645558732,
+        "selected": "b128w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.077462372876244,
+        "before_us": 8.077462372876244,
+        "selected": "incumbent",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 1468420876,
+      "saving_us_per_call": 0.43118604086667034,
+      "upfront_s": 633.1625835122215
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 25.961575561613067,
+    "before_us": 26.392761602479737,
+    "cold": {
+      "calls": 1493424818,
+      "saving_us_per_call": 0.43118604086667034,
+      "upfront_s": 643.943934213001
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.016337283962969518,
+    "policy": "portfolio",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.0166086237656633,
+    "seed": 214408595,
+    "steps": [
+      {
+        "after_us": 4.885733293341621,
+        "before_us": 4.885733293341621,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 7.446352290703139,
+        "before_us": 7.446352290703139,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.5520276046920625,
+        "before_us": 5.983213645558732,
+        "selected": "b128w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.077462372876244,
+        "before_us": 8.077462372876244,
+        "selected": "incumbent",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 1493424818,
+      "saving_us_per_call": 0.43118604086667034,
+      "upfront_s": 643.943934213001
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 26.392761602479737,
+    "before_us": 26.392761602479737,
+    "cold": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 616.1796567028946
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.0,
+    "policy": "oe_database",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.0,
+    "seed": 214408595,
+    "steps": [
+      {
+        "after_us": 4.885733293341621,
+        "before_us": 4.885733293341621,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 7.446352290703139,
+        "before_us": 7.446352290703139,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.983213645558732,
+        "before_us": 5.983213645558732,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.077462372876244,
+        "before_us": 8.077462372876244,
+        "selected": "incumbent",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": null,
+      "saving_us_per_call": 0.0,
+      "upfront_s": 616.1796567028946
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 29.041162702969302,
+    "before_us": 30.34507701028778,
+    "cold": {
+      "calls": 1317214966,
+      "saving_us_per_call": 1.303914307318479,
+      "upfront_s": 1717.535439919306
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.04296955011438652,
+    "policy": "budgeted",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.0448988327586883,
+    "seed": 104345797,
+    "steps": [
+      {
+        "after_us": 5.741026633239805,
+        "before_us": 5.741026633239805,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 8.523322642078861,
+        "before_us": 8.523322642078861,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 6.290608805359032,
+        "before_us": 6.809599245776105,
+        "selected": "b128w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.486204622291602,
+        "before_us": 9.27112848919301,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 217140084,
+      "saving_us_per_call": 1.303914307318479,
+      "upfront_s": 283.13206210494246
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 29.041162702969302,
+    "before_us": 30.34507701028778,
+    "cold": {
+      "calls": 515654500,
+      "saving_us_per_call": 1.303914307318479,
+      "upfront_s": 672.3692798130013
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.04296955011438652,
+    "policy": "minimal",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.0448988327586883,
+    "seed": 104345797,
+    "steps": [
+      {
+        "after_us": 5.741026633239805,
+        "before_us": 5.741026633239805,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 8.523322642078861,
+        "before_us": 8.523322642078861,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 6.290608805359032,
+        "before_us": 6.809599245776105,
+        "selected": "b128w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.486204622291602,
+        "before_us": 9.27112848919301,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 515654500,
+      "saving_us_per_call": 1.303914307318479,
+      "upfront_s": 672.3692798130013
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 29.041162702969302,
+    "before_us": 30.34507701028778,
+    "cold": {
+      "calls": 524998544,
+      "saving_us_per_call": 1.303914307318479,
+      "upfront_s": 684.5531116929276
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.04296955011438652,
+    "policy": "evolution",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.0448988327586883,
+    "seed": 104345797,
+    "steps": [
+      {
+        "after_us": 5.741026633239805,
+        "before_us": 5.741026633239805,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 8.523322642078861,
+        "before_us": 8.523322642078861,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 6.290608805359032,
+        "before_us": 6.809599245776105,
+        "selected": "b128w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.486204622291602,
+        "before_us": 9.27112848919301,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 524998544,
+      "saving_us_per_call": 1.303914307318479,
+      "upfront_s": 684.5531116929276
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 29.041162702969302,
+    "before_us": 30.34507701028778,
+    "cold": {
+      "calls": 523132331,
+      "saving_us_per_call": 1.303914307318479,
+      "upfront_s": 682.1197297675812
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.04296955011438652,
+    "policy": "portfolio",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.0448988327586883,
+    "seed": 104345797,
+    "steps": [
+      {
+        "after_us": 5.741026633239805,
+        "before_us": 5.741026633239805,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 8.523322642078861,
+        "before_us": 8.523322642078861,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 6.290608805359032,
+        "before_us": 6.809599245776105,
+        "selected": "b128w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.486204622291602,
+        "before_us": 9.27112848919301,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 523132331,
+      "saving_us_per_call": 1.303914307318479,
+      "upfront_s": 682.1197297675812
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 29.041162702969302,
+    "before_us": 30.34507701028778,
+    "cold": {
+      "calls": 532433609,
+      "saving_us_per_call": 1.303914307318479,
+      "upfront_s": 694.2477994116217
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.04296955011438652,
+    "policy": "oe_database",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.0448988327586883,
+    "seed": 104345797,
+    "steps": [
+      {
+        "after_us": 5.741026633239805,
+        "before_us": 5.741026633239805,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 8.523322642078861,
+        "before_us": 8.523322642078861,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 6.290608805359032,
+        "before_us": 6.809599245776105,
+        "selected": "b128w4s",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 8.486204622291602,
+        "before_us": 9.27112848919301,
+        "selected": "b64w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 532433609,
+      "saving_us_per_call": 1.303914307318479,
+      "upfront_s": 694.2477994116217
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 24.60935114498698,
+    "before_us": 25.832422156490587,
+    "cold": {
+      "calls": 1381684800,
+      "saving_us_per_call": 1.223071011503606,
+      "upfront_s": 1689.8986256068229
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.04734635428665368,
+    "policy": "budgeted",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.049699441659304,
+    "seed": 141964771,
+    "steps": [
+      {
+        "after_us": 4.592263239520892,
+        "before_us": 4.592263239520892,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 7.393813074665185,
+        "before_us": 7.393813074665185,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.815437471261367,
+        "before_us": 5.815437471261367,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 6.807837359539539,
+        "before_us": 8.030908371043143,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 208896496,
+      "saving_us_per_call": 1.223071011503606,
+      "upfront_s": 255.4952477924591
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 24.60935114498698,
+    "before_us": 25.832422156490587,
+    "cold": {
+      "calls": 516043520,
+      "saving_us_per_call": 1.223071011503606,
+      "upfront_s": 631.1578689754156
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.04734635428665368,
+    "policy": "minimal",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.049699441659304,
+    "seed": 141964771,
+    "steps": [
+      {
+        "after_us": 4.592263239520892,
+        "before_us": 4.592263239520892,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 7.393813074665185,
+        "before_us": 7.393813074665185,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.815437471261367,
+        "before_us": 5.815437471261367,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 6.807837359539539,
+        "before_us": 8.030908371043143,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 516043520,
+      "saving_us_per_call": 1.223071011503606,
+      "upfront_s": 631.1578689754156
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 24.60935114498698,
+    "before_us": 25.832422156490587,
+    "cold": {
+      "calls": 520607541,
+      "saving_us_per_call": 1.223071011503606,
+      "upfront_s": 636.7399913919875
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.04734635428665368,
+    "policy": "evolution",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.049699441659304,
+    "seed": 141964771,
+    "steps": [
+      {
+        "after_us": 4.592263239520892,
+        "before_us": 4.592263239520892,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 7.393813074665185,
+        "before_us": 7.393813074665185,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.815437471261367,
+        "before_us": 5.815437471261367,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 6.807837359539539,
+        "before_us": 8.030908371043143,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 520607541,
+      "saving_us_per_call": 1.223071011503606,
+      "upfront_s": 636.7399913919875
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 24.60935114498698,
+    "before_us": 25.832422156490587,
+    "cold": {
+      "calls": 529528279,
+      "saving_us_per_call": 1.223071011503606,
+      "upfront_s": 647.650687269866
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.04734635428665368,
+    "policy": "portfolio",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.049699441659304,
+    "seed": 141964771,
+    "steps": [
+      {
+        "after_us": 4.592263239520892,
+        "before_us": 4.592263239520892,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 7.393813074665185,
+        "before_us": 7.393813074665185,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.815437471261367,
+        "before_us": 5.815437471261367,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 6.807837359539539,
+        "before_us": 8.030908371043143,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 529528279,
+      "saving_us_per_call": 1.223071011503606,
+      "upfront_s": 647.650687269866
+    }
+  },
+  {
+    "additional": false,
+    "after_us": 24.60935114498698,
+    "before_us": 25.832422156490587,
+    "cold": {
+      "calls": 516904372,
+      "saving_us_per_call": 1.223071011503606,
+      "upfront_s": 632.2107530600395
+    },
+    "minimum_cross_op_fusion_saving_to_erase_gain": 0.04734635428665368,
+    "policy": "oe_database",
+    "profile": "RTX PRO 6000",
+    "projected_speed": 1.049699441659304,
+    "seed": 141964771,
+    "steps": [
+      {
+        "after_us": 4.592263239520892,
+        "before_us": 4.592263239520892,
+        "selected": "incumbent",
+        "task": "gemm-512x1024x128-s1"
+      },
+      {
+        "after_us": 7.393813074665185,
+        "before_us": 7.393813074665185,
+        "selected": "incumbent",
+        "task": "axpby-512x1024x1-s1"
+      },
+      {
+        "after_us": 5.815437471261367,
+        "before_us": 5.815437471261367,
+        "selected": "incumbent",
+        "task": "bias_relu-512x1024x1-s1"
+      },
+      {
+        "after_us": 6.807837359539539,
+        "before_us": 8.030908371043143,
+        "selected": "b128w4s",
+        "task": "silu_gate-512x1024x1-s1"
+      }
+    ],
+    "target": {
+      "calls": 516904372,
+      "saving_us_per_call": 1.223071011503606,
+      "upfront_s": 632.2107530600395
+    }
+  }
+]

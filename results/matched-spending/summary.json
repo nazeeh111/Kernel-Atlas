@@ -1,0 +1,522 @@
+{
+  "archive": "available",
+  "gpu_action": "keep",
+  "reference": "portfolio",
+  "rules": {
+    "half_of_fixed_agent": {
+      "allocation": {
+        "admissions": 156,
+        "prefixes": {
+          "0": 0,
+          "16": 5,
+          "4": 1,
+          "8": 17
+        },
+        "quality_matches": 12,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 380.5557361588514,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 291.6778175503929,
+        "speed": 1.0358855649596281
+      },
+      "atlas": {
+        "admissions": 134,
+        "prefixes": {
+          "0": 0,
+          "16": 23,
+          "4": 0,
+          "8": 0
+        },
+        "quality_matches": 7,
+        "retained_full_tokens": 241.91304347826087,
+        "retained_full_worker_s": 240.57560066781866,
+        "selected_tokens": 241.91304347826087,
+        "selected_worker_s": 240.57560066781866,
+        "speed": 1.0305470025878773
+      },
+      "atlas_full": {
+        "admissions": 118,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 5,
+        "retained_full_tokens": 241.91304347826087,
+        "retained_full_worker_s": 673.4020547493662,
+        "selected_tokens": 241.91304347826087,
+        "selected_worker_s": 231.47032162179718,
+        "speed": 1.0270910852752042
+      },
+      "atlas_no_model": {
+        "admissions": 136,
+        "prefixes": {
+          "0": 0,
+          "16": 23,
+          "4": 0,
+          "8": 0
+        },
+        "quality_matches": 7,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 243.92754156027368,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 243.92754156027368,
+        "speed": 1.0308986994677192
+      },
+      "atlas_sparse": {
+        "admissions": 119,
+        "prefixes": {
+          "0": 0,
+          "16": 23,
+          "4": 0,
+          "8": 0
+        },
+        "quality_matches": 2,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 200.0327996269767,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 200.0327996269767,
+        "speed": 1.0267396247472829
+      },
+      "autotune": {
+        "admissions": 123,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 1,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 659.2636439253083,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 217.73822842560003,
+        "speed": 1.0252163258968279
+      },
+      "budgeted": {
+        "admissions": 156,
+        "prefixes": {
+          "0": 0,
+          "16": 23,
+          "4": 0,
+          "8": 0
+        },
+        "quality_matches": 16,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 277.66448877393725,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 277.66448877393725,
+        "speed": 1.0355211366139423
+      },
+      "evolution": {
+        "admissions": 52,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 0,
+        "retained_full_tokens": 2698.5652173913045,
+        "retained_full_worker_s": 631.7508146642623,
+        "selected_tokens": 665.7391304347826,
+        "selected_worker_s": 201.04296166745956,
+        "speed": 1.0086101895701045
+      },
+      "fixed": {
+        "admissions": 122,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 3,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 674.5197144089718,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 233.15281162023854,
+        "speed": 1.02592578959514
+      },
+      "forced": {
+        "admissions": 64,
+        "prefixes": {
+          "0": 0,
+          "16": 23,
+          "4": 0,
+          "8": 0
+        },
+        "quality_matches": 1,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 142.99288159367666,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 142.99288159367666,
+        "speed": 1.0124708639230326
+      },
+      "gp": {
+        "admissions": 89,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 1,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 647.3591593089578,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 209.71989125653374,
+        "speed": 1.0196588822191515
+      },
+      "kt_mls": {
+        "admissions": 76,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 0,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 638.7353566008692,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 209.95901608750555,
+        "speed": 1.0150545813423024
+      },
+      "minimal": {
+        "admissions": 48,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 0,
+        "retained_full_tokens": 599.7391304347826,
+        "retained_full_worker_s": 635.8707305965235,
+        "selected_tokens": 599.7391304347826,
+        "selected_worker_s": 201.0722804293728,
+        "speed": 1.009637587050401
+      },
+      "oe_database": {
+        "admissions": 47,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 0,
+        "retained_full_tokens": 2709.8695652173915,
+        "retained_full_worker_s": 629.9417590516216,
+        "selected_tokens": 665.7391304347826,
+        "selected_worker_s": 202.00640269013365,
+        "speed": 1.0086477808131864
+      },
+      "portfolio": {
+        "admissions": 73,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 0,
+        "retained_full_tokens": 2654.521739130435,
+        "retained_full_worker_s": 642.719831058827,
+        "selected_tokens": 653.7391304347826,
+        "selected_worker_s": 205.10420777083922,
+        "speed": 1.0154016760837512
+      },
+      "scratch": {
+        "admissions": 87,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 0,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 646.5157852209433,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 208.22810011361284,
+        "speed": 1.017339117368683
+      },
+      "specs": {
+        "admissions": 143,
+        "prefixes": {
+          "0": 0,
+          "16": 23,
+          "4": 0,
+          "8": 0
+        },
+        "quality_matches": 7,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 241.8895123876887,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 241.8895123876887,
+        "speed": 1.032117899213013
+      }
+    },
+    "same_allowance": {
+      "allocation": {
+        "admissions": 144,
+        "prefixes": {
+          "0": 0,
+          "16": 1,
+          "4": 13,
+          "8": 9
+        },
+        "quality_matches": 8,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 380.5557361588514,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 231.63074681248338,
+        "speed": 1.0327208956209415
+      },
+      "atlas": {
+        "admissions": 134,
+        "prefixes": {
+          "0": 0,
+          "16": 22,
+          "4": 0,
+          "8": 1
+        },
+        "quality_matches": 7,
+        "retained_full_tokens": 241.91304347826087,
+        "retained_full_worker_s": 240.57560066781866,
+        "selected_tokens": 241.91304347826087,
+        "selected_worker_s": 239.0530862433565,
+        "speed": 1.030535176090017
+      },
+      "atlas_full": {
+        "admissions": 118,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 5,
+        "retained_full_tokens": 241.91304347826087,
+        "retained_full_worker_s": 673.4020547493662,
+        "selected_tokens": 241.91304347826087,
+        "selected_worker_s": 231.47032162179718,
+        "speed": 1.0270910852752042
+      },
+      "atlas_no_model": {
+        "admissions": 136,
+        "prefixes": {
+          "0": 0,
+          "16": 22,
+          "4": 0,
+          "8": 1
+        },
+        "quality_matches": 7,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 243.92754156027368,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 242.4050271358115,
+        "speed": 1.0308868689338058
+      },
+      "atlas_sparse": {
+        "admissions": 119,
+        "prefixes": {
+          "0": 0,
+          "16": 23,
+          "4": 0,
+          "8": 0
+        },
+        "quality_matches": 2,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 200.0327996269767,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 200.0327996269767,
+        "speed": 1.0267396247472829
+      },
+      "autotune": {
+        "admissions": 123,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 1,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 659.2636439253083,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 217.73822842560003,
+        "speed": 1.0252163258968279
+      },
+      "budgeted": {
+        "admissions": 155,
+        "prefixes": {
+          "0": 0,
+          "16": 14,
+          "4": 0,
+          "8": 9
+        },
+        "quality_matches": 15,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 277.66448877393725,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 253.24599199794113,
+        "speed": 1.0355118936802348
+      },
+      "evolution": {
+        "admissions": 52,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 0,
+        "retained_full_tokens": 2698.5652173913045,
+        "retained_full_worker_s": 631.7508146642623,
+        "selected_tokens": 665.7391304347826,
+        "selected_worker_s": 201.04296166745956,
+        "speed": 1.0086101895701045
+      },
+      "fixed": {
+        "admissions": 122,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 3,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 674.5197144089718,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 233.15281162023854,
+        "speed": 1.02592578959514
+      },
+      "forced": {
+        "admissions": 64,
+        "prefixes": {
+          "0": 0,
+          "16": 23,
+          "4": 0,
+          "8": 0
+        },
+        "quality_matches": 1,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 142.99288159367666,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 142.99288159367666,
+        "speed": 1.0124708639230326
+      },
+      "gp": {
+        "admissions": 89,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 1,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 647.3591593089578,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 209.71989125653374,
+        "speed": 1.0196588822191515
+      },
+      "kt_mls": {
+        "admissions": 76,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 0,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 638.7353566008692,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 209.95901608750555,
+        "speed": 1.0150545813423024
+      },
+      "minimal": {
+        "admissions": 48,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 0,
+        "retained_full_tokens": 599.7391304347826,
+        "retained_full_worker_s": 635.8707305965235,
+        "selected_tokens": 599.7391304347826,
+        "selected_worker_s": 201.0722804293728,
+        "speed": 1.009637587050401
+      },
+      "oe_database": {
+        "admissions": 47,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 0,
+        "retained_full_tokens": 2709.8695652173915,
+        "retained_full_worker_s": 629.9417590516216,
+        "selected_tokens": 665.7391304347826,
+        "selected_worker_s": 202.00640269013365,
+        "speed": 1.0086477808131864
+      },
+      "portfolio": {
+        "admissions": 73,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 0,
+        "retained_full_tokens": 2654.521739130435,
+        "retained_full_worker_s": 642.719831058827,
+        "selected_tokens": 653.7391304347826,
+        "selected_worker_s": 205.10420777083922,
+        "speed": 1.0154016760837512
+      },
+      "scratch": {
+        "admissions": 87,
+        "prefixes": {
+          "0": 0,
+          "16": 0,
+          "4": 23,
+          "8": 0
+        },
+        "quality_matches": 0,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 646.5157852209433,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 208.22810011361284,
+        "speed": 1.017339117368683
+      },
+      "specs": {
+        "admissions": 143,
+        "prefixes": {
+          "0": 0,
+          "16": 23,
+          "4": 0,
+          "8": 0
+        },
+        "quality_matches": 7,
+        "retained_full_tokens": 0.0,
+        "retained_full_worker_s": 241.8895123876887,
+        "selected_tokens": 0.0,
+        "selected_worker_s": 241.8895123876887,
+        "speed": 1.032117899213013
+      }
+    }
+  },
+  "scope": "retrospective feasibility of saved prefixes, no controller or savings claim"
+}

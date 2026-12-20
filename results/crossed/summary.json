@@ -1,0 +1,2866 @@
+{
+  "accounts": {
+    "accounting": "logical model usage per trajectory, realized CPU requests separately",
+    "added_continuation_s": 6018.10552076129,
+    "added_targets": {
+      "attempts": 12068,
+      "failures": 513,
+      "inference_s_at_recorded_prices": 16468.593585581002,
+      "logical_calls": 198,
+      "logical_tokens": 29622,
+      "modeled_worker_s": 22767.914927205544,
+      "trajectories": 49
+    },
+    "all_targets": {
+      "attempts": 102238,
+      "failures": 4613,
+      "inference_s_at_recorded_prices": 105501.70976505923,
+      "logical_calls": 1472,
+      "logical_tokens": 210370,
+      "modeled_worker_s": 188777.5004381621,
+      "trajectories": 391
+    },
+    "allocation_gpu_hours": null,
+    "archive_s": 1434.403377814362,
+    "complete_meter": false,
+    "continuation_s": 9025.893940313683,
+    "historical_targets": {
+      "attempts": 90170,
+      "failures": 4100,
+      "inference_s_at_recorded_prices": 89033.11617947822,
+      "logical_calls": 1274,
+      "logical_tokens": 180748,
+      "modeled_worker_s": 166009.58551095656,
+      "trajectories": 342
+    },
+    "new_execution": {
+      "cache_hits": 74,
+      "calls_replayed_after_restart": 14,
+      "completed_distinct": 138,
+      "exposure": [
+        {
+          "index": 68,
+          "key": "15cc9c880d0bf193c7bb2f0402426ca465aebf71ea5987d0e834c15da13833dc",
+          "policy": "oe_database",
+          "reserve": 169,
+          "seed": 28517
+        }
+      ],
+      "failed_or_interrupted": 1,
+      "known_start_wall_s": 10272.876574796006,
+      "measured_tokens": 23022,
+      "missing_runtime": 1,
+      "overlap_with_primary": 6,
+      "recovery_events": 1,
+      "starts": 139,
+      "token_reserve": 169,
+      "usage": {
+        "input": 22746,
+        "output_including_eos": 276,
+        "reasoning": 0,
+        "total": 23022
+      }
+    },
+    "project_recorded_optimizer_calls_including_pilots_and_separate_repeat": {
+      "including_reserve": 178685,
+      "input": 176003,
+      "output_including_eos": 2231,
+      "reasoning": 0,
+      "reserve": 451,
+      "successful_executions": 1114,
+      "total": 178234
+    },
+    "project_search_logical_calls": 1518,
+    "project_search_logical_tokens": 216813,
+    "scope": "simulation. CPU time is not worker time. Excludes manuscript and engineering.",
+    "selection_s": 4727.551137018176
+  },
+  "applications": {
+    "budgeted": {
+      "calls_1": {
+        "finite": 21,
+        "median_all": 1918391621,
+        "median_finite": 1805510455
+      },
+      "calls_10": {
+        "finite": 21,
+        "median_all": 471571852,
+        "median_finite": 434267289
+      },
+      "calls_100": {
+        "finite": 21,
+        "median_all": 326889875,
+        "median_finite": 297142973
+      },
+      "calls_available": {
+        "finite": 21,
+        "median_all": 310814100,
+        "median_finite": 281906937
+      },
+      "geometric_speed": 1.0427824462808282,
+      "improved": 21,
+      "median_break_even_fusion": 0.03930298902741325
+    },
+    "evolution": {
+      "calls_1": {
+        "finite": 20,
+        "median_all": 762056154,
+        "median_finite": 643467078.5
+      },
+      "calls_10": {
+        "finite": 20,
+        "median_all": 762056154,
+        "median_finite": 643467078.5
+      },
+      "calls_100": {
+        "finite": 20,
+        "median_all": 762056154,
+        "median_finite": 643467078.5
+      },
+      "calls_available": {
+        "finite": 20,
+        "median_all": 762056154,
+        "median_finite": 643467078.5
+      },
+      "geometric_speed": 1.0404359688650993,
+      "improved": 20,
+      "median_break_even_fusion": 0.03930298902741325
+    },
+    "minimal": {
+      "calls_1": {
+        "finite": 21,
+        "median_all": 776274500,
+        "median_finite": 721679472
+      },
+      "calls_10": {
+        "finite": 21,
+        "median_all": 776274500,
+        "median_finite": 721679472
+      },
+      "calls_100": {
+        "finite": 21,
+        "median_all": 776274500,
+        "median_finite": 721679472
+      },
+      "calls_available": {
+        "finite": 21,
+        "median_all": 776274500,
+        "median_finite": 721679472
+      },
+      "geometric_speed": 1.041488531210034,
+      "improved": 21,
+      "median_break_even_fusion": 0.03930298902741325
+    },
+    "oe_database": {
+      "calls_1": {
+        "finite": 18,
+        "median_all": 814645250,
+        "median_finite": 630284667.5
+      },
+      "calls_10": {
+        "finite": 18,
+        "median_all": 814645250,
+        "median_finite": 630284667.5
+      },
+      "calls_100": {
+        "finite": 18,
+        "median_all": 814645250,
+        "median_finite": 630284667.5
+      },
+      "calls_available": {
+        "finite": 18,
+        "median_all": 814645250,
+        "median_finite": 630284667.5
+      },
+      "geometric_speed": 1.0355752881606792,
+      "improved": 18,
+      "median_break_even_fusion": 0.034604792807751306
+    },
+    "portfolio": {
+      "calls_1": {
+        "finite": 20,
+        "median_all": 761667743,
+        "median_finite": 655659680.5
+      },
+      "calls_10": {
+        "finite": 20,
+        "median_all": 761667743,
+        "median_finite": 655659680.5
+      },
+      "calls_100": {
+        "finite": 20,
+        "median_all": 761667743,
+        "median_finite": 655659680.5
+      },
+      "calls_available": {
+        "finite": 20,
+        "median_all": 761667743,
+        "median_finite": 655659680.5
+      },
+      "geometric_speed": 1.0405965042142955,
+      "improved": 20,
+      "median_break_even_fusion": 0.03930298902741325
+    }
+  },
+  "checks": {
+    "boundary_cases": 3006,
+    "cases": 7120,
+    "cpu_wall_s": 3154.019721534002,
+    "full_sizes": 774,
+    "gpu_action": "keep",
+    "nominations": [
+      {
+        "accepted": true,
+        "checkpoint": 4,
+        "offers": 1659,
+        "search": true
+      },
+      {
+        "accepted": false,
+        "checkpoint": 4,
+        "offers": 1213,
+        "search": true
+      },
+      {
+        "accepted": true,
+        "checkpoint": 8,
+        "offers": 2086,
+        "search": true
+      },
+      {
+        "accepted": false,
+        "checkpoint": 8,
+        "offers": 1284,
+        "search": true
+      },
+      {
+        "accepted": true,
+        "checkpoint": 16,
+        "offers": 2403,
+        "search": true
+      },
+      {
+        "accepted": false,
+        "checkpoint": 16,
+        "offers": 1375,
+        "search": true
+      },
+      {
+        "accepted": true,
+        "checkpoint": 16,
+        "offers": 157,
+        "search": false
+      },
+      {
+        "accepted": false,
+        "checkpoint": 16,
+        "offers": 66,
+        "search": false
+      }
+    ],
+    "ptx_cases": 668,
+    "scope": "host sanitizers, adapted CUDA IR and functional PTX",
+    "stages": [
+      {
+        "boundary_cases": 522,
+        "cap": 4,
+        "cases": 1242,
+        "cpu_wall_s": 855.0742000410055,
+        "full_sizes": 140,
+        "max_error_fraction": 0.0054441294928,
+        "programs": 58,
+        "ptx_cases": 0,
+        "receipt": "adaa3bde46b55c37965abea190744469a5e176906b63913f1dcea72f3d16def2",
+        "seed": 7281000,
+        "stage": "sanitize"
+      },
+      {
+        "boundary_cases": 522,
+        "cap": 4,
+        "cases": 1242,
+        "cpu_wall_s": 363.73319724899375,
+        "full_sizes": 140,
+        "max_error_fraction": 0.00550715455391,
+        "programs": 58,
+        "ptx_cases": 232,
+        "receipt": "9393eba3bfbda779d7480268669e79902298907d1d662239ce2e16435b25e26a",
+        "seed": 7286000,
+        "stage": "ir"
+      },
+      {
+        "boundary_cases": 504,
+        "cap": 8,
+        "cases": 1203,
+        "cpu_wall_s": 780.1511977050031,
+        "full_sizes": 139,
+        "max_error_fraction": 0.00553717623926,
+        "programs": 56,
+        "ptx_cases": 0,
+        "receipt": "926c8f811238500384695665edb8f3bf5c791a4d7ee975ba3a16ab593c11c6c2",
+        "seed": 7321000,
+        "stage": "sanitize"
+      },
+      {
+        "boundary_cases": 504,
+        "cap": 8,
+        "cases": 1203,
+        "cpu_wall_s": 355.2050254140013,
+        "full_sizes": 139,
+        "max_error_fraction": 0.00509641159714,
+        "programs": 56,
+        "ptx_cases": 224,
+        "receipt": "feef09ed7f30ed15034b15a88b1890a3d55833ea558ff9682043b881648b5d37",
+        "seed": 7326000,
+        "stage": "ir"
+      },
+      {
+        "boundary_cases": 477,
+        "cap": 16,
+        "cases": 1115,
+        "cpu_wall_s": 537.8070233760009,
+        "full_sizes": 108,
+        "max_error_fraction": 0.00691423913219,
+        "programs": 53,
+        "ptx_cases": 0,
+        "receipt": "50548183f671ae4e53e85f12dfbf05eb97c92c33f3c3b1dd4c838951a04e7fbc",
+        "seed": 7401000,
+        "stage": "sanitize"
+      },
+      {
+        "boundary_cases": 477,
+        "cap": 16,
+        "cases": 1115,
+        "cpu_wall_s": 262.04907774899766,
+        "full_sizes": 108,
+        "max_error_fraction": 0.00517875251397,
+        "programs": 53,
+        "ptx_cases": 212,
+        "receipt": "5c3eda929739b381d572bbf323e9095c0e54f7b099df529f3967cd7de6f86538",
+        "seed": 7406000,
+        "stage": "ir"
+      }
+    ],
+    "verification": {
+      "failed": 0,
+      "journal_sha256": "c57d37fa60d3fbdf35a39808b4720e5df9ae6cd7e3f730ca6cd935b54411e952",
+      "known_wall_s": 3242.4935094169987,
+      "starts": 6,
+      "unknown_remainders": 0
+    }
+  },
+  "draws": 23,
+  "frontier": {
+    "1": 203,
+    "10": 182,
+    "100": 148,
+    "available": 149
+  },
+  "goals": {
+    "1": {
+      "all_agents": 0,
+      "by_agent": {
+        "evolution": {
+          "admissions": 22,
+          "admissions_only_miss": 0,
+          "half_time": 0,
+          "half_time_only_miss": 17,
+          "half_tokens": 23,
+          "half_tokens_only_miss": 0,
+          "joint": 0,
+          "quality": 17,
+          "references": {
+            "evolution": 23
+          },
+          "speed": 18,
+          "speed_only_miss": 0,
+          "ties": 3,
+          "total": 23
+        },
+        "minimal": {
+          "admissions": 23,
+          "admissions_only_miss": 0,
+          "half_time": 0,
+          "half_time_only_miss": 16,
+          "half_tokens": 23,
+          "half_tokens_only_miss": 0,
+          "joint": 0,
+          "quality": 16,
+          "references": {
+            "minimal": 23
+          },
+          "speed": 16,
+          "speed_only_miss": 0,
+          "ties": 1,
+          "total": 23
+        },
+        "oe_database": {
+          "admissions": 23,
+          "admissions_only_miss": 0,
+          "half_time": 0,
+          "half_time_only_miss": 20,
+          "half_tokens": 23,
+          "half_tokens_only_miss": 0,
+          "joint": 0,
+          "quality": 20,
+          "references": {
+            "oe_database": 23
+          },
+          "speed": 20,
+          "speed_only_miss": 0,
+          "ties": 3,
+          "total": 23
+        },
+        "portfolio": {
+          "admissions": 22,
+          "admissions_only_miss": 0,
+          "half_time": 0,
+          "half_time_only_miss": 16,
+          "half_tokens": 23,
+          "half_tokens_only_miss": 0,
+          "joint": 0,
+          "quality": 16,
+          "references": {
+            "portfolio": 23
+          },
+          "speed": 16,
+          "speed_only_miss": 0,
+          "ties": 6,
+          "total": 23
+        }
+      },
+      "expanded": {
+        "admissions": 21,
+        "admissions_only_miss": 0,
+        "half_time": 0,
+        "half_time_only_miss": 11,
+        "half_tokens": 23,
+        "half_tokens_only_miss": 0,
+        "joint": 0,
+        "quality": 11,
+        "references": {
+          "evolution": 1,
+          "gp": 9,
+          "kt_mls": 3,
+          "minimal": 1,
+          "oe_database": 1,
+          "portfolio": 7,
+          "scratch": 1
+        },
+        "speed": 11,
+        "speed_only_miss": 0,
+        "ties": 6,
+        "total": 23
+      },
+      "fastest": {
+        "admissions": 22,
+        "admissions_only_miss": 0,
+        "half_time": 0,
+        "half_time_only_miss": 14,
+        "half_tokens": 23,
+        "half_tokens_only_miss": 0,
+        "joint": 0,
+        "quality": 14,
+        "references": {
+          "evolution": 3,
+          "minimal": 7,
+          "oe_database": 1,
+          "portfolio": 12
+        },
+        "speed": 14,
+        "speed_only_miss": 0,
+        "ties": 6,
+        "total": 23
+      },
+      "tests": {
+        "admissions": 90,
+        "admissions_only_miss": 0,
+        "half_time": 0,
+        "half_time_only_miss": 69,
+        "half_tokens": 92,
+        "half_tokens_only_miss": 0,
+        "joint": 0,
+        "quality": 69,
+        "references": {
+          "evolution": 23,
+          "minimal": 23,
+          "oe_database": 23,
+          "portfolio": 23
+        },
+        "speed": 70,
+        "speed_only_miss": 0,
+        "ties": 13,
+        "total": 92
+      },
+      "uniform_arithmetic": false,
+      "uniform_claim": false
+    },
+    "10": {
+      "all_agents": 0,
+      "by_agent": {
+        "evolution": {
+          "admissions": 22,
+          "admissions_only_miss": 0,
+          "half_time": 0,
+          "half_time_only_miss": 17,
+          "half_tokens": 23,
+          "half_tokens_only_miss": 0,
+          "joint": 0,
+          "quality": 17,
+          "references": {
+            "evolution": 23
+          },
+          "speed": 18,
+          "speed_only_miss": 0,
+          "ties": 3,
+          "total": 23
+        },
+        "minimal": {
+          "admissions": 23,
+          "admissions_only_miss": 0,
+          "half_time": 0,
+          "half_time_only_miss": 16,
+          "half_tokens": 23,
+          "half_tokens_only_miss": 0,
+          "joint": 0,
+          "quality": 16,
+          "references": {
+            "minimal": 23
+          },
+          "speed": 16,
+          "speed_only_miss": 0,
+          "ties": 1,
+          "total": 23
+        },
+        "oe_database": {
+          "admissions": 23,
+          "admissions_only_miss": 0,
+          "half_time": 0,
+          "half_time_only_miss": 20,
+          "half_tokens": 23,
+          "half_tokens_only_miss": 0,
+          "joint": 0,
+          "quality": 20,
+          "references": {
+            "oe_database": 23
+          },
+          "speed": 20,
+          "speed_only_miss": 0,
+          "ties": 3,
+          "total": 23
+        },
+        "portfolio": {
+          "admissions": 22,
+          "admissions_only_miss": 0,
+          "half_time": 0,
+          "half_time_only_miss": 16,
+          "half_tokens": 23,
+          "half_tokens_only_miss": 0,
+          "joint": 0,
+          "quality": 16,
+          "references": {
+            "portfolio": 23
+          },
+          "speed": 16,
+          "speed_only_miss": 0,
+          "ties": 6,
+          "total": 23
+        }
+      },
+      "expanded": {
+        "admissions": 21,
+        "admissions_only_miss": 0,
+        "half_time": 0,
+        "half_time_only_miss": 11,
+        "half_tokens": 23,
+        "half_tokens_only_miss": 0,
+        "joint": 0,
+        "quality": 11,
+        "references": {
+          "evolution": 1,
+          "gp": 9,
+          "kt_mls": 3,
+          "minimal": 1,
+          "oe_database": 1,
+          "portfolio": 7,
+          "scratch": 1
+        },
+        "speed": 11,
+        "speed_only_miss": 0,
+        "ties": 6,
+        "total": 23
+      },
+      "fastest": {
+        "admissions": 22,
+        "admissions_only_miss": 0,
+        "half_time": 0,
+        "half_time_only_miss": 14,
+        "half_tokens": 23,
+        "half_tokens_only_miss": 0,
+        "joint": 0,
+        "quality": 14,
+        "references": {
+          "evolution": 3,
+          "minimal": 7,
+          "oe_database": 1,
+          "portfolio": 12
+        },
+        "speed": 14,
+        "speed_only_miss": 0,
+        "ties": 6,
+        "total": 23
+      },
+      "tests": {
+        "admissions": 90,
+        "admissions_only_miss": 0,
+        "half_time": 0,
+        "half_time_only_miss": 69,
+        "half_tokens": 92,
+        "half_tokens_only_miss": 0,
+        "joint": 0,
+        "quality": 69,
+        "references": {
+          "evolution": 23,
+          "minimal": 23,
+          "oe_database": 23,
+          "portfolio": 23
+        },
+        "speed": 70,
+        "speed_only_miss": 0,
+        "ties": 13,
+        "total": 92
+      },
+      "uniform_arithmetic": false,
+      "uniform_claim": false
+    },
+    "100": {
+      "all_agents": 12,
+      "by_agent": {
+        "evolution": {
+          "admissions": 22,
+          "admissions_only_miss": 1,
+          "half_time": 21,
+          "half_time_only_miss": 2,
+          "half_tokens": 23,
+          "half_tokens_only_miss": 0,
+          "joint": 15,
+          "quality": 17,
+          "references": {
+            "evolution": 23
+          },
+          "speed": 18,
+          "speed_only_miss": 5,
+          "ties": 3,
+          "total": 23
+        },
+        "minimal": {
+          "admissions": 23,
+          "admissions_only_miss": 0,
+          "half_time": 21,
+          "half_time_only_miss": 2,
+          "half_tokens": 23,
+          "half_tokens_only_miss": 0,
+          "joint": 14,
+          "quality": 16,
+          "references": {
+            "minimal": 23
+          },
+          "speed": 16,
+          "speed_only_miss": 7,
+          "ties": 1,
+          "total": 23
+        },
+        "oe_database": {
+          "admissions": 23,
+          "admissions_only_miss": 0,
+          "half_time": 21,
+          "half_time_only_miss": 2,
+          "half_tokens": 23,
+          "half_tokens_only_miss": 0,
+          "joint": 18,
+          "quality": 20,
+          "references": {
+            "oe_database": 23
+          },
+          "speed": 20,
+          "speed_only_miss": 3,
+          "ties": 3,
+          "total": 23
+        },
+        "portfolio": {
+          "admissions": 22,
+          "admissions_only_miss": 0,
+          "half_time": 23,
+          "half_time_only_miss": 0,
+          "half_tokens": 23,
+          "half_tokens_only_miss": 0,
+          "joint": 16,
+          "quality": 16,
+          "references": {
+            "portfolio": 23
+          },
+          "speed": 16,
+          "speed_only_miss": 6,
+          "ties": 6,
+          "total": 23
+        }
+      },
+      "expanded": {
+        "admissions": 21,
+        "admissions_only_miss": 0,
+        "half_time": 22,
+        "half_time_only_miss": 0,
+        "half_tokens": 23,
+        "half_tokens_only_miss": 0,
+        "joint": 11,
+        "quality": 11,
+        "references": {
+          "evolution": 1,
+          "gp": 9,
+          "kt_mls": 3,
+          "minimal": 1,
+          "oe_database": 1,
+          "portfolio": 7,
+          "scratch": 1
+        },
+        "speed": 11,
+        "speed_only_miss": 9,
+        "ties": 6,
+        "total": 23
+      },
+      "fastest": {
+        "admissions": 22,
+        "admissions_only_miss": 0,
+        "half_time": 22,
+        "half_time_only_miss": 1,
+        "half_tokens": 23,
+        "half_tokens_only_miss": 0,
+        "joint": 13,
+        "quality": 14,
+        "references": {
+          "evolution": 3,
+          "minimal": 7,
+          "oe_database": 1,
+          "portfolio": 12
+        },
+        "speed": 14,
+        "speed_only_miss": 8,
+        "ties": 6,
+        "total": 23
+      },
+      "tests": {
+        "admissions": 90,
+        "admissions_only_miss": 1,
+        "half_time": 86,
+        "half_time_only_miss": 6,
+        "half_tokens": 92,
+        "half_tokens_only_miss": 0,
+        "joint": 63,
+        "quality": 69,
+        "references": {
+          "evolution": 23,
+          "minimal": 23,
+          "oe_database": 23,
+          "portfolio": 23
+        },
+        "speed": 70,
+        "speed_only_miss": 21,
+        "ties": 13,
+        "total": 92
+      },
+      "uniform_arithmetic": false,
+      "uniform_claim": false
+    },
+    "available": {
+      "all_agents": 13,
+      "by_agent": {
+        "evolution": {
+          "admissions": 22,
+          "admissions_only_miss": 1,
+          "half_time": 22,
+          "half_time_only_miss": 1,
+          "half_tokens": 23,
+          "half_tokens_only_miss": 0,
+          "joint": 16,
+          "quality": 17,
+          "references": {
+            "evolution": 23
+          },
+          "speed": 18,
+          "speed_only_miss": 5,
+          "ties": 3,
+          "total": 23
+        },
+        "minimal": {
+          "admissions": 23,
+          "admissions_only_miss": 0,
+          "half_time": 22,
+          "half_time_only_miss": 1,
+          "half_tokens": 23,
+          "half_tokens_only_miss": 0,
+          "joint": 15,
+          "quality": 16,
+          "references": {
+            "minimal": 23
+          },
+          "speed": 16,
+          "speed_only_miss": 7,
+          "ties": 1,
+          "total": 23
+        },
+        "oe_database": {
+          "admissions": 23,
+          "admissions_only_miss": 0,
+          "half_time": 23,
+          "half_time_only_miss": 0,
+          "half_tokens": 23,
+          "half_tokens_only_miss": 0,
+          "joint": 20,
+          "quality": 20,
+          "references": {
+            "oe_database": 23
+          },
+          "speed": 20,
+          "speed_only_miss": 3,
+          "ties": 3,
+          "total": 23
+        },
+        "portfolio": {
+          "admissions": 22,
+          "admissions_only_miss": 0,
+          "half_time": 23,
+          "half_time_only_miss": 0,
+          "half_tokens": 23,
+          "half_tokens_only_miss": 0,
+          "joint": 16,
+          "quality": 16,
+          "references": {
+            "portfolio": 23
+          },
+          "speed": 16,
+          "speed_only_miss": 6,
+          "ties": 6,
+          "total": 23
+        }
+      },
+      "expanded": {
+        "admissions": 21,
+        "admissions_only_miss": 0,
+        "half_time": 23,
+        "half_time_only_miss": 0,
+        "half_tokens": 23,
+        "half_tokens_only_miss": 0,
+        "joint": 11,
+        "quality": 11,
+        "references": {
+          "evolution": 1,
+          "gp": 9,
+          "kt_mls": 3,
+          "minimal": 1,
+          "oe_database": 1,
+          "portfolio": 7,
+          "scratch": 1
+        },
+        "speed": 11,
+        "speed_only_miss": 10,
+        "ties": 6,
+        "total": 23
+      },
+      "fastest": {
+        "admissions": 22,
+        "admissions_only_miss": 0,
+        "half_time": 22,
+        "half_time_only_miss": 1,
+        "half_tokens": 23,
+        "half_tokens_only_miss": 0,
+        "joint": 13,
+        "quality": 14,
+        "references": {
+          "evolution": 3,
+          "minimal": 7,
+          "oe_database": 1,
+          "portfolio": 12
+        },
+        "speed": 14,
+        "speed_only_miss": 8,
+        "ties": 6,
+        "total": 23
+      },
+      "tests": {
+        "admissions": 90,
+        "admissions_only_miss": 1,
+        "half_time": 90,
+        "half_time_only_miss": 2,
+        "half_tokens": 92,
+        "half_tokens_only_miss": 0,
+        "joint": 67,
+        "quality": 69,
+        "references": {
+          "evolution": 23,
+          "minimal": 23,
+          "oe_database": 23,
+          "portfolio": 23
+        },
+        "speed": 70,
+        "speed_only_miss": 21,
+        "ties": 13,
+        "total": 92
+      },
+      "uniform_arithmetic": false,
+      "uniform_claim": false
+    },
+    "bridge": {
+      "complete_agents": {
+        "admissions": 21,
+        "admissions_only_miss": 0,
+        "half_time": 7,
+        "half_time_only_miss": 11,
+        "half_tokens": 23,
+        "half_tokens_only_miss": 0,
+        "joint": 3,
+        "quality": 14,
+        "references": {
+          "evolution": 1,
+          "minimal": 7,
+          "portfolio": 15
+        },
+        "speed": 14,
+        "speed_only_miss": 4,
+        "ties": 2,
+        "total": 23
+      },
+      "fixed_cap": {
+        "admissions": 22,
+        "admissions_only_miss": 0,
+        "half_time": 22,
+        "half_time_only_miss": 1,
+        "half_tokens": 23,
+        "half_tokens_only_miss": 0,
+        "joint": 13,
+        "quality": 14,
+        "references": {
+          "evolution": 3,
+          "minimal": 7,
+          "oe_database": 1,
+          "portfolio": 12
+        },
+        "speed": 14,
+        "speed_only_miss": 8,
+        "ties": 6,
+        "total": 23
+      },
+      "fixed_policy": {
+        "admissions": 21,
+        "admissions_only_miss": 0,
+        "half_time": 7,
+        "half_time_only_miss": 13,
+        "half_tokens": 23,
+        "half_tokens_only_miss": 0,
+        "joint": 3,
+        "quality": 16,
+        "references": {
+          "evolution": 1,
+          "minimal": 7,
+          "portfolio": 15
+        },
+        "speed": 17,
+        "speed_only_miss": 4,
+        "ties": 2,
+        "total": 23
+      },
+      "original": {
+        "admissions": 21,
+        "admissions_only_miss": 0,
+        "half_time": 7,
+        "half_time_only_miss": 11,
+        "half_tokens": 23,
+        "half_tokens_only_miss": 0,
+        "joint": 3,
+        "quality": 14,
+        "references": {
+          "evolution": 1,
+          "minimal": 7,
+          "portfolio": 15
+        },
+        "speed": 14,
+        "speed_only_miss": 4,
+        "ties": 2,
+        "total": 23
+      }
+    },
+    "by_policy": {
+      "allocation": {
+        "admitted": 156,
+        "amortized_s_per_task": 15.856489006618808,
+        "cold_first_s": 1784.914430163368,
+        "failed": 176,
+        "first_s": 350.5110523490042,
+        "first_tokens": 0.0,
+        "gates": 258,
+        "n": 23,
+        "per_task_tokens": 0.0,
+        "suite_seconds": {
+          "1": 1814.959113973215,
+          "10": 523.9960739402878,
+          "100": 394.8997699369951,
+          "available": 380.5557361588514
+        },
+        "trials": 3835
+      },
+      "atlas": {
+        "admitted": 134,
+        "amortized_s_per_task": 10.023983361159111,
+        "cold_first_s": 1453.311592069854,
+        "failed": 133,
+        "first_s": 18.908214255490268,
+        "first_tokens": 0.0,
+        "gates": 166,
+        "n": 23,
+        "per_task_tokens": 10.079710144927537,
+        "suite_seconds": {
+          "1": 1674.9789784821824,
+          "10": 384.01593844925503,
+          "100": 254.9196344459623,
+          "available": 240.57560066781866
+        },
+        "trials": 1829
+      },
+      "atlas_full": {
+        "admitted": 156,
+        "amortized_s_per_task": 28.05841894789026,
+        "cold_first_s": 1475.7281525973035,
+        "failed": 399,
+        "first_s": 41.32477478293987,
+        "first_tokens": 0.0,
+        "gates": 259,
+        "n": 23,
+        "per_task_tokens": 10.079710144927537,
+        "suite_seconds": {
+          "1": 2107.80543256373,
+          "10": 816.8423925308025,
+          "100": 687.7460885275099,
+          "available": 673.4020547493662
+        },
+        "trials": 8970
+      },
+      "atlas_no_model": {
+        "admitted": 136,
+        "amortized_s_per_task": 10.163647565011404,
+        "cold_first_s": 1453.311592069854,
+        "failed": 134,
+        "first_s": 18.908214255490268,
+        "first_tokens": 0.0,
+        "gates": 167,
+        "n": 23,
+        "per_task_tokens": 0.0,
+        "suite_seconds": {
+          "1": 1678.3309193746375,
+          "10": 387.3678793417101,
+          "100": 258.2715753384173,
+          "available": 243.92754156027368
+        },
+        "trials": 1840
+      },
+      "atlas_sparse": {
+        "admitted": 119,
+        "amortized_s_per_task": 8.334699984457362,
+        "cold_first_s": 1453.311592069854,
+        "failed": 73,
+        "first_s": 18.908214255490268,
+        "first_tokens": 0.0,
+        "gates": 148,
+        "n": 23,
+        "per_task_tokens": 0.0,
+        "suite_seconds": {
+          "1": 1634.4361774413403,
+          "10": 343.47313740841304,
+          "100": 214.37683340512032,
+          "available": 200.0327996269767
+        },
+        "trials": 1266
+      },
+      "autotune": {
+        "admitted": 156,
+        "amortized_s_per_task": 27.469318496887848,
+        "cold_first_s": 25.64437911962084,
+        "failed": 337,
+        "first_s": 25.64437911962084,
+        "first_tokens": 0.0,
+        "gates": 259,
+        "n": 23,
+        "per_task_tokens": 0.0,
+        "suite_seconds": {
+          "1": 659.2636439253083,
+          "10": 659.2636439253083,
+          "100": 659.2636439253083,
+          "available": 659.2636439253083
+        },
+        "trials": 8832
+      },
+      "budgeted": {
+        "admitted": 156,
+        "amortized_s_per_task": 11.569353698914052,
+        "cold_first_s": 1687.4616271768846,
+        "failed": 120,
+        "first_s": 253.05824936252083,
+        "first_tokens": 0.0,
+        "gates": 219,
+        "n": 23,
+        "per_task_tokens": 0.0,
+        "suite_seconds": {
+          "1": 1712.0678665883008,
+          "10": 421.10482655537356,
+          "100": 292.0085225520809,
+          "available": 277.66448877393725
+        },
+        "trials": 2484
+      },
+      "evolution": {
+        "admitted": 149,
+        "amortized_s_per_task": 26.322950611010928,
+        "cold_first_s": 64.89912657440786,
+        "failed": 333,
+        "first_s": 64.89912657440786,
+        "first_tokens": 449.60869565217394,
+        "gates": 252,
+        "n": 23,
+        "per_task_tokens": 112.44021739130436,
+        "suite_seconds": {
+          "1": 631.7508146642623,
+          "10": 631.7508146642623,
+          "100": 631.7508146642623,
+          "available": 631.7508146642623
+        },
+        "trials": 8832
+      },
+      "fixed": {
+        "admitted": 155,
+        "amortized_s_per_task": 28.104988100373827,
+        "cold_first_s": 1476.7464062018146,
+        "failed": 369,
+        "first_s": 42.34302838745088,
+        "first_tokens": 0.0,
+        "gates": 255,
+        "n": 23,
+        "per_task_tokens": 0.0,
+        "suite_seconds": {
+          "1": 2108.9230922233355,
+          "10": 817.9600521904082,
+          "100": 688.8637481871154,
+          "available": 674.5197144089718
+        },
+        "trials": 8970
+      },
+      "forced": {
+        "admitted": 64,
+        "amortized_s_per_task": 5.958036733069861,
+        "cold_first_s": 1439.023839534719,
+        "failed": 24,
+        "first_s": 4.620461720355315,
+        "first_tokens": 0.0,
+        "gates": 136,
+        "n": 23,
+        "per_task_tokens": 0.0,
+        "suite_seconds": {
+          "1": 1577.3962594080401,
+          "10": 286.433219375113,
+          "100": 157.33691537182028,
+          "available": 142.99288159367666
+        },
+        "trials": 552
+      },
+      "gp": {
+        "admitted": 155,
+        "amortized_s_per_task": 26.97329830453991,
+        "cold_first_s": 25.050379213012423,
+        "failed": 410,
+        "first_s": 25.050379213012423,
+        "first_tokens": 0.0,
+        "gates": 258,
+        "n": 23,
+        "per_task_tokens": 0.0,
+        "suite_seconds": {
+          "1": 647.3591593089578,
+          "10": 647.3591593089578,
+          "100": 647.3591593089578,
+          "available": 647.3591593089578
+        },
+        "trials": 8832
+      },
+      "kt_mls": {
+        "admitted": 142,
+        "amortized_s_per_task": 26.613973191702883,
+        "cold_first_s": 25.00023631555707,
+        "failed": 408,
+        "first_s": 25.00023631555707,
+        "first_tokens": 0.0,
+        "gates": 244,
+        "n": 23,
+        "per_task_tokens": 0.0,
+        "suite_seconds": {
+          "1": 638.7353566008692,
+          "10": 638.7353566008692,
+          "100": 638.7353566008692,
+          "available": 638.7353566008692
+        },
+        "trials": 8832
+      },
+      "minimal": {
+        "admitted": 148,
+        "amortized_s_per_task": 26.494613774855143,
+        "cold_first_s": 24.84576539233594,
+        "failed": 372,
+        "first_s": 24.84576539233594,
+        "first_tokens": 99.95652173913044,
+        "gates": 245,
+        "n": 23,
+        "per_task_tokens": 24.98913043478261,
+        "suite_seconds": {
+          "1": 635.8707305965235,
+          "10": 635.8707305965235,
+          "100": 635.8707305965235,
+          "available": 635.8707305965235
+        },
+        "trials": 8832
+      },
+      "oe_database": {
+        "admitted": 138,
+        "amortized_s_per_task": 26.247573293817567,
+        "cold_first_s": 65.80355226521634,
+        "failed": 375,
+        "first_s": 65.80355226521634,
+        "first_tokens": 451.5652173913044,
+        "gates": 233,
+        "n": 23,
+        "per_task_tokens": 112.91123188405798,
+        "suite_seconds": {
+          "1": 629.9417590516216,
+          "10": 629.9417590516216,
+          "100": 629.9417590516216,
+          "available": 629.9417590516216
+        },
+        "trials": 8832
+      },
+      "portfolio": {
+        "admitted": 153,
+        "amortized_s_per_task": 26.77999296078446,
+        "cold_first_s": 65.79880160622437,
+        "failed": 419,
+        "first_s": 65.79880160622437,
+        "first_tokens": 441.7826086956522,
+        "gates": 254,
+        "n": 23,
+        "per_task_tokens": 110.60507246376812,
+        "suite_seconds": {
+          "1": 642.719831058827,
+          "10": 642.719831058827,
+          "100": 642.719831058827,
+          "available": 642.719831058827
+        },
+        "trials": 8832
+      },
+      "scratch": {
+        "admitted": 143,
+        "amortized_s_per_task": 26.9381577175393,
+        "cold_first_s": 25.525380052735056,
+        "failed": 399,
+        "first_s": 25.525380052735056,
+        "first_tokens": 0.0,
+        "gates": 246,
+        "n": 23,
+        "per_task_tokens": 0.0,
+        "suite_seconds": {
+          "1": 646.5157852209433,
+          "10": 646.5157852209433,
+          "100": 646.5157852209433,
+          "available": 646.5157852209433
+        },
+        "trials": 8832
+      },
+      "specs": {
+        "admitted": 143,
+        "amortized_s_per_task": 10.078729682820363,
+        "cold_first_s": 1437.4430907570875,
+        "failed": 132,
+        "first_s": 3.03971294272386,
+        "first_tokens": 0.0,
+        "gates": 179,
+        "n": 23,
+        "per_task_tokens": 0.0,
+        "suite_seconds": {
+          "1": 1676.2928902020526,
+          "10": 385.32985016912505,
+          "100": 256.2335461658323,
+          "available": 241.8895123876887
+        },
+        "trials": 1836
+      }
+    },
+    "primary_h100": {
+      "checkpoint": 8,
+      "cold": {
+        "admissions": true,
+        "half_time": false,
+        "half_tokens": true,
+        "joint": false,
+        "speed": true
+      },
+      "policy": "atlas",
+      "reference": "evolution",
+      "reference_cap": 16,
+      "warm": {
+        "admissions": true,
+        "half_time": true,
+        "half_tokens": true,
+        "joint": true,
+        "speed": true
+      }
+    },
+    "profiles": {
+      "B200": {
+        "all_agents": 1,
+        "fastest": {
+          "admissions": 4,
+          "admissions_only_miss": 0,
+          "half_time": 3,
+          "half_time_only_miss": 1,
+          "half_tokens": 4,
+          "half_tokens_only_miss": 0,
+          "joint": 1,
+          "quality": 2,
+          "references": {
+            "minimal": 3,
+            "portfolio": 1
+          },
+          "speed": 2,
+          "speed_only_miss": 2,
+          "ties": 1,
+          "total": 4
+        }
+      },
+      "H100": {
+        "all_agents": 9,
+        "fastest": {
+          "admissions": 12,
+          "admissions_only_miss": 0,
+          "half_time": 12,
+          "half_time_only_miss": 0,
+          "half_tokens": 12,
+          "half_tokens_only_miss": 0,
+          "joint": 9,
+          "quality": 9,
+          "references": {
+            "evolution": 1,
+            "minimal": 3,
+            "oe_database": 1,
+            "portfolio": 7
+          },
+          "speed": 9,
+          "speed_only_miss": 3,
+          "ties": 4,
+          "total": 12
+        }
+      },
+      "RTX 4090": {
+        "all_agents": 1,
+        "fastest": {
+          "admissions": 2,
+          "admissions_only_miss": 0,
+          "half_time": 3,
+          "half_time_only_miss": 0,
+          "half_tokens": 3,
+          "half_tokens_only_miss": 0,
+          "joint": 1,
+          "quality": 1,
+          "references": {
+            "evolution": 1,
+            "portfolio": 2
+          },
+          "speed": 1,
+          "speed_only_miss": 1,
+          "ties": 0,
+          "total": 3
+        }
+      },
+      "RTX PRO 6000": {
+        "all_agents": 2,
+        "fastest": {
+          "admissions": 4,
+          "admissions_only_miss": 0,
+          "half_time": 4,
+          "half_time_only_miss": 0,
+          "half_tokens": 4,
+          "half_tokens_only_miss": 0,
+          "joint": 2,
+          "quality": 2,
+          "references": {
+            "evolution": 1,
+            "minimal": 1,
+            "portfolio": 2
+          },
+          "speed": 2,
+          "speed_only_miss": 2,
+          "ties": 1,
+          "total": 4
+        }
+      },
+      "earlier": {
+        "all_agents": 10,
+        "fastest": {
+          "admissions": 14,
+          "admissions_only_miss": 0,
+          "half_time": 15,
+          "half_time_only_miss": 0,
+          "half_tokens": 15,
+          "half_tokens_only_miss": 0,
+          "joint": 10,
+          "quality": 10,
+          "references": {
+            "evolution": 2,
+            "minimal": 3,
+            "oe_database": 1,
+            "portfolio": 9
+          },
+          "speed": 10,
+          "speed_only_miss": 4,
+          "ties": 4,
+          "total": 15
+        }
+      },
+      "originally_held_out": {
+        "all_agents": 3,
+        "fastest": {
+          "admissions": 8,
+          "admissions_only_miss": 0,
+          "half_time": 7,
+          "half_time_only_miss": 1,
+          "half_tokens": 8,
+          "half_tokens_only_miss": 0,
+          "joint": 3,
+          "quality": 4,
+          "references": {
+            "evolution": 1,
+            "minimal": 4,
+            "portfolio": 3
+          },
+          "speed": 4,
+          "speed_only_miss": 4,
+          "ties": 2,
+          "total": 8
+        }
+      }
+    }
+  },
+  "gpu_action": "keep",
+  "lock": "b32071d01ac97da5008c2abdcc17fe2cc2dc17ec356310d82112b4645aa6387f",
+  "points": 1173,
+  "policies": 17,
+  "prices": 4692,
+  "scope": "retrospective completion on already-open simulation draws",
+  "stopping": {
+    "continued_admissions": 157,
+    "extra_attempts": 6348,
+    "extra_failures": 265,
+    "faster": 13,
+    "first_reuses": 55,
+    "harmful": 8,
+    "invalid": 5,
+    "lost": 0,
+    "newly_accepted": 1,
+    "primary_admissions": 156,
+    "slower": 0,
+    "speed_ratio": 1.0008453475636243,
+    "worker_s": 9025.893940313683
+  },
+  "task_contrasts": {
+    "evolution": {
+      "classification": {
+        "faster": 33,
+        "measured, admitted alternative": 4,
+        "not purchased": 17,
+        "tie": 498
+      },
+      "log_by_class": {
+        "faster": 0.0022830658121511423,
+        "measured, admitted alternative": -5.120125424894352e-05,
+        "not purchased": -0.0007641732640246951,
+        "tie": 0.0
+      },
+      "lost_admissions": {
+        "added_in_continuation": 1,
+        "count": 1,
+        "matched_after_extension": 1,
+        "measured": 0,
+        "recovered_schedule": 1,
+        "unmeasured": 1
+      },
+      "new_admissions": 8,
+      "slower": {
+        "added_in_continuation": 17,
+        "count": 21,
+        "matched_after_extension": 15,
+        "measured": 4,
+        "recovered_schedule": 15,
+        "unmeasured": 17
+      },
+      "speed_ratio": 1.001468768879868,
+      "total": 552
+    },
+    "minimal": {
+      "classification": {
+        "faster": 33,
+        "measured, admitted alternative": 7,
+        "not purchased": 16,
+        "tie": 496
+      },
+      "log_by_class": {
+        "faster": 0.002313248639058919,
+        "measured, admitted alternative": -0.00014338572932085653,
+        "not purchased": -0.0007303397293856191,
+        "tie": 0.0
+      },
+      "lost_admissions": {
+        "added_in_continuation": 1,
+        "count": 1,
+        "matched_after_extension": 1,
+        "measured": 0,
+        "recovered_schedule": 1,
+        "unmeasured": 1
+      },
+      "new_admissions": 9,
+      "slower": {
+        "added_in_continuation": 16,
+        "count": 23,
+        "matched_after_extension": 15,
+        "measured": 7,
+        "recovered_schedule": 15,
+        "unmeasured": 16
+      },
+      "speed_ratio": 1.0014405597911946,
+      "total": 552
+    },
+    "oe_database": {
+      "classification": {
+        "faster": 55,
+        "measured, admitted alternative": 5,
+        "not purchased": 20,
+        "tie": 472
+      },
+      "log_by_class": {
+        "faster": 0.005145277632862315,
+        "measured, admitted alternative": -7.285057572519532e-05,
+        "not purchased": -0.001101060119573113,
+        "tie": 0.0
+      },
+      "lost_admissions": {
+        "added_in_continuation": 1,
+        "count": 2,
+        "matched_after_extension": 1,
+        "measured": 0,
+        "recovered_schedule": 1,
+        "unmeasured": 2
+      },
+      "new_admissions": 20,
+      "slower": {
+        "added_in_continuation": 19,
+        "count": 25,
+        "matched_after_extension": 16,
+        "measured": 5,
+        "recovered_schedule": 16,
+        "unmeasured": 20
+      },
+      "speed_ratio": 1.0039792632648512,
+      "total": 552
+    },
+    "per_draw": {
+      "classification": {
+        "faster": 14,
+        "measured, admitted alternative": 3,
+        "not purchased": 21,
+        "tie": 514
+      },
+      "log_by_class": {
+        "faster": 0.000791587474733087,
+        "measured, admitted alternative": -5.373970762683345e-05,
+        "not purchased": -0.0009258973173159644,
+        "tie": 0.0
+      },
+      "lost_admissions": {
+        "added_in_continuation": 1,
+        "count": 1,
+        "matched_after_extension": 1,
+        "measured": 0,
+        "recovered_schedule": 1,
+        "unmeasured": 1
+      },
+      "new_admissions": 3,
+      "slower": {
+        "added_in_continuation": 21,
+        "count": 24,
+        "matched_after_extension": 19,
+        "measured": 3,
+        "recovered_schedule": 19,
+        "unmeasured": 21
+      },
+      "speed_ratio": 0.9998119681299987,
+      "total": 552
+    },
+    "portfolio": {
+      "classification": {
+        "faster": 18,
+        "measured, admitted alternative": 2,
+        "not purchased": 19,
+        "tie": 513
+      },
+      "log_by_class": {
+        "faster": 0.0012864537662156113,
+        "measured, admitted alternative": -2.917591985405504e-05,
+        "not purchased": -0.0009840241832517302,
+        "tie": 0.0
+      },
+      "lost_admissions": {
+        "added_in_continuation": 1,
+        "count": 2,
+        "matched_after_extension": 1,
+        "measured": 0,
+        "recovered_schedule": 1,
+        "unmeasured": 2
+      },
+      "new_admissions": 5,
+      "slower": {
+        "added_in_continuation": 18,
+        "count": 21,
+        "matched_after_extension": 16,
+        "measured": 2,
+        "recovered_schedule": 16,
+        "unmeasured": 19
+      },
+      "speed_ratio": 1.0002732910002927,
+      "total": 552
+    }
+  },
+  "trajectories": 391,
+  "uncertainty": {
+    "draw": {
+      "cold": {
+        "allocation": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "atlas": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "atlas_full": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "atlas_no_model": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "atlas_sparse": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "autotune": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "evolution": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "fixed": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "forced": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "gp": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "kt_mls": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "minimal": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "oe_database": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "per_draw": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "portfolio": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "scratch": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "specs": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        }
+      },
+      "conditional": {
+        "evolution": {
+          "coverage_gap": [
+            0.0036231884057971175,
+            0.021739130434782632
+          ],
+          "speed_ratio": [
+            1.000695931095595,
+            1.0022179002821006
+          ],
+          "token_ratio": [
+            0.0,
+            0.0
+          ],
+          "worker_ratio": [
+            0.43234714462686086,
+            0.4477224668879082
+          ]
+        },
+        "minimal": {
+          "coverage_gap": [
+            0.005434782608695676,
+            0.023550724637681153
+          ],
+          "speed_ratio": [
+            1.0004568730051502,
+            1.0024930131387209
+          ],
+          "token_ratio": [
+            0.0,
+            0.0
+          ],
+          "worker_ratio": [
+            0.42951988943888114,
+            0.44418833799539204
+          ]
+        },
+        "oe_database": {
+          "coverage_gap": [
+            0.019927536231884074,
+            0.04528985507246378
+          ],
+          "speed_ratio": [
+            1.002577626974575,
+            1.0054290485692905
+          ],
+          "token_ratio": [
+            0.0,
+            0.0
+          ],
+          "worker_ratio": [
+            0.4337822039121829,
+            0.44870030017920554
+          ]
+        },
+        "per_draw": {
+          "coverage_gap": [
+            -0.0036231884057970807,
+            0.010869565217391316
+          ],
+          "speed_ratio": [
+            0.9991214477130391,
+            1.0004959070836705
+          ],
+          "token_ratio": [
+            0.0,
+            0.0
+          ],
+          "worker_ratio": [
+            0.4301218231848887,
+            0.4452396926473154
+          ]
+        },
+        "portfolio": {
+          "coverage_gap": [
+            -0.0018115942028985588,
+            0.012681159420289875
+          ],
+          "speed_ratio": [
+            0.9994516256490952,
+            1.0011497171271115
+          ],
+          "token_ratio": [
+            0.0,
+            0.0
+          ],
+          "worker_ratio": [
+            0.42552700036848684,
+            0.4386883469469074
+          ]
+        }
+      },
+      "estimates": {
+        "allocation": {
+          "accepted": 6.782608695652174,
+          "gpu_seconds": 380.5557361588514,
+          "source_seconds": 1434.4033778143637,
+          "speed": 1.0360974477401341,
+          "tokens": 0.0
+        },
+        "atlas": {
+          "accepted": 5.826086956521739,
+          "gpu_seconds": 240.57560066781866,
+          "source_seconds": 1434.4033778143637,
+          "speed": 1.0305470025878773,
+          "tokens": 241.91304347826087
+        },
+        "atlas_full": {
+          "accepted": 6.782608695652174,
+          "gpu_seconds": 673.4020547493662,
+          "source_seconds": 1434.4033778143637,
+          "speed": 1.0360919194523923,
+          "tokens": 241.91304347826087
+        },
+        "atlas_no_model": {
+          "accepted": 5.913043478260869,
+          "gpu_seconds": 243.92754156027368,
+          "source_seconds": 1434.4033778143637,
+          "speed": 1.0308986994677192,
+          "tokens": 0.0
+        },
+        "atlas_sparse": {
+          "accepted": 5.173913043478261,
+          "gpu_seconds": 200.0327996269767,
+          "source_seconds": 1434.4033778143637,
+          "speed": 1.0267396247472829,
+          "tokens": 0.0
+        },
+        "autotune": {
+          "accepted": 6.782608695652174,
+          "gpu_seconds": 659.2636439253083,
+          "source_seconds": 0.0,
+          "speed": 1.0360665208065305,
+          "tokens": 0.0
+        },
+        "budgeted": {
+          "accepted": 6.782608695652174,
+          "gpu_seconds": 277.66448877393725,
+          "source_seconds": 1434.4033778143637,
+          "speed": 1.0355211366139423,
+          "tokens": 0.0
+        },
+        "evolution": {
+          "accepted": 6.478260869565218,
+          "gpu_seconds": 631.7508146642623,
+          "source_seconds": 0.0,
+          "speed": 1.0340024260288831,
+          "tokens": 2698.5652173913045
+        },
+        "fixed": {
+          "accepted": 6.739130434782608,
+          "gpu_seconds": 674.5197144089718,
+          "source_seconds": 1434.4033778143637,
+          "speed": 1.0356452140351544,
+          "tokens": 0.0
+        },
+        "forced": {
+          "accepted": 2.782608695652174,
+          "gpu_seconds": 142.99288159367666,
+          "source_seconds": 1434.4033778143637,
+          "speed": 1.0124708639230326,
+          "tokens": 0.0
+        },
+        "gp": {
+          "accepted": 6.739130434782608,
+          "gpu_seconds": 647.3591593089578,
+          "source_seconds": 0.0,
+          "speed": 1.0360095163808836,
+          "tokens": 0.0
+        },
+        "kt_mls": {
+          "accepted": 6.173913043478261,
+          "gpu_seconds": 638.7353566008692,
+          "source_seconds": 0.0,
+          "speed": 1.031989568803357,
+          "tokens": 0.0
+        },
+        "minimal": {
+          "accepted": 6.434782608695652,
+          "gpu_seconds": 635.8707305965235,
+          "source_seconds": 0.0,
+          "speed": 1.0340315523368193,
+          "tokens": 599.7391304347826
+        },
+        "oe_database": {
+          "accepted": 6.0,
+          "gpu_seconds": 629.9417590516216,
+          "source_seconds": 0.0,
+          "speed": 1.0314168574025322,
+          "tokens": 2709.8695652173915
+        },
+        "per_draw": {
+          "accepted": 6.695652173913044,
+          "gpu_seconds": 634.7498402303543,
+          "source_seconds": 0.0,
+          "speed": 1.0357158842084402,
+          "tokens": 2039.1304347826087
+        },
+        "portfolio": {
+          "accepted": 6.6521739130434785,
+          "gpu_seconds": 642.719831058827,
+          "source_seconds": 0.0,
+          "speed": 1.0352382153265345,
+          "tokens": 2654.521739130435
+        },
+        "scratch": {
+          "accepted": 6.217391304347826,
+          "gpu_seconds": 646.5157852209433,
+          "source_seconds": 0.0,
+          "speed": 1.0332210310118513,
+          "tokens": 0.0
+        },
+        "specs": {
+          "accepted": 6.217391304347826,
+          "gpu_seconds": 241.8895123876887,
+          "source_seconds": 1434.4033778143637,
+          "speed": 1.032117899213013,
+          "tokens": 0.0
+        }
+      },
+      "expanded_winner": "autotune",
+      "fixed_intervals": {
+        "coverage_gap": [
+          -0.0018115942028985588,
+          0.012681159420289875
+        ],
+        "speed_ratio": [
+          0.9994516256490952,
+          1.0011497171271115
+        ],
+        "token_ratio": [
+          0.0,
+          0.0
+        ],
+        "worker_ratio": [
+          0.42552700036848684,
+          0.4386883469469074
+        ]
+      },
+      "ratios": {
+        "allocation": {
+          "coverage_gap": 0.0,
+          "speed_ratio": 0.9994437674492406,
+          "token_ratio": null,
+          "worker_ratio": 0.7296289673006917
+        },
+        "atlas": {
+          "coverage_gap": 0.039855072463768106,
+          "speed_ratio": 1.0048266930218361,
+          "token_ratio": 0.0,
+          "worker_ratio": 1.1541672887988756
+        },
+        "atlas_full": {
+          "coverage_gap": 0.0,
+          "speed_ratio": 0.9994491001930101,
+          "token_ratio": 0.0,
+          "worker_ratio": 0.4123309200137224
+        },
+        "atlas_no_model": {
+          "coverage_gap": 0.03623188405797103,
+          "speed_ratio": 1.0044838907533882,
+          "token_ratio": null,
+          "worker_ratio": 1.138307248939035
+        },
+        "atlas_sparse": {
+          "coverage_gap": 0.06702898550724638,
+          "speed_ratio": 1.0085528128602428,
+          "token_ratio": null,
+          "worker_ratio": 1.3880947989116232
+        },
+        "autotune": {
+          "coverage_gap": 0.0,
+          "speed_ratio": 0.9994736011813569,
+          "token_ratio": null,
+          "worker_ratio": 0.4211736705526498
+        },
+        "evolution": {
+          "coverage_gap": 0.012681159420289837,
+          "speed_ratio": 1.001468768879868,
+          "token_ratio": 0.0,
+          "worker_ratio": 0.43951583809432726
+        },
+        "fixed": {
+          "coverage_gap": 0.0018115942028985588,
+          "speed_ratio": 0.9998801931206454,
+          "token_ratio": null,
+          "worker_ratio": 0.4116476996039065
+        },
+        "forced": {
+          "coverage_gap": 0.16666666666666666,
+          "speed_ratio": 1.022766356556273,
+          "token_ratio": null,
+          "worker_ratio": 1.9418063730118993
+        },
+        "gp": {
+          "coverage_gap": 0.0018115942028985588,
+          "speed_ratio": 0.9995285952887312,
+          "token_ratio": null,
+          "worker_ratio": 0.4289187613724941
+        },
+        "kt_mls": {
+          "coverage_gap": 0.025362318840579712,
+          "speed_ratio": 1.0034220964216531,
+          "token_ratio": null,
+          "worker_ratio": 0.4347097524890004
+        },
+        "minimal": {
+          "coverage_gap": 0.014492753623188396,
+          "speed_ratio": 1.0014405597911946,
+          "token_ratio": 0.0,
+          "worker_ratio": 0.4366681393141881
+        },
+        "oe_database": {
+          "coverage_gap": 0.03260869565217391,
+          "speed_ratio": 1.0039792632648512,
+          "token_ratio": 0.0,
+          "worker_ratio": 0.4407780319119685
+        },
+        "per_draw": {
+          "coverage_gap": 0.0036231884057970807,
+          "speed_ratio": 0.9998119681299986,
+          "token_ratio": 0.0,
+          "worker_ratio": 0.4374392416911381
+        },
+        "portfolio": {
+          "coverage_gap": 0.005434782608695639,
+          "speed_ratio": 1.0002732910002927,
+          "token_ratio": 0.0,
+          "worker_ratio": 0.4320148147856404
+        },
+        "scratch": {
+          "coverage_gap": 0.023550724637681153,
+          "speed_ratio": 1.0022261505844867,
+          "token_ratio": null,
+          "worker_ratio": 0.4294782820794498
+        },
+        "specs": {
+          "coverage_gap": 0.023550724637681153,
+          "speed_ratio": 1.0032973339610953,
+          "token_ratio": null,
+          "worker_ratio": 1.147898005304629
+        }
+      },
+      "repetitions": 10000,
+      "reselected_counts": {
+        "evolution": 1,
+        "minimal": 86,
+        "portfolio": 9913
+      },
+      "reselected_intervals": {
+        "coverage_gap": [
+          -0.0018115942028985588,
+          0.012681159420289875
+        ],
+        "speed_ratio": [
+          0.9994516256490952,
+          1.0011357803131211
+        ],
+        "token_ratio": [
+          0.0,
+          0.0
+        ],
+        "worker_ratio": [
+          0.42552700036848684,
+          0.43876636226161003
+        ]
+      },
+      "warm": {
+        "allocation": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "atlas": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "atlas_full": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "atlas_no_model": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "atlas_sparse": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "autotune": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "evolution": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": true,
+          "speed": true
+        },
+        "fixed": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "forced": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "gp": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "kt_mls": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": true,
+          "speed": true
+        },
+        "minimal": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": true,
+          "speed": true
+        },
+        "oe_database": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": true,
+          "speed": true
+        },
+        "per_draw": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "portfolio": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": true,
+          "speed": true
+        },
+        "scratch": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": true,
+          "speed": true
+        },
+        "specs": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        }
+      },
+      "winner": "portfolio"
+    },
+    "profile": {
+      "cold": {
+        "allocation": {
+          "admissions": false,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "atlas": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "atlas_full": {
+          "admissions": false,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "atlas_no_model": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "atlas_sparse": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "autotune": {
+          "admissions": false,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "evolution": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "fixed": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "forced": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "gp": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "kt_mls": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "minimal": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "oe_database": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "per_draw": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "portfolio": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "scratch": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "specs": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        }
+      },
+      "conditional": {
+        "evolution": {
+          "coverage_gap": [
+            -0.0017361111111111234,
+            0.021701388888888878
+          ],
+          "speed_ratio": [
+            1.000498814786749,
+            1.001832984598783
+          ],
+          "token_ratio": [
+            0.0,
+            0.0
+          ],
+          "worker_ratio": [
+            0.42695538683234446,
+            0.443319391511256
+          ]
+        },
+        "minimal": {
+          "coverage_gap": [
+            0.00434027777777779,
+            0.02864583333333337
+          ],
+          "speed_ratio": [
+            1.0002602466964903,
+            1.0034412703124838
+          ],
+          "token_ratio": [
+            0.0,
+            0.0
+          ],
+          "worker_ratio": [
+            0.4247333591334547,
+            0.4412704084571684
+          ]
+        },
+        "oe_database": {
+          "coverage_gap": [
+            0.021701388888888878,
+            0.059895833333333336
+          ],
+          "speed_ratio": [
+            1.0030614416478276,
+            1.0063820146609865
+          ],
+          "token_ratio": [
+            0.0,
+            0.0
+          ],
+          "worker_ratio": [
+            0.4305136764293815,
+            0.44443295886310485
+          ]
+        },
+        "per_draw": {
+          "coverage_gap": [
+            -0.006944444444444457,
+            0.013888888888888914
+          ],
+          "speed_ratio": [
+            0.9987198130942746,
+            1.0007099493196632
+          ],
+          "token_ratio": [
+            0.0,
+            0.0
+          ],
+          "worker_ratio": [
+            0.4256719821155768,
+            0.44319430785121355
+          ]
+        },
+        "portfolio": {
+          "coverage_gap": [
+            -0.006076388888888913,
+            0.014756944444444456
+          ],
+          "speed_ratio": [
+            0.9989889409651715,
+            1.0009993838596931
+          ],
+          "token_ratio": [
+            0.0,
+            0.0
+          ],
+          "worker_ratio": [
+            0.4208965089770234,
+            0.4354050210850045
+          ]
+        }
+      },
+      "estimates": {
+        "allocation": {
+          "accepted": 6.770833333333333,
+          "gpu_seconds": 372.6292054666529,
+          "source_seconds": 1434.4033778143637,
+          "speed": 1.0368290439042422,
+          "tokens": 0.0
+        },
+        "atlas": {
+          "accepted": 5.5625,
+          "gpu_seconds": 237.91772893384035,
+          "source_seconds": 1434.4033778143637,
+          "speed": 1.0297922289161492,
+          "tokens": 243.0
+        },
+        "atlas_full": {
+          "accepted": 6.770833333333333,
+          "gpu_seconds": 675.41253370362,
+          "source_seconds": 1434.4033778143637,
+          "speed": 1.036919606548661,
+          "tokens": 243.0
+        },
+        "atlas_no_model": {
+          "accepted": 5.645833333333334,
+          "gpu_seconds": 241.35018458845263,
+          "source_seconds": 1434.4033778143637,
+          "speed": 1.0300948310663915,
+          "tokens": 0.0
+        },
+        "atlas_sparse": {
+          "accepted": 4.8125,
+          "gpu_seconds": 197.1233048283405,
+          "source_seconds": 1434.4033778143637,
+          "speed": 1.0256272765715695,
+          "tokens": 0.0
+        },
+        "autotune": {
+          "accepted": 6.770833333333333,
+          "gpu_seconds": 659.3849569778613,
+          "source_seconds": 0.0,
+          "speed": 1.0368279970299108,
+          "tokens": 0.0
+        },
+        "budgeted": {
+          "accepted": 6.75,
+          "gpu_seconds": 275.68985262145713,
+          "source_seconds": 1434.4033778143637,
+          "speed": 1.0361940463514765,
+          "tokens": 0.0
+        },
+        "evolution": {
+          "accepted": 6.520833333333334,
+          "gpu_seconds": 634.4890178281779,
+          "source_seconds": 0.0,
+          "speed": 1.0349975774025086,
+          "tokens": 2707.8541666666665
+        },
+        "fixed": {
+          "accepted": 6.75,
+          "gpu_seconds": 672.9648076353518,
+          "source_seconds": 1434.4033778143637,
+          "speed": 1.0363525074880446,
+          "tokens": 0.0
+        },
+        "forced": {
+          "accepted": 2.6458333333333335,
+          "gpu_seconds": 141.40097323374098,
+          "source_seconds": 1434.4033778143637,
+          "speed": 1.011046443844743,
+          "tokens": 0.0
+        },
+        "gp": {
+          "accepted": 6.6875,
+          "gpu_seconds": 648.023744825224,
+          "source_seconds": 0.0,
+          "speed": 1.036678952705475,
+          "tokens": 0.0
+        },
+        "kt_mls": {
+          "accepted": 6.145833333333333,
+          "gpu_seconds": 640.1527101990683,
+          "source_seconds": 0.0,
+          "speed": 1.0327515547651158,
+          "tokens": 0.0
+        },
+        "minimal": {
+          "accepted": 6.375,
+          "gpu_seconds": 636.5977247914966,
+          "source_seconds": 0.0,
+          "speed": 1.0343970873030854,
+          "tokens": 603.0
+        },
+        "oe_database": {
+          "accepted": 5.791666666666667,
+          "gpu_seconds": 630.7258328774142,
+          "source_seconds": 0.0,
+          "speed": 1.0313353967164631,
+          "tokens": 2720.0625
+        },
+        "per_draw": {
+          "accepted": 6.666666666666667,
+          "gpu_seconds": 635.0733834544554,
+          "source_seconds": 0.0,
+          "speed": 1.0365062515235204,
+          "tokens": 2031.5833333333335
+        },
+        "portfolio": {
+          "accepted": 6.645833333333334,
+          "gpu_seconds": 644.3087833164249,
+          "source_seconds": 0.0,
+          "speed": 1.0362251876491655,
+          "tokens": 2663.625
+        },
+        "scratch": {
+          "accepted": 6.166666666666667,
+          "gpu_seconds": 645.1247739793405,
+          "source_seconds": 0.0,
+          "speed": 1.0339862988424726,
+          "tokens": 0.0
+        },
+        "specs": {
+          "accepted": 6.1875,
+          "gpu_seconds": 240.67469821638687,
+          "source_seconds": 1434.4033778143637,
+          "speed": 1.032332958221509,
+          "tokens": 0.0
+        }
+      },
+      "expanded_winner": "autotune",
+      "fixed_intervals": {
+        "coverage_gap": [
+          -0.006076388888888913,
+          0.014756944444444456
+        ],
+        "speed_ratio": [
+          0.9989889409651715,
+          1.0009993838596931
+        ],
+        "token_ratio": [
+          0.0,
+          0.0
+        ],
+        "worker_ratio": [
+          0.4208965089770234,
+          0.4354050210850045
+        ]
+      },
+      "ratios": {
+        "allocation": {
+          "coverage_gap": -0.0008680555555555433,
+          "speed_ratio": 0.9993875580969698,
+          "token_ratio": null,
+          "worker_ratio": 0.7398503621749235
+        },
+        "atlas": {
+          "coverage_gap": 0.049479166666666664,
+          "speed_ratio": 1.0062166107449317,
+          "token_ratio": 0.0,
+          "worker_ratio": 1.1587612821326163
+        },
+        "atlas_full": {
+          "coverage_gap": -0.0008680555555555433,
+          "speed_ratio": 0.9993002734323836,
+          "token_ratio": 0.0,
+          "worker_ratio": 0.40817994760878024
+        },
+        "atlas_no_model": {
+          "coverage_gap": 0.04600694444444442,
+          "speed_ratio": 1.005921023095292,
+          "token_ratio": null,
+          "worker_ratio": 1.1422815072280144
+        },
+        "atlas_sparse": {
+          "coverage_gap": 0.08072916666666667,
+          "speed_ratio": 1.010302738647152,
+          "token_ratio": null,
+          "worker_ratio": 1.3985654961575151
+        },
+        "autotune": {
+          "coverage_gap": -0.0008680555555555433,
+          "speed_ratio": 0.9993885671680836,
+          "token_ratio": null,
+          "worker_ratio": 0.41810151976323195
+        },
+        "evolution": {
+          "coverage_gap": 0.009548611111111086,
+          "speed_ratio": 1.0011560113521913,
+          "token_ratio": 0.0,
+          "worker_ratio": 0.4345068943275469
+        },
+        "fixed": {
+          "coverage_gap": 0.0,
+          "speed_ratio": 0.9998470972613824,
+          "token_ratio": null,
+          "worker_ratio": 0.40966459091697494
+        },
+        "forced": {
+          "coverage_gap": 0.17100694444444442,
+          "speed_ratio": 1.0248728460100247,
+          "token_ratio": null,
+          "worker_ratio": 1.949702652793851
+        },
+        "gp": {
+          "coverage_gap": 0.0026041666666666665,
+          "speed_ratio": 0.9995322502181287,
+          "token_ratio": null,
+          "worker_ratio": 0.4254317142280217
+        },
+        "kt_mls": {
+          "coverage_gap": 0.025173611111111122,
+          "speed_ratio": 1.0033333201683183,
+          "token_ratio": null,
+          "worker_ratio": 0.43066263444503083
+        },
+        "minimal": {
+          "coverage_gap": 0.015625,
+          "speed_ratio": 1.0017372042810717,
+          "token_ratio": 0.0,
+          "worker_ratio": 0.43306760593866905
+        },
+        "oe_database": {
+          "coverage_gap": 0.039930555555555546,
+          "speed_ratio": 1.0047110277126938,
+          "token_ratio": 0.0,
+          "worker_ratio": 0.4370993516529064
+        },
+        "per_draw": {
+          "coverage_gap": 0.00347222222222221,
+          "speed_ratio": 0.9996987908451251,
+          "token_ratio": 0.0,
+          "worker_ratio": 0.4341070808571028
+        },
+        "portfolio": {
+          "coverage_gap": 0.004340277777777753,
+          "speed_ratio": 0.9999699473646654,
+          "token_ratio": 0.0,
+          "worker_ratio": 0.42788467231877514
+        },
+        "scratch": {
+          "coverage_gap": 0.024305555555555542,
+          "speed_ratio": 1.002135180622292,
+          "token_ratio": null,
+          "worker_ratio": 0.427343459344945
+        },
+        "specs": {
+          "coverage_gap": 0.0234375,
+          "speed_ratio": 1.0037401577652032,
+          "token_ratio": null,
+          "worker_ratio": 1.1454874761018239
+        }
+      },
+      "repetitions": 10000,
+      "reselected_counts": {
+        "portfolio": 10000
+      },
+      "reselected_intervals": {
+        "coverage_gap": [
+          -0.006076388888888913,
+          0.014756944444444456
+        ],
+        "speed_ratio": [
+          0.9989889409651715,
+          1.0009993838596931
+        ],
+        "token_ratio": [
+          0.0,
+          0.0
+        ],
+        "worker_ratio": [
+          0.4208965089770234,
+          0.4354050210850045
+        ]
+      },
+      "warm": {
+        "allocation": {
+          "admissions": false,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "atlas": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "atlas_full": {
+          "admissions": false,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "atlas_no_model": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "atlas_sparse": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "autotune": {
+          "admissions": false,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "evolution": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": true,
+          "speed": true
+        },
+        "fixed": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "forced": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        },
+        "gp": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "kt_mls": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": true,
+          "speed": true
+        },
+        "minimal": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": true,
+          "speed": true
+        },
+        "oe_database": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": true,
+          "speed": true
+        },
+        "per_draw": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "portfolio": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": false,
+          "speed": false
+        },
+        "scratch": {
+          "admissions": true,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": true,
+          "speed": true
+        },
+        "specs": {
+          "admissions": true,
+          "half_time": false,
+          "half_tokens": true,
+          "joint": false,
+          "speed": true
+        }
+      },
+      "winner": "portfolio"
+    }
+  }
+}

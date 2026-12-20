@@ -1,0 +1,411 @@
+{
+  "candidate": "budgeted@16",
+  "gpu_action": "keep",
+  "repetitions": 10000,
+  "scope": "retrospective checkpoint sensitivity with fixed transfer decisions",
+  "trace": "59a723f92c0b373af4c27431f4bd4c1fdeaa58710e03e6f328cf1b94080653d2",
+  "weights": {
+    "draw": {
+      "all_caps": {
+        "available": {
+          "admissions": true,
+          "candidate_s": 277.66448877393725,
+          "coverage_gap": 0.005434782608695652,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": true,
+          "reference_s": 642.719831058827,
+          "reference_tokens": 2654.521739130435,
+          "speed": true,
+          "speed_ratio": 1.0002732910002927,
+          "token_ratio": 0.0,
+          "worker_ratio": 0.4320148147856404
+        },
+        "draw_leaders": [
+          "minimal@16",
+          "portfolio@16",
+          "portfolio@8",
+          "minimal@16",
+          "portfolio@16",
+          "oe_database@16",
+          "portfolio@16",
+          "portfolio@8",
+          "portfolio@16",
+          "evolution@16",
+          "portfolio@16",
+          "portfolio@8",
+          "portfolio@16",
+          "evolution@16",
+          "portfolio@16",
+          "minimal@16",
+          "portfolio@16",
+          "minimal@16",
+          "minimal@16",
+          "portfolio@16",
+          "minimal@16",
+          "portfolio@16",
+          "evolution@16"
+        ],
+        "fixed_passes": 7267,
+        "paired_passes": {
+          "1": {
+            "fixed": 0,
+            "per_draw": 0
+          },
+          "10": {
+            "fixed": 0,
+            "per_draw": 0
+          },
+          "100": {
+            "fixed": 16,
+            "per_draw": 11
+          },
+          "available": {
+            "fixed": 16,
+            "per_draw": 11
+          }
+        },
+        "reference": "portfolio@16",
+        "reselected": {
+          "evolution@16": 1,
+          "minimal@16": 86,
+          "portfolio@16": 9913
+        },
+        "reselected_passes": 7267
+      },
+      "at16": {
+        "available": {
+          "admissions": true,
+          "candidate_s": 277.66448877393725,
+          "coverage_gap": 0.005434782608695652,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": true,
+          "reference_s": 642.719831058827,
+          "reference_tokens": 2654.521739130435,
+          "speed": true,
+          "speed_ratio": 1.0002732910002927,
+          "token_ratio": 0.0,
+          "worker_ratio": 0.4320148147856404
+        },
+        "draw_leaders": [
+          "minimal@16",
+          "portfolio@16",
+          "portfolio@16",
+          "minimal@16",
+          "portfolio@16",
+          "oe_database@16",
+          "portfolio@16",
+          "portfolio@16",
+          "portfolio@16",
+          "evolution@16",
+          "portfolio@16",
+          "minimal@16",
+          "portfolio@16",
+          "evolution@16",
+          "portfolio@16",
+          "minimal@16",
+          "portfolio@16",
+          "minimal@16",
+          "minimal@16",
+          "portfolio@16",
+          "minimal@16",
+          "portfolio@16",
+          "evolution@16"
+        ],
+        "fixed_passes": 7267,
+        "paired_passes": {
+          "1": {
+            "fixed": 0,
+            "per_draw": 0
+          },
+          "10": {
+            "fixed": 0,
+            "per_draw": 0
+          },
+          "100": {
+            "fixed": 16,
+            "per_draw": 13
+          },
+          "available": {
+            "fixed": 16,
+            "per_draw": 13
+          }
+        },
+        "reference": "portfolio@16",
+        "reselected": {
+          "evolution@16": 1,
+          "minimal@16": 86,
+          "portfolio@16": 9913
+        },
+        "reselected_passes": 7267
+      },
+      "with_tuners": {
+        "available": {
+          "admissions": true,
+          "candidate_s": 277.66448877393725,
+          "coverage_gap": 0.0,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": false,
+          "reference_s": 659.2636439253083,
+          "reference_tokens": 0.0,
+          "speed": false,
+          "speed_ratio": 0.9994736011813571,
+          "token_ratio": null,
+          "worker_ratio": 0.4211736705526498
+        },
+        "draw_leaders": [
+          "kt_mls@16",
+          "gp@16",
+          "gp@8",
+          "autotune@8",
+          "gp@16",
+          "autotune@8",
+          "portfolio@16",
+          "portfolio@8",
+          "scratch@16",
+          "evolution@16",
+          "portfolio@16",
+          "gp@8",
+          "portfolio@16",
+          "gp@16",
+          "portfolio@16",
+          "gp@16",
+          "gp@8",
+          "minimal@16",
+          "gp@16",
+          "portfolio@16",
+          "gp@16",
+          "gp@16",
+          "gp@16"
+        ],
+        "fixed_passes": 322,
+        "paired_passes": {
+          "1": {
+            "fixed": 0,
+            "per_draw": 0
+          },
+          "10": {
+            "fixed": 0,
+            "per_draw": 0
+          },
+          "100": {
+            "fixed": 14,
+            "per_draw": 7
+          },
+          "available": {
+            "fixed": 14,
+            "per_draw": 7
+          }
+        },
+        "reference": "autotune@16",
+        "reselected": {
+          "autotune@16": 5801,
+          "gp@16": 4111,
+          "portfolio@16": 88
+        },
+        "reselected_passes": 295
+      }
+    },
+    "profile": {
+      "all_caps": {
+        "available": {
+          "admissions": true,
+          "candidate_s": 275.68985262145713,
+          "coverage_gap": 0.004340277777777778,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": false,
+          "reference_s": 644.3087833164249,
+          "reference_tokens": 2663.625,
+          "speed": false,
+          "speed_ratio": 0.9999699473646653,
+          "token_ratio": 0.0,
+          "worker_ratio": 0.4278846723187751
+        },
+        "draw_leaders": [
+          "minimal@16",
+          "portfolio@16",
+          "portfolio@8",
+          "minimal@16",
+          "portfolio@16",
+          "oe_database@16",
+          "portfolio@16",
+          "portfolio@8",
+          "portfolio@16",
+          "evolution@16",
+          "portfolio@16",
+          "portfolio@8",
+          "portfolio@16",
+          "evolution@16",
+          "portfolio@16",
+          "minimal@16",
+          "portfolio@16",
+          "minimal@16",
+          "minimal@16",
+          "portfolio@16",
+          "minimal@16",
+          "portfolio@16",
+          "evolution@16"
+        ],
+        "fixed_passes": 4734,
+        "paired_passes": {
+          "1": {
+            "fixed": 0,
+            "per_draw": 0
+          },
+          "10": {
+            "fixed": 0,
+            "per_draw": 0
+          },
+          "100": {
+            "fixed": 16,
+            "per_draw": 11
+          },
+          "available": {
+            "fixed": 16,
+            "per_draw": 11
+          }
+        },
+        "reference": "portfolio@16",
+        "reselected": {
+          "portfolio@16": 10000
+        },
+        "reselected_passes": 4734
+      },
+      "at16": {
+        "available": {
+          "admissions": true,
+          "candidate_s": 275.68985262145713,
+          "coverage_gap": 0.004340277777777778,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": false,
+          "reference_s": 644.3087833164249,
+          "reference_tokens": 2663.625,
+          "speed": false,
+          "speed_ratio": 0.9999699473646653,
+          "token_ratio": 0.0,
+          "worker_ratio": 0.4278846723187751
+        },
+        "draw_leaders": [
+          "minimal@16",
+          "portfolio@16",
+          "portfolio@16",
+          "minimal@16",
+          "portfolio@16",
+          "oe_database@16",
+          "portfolio@16",
+          "portfolio@16",
+          "portfolio@16",
+          "evolution@16",
+          "portfolio@16",
+          "minimal@16",
+          "portfolio@16",
+          "evolution@16",
+          "portfolio@16",
+          "minimal@16",
+          "portfolio@16",
+          "minimal@16",
+          "minimal@16",
+          "portfolio@16",
+          "minimal@16",
+          "portfolio@16",
+          "evolution@16"
+        ],
+        "fixed_passes": 4734,
+        "paired_passes": {
+          "1": {
+            "fixed": 0,
+            "per_draw": 0
+          },
+          "10": {
+            "fixed": 0,
+            "per_draw": 0
+          },
+          "100": {
+            "fixed": 16,
+            "per_draw": 13
+          },
+          "available": {
+            "fixed": 16,
+            "per_draw": 13
+          }
+        },
+        "reference": "portfolio@16",
+        "reselected": {
+          "portfolio@16": 10000
+        },
+        "reselected_passes": 4734
+      },
+      "with_tuners": {
+        "available": {
+          "admissions": false,
+          "candidate_s": 275.68985262145713,
+          "coverage_gap": -0.0008680555555555555,
+          "half_time": true,
+          "half_tokens": true,
+          "joint": false,
+          "reference_s": 659.3849569778614,
+          "reference_tokens": 0.0,
+          "speed": false,
+          "speed_ratio": 0.9993885671680833,
+          "token_ratio": null,
+          "worker_ratio": 0.4181015197632319
+        },
+        "draw_leaders": [
+          "kt_mls@16",
+          "gp@16",
+          "gp@8",
+          "autotune@8",
+          "gp@16",
+          "autotune@8",
+          "portfolio@16",
+          "portfolio@8",
+          "scratch@16",
+          "evolution@16",
+          "portfolio@16",
+          "gp@8",
+          "portfolio@16",
+          "gp@16",
+          "portfolio@16",
+          "gp@16",
+          "gp@8",
+          "minimal@16",
+          "gp@16",
+          "portfolio@16",
+          "gp@16",
+          "gp@16",
+          "gp@16"
+        ],
+        "fixed_passes": 175,
+        "paired_passes": {
+          "1": {
+            "fixed": 0,
+            "per_draw": 0
+          },
+          "10": {
+            "fixed": 0,
+            "per_draw": 0
+          },
+          "100": {
+            "fixed": 14,
+            "per_draw": 7
+          },
+          "available": {
+            "fixed": 14,
+            "per_draw": 7
+          }
+        },
+        "reference": "autotune@16",
+        "reselected": {
+          "autotune@16": 6229,
+          "gp@16": 3115,
+          "portfolio@16": 656
+        },
+        "reselected_passes": 164
+      }
+    }
+  }
+}
