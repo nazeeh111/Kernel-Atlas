@@ -1,0 +1,260 @@
+{
+  "by_condition": {
+    "separate_fixed": {
+      "at_least_95": 1,
+      "changed_reference": 0.0,
+      "checks": {
+        "coverage": 19.54345703125,
+        "half_time": 7.0,
+        "half_tokens": 23.0,
+        "speed": 13.92041015625
+      },
+      "distribution_of_counts": {
+        "0": 7,
+        "1": 280,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "2": 731,
+        "20": 0,
+        "21": 0,
+        "22": 0,
+        "23": 0,
+        "3": 670,
+        "4": 302,
+        "5": 54,
+        "6": 4,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "from_original_passes": 1.92578125,
+      "high": 5.0,
+      "identical_on_pass": 1330,
+      "joint": 5254,
+      "joint_cold": 0,
+      "low": 1.0,
+      "mean_joint": 2.5654296875,
+      "original_at_least_95": 1
+    },
+    "separate_reselected": {
+      "at_least_95": 0,
+      "changed_reference": 0.19168223505434784,
+      "checks": {
+        "coverage": 19.11865234375,
+        "half_time": 7.42919921875,
+        "half_tokens": 23.0,
+        "speed": 13.2373046875
+      },
+      "distribution_of_counts": {
+        "0": 21,
+        "1": 403,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "2": 806,
+        "20": 0,
+        "21": 0,
+        "22": 0,
+        "23": 0,
+        "3": 572,
+        "4": 200,
+        "5": 43,
+        "6": 3,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "from_original_passes": 1.60302734375,
+      "high": 4.0,
+      "identical_on_pass": 864,
+      "joint": 4764,
+      "joint_cold": 0,
+      "low": 1.0,
+      "mean_joint": 2.326171875,
+      "original_at_least_95": 0
+    },
+    "shared_fixed": {
+      "at_least_95": 2,
+      "changed_reference": 0.0,
+      "checks": {
+        "coverage": 19.8515625,
+        "half_time": 7.0,
+        "half_tokens": 23.0,
+        "speed": 14.3388671875
+      },
+      "distribution_of_counts": {
+        "0": 0,
+        "1": 1,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "2": 189,
+        "20": 0,
+        "21": 0,
+        "22": 0,
+        "23": 0,
+        "3": 1126,
+        "4": 722,
+        "5": 10,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "from_original_passes": 2.83203125,
+      "high": 4.0,
+      "identical_on_pass": 3758,
+      "joint": 6695,
+      "joint_cold": 0,
+      "low": 2.0,
+      "mean_joint": 3.26904296875,
+      "original_at_least_95": 2
+    },
+    "shared_reselected": {
+      "at_least_95": 2,
+      "changed_reference": 0.060185971467391304,
+      "checks": {
+        "coverage": 19.85009765625,
+        "half_time": 7.1376953125,
+        "half_tokens": 23.0,
+        "speed": 14.2451171875
+      },
+      "distribution_of_counts": {
+        "0": 0,
+        "1": 1,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "2": 228,
+        "20": 0,
+        "21": 0,
+        "22": 0,
+        "23": 0,
+        "3": 976,
+        "4": 737,
+        "5": 106,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "from_original_passes": 2.7763671875,
+      "high": 5.0,
+      "identical_on_pass": 4538,
+      "joint": 6863,
+      "joint_cold": 0,
+      "low": 2.0,
+      "mean_joint": 3.35107421875,
+      "original_at_least_95": 2
+    }
+  },
+  "cost": {
+    "actual_gpu_hours": null,
+    "additional_modeled_worker_s": 5277147.139805718,
+    "counterfactual_shared_full_logical_charge_s": 5277147.118213225,
+    "cpu_build_attempts_including_failures": {
+      "failed": 0,
+      "journal_sha256": "54b4a7fa959ab2f80c17ad5b3aa19b38591cef866b6e5487ca783ff434386e9d",
+      "known_wall_s": 1825.7208069579792,
+      "starts": 4,
+      "unknown_remainders": 0
+    },
+    "cpu_checks_and_builds_s": 1814.7197514141735,
+    "existing_search_prefix_s_once": 40713.71764280285,
+    "failed": 0,
+    "interrupted_without_duration": 0,
+    "new_model_tokens": 0,
+    "panel_generation_and_audit_wall_s": 2082.4512637910957,
+    "simulated_reconfirmations": 1951744,
+    "simulated_triplets": 201029632
+  },
+  "gpu_action": "keep",
+  "lock": "5cd611044a01733c7b14f6d4462922e148284f6fbcfc61dd1286976a8dfe0f6e",
+  "max_abs_coverage_rate_error": 0.019240045356238134,
+  "max_abs_individual_gate_rate_error": 0.026302184764217085,
+  "original_warm_passes": 3,
+  "per_offer": 2048,
+  "per_test_tail": 0.0005434782608695652,
+  "physical_savings_verified": null,
+  "repeatable_original_passes": [],
+  "scope": "conditional post-selection measurement variability on 23 opened simulations",
+  "transitions": {
+    "all": {
+      "expected": 565.6898077297991,
+      "offers": 953,
+      "original": 561,
+      "separate": {
+        "admissions": 565.4951171875,
+        "gained": 16.65283203125,
+        "lost": 12.15771484375
+      },
+      "shared": {
+        "admissions": 565.27880859375,
+        "gained": 16.5263671875,
+        "lost": 12.24755859375
+      },
+      "with_5_to_95_percent_chance": 86
+    },
+    "controls": {
+      "expected": 414.09029586245094,
+      "offers": 748,
+      "original": 409,
+      "separate": {
+        "admissions": 413.9912109375,
+        "gained": 12.79736328125,
+        "lost": 7.80615234375
+      },
+      "shared": {
+        "admissions": 413.77490234375,
+        "gained": 12.6708984375,
+        "lost": 7.89599609375
+      },
+      "with_5_to_95_percent_chance": 66
+    },
+    "transfer": {
+      "expected": 151.59951186734818,
+      "offers": 205,
+      "original": 152,
+      "separate": {
+        "admissions": 151.50390625,
+        "gained": 3.85546875,
+        "lost": 4.3515625
+      },
+      "shared": {
+        "admissions": 151.50390625,
+        "gained": 3.85546875,
+        "lost": 4.3515625
+      },
+      "with_5_to_95_percent_chance": 20
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "action": "keep",
+  "cohorts": 23,
+  "comparisons": 188416,
+  "exact_pass_cutoff": 1977,
+  "first_triplets": 98159,
+  "independent_gate_integrals": 517,
+  "individual_offers": 953,
+  "lock": "5cd611044a01733c7b14f6d4462922e148284f6fbcfc61dd1286976a8dfe0f6e",
+  "physical_gpu_hours": null,
+  "ptx_cases_reexecuted": 348,
+  "rebuilt_cases": 3640,
+  "regenerated_triplets": 201029632,
+  "terminal_programs": 517,
+  "verified_original_wins": []
+}

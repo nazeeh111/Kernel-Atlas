@@ -1,0 +1,125 @@
+{
+  "allocation_gpu_hours": null,
+  "builds": "2c8112ab3445b6e873b794e9a583d8a31ae0b15d0ff55c8bb0cd8a0ec7ff62b0",
+  "gpu_action": "keep",
+  "journal": "df00b9969097f425226ea0295feb075876a6cdc1c4a6177621f93e2e7da6ec7b",
+  "lock": "5cd611044a01733c7b14f6d4462922e148284f6fbcfc61dd1286976a8dfe0f6e",
+  "new_model_tokens": 0,
+  "records": [
+    {
+      "filename": "draw-00.json.gz",
+      "index": 0,
+      "sha256": "654e0d7213376778c5a47037703b8ab2961487a342521a234ce1c73898fbe6cf"
+    },
+    {
+      "filename": "draw-01.json.gz",
+      "index": 1,
+      "sha256": "0f283ba531ecedc578e765b122df922205d2d985e6c6c726089df92423d59480"
+    },
+    {
+      "filename": "draw-02.json.gz",
+      "index": 2,
+      "sha256": "5347757d77e44d3305b48c9ad2c9553a3facf2e63861fccb5d492fb2da4a54b2"
+    },
+    {
+      "filename": "draw-03.json.gz",
+      "index": 3,
+      "sha256": "68ced85e7ea9077fdb70e8701a9c30138ac41c7989e52554eb5e6d39e18a4d35"
+    },
+    {
+      "filename": "draw-04.json.gz",
+      "index": 4,
+      "sha256": "84b4cef0841cf03528c4bc2b8cf84f57c1406d866b9e76e80e14ff2572c5b98f"
+    },
+    {
+      "filename": "draw-05.json.gz",
+      "index": 5,
+      "sha256": "db82ef91b2120e7003e70d17a64f018e81c6874d3894d9439379d829c7c18ca4"
+    },
+    {
+      "filename": "draw-06.json.gz",
+      "index": 6,
+      "sha256": "a232ddadbd4c1fa6d88cd4362b9b116c9d79d42afe9b5adaf57c19bd0a2c4846"
+    },
+    {
+      "filename": "draw-07.json.gz",
+      "index": 7,
+      "sha256": "2f15c0186f9712aa4f96bcd3117972eb0b5a1f7e2694e3abc67864d46243f180"
+    },
+    {
+      "filename": "draw-08.json.gz",
+      "index": 8,
+      "sha256": "7b215b3bb519f8b1d8838ea64c0937317681a42a3e6d51c369c64c77dd35b271"
+    },
+    {
+      "filename": "draw-09.json.gz",
+      "index": 9,
+      "sha256": "9efff5d357fa6bf74a2109cf2fcc548dc1bf07bf15933b49b82c15e61daf54cd"
+    },
+    {
+      "filename": "draw-10.json.gz",
+      "index": 10,
+      "sha256": "53a9c745eb074e2247f8b40369e9204f71ec0184fdfdb35c305e88dbb2a17cc0"
+    },
+    {
+      "filename": "draw-11.json.gz",
+      "index": 11,
+      "sha256": "387ff80aac48b6eddfdb3102594e0fce9ff39a25f1124ab362e3a4922036f2cb"
+    },
+    {
+      "filename": "draw-12.json.gz",
+      "index": 12,
+      "sha256": "aa5692ada426bddf7a6c53f12863a88d384cf6b028303e6ac348694aa8a20c8a"
+    },
+    {
+      "filename": "draw-13.json.gz",
+      "index": 13,
+      "sha256": "6ee1693729c265ed2243cc89ea8c82c47e2546b84426c23a9baaf0fd4544615e"
+    },
+    {
+      "filename": "draw-14.json.gz",
+      "index": 14,
+      "sha256": "fb96a600d249c3dc080de8fe9fe793828d0d66b34631816050d7e994675dd269"
+    },
+    {
+      "filename": "draw-15.json.gz",
+      "index": 15,
+      "sha256": "7f96566d0e0f05aa8ec293d3d4b935ecbb2493ea984fc3497bca9e866af7dc06"
+    },
+    {
+      "filename": "draw-16.json.gz",
+      "index": 16,
+      "sha256": "51bd0402c18692a33769332cad37d849092c72c1ee57fe362756e8989d90e224"
+    },
+    {
+      "filename": "draw-17.json.gz",
+      "index": 17,
+      "sha256": "18cc94e364ef329ea5baeeb4218187daf6168f968bde90f7e1630bffc52e7704"
+    },
+    {
+      "filename": "draw-18.json.gz",
+      "index": 18,
+      "sha256": "e7cead0e2aca47dd8cd3db485936c30217f217cedc14263382a624da21e8891a"
+    },
+    {
+      "filename": "draw-19.json.gz",
+      "index": 19,
+      "sha256": "62cfc47af5bdde60e3acdec651cc053dd22ee39ae1b4c0985c963454c12ae3a9"
+    },
+    {
+      "filename": "draw-20.json.gz",
+      "index": 20,
+      "sha256": "392cc6903e66b15661be03fdf769fe15faab779053a70b31099faa7e3b0741c2"
+    },
+    {
+      "filename": "draw-21.json.gz",
+      "index": 21,
+      "sha256": "d894960196fd8d6cbeb4099cbeebc80925c2aaaa23de88271a2749ce3964f8be"
+    },
+    {
+      "filename": "draw-22.json.gz",
+      "index": 22,
+      "sha256": "043ab0d32f25166f5d1aaa2334132369185ee4702d5a6ca9614eb01c6199e26a"
+    }
+  ]
+}

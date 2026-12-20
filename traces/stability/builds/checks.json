@@ -1,0 +1,70 @@
+{
+  "attempts": {
+    "failed": 0,
+    "journal_sha256": "54b4a7fa959ab2f80c17ad5b3aa19b38591cef866b6e5487ca783ff434386e9d",
+    "known_wall_s": 1825.7208069579792,
+    "starts": 4,
+    "unknown_remainders": 0
+  },
+  "boundary_cases": 1566,
+  "cpu_wall_s": 1814.7197514141735,
+  "full_sizes": 334,
+  "functional_cases": 3640,
+  "gpu_action": "keep",
+  "ptx_cases": 348,
+  "scope": "fresh host safety, device IR and functional PTX only",
+  "stages": [
+    {
+      "boundary_cases": 432,
+      "cap": 8,
+      "cpu_wall_s": 985.0933920830139,
+      "full_sizes": 105,
+      "functional_cases": 1017,
+      "max_error_fraction": 0.00533891600339,
+      "programs": 48,
+      "ptx_cases": 0,
+      "receipt": "500abb0f69cb752a53acbe59f2458b316cfe592877c5412386d5b23fe0673318",
+      "retained": "0f289368a355366b872a42be318d004bec59c78a5ec968f54bd7a8f258ae818e",
+      "stage": "sanitize"
+    },
+    {
+      "boundary_cases": 432,
+      "cap": 8,
+      "cpu_wall_s": 229.48662945922115,
+      "full_sizes": 105,
+      "functional_cases": 1017,
+      "max_error_fraction": 0.00606845440103,
+      "programs": 48,
+      "ptx_cases": 192,
+      "receipt": "c887ef53f23c40654c16778397953d147c7fe286cdf38d0b608b64a254ab35f5",
+      "retained": "f42774b4f00ba206274c756df8cbb30fec1e7ae33556f1aeea2fc7f1ecc4f29f",
+      "stage": "ir"
+    },
+    {
+      "boundary_cases": 351,
+      "cap": 16,
+      "cpu_wall_s": 365.6911232089915,
+      "full_sizes": 62,
+      "functional_cases": 803,
+      "max_error_fraction": 0.00511579112488,
+      "programs": 39,
+      "ptx_cases": 0,
+      "receipt": "70d80cb131c37699dc7d907f86f6ed77502034a99d713663332598aaff36b348",
+      "retained": "d1514b303b24826a5f831696952d71135a40fc8f38470c21d17a11d7286afa8e",
+      "stage": "sanitize"
+    },
+    {
+      "boundary_cases": 351,
+      "cap": 16,
+      "cpu_wall_s": 234.448606662947,
+      "full_sizes": 62,
+      "functional_cases": 803,
+      "max_error_fraction": 0.00511579112488,
+      "programs": 39,
+      "ptx_cases": 156,
+      "receipt": "c7d4944d952e65ae20192d8c2f4d7a9767b96a61f42786a630de20057b900072",
+      "retained": "54e0c515a6bfa828a7a01c69b73fc83f67a97a151d2a5bddcb579d1d4214cbff",
+      "stage": "ir"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "events": [
+    {
+      "id": 0,
+      "known_s": 989.0735897499835,
+      "receipt": "500abb0f69cb752a53acbe59f2458b316cfe592877c5412386d5b23fe0673318",
+      "retained": "0f289368a355366b872a42be318d004bec59c78a5ec968f54bd7a8f258ae818e",
+      "stage": "sanitize-8",
+      "state": "complete"
+    },
+    {
+      "id": 1,
+      "known_s": 231.65990170798614,
+      "receipt": "c887ef53f23c40654c16778397953d147c7fe286cdf38d0b608b64a254ab35f5",
+      "retained": "f42774b4f00ba206274c756df8cbb30fec1e7ae33556f1aeea2fc7f1ecc4f29f",
+      "stage": "ir-8",
+      "state": "complete"
+    },
+    {
+      "id": 2,
+      "known_s": 367.5799820419925,
+      "receipt": "70d80cb131c37699dc7d907f86f6ed77502034a99d713663332598aaff36b348",
+      "retained": "d1514b303b24826a5f831696952d71135a40fc8f38470c21d17a11d7286afa8e",
+      "stage": "sanitize-16",
+      "state": "complete"
+    },
+    {
+      "id": 3,
+      "known_s": 237.4073334580171,
+      "receipt": "c7d4944d952e65ae20192d8c2f4d7a9767b96a61f42786a630de20057b900072",
+      "retained": "54e0c515a6bfa828a7a01c69b73fc83f67a97a151d2a5bddcb579d1d4214cbff",
+      "stage": "ir-16",
+      "state": "complete"
+    }
+  ],
+  "lock": "5cd611044a01733c7b14f6d4462922e148284f6fbcfc61dd1286976a8dfe0f6e"
+}
