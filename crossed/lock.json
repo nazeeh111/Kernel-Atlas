@@ -1,0 +1,426 @@
+{
+  "design": {
+    "additional": [
+      [
+        "H100",
+        1113056202,
+        "budgeted"
+      ],
+      [
+        "H100",
+        1113056202,
+        "allocation"
+      ],
+      [
+        "H100",
+        50123,
+        "budgeted"
+      ],
+      [
+        "H100",
+        50123,
+        "allocation"
+      ],
+      [
+        "H100",
+        50123,
+        "oe_database"
+      ],
+      [
+        "H100",
+        50123,
+        "kt_mls"
+      ],
+      [
+        "H100",
+        90391,
+        "budgeted"
+      ],
+      [
+        "H100",
+        90391,
+        "allocation"
+      ],
+      [
+        "H100",
+        90391,
+        "oe_database"
+      ],
+      [
+        "H100",
+        90391,
+        "kt_mls"
+      ],
+      [
+        "H100",
+        81173,
+        "budgeted"
+      ],
+      [
+        "H100",
+        81173,
+        "allocation"
+      ],
+      [
+        "H100",
+        81173,
+        "oe_database"
+      ],
+      [
+        "H100",
+        81173,
+        "kt_mls"
+      ],
+      [
+        "H100",
+        28517,
+        "budgeted"
+      ],
+      [
+        "H100",
+        28517,
+        "allocation"
+      ],
+      [
+        "H100",
+        28517,
+        "oe_database"
+      ],
+      [
+        "H100",
+        28517,
+        "kt_mls"
+      ],
+      [
+        "H100",
+        98573,
+        "budgeted"
+      ],
+      [
+        "H100",
+        98573,
+        "allocation"
+      ],
+      [
+        "H100",
+        98573,
+        "oe_database"
+      ],
+      [
+        "H100",
+        98573,
+        "kt_mls"
+      ],
+      [
+        "H100",
+        18617,
+        "budgeted"
+      ],
+      [
+        "H100",
+        18617,
+        "allocation"
+      ],
+      [
+        "H100",
+        18617,
+        "oe_database"
+      ],
+      [
+        "H100",
+        18617,
+        "kt_mls"
+      ],
+      [
+        "H100",
+        99017,
+        "budgeted"
+      ],
+      [
+        "H100",
+        99017,
+        "allocation"
+      ],
+      [
+        "H100",
+        99017,
+        "oe_database"
+      ],
+      [
+        "H100",
+        99017,
+        "kt_mls"
+      ],
+      [
+        "H100",
+        20147,
+        "budgeted"
+      ],
+      [
+        "H100",
+        20147,
+        "allocation"
+      ],
+      [
+        "H100",
+        20147,
+        "oe_database"
+      ],
+      [
+        "H100",
+        20147,
+        "kt_mls"
+      ],
+      [
+        "H100",
+        90209,
+        "budgeted"
+      ],
+      [
+        "H100",
+        90209,
+        "allocation"
+      ],
+      [
+        "H100",
+        90209,
+        "oe_database"
+      ],
+      [
+        "H100",
+        90209,
+        "kt_mls"
+      ],
+      [
+        "H100",
+        10831,
+        "budgeted"
+      ],
+      [
+        "H100",
+        10831,
+        "allocation"
+      ],
+      [
+        "H100",
+        10831,
+        "oe_database"
+      ],
+      [
+        "H100",
+        10831,
+        "kt_mls"
+      ],
+      [
+        "H100",
+        40127,
+        "budgeted"
+      ],
+      [
+        "H100",
+        40127,
+        "allocation"
+      ],
+      [
+        "H100",
+        40127,
+        "oe_database"
+      ],
+      [
+        "H100",
+        40127,
+        "kt_mls"
+      ],
+      [
+        "RTX 4090",
+        1652843696,
+        "budgeted"
+      ],
+      [
+        "RTX 4090",
+        1486247482,
+        "budgeted"
+      ],
+      [
+        "RTX 4090",
+        1377674375,
+        "budgeted"
+      ]
+    ],
+    "agents": [
+      "minimal",
+      "portfolio",
+      "evolution",
+      "oe_database"
+    ],
+    "bootstrap": [
+      97241,
+      10000
+    ],
+    "candidate": [
+      "budgeted",
+      16
+    ],
+    "challenge": "d33955ed5e953addd559b408f72f03df39aeb39ed73c2898c9265b1fdc8e9fcc",
+    "checkpoints": [
+      4,
+      8,
+      16
+    ],
+    "comparison": "5cd611044a01733c7b14f6d4462922e148284f6fbcfc61dd1286976a8dfe0f6e",
+    "continuations": {
+      "digest": "f5c17b173e4f89ce3c36fd1c1332ce0764585b987731a1400744698c12e6fd83",
+      "files": 8
+    },
+    "extended": [
+      "minimal",
+      "portfolio",
+      "evolution",
+      "oe_database",
+      "scratch",
+      "gp",
+      "autotune",
+      "kt_mls"
+    ],
+    "history": {
+      "digest": "a5af3d40a8e82d5e0f721c0e35bbc6ae657f77d05812075868294056bfe12391",
+      "files": 342
+    },
+    "paths": {
+      "crossed/__init__.py": "c75e17028462d51d05a592758e07d62c4a3fc54c3ed8717bcf8b06b33b6c42d8",
+      "crossed/collect.py": "3b49effa2ad59df66ba9643a451fda19400b477ba04241dfca3e2454153cde5c",
+      "crossed/criteria.py": "d9a7e6de97dccee521d8668a17f1b475c6c408f04bd948868184d007e58fa4ac",
+      "crossed/design.md": "e55820e88349b7072c23fc6678cad0c97c3524d14e0042983d7a75b32a39b5bf",
+      "crossed/frame.py": "2402bec6b8507d2da176da13b489134e25396d578f9e21559f4329fcc4a2f738",
+      "scripts/recount.py": "6db4312b7965661fb03680532fd0ccd42caccd8a0ec42dc36faf7c5a28db8af5",
+      "scripts/recovery.py": "2ee0e559edae41921369877d9faacfdd1ba88056f314faa73087dede9db0e554",
+      "scripts/repeats.py": "1871603921259e3d9bbd12999d3efb2a67113c2b1926e3c4cb62dcdab83cf987",
+      "scripts/strongest.py": "846e159ff7f3bbac7b8239b138a1262c89ad2864008ac1797318f0ba7762692a",
+      "stability/inputs.py": "9b19038939f12bcf4d0719878b777b62e0d7f61de3e2fa59f79b0d997bd2fa0d",
+      "supplements/modules.json": "351952fbcfd1d9c86c1a744beb6ee75c3a39e9b15dcffd5cb495b4b949dd7d8f",
+      "tests/test_crossed_frame.py": "95ec30e72e86dc0dc5864819597631aeb577a8b4e6c865de6f2018eb0bb32d70",
+      "traces/development/reference.json": "043c296da4072838eb5d59e5dbd58e97da6a0fbea13e44b2fabb0ed5eb60b0eb",
+      "traces/recovery.json": "8bf9f493fbe389dde968b7f1dd0eddd0b7f9457b1986257815853d66d0e73a75"
+    },
+    "policies": [
+      "budgeted",
+      "allocation",
+      "minimal",
+      "evolution",
+      "portfolio",
+      "oe_database",
+      "kt_mls",
+      "scratch",
+      "forced",
+      "fixed",
+      "autotune",
+      "gp",
+      "specs",
+      "atlas",
+      "atlas_no_model",
+      "atlas_full",
+      "atlas_sparse"
+    ],
+    "profiles": [
+      [
+        "H100",
+        1113056202
+      ],
+      [
+        "H100",
+        50123
+      ],
+      [
+        "H100",
+        90391
+      ],
+      [
+        "H100",
+        81173
+      ],
+      [
+        "H100",
+        28517
+      ],
+      [
+        "H100",
+        98573
+      ],
+      [
+        "H100",
+        18617
+      ],
+      [
+        "H100",
+        99017
+      ],
+      [
+        "H100",
+        20147
+      ],
+      [
+        "H100",
+        90209
+      ],
+      [
+        "H100",
+        10831
+      ],
+      [
+        "H100",
+        40127
+      ],
+      [
+        "RTX 4090",
+        1652843696
+      ],
+      [
+        "RTX 4090",
+        1486247482
+      ],
+      [
+        "RTX 4090",
+        1377674375
+      ],
+      [
+        "B200",
+        125995133
+      ],
+      [
+        "B200",
+        67863548
+      ],
+      [
+        "B200",
+        77930403
+      ],
+      [
+        "B200",
+        243043049
+      ],
+      [
+        "RTX PRO 6000",
+        247691859
+      ],
+      [
+        "RTX PRO 6000",
+        214408595
+      ],
+      [
+        "RTX PRO 6000",
+        104345797
+      ],
+      [
+        "RTX PRO 6000",
+        141964771
+      ]
+    ],
+    "receipts": {
+      "digest": "4da8d4630eccca9673785d63841463aae25381109e9b55b79ae6d6ec99726123",
+      "files": 817
+    },
+    "revision": "c056cfe0bb75429d9c2bfb9c7f3d552b00121f29"
+  },
+  "revision": "2e8ad7e159e0364fae57b221380f639213bbc0ea",
+  "root": "b32071d01ac97da5008c2abdcc17fe2cc2dc17ec356310d82112b4645aa6387f"
+}
