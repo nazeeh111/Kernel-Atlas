@@ -1,0 +1,82 @@
+import copy
+import math
+import unittest
+
+from atlas.core import read
+from crossed import frame as f
+from crossed import losses, reconfirm
+from stability import inputs
+
+
+class Audit(unittest.TestCase):
+    def test_archived_stream_and_mismatched_owner(self):
+        profile, seed = f.DRAWS[-1]
+        root = read(f.LOCK)["root"]
+        case = reconfirm.original(root, profile, seed, "minimal")
+        panel = inputs.unpack(reconfirm.prior_paths()[profile, seed])["panel"]
+        reconfirm.check_panel(panel, case, full=False)
+        tampered = copy.deepcopy(panel)
+        first = next(iter(tampered["offers"].values()))
+        draw = next(iter(first["owners"].values()))
+        draw["seed"] = "0" * 32
+        with self.assertRaises(ValueError):
+            reconfirm.check_panel(tampered, case, full=False)
+        wrong = copy.deepcopy(panel)
+        wrong["series"]["shared"]["budgeted"]["mask"][55] ^= 1
+        with self.assertRaises(ValueError):
+            reconfirm.check_panel(wrong, case, full=False)
+
+    def test_missed_schedules_are_disjoint(self):
+        a = dict(speed=1.0, offered=None, accepted=False, winner="incumbent")
+        b = dict(speed=1.1, offered="a", winner="a", accepted=True)
+        self.assertEqual(losses.reason(a, b, {}), "not purchased")
+        with self.assertRaises(ValueError):
+            losses.reason(a, b, {"a": False})
+        seen = {"a": True}
+        self.assertEqual(losses.reason(a, b, seen), "measured, no offer")
+        self.assertEqual(
+            losses.reason(dict(a, offered="other"), b, seen), "measured, rejected alternative"
+        )
+        admitted = dict(a, offered="other", winner="other", accepted=True)
+        self.assertEqual(losses.reason(admitted, b, seen), "measured, admitted alternative")
+        self.assertEqual(
+            losses.reason(dict(admitted, speed=0.999), a, seen), "slower than fallback"
+        )
+        self.assertEqual(losses.reason(a, a, seen), "tie")
+        self.assertEqual(losses.reason(b, a, seen), "faster")
+        with self.assertRaises(ValueError):
+            losses.reason(dict(a, offered="a"), b, seen)
+
+    def test_gap_includes_all_fallbacks(self):
+        data = [
+            dict(
+                profile=p,
+                seed=s,
+                task=t,
+                classification="tie",
+                reference_admitted=False,
+                candidate_admitted=False,
+                delta_log_speed=0.0,
+            )
+            for p, s in f.DRAWS
+            for t in inputs.TASKS
+        ]
+        data[0].update(
+            reference_admitted=True,
+            classification="not purchased",
+            delta_log_speed=-math.log(2),
+            reference_measured=False,
+            extra_purchase=True,
+            recovered_schedule=False,
+            matched_after_extension=True,
+        )
+        expected = dict(speed_ratio=2 ** (-1 / 552), coverage_gap=-1 / 552)
+        out = losses.diagnose(data, expected)
+        self.assertEqual(out["slower"]["unmeasured"], 1)
+        self.assertEqual(out["classification"]["tie"], 551)
+        self.assertEqual(out["lost_admissions"]["matched_after_extension"], 1)
+        self.assertEqual(out["lost_admissions"]["recovered_schedule"], 0)
+        with self.assertRaises(ValueError):
+            losses.diagnose(data, dict(expected, speed_ratio=0.5))
+        with self.assertRaises(ValueError):
+            losses.diagnose(data[1:], expected)
