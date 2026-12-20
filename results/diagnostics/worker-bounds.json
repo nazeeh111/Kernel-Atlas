@@ -1,0 +1,53 @@
+{
+  "gpu_action": "keep",
+  "independent_factors": [
+    0.5,
+    2.0
+  ],
+  "normal_variates": 804118528,
+  "outward_padding_ns": 1000,
+  "scenarios": {
+    "cold_any_leader_both_budgets": {
+      "fail": 23,
+      "pass": 0,
+      "uncertain": 0
+    },
+    "cold_any_leader_worker": {
+      "fail": 23,
+      "pass": 0,
+      "uncertain": 0
+    },
+    "cold_fixed_both_budgets": {
+      "fail": 23,
+      "pass": 0,
+      "uncertain": 0
+    },
+    "cold_fixed_worker": {
+      "fail": 23,
+      "pass": 0,
+      "uncertain": 0
+    },
+    "warm_any_leader_both_budgets": {
+      "fail": 14,
+      "pass": 7,
+      "uncertain": 2
+    },
+    "warm_any_leader_worker": {
+      "fail": 14,
+      "pass": 7,
+      "uncertain": 2
+    },
+    "warm_fixed_both_budgets": {
+      "fail": 16,
+      "pass": 7,
+      "uncertain": 0
+    },
+    "warm_fixed_worker": {
+      "fail": 16,
+      "pass": 7,
+      "uncertain": 0
+    }
+  },
+  "scope": "conditional modeled costs with fixed discoveries and terminal compilation",
+  "union_upper_bound": 1.3e-14
+}
