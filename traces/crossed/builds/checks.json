@@ -1,0 +1,146 @@
+{
+  "boundary_cases": 3006,
+  "cases": 7120,
+  "cpu_wall_s": 3154.019721534002,
+  "full_sizes": 774,
+  "gpu_action": "keep",
+  "nominations": [
+    {
+      "accepted": true,
+      "checkpoint": 4,
+      "offers": 1659,
+      "search": true
+    },
+    {
+      "accepted": false,
+      "checkpoint": 4,
+      "offers": 1213,
+      "search": true
+    },
+    {
+      "accepted": true,
+      "checkpoint": 8,
+      "offers": 2086,
+      "search": true
+    },
+    {
+      "accepted": false,
+      "checkpoint": 8,
+      "offers": 1284,
+      "search": true
+    },
+    {
+      "accepted": true,
+      "checkpoint": 16,
+      "offers": 2403,
+      "search": true
+    },
+    {
+      "accepted": false,
+      "checkpoint": 16,
+      "offers": 1375,
+      "search": true
+    },
+    {
+      "accepted": true,
+      "checkpoint": 16,
+      "offers": 157,
+      "search": false
+    },
+    {
+      "accepted": false,
+      "checkpoint": 16,
+      "offers": 66,
+      "search": false
+    }
+  ],
+  "ptx_cases": 668,
+  "scope": "host sanitizers, adapted CUDA IR and functional PTX",
+  "stages": [
+    {
+      "boundary_cases": 522,
+      "cap": 4,
+      "cases": 1242,
+      "cpu_wall_s": 855.0742000410055,
+      "full_sizes": 140,
+      "max_error_fraction": 0.0054441294928,
+      "programs": 58,
+      "ptx_cases": 0,
+      "receipt": "adaa3bde46b55c37965abea190744469a5e176906b63913f1dcea72f3d16def2",
+      "seed": 7281000,
+      "stage": "sanitize"
+    },
+    {
+      "boundary_cases": 522,
+      "cap": 4,
+      "cases": 1242,
+      "cpu_wall_s": 363.73319724899375,
+      "full_sizes": 140,
+      "max_error_fraction": 0.00550715455391,
+      "programs": 58,
+      "ptx_cases": 232,
+      "receipt": "9393eba3bfbda779d7480268669e79902298907d1d662239ce2e16435b25e26a",
+      "seed": 7286000,
+      "stage": "ir"
+    },
+    {
+      "boundary_cases": 504,
+      "cap": 8,
+      "cases": 1203,
+      "cpu_wall_s": 780.1511977050031,
+      "full_sizes": 139,
+      "max_error_fraction": 0.00553717623926,
+      "programs": 56,
+      "ptx_cases": 0,
+      "receipt": "926c8f811238500384695665edb8f3bf5c791a4d7ee975ba3a16ab593c11c6c2",
+      "seed": 7321000,
+      "stage": "sanitize"
+    },
+    {
+      "boundary_cases": 504,
+      "cap": 8,
+      "cases": 1203,
+      "cpu_wall_s": 355.2050254140013,
+      "full_sizes": 139,
+      "max_error_fraction": 0.00509641159714,
+      "programs": 56,
+      "ptx_cases": 224,
+      "receipt": "feef09ed7f30ed15034b15a88b1890a3d55833ea558ff9682043b881648b5d37",
+      "seed": 7326000,
+      "stage": "ir"
+    },
+    {
+      "boundary_cases": 477,
+      "cap": 16,
+      "cases": 1115,
+      "cpu_wall_s": 537.8070233760009,
+      "full_sizes": 108,
+      "max_error_fraction": 0.00691423913219,
+      "programs": 53,
+      "ptx_cases": 0,
+      "receipt": "50548183f671ae4e53e85f12dfbf05eb97c92c33f3c3b1dd4c838951a04e7fbc",
+      "seed": 7401000,
+      "stage": "sanitize"
+    },
+    {
+      "boundary_cases": 477,
+      "cap": 16,
+      "cases": 1115,
+      "cpu_wall_s": 262.04907774899766,
+      "full_sizes": 108,
+      "max_error_fraction": 0.00517875251397,
+      "programs": 53,
+      "ptx_cases": 212,
+      "receipt": "5c3eda929739b381d572bbf323e9095c0e54f7b099df529f3967cd7de6f86538",
+      "seed": 7406000,
+      "stage": "ir"
+    }
+  ],
+  "verification": {
+    "failed": 0,
+    "journal_sha256": "c57d37fa60d3fbdf35a39808b4720e5df9ae6cd7e3f730ca6cd935b54411e952",
+    "known_wall_s": 3242.4935094169987,
+    "starts": 6,
+    "unknown_remainders": 0
+  }
+}
