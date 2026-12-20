@@ -12,7 +12,7 @@ from atlas.checks import equivalent
 from atlas.core import digest, save
 from atlas.metrics import numeric, payback
 
-from . import optimizer
+from . import invocations, optimizer
 
 
 def estimate(graph, archive_s, *, uses=None, incumbent_reduction=0.0, calls=None):
@@ -42,8 +42,9 @@ def estimate(graph, archive_s, *, uses=None, incumbent_reduction=0.0, calls=None
         if not math.isclose(revised, after, rel_tol=1.0e-14):
             raise ArithmeticError("inconsistent break-even price")
         cost["saving_us_per_call"] = 0.0
+    cost["calls"] = invocations.first(cost["upfront_s"], cost["saving_us_per_call"])
     remaining = (
-        (calls * cost["saving_us_per_call"] * 1e-6 - cost["upfront_s"])
+        invocations.net(cost["upfront_s"], cost["saving_us_per_call"], calls)
         if calls is not None
         else None
     )

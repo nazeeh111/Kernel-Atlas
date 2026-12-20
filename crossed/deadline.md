@@ -20,6 +20,9 @@ by a simulator. This assumption excludes physical use.
   fixed charge alone exceeds the ceiling. Do not bill an archive that
   was never purchased. Always report the required price.
 * Reserve the remaining worker time for each operation, in serial order.
+  Respect the frozen cumulative per-task limits of 32, 64 and 128 seconds
+  at caps 4, 8 and 16. Setup counts toward the first limit. Use the smaller
+  of the global and per-task balances. The source price is a suite cost.
   Pay for the 48 reference builds in task order, vendor before compiled.
   Then run discovery in acquisition order through cap 4, independently
   check each offer in task order, and commit the checkpoint. Continue

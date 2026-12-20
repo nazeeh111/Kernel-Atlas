@@ -18,7 +18,7 @@ from scripts import audit_cost, recount, recovery
 from scripts.report import table
 from stability.inputs import pack
 
-from . import collect, comparison, evidence, losses, rebuild
+from . import collect, comparison, evidence, invocations, losses, rebuild
 from . import frame as f
 
 
@@ -179,6 +179,8 @@ def applications(rows, points):
         for n in comparison.HORIZONS:
             price = comparison.worker(a, n)
             bill = payback(price, before, after)
+            if bill["calls"] != invocations.first(price, before - after):
+                raise ValueError("floating point affected a recorded graph threshold")
             if n is None or n == 1:
                 equivalent(bill, row["target" if n is None else "cold"])
             flat["calls_" + comparison.price_name(n)] = bill["calls"]

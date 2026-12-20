@@ -19,7 +19,7 @@ from scripts.report import table
 from stability import inputs, law
 from stability.inputs import ASSOCIATIONS, REPS, TASKS
 
-from . import evidence, reconfirm
+from . import evidence, invocations, reconfirm
 from . import frame as f
 from .comparison import price_name
 from .criteria import HORIZONS
@@ -55,7 +55,8 @@ def same_payment(graph_bill, timing_charge, before, after):
     return (
         abs(fee - timing_charge) <= 16 * math.ulp(timing_charge)
         and graph_bill == payback(fee, before, after)
-        and graph_bill["calls"] == payback(timing_charge, before, after)["calls"]
+        and graph_bill["calls"] == invocations.first(timing_charge, before - after)
+        and graph_bill["calls"] == invocations.first(fee, before - after)
     )
 
 
@@ -182,9 +183,7 @@ def paid(point, series, horizon):
 
 
 def thresholds(savings, charges):
-    return [
-        math.ceil(w * 1e6 / dt) if dt > 0 else None for dt, w in zip(savings, charges, strict=True)
-    ]
+    return [invocations.first(w, dt) for dt, w in zip(savings, charges, strict=True)]
 
 
 def repeat_one(sc, panel, apps, fixed, checks):

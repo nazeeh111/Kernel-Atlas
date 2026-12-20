@@ -68,6 +68,24 @@ class Repayment(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "duplicate or unknown"):
             r.check_prices(graph, [row, row])
 
+    def test_exact_equality_at_all_reported_horizons(self):
+        from fractions import Fraction
+
+        result = r.thresholds([0.7] * 3, [math.nextafter(0.7, 0.0), 0.7, math.nextafter(0.7, 1.0)])
+        self.assertEqual(result, [1000000, 1000000, 1000001])
+        for n in r.CALLS:
+            for delta in (0.7, 0.125, 0.0035):
+                centre = n * delta * 1.0e-6
+                for seconds in (
+                    math.nextafter(centre, 0.0),
+                    centre,
+                    math.nextafter(centre, math.inf),
+                ):
+                    observed = r.thresholds([delta], [seconds])[0]
+                    self.assertEqual(
+                        observed <= n, Fraction(seconds) * 10**6 <= Fraction(delta) * n
+                    )
+
     def test_archived_case(self):
         case, path = next(iter(reconfirm.prior_paths().items()))
         root = f.check()

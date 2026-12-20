@@ -35,6 +35,8 @@ SOURCES = (
     "traces/host-replication/graph.json",
     "traces/test/atlas.json.gz",
     "crossed/economics.py",
+    "crossed/invocations.py",
+    "crossed/deadline.py",
     "crossed/arrays.py",
     "examples/replay_input.cpp",
     "crossed/__init__.py",

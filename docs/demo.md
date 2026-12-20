@@ -27,6 +27,32 @@ Changing the device parameters produces a new scenario.
 - Trace (`example/trace.json.gz`) contains purchased observations, failed
   trials, gate samples and independent score blocks.
 
+## Stop at a hard simulation limit
+
+For a 283-second limit, pass the worker budget in integer nanoseconds.
+The verifier checks the entire interrupted run and every emitted source.
+
+```sh
+python3 -B -m crossed.deadline --worker-ns 283000000000 --out limited
+python3 -B -m crossed.deadline --verify limited
+```
+
+On this draw a final check is still running at 283 seconds. The simulator
+charges the full allowance and discards the incomplete 16-trial decisions.
+It returns the completed eight-trial checkpoint with seven admissions.
+All 24 final decisions are in `limited/decisions.csv`. The charge includes
+59.23 seconds spent after that checkpoint. The interrupted operation gives
+no usable value.
+
+To supply a comparator's time in nanoseconds instead, use
+`--reference-ns` in place of `--worker-ns`. The simulator permits at most
+half that many nanoseconds and makes no model calls. The flag sets a
+ceiling. It cannot establish the comparator's quality or meter. Add
+`--uses 1` to charge an entire new archive or `--uses 10` to share it
+over ten deployments. If even the archive cannot fit, the simulator buys
+nothing and returns every incumbent. This mode assumes instant cancellation
+and does not control a live GPU allocation.
+
 ## Try another device description
 
 Edit a copy of the Ada descriptor (`examples/ada-device.json`) and use a fresh

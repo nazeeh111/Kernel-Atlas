@@ -29,6 +29,17 @@ To [run the emitted lane code on host arrays](docs/demo.md#run-on-your-own-array
 
 For [one independent build check](crossed/README.md#check-one-candidate), provide LLVM with NVPTX support. For a real device, use the [guarded callable](docs/runtime.md) or the [batch measurement interface](docs/batch.md). An offline score can never replace the callable.
 
+### Set a hard worker limit in simulation
+
+```sh
+python3 -B -m crossed.deadline --worker-ns 283000000000 --out scratch/capped
+python3 -B -m crossed.deadline --verify scratch/capped
+```
+
+At 283 modeled seconds the simulator interrupts a SiLU confirmation on the original H100 draw. It returns the completed **eight-trial checkpoint**, with 7/24 admissions and 1.03187× suite speed. The worker bill includes 59.23 seconds after that checkpoint. An interrupted operation yields no label. With no complete checkpoint all 24 tasks keep their incumbent.
+
+Use `--reference-ns` in place of `--worker-ns` to set the ceiling at half of a given comparator time. Add `--uses 1` to charge a fresh archive. The [simulation assumes instantaneous cancellation](crossed/deadline.md). The comparator flag supplies one price and cannot establish a performance gain or control a GPU scheduler.
+
 ## Inspect one task
 
 The original policy can also inspect or emit one schedule at a time.

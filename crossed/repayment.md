@@ -35,7 +35,9 @@ cohort-wide comparator fixed, with no new rankings.
   remain a separate axis in joint comparisons. There is no currency conversion.
 * The threshold in graph invocations is the ceiling of the ratio of
   up-front cost in microseconds to positive recurring savings in microseconds.
-  Put zero or negative savings at infinity. Report inverse empirical CDF
+  Use integer arithmetic on
+  the exact ratios of the recorded charge and saving before rounding the
+  call count. Put zero or negative savings at infinity. Report inverse empirical CDF
   quantiles at 2.5%, 50% and 97.5% with infinities retained. Count repayments
   by 1 million, 100 million, 1 billion and 10 billion calls.
 * On the same draw and repetition, count how often the candidate both

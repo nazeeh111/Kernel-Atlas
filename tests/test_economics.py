@@ -29,6 +29,16 @@ class ApplicationPrices(unittest.TestCase):
         )
         self.assertIsNone(self.sample["host"]["graph"]["cpu_payback"]["calls"])
 
+    def test_exact_equality_at_one_million_calls(self):
+        from atlas.metrics import payback
+
+        a = payback(0.7, 1.4, 0.7)
+        graph = dict(before_us=1.4, after_us=0.7, target=a, cold=a)
+        equality = estimate(graph, 0, calls=1000000)
+        self.assertEqual(equality["break_even_calls"], 1000000)
+        self.assertEqual(equality["net_worker_seconds"], 0.0)
+        self.assertLess(estimate(graph, 0, calls=999999)["net_worker_seconds"], 0.0)
+
     def test_faster_incumbent(self):
         threshold = estimate(self.graph, self.archive)["erase_gain_pct"]
         self.assertTrue(2.77 < threshold < 2.78)
