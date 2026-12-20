@@ -14,7 +14,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from atlas.archive import load_panel
 from atlas.core import ROOT, read
-from scripts import check_demo
+from scripts import check_demo, check_result
 from scripts.release_check import BAD, EXCLUDE
 
 SOURCES = (
@@ -27,6 +27,15 @@ SOURCES = (
     "scripts/import_panel.py",
     "scripts/recount.py",
     "scripts/check_demo.py",
+    "scripts/check_result.py",
+    "protocols/split.json",
+    "results/crossed/decisions.json.gz",
+    "results/crossed/points.csv",
+    "results/crossed/summary.json",
+    "results/crossed-costs/workers.csv",
+    "results/crossed-costs/stages.csv",
+    "results/crossed-costs/summary.json",
+    "examples/crossed/manifest.json",
     "scripts/application.py",
     "scripts/transfer.py",
     "examples/application.cpp",
@@ -60,6 +69,10 @@ def files():
     for name in SOURCES[:4]:
         obj = read(ROOT / name)
         names.update(obj.get("design", obj.get("study", obj))["files"])
+    for path in read(ROOT / "examples/crossed/manifest.json")["files"]:
+        if Path(path).name != path or not (path.endswith(".cu") or path == "selections.csv"):
+            raise ValueError("unexpected export path")
+        names.add("examples/crossed/" + path)
     primary = load_panel(ROOT / "traces/test/atlas.json.gz")
     for family in primary["families"]:
         for q in family["requests"]:
@@ -76,6 +89,7 @@ def write(campaign, proof, output):
     check_demo.graph_check(campaign)
     if checked["task"] != "bias_relu-512x1024x1-s1":
         raise ValueError("the example guide describes the registered transfer")
+    check_result.result()
     selected = files()
     selected["README.md"] = ROOT / "docs/demo.md"
     committed = [str(p.relative_to(ROOT)) for p in selected.values()]

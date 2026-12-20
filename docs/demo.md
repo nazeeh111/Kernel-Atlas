@@ -14,6 +14,28 @@ receipts, interprets four PTX cases again and recalculates the application cost.
 The example uses a simulated H100, one of the open research profiles.
 Changing the device parameters produces a new scenario.
 
+## Check the headline across all four profiles
+
+The archive also contains task decisions for 17 policies on all 23 draws,
+worker and model bills, and 29 generated CUDA sources. These commands
+use the Python standard library.
+
+```sh
+python3 -BS scripts/check_result.py
+python3 -BS scripts/check_result.py --equal-profiles
+python3 -BS scripts/check_result.py --uses 1
+python3 -BS scripts/check_result.py --uses 33 --json
+```
+
+At equal draw weights the budgeted optimizer meets the aggregate target
+with the archive available. It passes 16 of 23 individual draws. Equal
+profile weighting changes the aggregate speed verdict. A fresh archive
+removes all joint passes. At 33 deployments the mean bill first meets
+the worker ceiling and seven draws pass. These are modeled costs. The
+selected comparator is the fastest fixed agent among the four metered
+strategies. The full repository includes the raw event and timing
+readers and the separate comparison against conventional tuners.
+
 ## Read the results
 
 - Decisions (`example/decisions.csv`) records all 24 tasks at each of three checkpoints.

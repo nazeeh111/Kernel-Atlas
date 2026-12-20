@@ -8,6 +8,18 @@ Kernel Atlas chooses which GPU kernel settings to reuse, probe, retune or discar
 
 **Simulation result.** The fixed policy used 43.2% of the portfolio agent's modeled worker time and zero model tokens. Its small speed and coverage advantage [did not survive every comparison](#did-one-policy-meet-both-quality-targets-at-half-of-both-costs).
 
+## Recompute the main comparison
+
+These commands use only Python’s standard library. They combine the 9,384 task decisions with worker and model charges, reconstruct the fixed reference and check each exported CUDA file.
+
+```sh
+python3 -BS scripts/check_result.py
+python3 -BS scripts/check_result.py --equal-profiles
+python3 -BS scripts/check_result.py --uses 1
+```
+
+The first command gives each simulation draw the same weight and assumes an available archive. The second changes the mix. The third charges the entire archive. All three use the same checkpoint for cost and quality. For the [full audit](docs/reproduction.md), use `scripts/artifact.py`.
+
 ## Run the fixed optimizer
 
 From the repository root, use Python 3.11 or newer. The following commands use only the standard library. They require neither GPU access nor model weights.
@@ -74,7 +86,7 @@ The [portfolio agent](docs/baselines.md) won among four metered search strategie
 ![The fixed policy met the speed threshold 16 times, admissions 22 times and each half-cost threshold on all 23 draws. Charging for a new source archive erased all joint passes.](docs/fixed-card.png)
 
 - **Uncertainty.** The speed ratio to the portfolio was 1.00027 with a paired 95% interval of 0.99945–1.00115. The admission gain was 0.54 percentage points with an interval of −0.18 to 1.27. The worker ratio was 0.4320 with an interval of 0.4255–0.4387. Weighting the four profiles equally reduced the speed ratio to 0.99997.
-- **First use.** A shared search delayed the first result to 253.06 modeled seconds, compared with 65.80 for the portfolio. Across the batch the corresponding costs were 11.57 and 26.78 seconds per task. At mean prices, source construction has to be shared across at least 33 deployments to meet the half-time limit.
+- **First use.** A shared search delayed the first result to 253.06 modeled seconds, compared with 65.80 for the portfolio. Across the batch the corresponding costs were 11.57 and 26.78 seconds per task. At mean prices, source construction has to be shared across at least 33 deployments to meet the half-time limit. At 33 uses the joint target still holds on only seven individual draws.
 - **Coverage.** The 396 fallbacks each contribute 1× to speed and count as zero admissions. Of 156 replacements, 80 came from source-unseen families, all on the SiLU gate. Neither compute family nor transpose had any admissions.
 - **Early stopping.** Continuing to 16 trials on every task cost another 9,025.89 modeled worker-seconds and added one admission. Of 55 initial transfers between related shapes, five failed and eight were more than 3% slower than the faster reference.
 - **Generalization.** The 23 draws share four device descriptions. Twelve represent the H100 profile. This [completed comparison](crossed/design.md) is retrospective. Only eight draws were originally held out for this policy. On each draw the same implementation and seed determine the simulated observations.
