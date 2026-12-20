@@ -1,0 +1,108 @@
+{
+  "events": [
+    {
+      "draw": 0,
+      "known_s": 133.06421466699976,
+      "receipt": "d0b2b2b9172c97659d671ae27d31739de15befd2e83ae8e2289fe2ffd8541f27",
+      "state": "complete"
+    },
+    {
+      "draw": 1,
+      "known_s": 115.60230124999907,
+      "receipt": "c7c79e654b145235120fc0b7eddede2b322af29093916e0cd588913391b26d57",
+      "state": "complete"
+    },
+    {
+      "draw": 2,
+      "known_s": 82.29051558399988,
+      "receipt": "9de52aee35ecbc65492768b2151ec369e4b589b3402d8984f830ec89f7582298",
+      "state": "complete"
+    },
+    {
+      "draw": 3,
+      "known_s": 127.62781366699892,
+      "receipt": "0e7909010e22909eb8c9e6b69f47019ca895f05dadd8f07fe420e84bc6eaaabb",
+      "state": "complete"
+    },
+    {
+      "draw": 4,
+      "known_s": 89.3844260829992,
+      "receipt": "b2d1daaacbd88f82df492885c12b3aa245190abf2df7ffdcbbb1d40ffc8b7d26",
+      "state": "complete"
+    },
+    {
+      "draw": 5,
+      "known_s": 85.4793695419994,
+      "receipt": "448ef22599eafe6861cea48b89958857a134cbd84dfc91dc2d816101618e7b77",
+      "state": "complete"
+    },
+    {
+      "draw": 6,
+      "known_s": 123.1994026249995,
+      "receipt": "86451e9953f976db853f5bd2c960b2c80c65293a9d9c464dd2ef36da2da0b0a0",
+      "state": "complete"
+    },
+    {
+      "draw": 7,
+      "known_s": 134.03113391600164,
+      "receipt": "f1a2a301b2cb7a2cd181376930547922b2e8e53374eeb407c9cd62b700d94e05",
+      "state": "complete"
+    },
+    {
+      "draw": 8,
+      "known_s": 162.75112350000018,
+      "receipt": "e1e5e7fc95e9c7d81470157b303a858b1053bc98ead916b7f713a188f2f8fe6e",
+      "state": "complete"
+    },
+    {
+      "draw": 9,
+      "known_s": 120.3108213329997,
+      "receipt": "3e6b2a56f3acb622368efa81e1c6bea7aba9ed1d769d5e988ad9553bbd003770",
+      "state": "complete"
+    },
+    {
+      "draw": 10,
+      "known_s": 135.43832533299974,
+      "receipt": "d997c3458fe34359662aebeb8e0158c9586160c3c34afd902dbfc6a6c67b0d03",
+      "state": "complete"
+    },
+    {
+      "draw": 11,
+      "known_s": 120.48582716700002,
+      "receipt": "84c9df7c0854812253afbc467ea3f5aae5861c36d7a88eb1874dcba06e111006",
+      "state": "complete"
+    },
+    {
+      "draw": 12,
+      "known_s": 119.09397054200053,
+      "receipt": "9eb70eac5b7864c20e15cac1224c803d39eefc8cc613416c41918e72b72afa52",
+      "state": "complete"
+    },
+    {
+      "draw": 13,
+      "known_s": 100.20338466700196,
+      "receipt": "45b4a7d088890ae84b2939dccf40fda5b3936d538f9e8886d16d6c4a40a234bb",
+      "state": "complete"
+    },
+    {
+      "draw": 14,
+      "known_s": 96.24526679199698,
+      "receipt": "9538bb3a341ba9a451c4f7f147e14963ad7e2b490c03e550e7e6835197d01566",
+      "state": "complete"
+    }
+  ],
+  "inputs": {
+    "champion": "portfolio",
+    "comparison": "b32071d01ac97da5008c2abdcc17fe2cc2dc17ec356310d82112b4645aa6387f",
+    "files": {
+      "digest": "925dd3cb9ff8412917a1bf7725134979c7c38737422001ba9373d43d090a17c4",
+      "files": 142
+    },
+    "price": "replace terminal launch time",
+    "rebuilds": "bd804852110327211216c0188cddaf66dcd7e8f49db0ccaa167f44db757f7df9",
+    "repetitions": 2048,
+    "seed_origin": "35d0fee7ab8accfa19bf163fdeec8b7fd45fac63",
+    "tail": 0.0005434782608695652,
+    "threshold": 1977
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "baseline": "portfolio",
+  "comparisons": 188416,
+  "costs": {
+    "additional_nominations": 816,
+    "additional_triplets": 172130304,
+    "additional_worker_s": 4448360.5762347765,
+    "known_cpu_s": 1745.2078966679965,
+    "reused_nominations": 387,
+    "reused_triplets": 81635328,
+    "reused_worker_s": 2025115.2414168315
+  },
+  "gpu_action": "keep",
+  "lock": "832c55b33f40c2b3f299ddec1641b94b2c80cdc89c6ba0df30e680d69ed874fb",
+  "new_inference_tokens": 0,
+  "original_passes": 16,
+  "repeatable_original": [
+    {
+      "profile": "RTX 4090",
+      "seed": 1486247482
+    }
+  ],
+  "repetitions": 2048,
+  "scope": "conditional on fixed plans and observed agent",
+  "threshold": 1977,
+  "views": {
+    "separate_fixed": {
+      "cold": 0,
+      "maximum": 2044,
+      "maximum_lower": 0.9924040712302202,
+      "mean_passes": 12.35791015625,
+      "pass_range": [
+        9.0,
+        16.0
+      ],
+      "repeatable": 3
+    },
+    "separate_reselected": {
+      "cold": 0,
+      "maximum": 2018,
+      "maximum_lower": 0.9745253531616447,
+      "mean_passes": 8.4248046875,
+      "pass_range": [
+        5.0,
+        12.0
+      ],
+      "repeatable": 1
+    },
+    "shared_fixed": {
+      "cold": 0,
+      "maximum": 2048,
+      "maximum_lower": 0.9963360641756268,
+      "mean_passes": 14.7021484375,
+      "pass_range": [
+        13.0,
+        17.0
+      ],
+      "repeatable": 11
+    },
+    "shared_reselected": {
+      "cold": 0,
+      "maximum": 2048,
+      "maximum_lower": 0.9963360641756268,
+      "mean_passes": 11.5146484375,
+      "pass_range": [
+        9.0,
+        14.0
+      ],
+      "repeatable": 8
+    }
+  }
+}
