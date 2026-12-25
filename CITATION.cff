@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "Kernel-Atlas"
+type: software
+authors:
+  - family-names: "Abdul-Hadi"
+    given-names: "Nazeeh"
+    orcid: "https://orcid.org/0009-0002-8713-2577"
+repository-code: "https://github.com/nazeeh111/Kernel-Atlas"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25627780"
+    description: "Zenodo version DOI: When Do GPU Kernel Probes Pay Off? Cross-device prediction, search budgets and the cost of stopping"
+  - type: doi
+    value: "10.5281/zenodo.25627779"
+    description: "Zenodo concept DOI: When Do GPU Kernel Probes Pay Off? Cross-device prediction, search budgets and the cost of stopping"
